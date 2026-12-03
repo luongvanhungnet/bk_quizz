@@ -1,0 +1,201 @@
+================================================================================
+SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+Project: BKQuiz - AI-Powered Document-to-Quiz & Classroom Learning Platform
+Version: 1.0
+Date: 2026-12-03
+================================================================================
+
+1. INTRODUCTION
+--------------------------------------------------------------------------------
+1.1 Purpose
+This Software Requirements Specification (SRS) defines the functional,
+non-functional, architectural, and interface requirements for BKQuiz, a
+full-stack web platform for uploading study documents, generating grounded
+multiple-choice quizzes with AI, conducting classroom collaboration, taking
+quizzes with real-time feedback and AI tutoring, and analyzing learning
+outcomes.
+
+1.2 Scope
+BKQuiz is a monorepo system comprising:
+- Frontend Web Application (`frontend/`): React 18, TypeScript, Vite, Tailwind
+  CSS, TanStack React Query, KaTeX (math rendering), ECharts (analytics),
+  STOMP/Ably (realtime).
+- Backend Core API & Worker (`backend/`): Java 17, Spring Boot 4.1, Spring
+  Security, Spring Data JPA, Flyway (migrations V1-V32), Spring AI,
+  PostgreSQL/pgvector, MinIO/S3 & local file storage, ClamAV virus scanning,
+  and Resend email delivery.
+- RAG & AI Microservice (`rag-service/`): Python FastAPI, Alembic, Qdrant
+  vector database, hybrid retrieval, PDF/document parsing with math extraction,
+  grounded quiz generation (streaming & non-streaming), and attempt AI tutor
+  streaming.
+- AI Research & Evaluation (`AI/`): Data preprocessing, SFT/CPT model
+  training/distillation pipelines (Qwen), GraphRAG experiments, and quiz
+  evaluation benchmarks.
+
+1.3 Definitions, Acronyms, and Abbreviations
+- SRS: Software Requirements Specification
+- RAG: Retrieval-Augmented Generation
+- RBAC: Role-Based Access Control
+- JWT: JSON Web Token
+- STOMP: Simple Text Oriented Messaging Protocol
+- MCQ: Multiple-Choice Question
+- SFT / CPT: Supervised Fine-Tuning / Continual Pre-Training
+
+2. OVERALL DESCRIPTION
+--------------------------------------------------------------------------------
+2.1 Product Perspective
+BKQuiz operates as a distributed, multi-service architecture:
+- Clients interact with the React SPA (`frontend/`).
+- The React SPA communicates with the Spring Boot Backend (`backend/`) via REST
+  APIs (`/api/*`) and WebSocket/STOMP (`/ws`) or Ably realtime channels.
+- The Spring Boot Backend delegates document indexing, vector search, grounded
+  quiz generation, and AI tutor chat to the Python `rag-service/` via HTTP/SSE.
+- Asynchronous background jobs (email delivery, document indexing, quiz
+  generation) are processed by dedicated worker processes/containers.
+
+2.2 User Roles & Personas
+- Guest / Unauthenticated User: Can view Landing, Pricing, Login, Register,
+  Forgot Password, and Email Verification pages.
+- Student (`STUDENT`): Default/selectable account type. Can create personal
+  topics, upload sources, generate/take quizzes, bookmark topics, explore
+  community content, join classrooms via join code, view shared resources,
+  and use the AI tutor on quiz attempts.
+- Teacher (`TEACHER`): Must verify email before creating classrooms or sharing
+  resources. Can create/manage classrooms, invite students, create assignments,
+  share topics/quizzes, and view quiz analytics.
+- Administrator (`ADMIN` / `OWNER`): Bootstrapped via
+  `ADMIN_BOOTSTRAP_ENABLED` and `ADMIN_BOOTSTRAP_USER_ID` (no hardcoded admin
+  credentials). Accesses `/admin` to manage users, content/classrooms, stored
+  files, background jobs, anti-abuse/reputation, and audit logs.
+
+3. SYSTEM ARCHITECTURE & TECH STACK
+--------------------------------------------------------------------------------
+3.1 Frontend (`frontend/`)
+- Framework: React 18.3, TypeScript, Vite 6.
+- State & Data Fetching: `@tanstack/react-query`, React Router 7.
+- UI & Rendering: Tailwind CSS 4, `lucide-react`, `sonner`, `react-markdown`,
+  `remark-math`, `rehype-katex`, `katex`, `echarts`.
+- Realtime: `@stomp/stompjs`, `ably`.
+- Testing & Quality: Vitest, Testing Library, ESLint, `tsc --noEmit`.
+
+3.2 Backend (`backend/`)
+- Runtime: Java 17, Spring Boot 4.1, Maven (`mvnw`).
+- Database: PostgreSQL with Flyway migrations (`V1` through `V32`).
+- Security: Spring Security, short-lived JWT access tokens, opaque refresh
+  tokens (hashed in DB, stored in HttpOnly cookies), BCrypt (strength 12).
+- Storage: Local filesystem (`STORAGE_PROVIDER=local`, `LOCAL_STORAGE_ROOT`)
+  and MinIO/S3 compatibility with signed URLs; ClamAV for virus scanning.
+- Email: Resend API (`RESEND_API_KEY`, `APP_MAIL_FROM`) via background worker.
+
+3.3 RAG Service (`rag-service/`)
+- Framework: Python FastAPI with Alembic migrations.
+- Vector Store: Qdrant (`infra/qdrant`).
+- Cache / Queue: Redis (`infra/redis`).
+- LLM Providers: Google Gemini (`google-genai`) and local Ollama (`infra/ollama`)
+  / distilled Qwen models.
+
+4. FUNCTIONAL REQUIREMENTS
+--------------------------------------------------------------------------------
+4.1 Authentication, Account & Profile Management
+- FR-1.1: Users shall be able to register (`STUDENT` or `TEACHER`), log in,
+  refresh tokens, and reset forgotten passwords.
+- FR-1.2: Users shall verify their email address via links sent by Resend.
+  Unverified accounts shall be restricted from calling AI generation,
+  publishing content, or joining/creating classrooms.
+- FR-1.3: Users shall be able to switch between `STUDENT` and `TEACHER` roles
+  in Profile after re-entering their password. No public endpoint shall allow
+  creating or escalating to `ADMIN`.
+- FR-1.4: Users shall be able to upload/update avatars (`POST /api/users/me/avatar`,
+  max 5 MB, JPEG/PNG/WebP only, with real MIME check, virus scan, and image
+  normalization) and request/cancel account deletion.
+
+4.2 Topics, Sources & Document Indexing
+- FR-2.1: Users shall be able to create, view, edit, and delete Topics
+  (`TopicController`).
+- FR-2.2: Users shall be able to upload source documents (`SourceController`)
+  which are stored, virus-scanned, and asynchronously indexed by `rag-service`
+  (`/v2/user-documents`, `/v2/indexing-jobs/{job_id}`).
+- FR-2.3: The system shall extract text and mathematical formulas from PDFs
+  and track indexing progress, heartbeats, retries, and cancellations.
+
+4.3 AI Quiz Generation & Model Comparison
+- FR-3.1: Users shall be able to generate grounded MCQs from indexed sources
+  via `rag-service` (`/v2/user-rag/generate-quiz` and streaming `/stream`),
+  specifying cognitive levels (Bloom's taxonomy) and question counts.
+- FR-3.2: Generated questions shall include citation snapshots linking back to
+  source document locations and store AI quality warnings if applicable.
+- FR-3.3: Users shall be able to view generation timelines, checkpoints,
+  archived generation results (`GenerationArchiveController`), and compare
+  outputs across AI models (`ComparisonController`, `ModelComparison.tsx`).
+- FR-3.4: Users shall be able to create blank quizzes, import questions
+  (`QuestionImportModal`), and manually edit/review questions
+  (`QuestionController`).
+
+4.4 Quiz Taking, Live Feedback & AI Tutor
+- FR-4.1: Students shall be able to take quizzes (`AttemptController`,
+  `QuizTaking.tsx`), save answers, and submit attempts for grading.
+- FR-4.2: The system shall provide live attempt feedback and an interactive
+  AI Tutor chat panel (`AttemptAiChatController`, `/v2/attempt-tutor/chat/stream`)
+  for post-attempt explanations grounded in source documents.
+
+4.5 Classrooms, Assignments & Realtime Collaboration
+- FR-5.1: Verified Teachers shall be able to create classrooms
+  (`ClassroomController`), generate join codes (`/join-class/:joinCode`),
+  and manage classroom members.
+- FR-5.2: Teachers and students shall be able to collaborate in real time
+  using classroom chat and file/image attachments (`ClassroomCollaborationController`,
+  STOMP `/ws` `/topic/classrooms/{classroomId}` or Ably via
+  `RealtimeTokenController`). Attachment URLs shall be signed with 5-minute
+  expiration.
+- FR-5.3: Teachers shall be able to share Topics/Quizzes to classrooms and
+  create Assignments (`AssignmentController`).
+
+4.6 Community, Explore & Analytics
+- FR-6.1: Users shall be able to explore public/community topics
+  (`ExploreController`, `CommunityController`) and bookmark topics
+  (`TopicBookmarkController`).
+- FR-6.2: Teachers/Quiz owners shall be able to view quiz analytics
+  (`QuizAnalyticsController`, `QuizAnalytics.tsx`) visualized with ECharts.
+
+4.7 Administration & Observability
+- FR-7.1: Administrators shall access `/admin` (`AdminController`,
+  `AdminAnalyticsController`) to manage users, classrooms, stored files,
+  background jobs, anti-abuse/reputation flags, and system audit logs.
+- FR-7.2: The system shall expose health, readiness, startup, and liveness
+  probes (`SystemController`, `rag-service` `/health/live`, `/health/ready`,
+  `/health/startup`).
+
+5. NON-FUNCTIONAL REQUIREMENTS
+--------------------------------------------------------------------------------
+5.1 Security & Privacy
+- NFR-1.1: Passwords shall be hashed with BCrypt (strength 12). Secrets and
+  tokens shall never be logged or returned in API responses.
+- NFR-1.2: Uploaded files shall be stored in private buckets or restricted
+  local storage, scanned by ClamAV, and served only after authorization checks
+  via short-lived signed URLs.
+- NFR-1.3: Administrative RBAC and anti-abuse/reputation policies (migrations
+  V26-V28) shall enforce least-privilege access.
+
+5.2 Localization & Usability
+- NFR-2.1: User-facing error messages and validation messages shall be in
+  Vietnamese.
+- NFR-2.2: Mathematical expressions in questions, options, and AI chat shall
+  render cleanly using KaTeX (`MathMarkdown`).
+
+5.3 Reliability & Maintainability
+- NFR-3.1: Background workers (`WORKER_ENABLED=true`) shall be decoupled from
+  the API server (`WORKER_ENABLED=false`) in production/Docker deployments.
+- NFR-3.2: Database schema changes shall be managed exclusively via Flyway
+  (backend) and Alembic (rag-service).
+
+6. EXTERNAL INTERFACE REQUIREMENTS
+--------------------------------------------------------------------------------
+- REST API (Backend): `http://localhost:8080/api`, OpenAPI/Swagger at
+  `/api/docs`.
+- WebSocket (Backend): STOMP endpoint `/ws` with Bearer token in `CONNECT`.
+- RAG Service API: Internal HTTP/SSE endpoints under `/v2/*`, `/rag/*`,
+  `/user-rag/*`, `/system-documents/*`, `/evaluation/*`.
+- External Services: Resend (transactional email), Google Gemini API (AI
+  generation/chat), MinIO/S3 (object storage), Qdrant (vector search),
+  ClamAV (antivirus).
+================================================================================
