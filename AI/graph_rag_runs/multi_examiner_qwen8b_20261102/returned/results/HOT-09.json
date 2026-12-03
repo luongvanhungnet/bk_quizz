@@ -1,0 +1,336 @@
+{
+  "id": "HOT-09",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"SL\",\"distractors\":[\"RV\",\"DL\",\"RA\"]}",
+      "input_tokens": 2397,
+      "new_tokens": 52,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.652372144999845,
+      "prompt_sha256": "7df2f4899eb513425efd838ad31f8d49a07192e8318316628b76a900a008fd43"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Chọn thiết kế bản hoạt động hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ. Bốn thiết kế phải gán vai trò RV/DL/RA/SL cụ thể; chọn thiết kế nhất quán.\",\"answer\":\"create_proxy\",\"distractors\":[\"design1\",\"design2\",\"design3\"]}",
+      "input_tokens": 488,
+      "new_tokens": 80,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.767960728000162,
+      "prompt_sha256": "33944018ea9db0c88c99a0bba146b48ed67d90251bdeb8414cb65a6ce6ff0370"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"create_proxy\",\"RV\",\"DL\",\"RA\",\"SL\"],\"operation\":\"phân tích vai trò và lựa chọn thiết kế phù hợp\"}",
+      "input_tokens": 203,
+      "new_tokens": 30,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.3402127479998853,
+      "prompt_sha256": "25895237f4d9f79fe30399d89ab471d93ff1e8e45df4cd29a2d2c657bb3c438d"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C06-R03\",\"KG-C06-R02\",\"KG-C06-R01\",\"KG-C06-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1899,
+      "new_tokens": 63,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 9.285682731999714,
+      "prompt_sha256": "2a41cb5ff3e1938a4a00283d611180af8924b9522317ce210dcbc37032171b27"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"SL\",\"distractors\":[\"RV\",\"DL\",\"RA\"]}",
+      "input_tokens": 2013,
+      "new_tokens": 52,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.5914934919997,
+      "prompt_sha256": "66d3b73e9e8f7f716c9d6bcc5d8300b93295ad3cc44a5d3a12eec061706fe587"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Lỗi Bloom: Câu hỏi yêu cầu chọn thiết kế hỗ trợ đồng thời 4 chức năng, nhưng đáp án chỉ chọn một thành phần (RV). Cần kiểm tra lại các vai trò của từng thành phần trong nguồn.\"}",
+      "input_tokens": 793,
+      "new_tokens": 80,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.173475503999725,
+      "prompt_sha256": "264ea856c2a44d3e881562c39c6dc183667b6542f2f3e42b11560c76e7753435"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"RA\",\"distractors\":[\"RV\",\"DL\",\"SL\"]}",
+      "input_tokens": 2223,
+      "new_tokens": 52,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.186197571999855,
+      "prompt_sha256": "d1dd4c6e8a7292db60122c5ec51b80d163c433bbace81f5e9cd50c8869b4df4b"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là DL (Dynamic Link) vì DL được dùng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc. Các mục tiêu khác như trả về giá trị (RV), tiếp tục lệnh (RA), truy cập biến phi cục bộ (SL) được xác định rõ trong tài liệu nhưng không phải DL.\"}",
+      "input_tokens": 793,
+      "new_tokens": 110,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 12.49294129000009,
+      "prompt_sha256": "e4f2f092718e8f16590cf595678670b48700c47aa37bb5cf2e64ca6a55b7662c"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R04",
+            "subject": "SL",
+            "object": "Biến phi cục bộ",
+            "predicate": "SL là đại lượng sử dụng để truy nhập các biến phi cục bộ",
+            "text": "SL | SL là đại lượng sử dụng để truy nhập các biến phi cục bộ | Biến phi cục bộ",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.48838100115929484
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.41408274549907637
+          },
+          {
+            "id": "KG-C06-R01",
+            "subject": "RV",
+            "object": "Giá trị trả về",
+            "predicate": "RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm",
+            "text": "RV | RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm | Giá trị trả về",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.36864855290166554
+          },
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3486513534705562
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.21768964511060906
+          },
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.20745038727653814
+          }
+        ],
+        "bloom_search": {
+          "id": "create_proxy",
+          "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P030-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 30,
+            "text": "30 Discussion • The advantage of placing the return value 1st in a frame is that the caller can find it at a fixed offset from its own frame • There is nothing magic about this organization – Can rearrange order of frame elements – Can divide caller/callee responsibilities differently – An organization is better if it improves execution speed or simplifies code generation",
+            "text_sha256": "bd15aa7d345ee15a92e24e2719dd9f4a8929309d6bdf60f367d523634bb799cf",
+            "retrieval_score": 0.26161785949070676
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.2574967903244704
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Chọn một thiết kế bản hoạt động hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ. Bốn thiết kế phải gán vai trò RV/DL/RA/SL cụ thể; chọn thiết kế nhất quán. Đây là create_proxy, không chứng minh người học tự thiết kế được. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 8,
+        "graph_ids": [
+          "KG-C06-R04",
+          "KG-C05-R01",
+          "KG-C06-R01",
+          "KG-C06-R03",
+          "KG-C05-R03",
+          "KG-C05-R02"
+        ],
+        "bloom_id": "create_proxy",
+        "domain_ids": [
+          "EXT-RUNTIME-P030-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "da1fd77021029731545fc3809a1cfe41ee1b2d7c942814fdd857980568214d34"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.27553553661940966
+          },
+          {
+            "id": "KG-C06-R02",
+            "subject": "DL",
+            "object": "Ngữ cảnh",
+            "predicate": "DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi",
+            "text": "DL | DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi | Ngữ cảnh",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2074086689794509
+          },
+          {
+            "id": "KG-C06-R01",
+            "subject": "RV",
+            "object": "Giá trị trả về",
+            "predicate": "RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm",
+            "text": "RV | RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm | Giá trị trả về",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.1978885299106687
+          },
+          {
+            "id": "KG-C06-R04",
+            "subject": "SL",
+            "object": "Biến phi cục bộ",
+            "predicate": "SL là đại lượng sử dụng để truy nhập các biến phi cục bộ",
+            "text": "SL | SL là đại lượng sử dụng để truy nhập các biến phi cục bộ | Biến phi cục bộ",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.17617488564916606
+          }
+        ],
+        "bloom_search": {
+          "id": "create_proxy",
+          "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "create_proxy RV DL RA SL activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 8,
+        "graph_ids": [
+          "KG-C06-R03",
+          "KG-C06-R02",
+          "KG-C06-R01",
+          "KG-C06-R04"
+        ],
+        "bloom_id": "create_proxy",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "2a0377b60e6597d66525ebc3d8859cb9f0055da9479c53254b3b043d2e79fd56"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Chọn thiết kế bản hoạt động hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ. Bốn thiết kế phải gán vai trò RV/DL/RA/SL cụ thể; chọn thiết kế nhất quán.\",\"answer\":\"create_proxy\",\"distractors\":[\"design1\",\"design2\",\"design3\"]}",
+    "enriched_one_shot": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"SL\",\"distractors\":[\"RV\",\"DL\",\"RA\"]}",
+    "multi_candidate": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"RA\",\"distractors\":[\"RV\",\"DL\",\"SL\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"SL\",\"distractors\":[\"RV\",\"DL\",\"RA\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là DL (Dynamic Link) vì DL được dùng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc. Các mục tiêu khác như trả về giá trị (RV), tiếp tục lệnh (RA), truy cập biến phi cục bộ (SL) được xác định rõ trong tài liệu nhưng không phải DL.\"}",
+  "model_calls": 8
+}

@@ -24,26 +24,29 @@ class QuestionExcelWorkbookTest {
             assertNotNull(workbook.getSheet("ViDu"));
             assertNotNull(workbook.getSheet("DanhMuc"));
             assertEquals(0, workbook.getSheet("CauHoi").getLastRowNum());
-            assertEquals(3, workbook.getSheet("ViDu").getLastRowNum());
+            assertEquals(1, workbook.getSheet("ViDu").getLastRowNum());
             assertTrue(workbook.isSheetHidden(workbook.getSheetIndex("DanhMuc")));
         }
     }
 
     @Test
-    void parsesAllSupportedQuestionTypesAndKeepsLatex() throws Exception {
+    void parsesSingleChoiceAndKeepsLatex() throws Exception {
         QuestionExcelWorkbook excel = new QuestionExcelWorkbook();
-        byte[] content = withQuestionRows(excel.template(), List.of(
-                List.of("SINGLE_CHOICE", "Giá trị của $E=mc^2$?", "A", "B", "C", "D", "1", "", "Giải thích", 1, "L1"),
-                List.of("MULTIPLE_SELECT", "Chọn hai đáp án", "A", "B", "C", "D", "1,3", "", "", 1.5, "L2"),
-                List.of("FILL_BLANK", "Điền kết quả", "", "", "", "", "", "một|mot", "", 2, "L3")));
-
-        var questions = excel.parse(content);
-
-        assertEquals(3, questions.size());
-        assertEquals(QuestionType.SINGLE_CHOICE, questions.get(0).type());
+        var questions = excel.parse(withQuestionRows(excel.template(), List.of(
+                List.of("SINGLE_CHOICE", "Giá trị của $E=mc^2$?", "A", "B", "C", "D", "1", "", "Giải thích", 1, "L1"))));
+        assertEquals(1, questions.size());
         assertEquals("Giá trị của $E=mc^2$?", questions.get(0).prompt());
-        assertEquals(2, questions.get(1).options().stream().filter(QuizDtos.OptionRequest::correct).count());
-        assertEquals(List.of("một", "mot"), questions.get(2).acceptedAnswers());
+        assertEquals(1, questions.get(0).options().stream().filter(QuizDtos.OptionRequest::correct).count());
+    }
+
+    @Test
+    void rejectsUnsupportedTypesAndMultipleCorrectAnswers() throws Exception {
+        QuestionExcelWorkbook excel = new QuestionExcelWorkbook();
+        for (String type : List.of("MULTIPLE_SELECT", "FILL_BLANK", "SINGLE_CHOICE")) {
+            var content = withQuestionRows(excel.template(), List.of(
+                    List.of(type, "Question?", "A", "B", "C", "D", "1,2", "", "", 1, "L1")));
+            assertThrows(ApiException.class, () -> excel.parse(content));
+        }
     }
 
     @Test
@@ -64,8 +67,8 @@ class QuestionExcelWorkbookTest {
         QuestionExcelWorkbook excel = new QuestionExcelWorkbook();
         List<List<Object>> rows = java.util.stream.IntStream.rangeClosed(1, 100)
                 .mapToObj(index -> List.<Object>of(
-                        "FILL_BLANK", "Câu hỏi " + index, "", "", "", "",
-                        "", "Đáp án " + index, "", 1, "L1"))
+                        "SINGLE_CHOICE", "Câu hỏi " + index, "A", "B", "C", "D",
+                        "1", "", "", 1, "L1"))
                 .toList();
 
         var questions = excel.parse(withQuestionRows(excel.template(), rows));

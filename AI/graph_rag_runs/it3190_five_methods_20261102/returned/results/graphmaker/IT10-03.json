@@ -1,0 +1,24 @@
+{
+  "id": "IT10-03",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-03",
+    "source_id": "KG-C02",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+  },
+  "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), đại lượng nào được biểu diễn bởi một đỉnh?\",\n  \"answer\": \"một biến ngẫu nhiên\",\n  \"distractors\": [\"một cạnh\", \"một biến quan sát được\", \"một biến ẩn\"],\n  \"explanation\": \"Theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho một biến ngẫu nhiên.\"\n}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất (PGM), đại lượng nào được biểu diễn bởi một đỉnh?",
+    "answer": "một biến ngẫu nhiên",
+    "distractors": [
+      "một cạnh",
+      "một biến quan sát được",
+      "một biến ẩn"
+    ],
+    "explanation": "Theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho một biến ngẫu nhiên."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

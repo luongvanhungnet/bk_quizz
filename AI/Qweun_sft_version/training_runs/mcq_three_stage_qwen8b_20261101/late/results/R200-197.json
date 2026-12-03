@@ -1,0 +1,199 @@
+{
+  "id": "R200-197",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"explanation\":\"Độ dài vector one-hot phụ thuộc vào số lượng từ trong từ điển, vì mỗi từ được biểu diễn bằng một vector có độ dài bằng số từ trong từ điển.\",\"evidence\":[\"Biểu diễn one-hot\\n• Biểu diễn từ như các ký hiệu rời rạc\\n• Độ dài vector bằng số từ trong từ điển\"],\"distractors\":[\"Số từ trong câu\",\"Số từ trong đoạn văn\",\"Số từ được sử dụng trong văn bản\"]}",
+      "seconds": 13.446946792000745,
+      "new_tokens": 116,
+      "input_tokens": 229,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\"}",
+      "seconds": 2.197299624000152,
+      "new_tokens": 18,
+      "input_tokens": 186,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.\",\"evidence\":[\"• Độdài vector bằng sốtừtrong từđiển\"],\"reason\":\"Nguồn cung cấp thông tin trực tiếp về đại lượng xác định độ dài vector one-hot.\"}",
+      "seconds": 8.731117101000564,
+      "new_tokens": 73,
+      "input_tokens": 282,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Số từ trong câu\",\"Số từ trong đoạn văn\",\"Số từ trong từ điển\"]}",
+      "seconds": 3.087150455000483,
+      "new_tokens": 26,
+      "input_tokens": 282,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng được xác định rõ trong nguồn và các lựa chọn khác có thể hiểu được nhưng không chính xác.\"}",
+      "seconds": 8.134911423999256,
+      "new_tokens": 66,
+      "input_tokens": 378,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Độ dài vector one-hot của từ bằng đại lượng nào?\", \"answer\": \"Số từ trong từ điển.\", \"distractors\": [\"Số từ trong câu\", \"Số từ trong đoạn văn\", \"Số từ được sử dụng trong văn bản\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Độ dài vector one-hot của từ bằng đại lượng nào?",
+    "options": [
+      {
+        "text": "Số từ trong câu",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong đoạn văn",
+        "correct": false
+      },
+      {
+        "text": "Số từ được sử dụng trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong từ điển.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Độ dài vector one-hot phụ thuộc vào số lượng từ trong từ điển, vì mỗi từ được biểu diễn bằng một vector có độ dài bằng số từ trong từ điển.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biểu diễn one-hot\n\n• Biểu diễn từ như các ký hiệu rời rạc\n• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biểu diễn one-hot\n\n• Biểu diễn từ như các ký hiệu rời rạc\n• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biểu diễn one-hot\n\n• Biểu diễn từ như các ký hiệu rời rạc\n• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "evidence": [
+      "• Độdài vector bằng sốtừtrong từđiển"
+    ],
+    "reason": "Nguồn cung cấp thông tin trực tiếp về đại lượng xác định độ dài vector one-hot."
+  },
+  "backend_evidence": [
+    "• Độdài vector bằng sốtừtrong từđiển"
+  ],
+  "candidate_raw": "{\"question\": \"Độ dài vector one-hot của từ bằng đại lượng nào?\", \"answer\": \"Số từ trong từ điển.\", \"distractors\": [\"Số từ trong câu\", \"Số từ trong đoạn văn\", \"Số từ trong từ điển\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Độ dài vector one-hot của từ bằng đại lượng nào?",
+    "options": [
+      {
+        "text": "Số từ trong câu",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong đoạn văn",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong từ điển",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong từ điển.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng được xác định rõ trong nguồn và các lựa chọn khác có thể hiểu được nhưng không chính xác."
+  },
+  "accepted_raw": "{\"question\": \"Độ dài vector one-hot của từ bằng đại lượng nào?\", \"answer\": \"Số từ trong từ điển.\", \"distractors\": [\"Số từ trong câu\", \"Số từ trong đoạn văn\", \"Số từ trong từ điển\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Độ dài vector one-hot của từ bằng đại lượng nào?",
+    "options": [
+      {
+        "text": "Số từ trong câu",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong đoạn văn",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong từ điển",
+        "correct": false
+      },
+      {
+        "text": "Số từ trong từ điển.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Độdài vector bằng sốtừtrong từđiển"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

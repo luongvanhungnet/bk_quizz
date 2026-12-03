@@ -1,0 +1,522 @@
+{
+  "split": "validation",
+  "expert_verified": false,
+  "groups": {
+    "R200-169--75fa394f7320": {
+      "id": "R200-169",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "generated": {
+        "question": "Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+        "answer": "Đúng hoặc Sai",
+        "distractors": [
+          "Sai hoặc Đúng",
+          "Đúng hoặc Đúng",
+          "Sai hoặc Sai"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-25",
+        "lr2e5-validation-step-50",
+        "lr5e5-validation-step-25",
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p262: True-or-False and False-or-True name the same pair, creating two correct choices."
+    },
+    "R200-170--91364a9e72e6": {
+      "id": "R200-170",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "generated": {
+        "question": "Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+        "answer": "0 ≤ 𝑃(𝐴) ≤ 1",
+        "distractors": [
+          "-1 ≤ 𝑃(𝐴) ≤ 1",
+          "-1 ≤ 𝑃(𝐴) ≤ 2",
+          "0 ≤ 𝑃(𝐴) ≤ 2"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p262 gives 0<=P<=1. The distractor inequalities use broader intervals containing [0,1], so they are also satisfied by every probability; the stem does not ask for tightest bounds. Ambiguous single-correct question."
+    },
+    "R200-178--f8eb2279b07a": {
+      "id": "R200-178",
+      "course": "IT4653",
+      "pages": [
+        214
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+      "input_text": "Các phép biến đổi khác…\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…",
+      "source_text": "Các phép biến đổi khác…\n\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…\n\n\n\n\n\n                                                                                                 48",
+      "generated": {
+        "question": "Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+        "answer": "Xoay ảnh",
+        "distractors": [
+          "Tịnh tiến",
+          "stretching",
+          "shearing"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-25",
+        "lr2e5-validation-step-50",
+        "lr5e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p214 lists rotation, translation, stretching and shearing: all four satisfy the stem."
+    },
+    "R200-183--a3ec4fb21718": {
+      "id": "R200-183",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi PC trỏ tới đối tượng nào?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi trắc nghiệm: Thanh ghi PC trỏ tới đối tượng nào?",
+        "answer": "PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm",
+        "distractors": [
+          "Thanh ghi",
+          "B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "T (top); trỏ tới đỉnh của ngăn xếp"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-25",
+        "lr2e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports PC pointing to the current instruction. Generic register is a weak distractor outside the pointed-object category."
+    },
+    "R200-184--9b910bf106d2": {
+      "id": "R200-184",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi B là con trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi trắc nghiệm: Thanh ghi B là con trỏ tới đâu?",
+        "answer": "B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+        "distractors": [
+          "PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình",
+          "Thanh ghi: con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "T (top): trỏ tới đỉnh của ngăn xếp"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-25",
+        "lr2e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287: answer and generic-register distractor both describe local-memory base; same target object twice."
+    },
+    "R200-185--2444c4a183ce": {
+      "id": "R200-185",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi T trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi trắc nghiệm: Thanh ghi T trỏ tới đâu?",
+        "answer": "T (top): trỏ tới đỉnh của ngăn xếp",
+        "distractors": [
+          "T (base): trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "T (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình",
+          "T (PC): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports stack top. Two distractors are equivalent program-counter descriptions under different T labels; fabricated T roles and semantic duplicates make poor alternatives."
+    },
+    "R200-172--6cc952860404": {
+      "id": "R200-172",
+      "course": "IT3190",
+      "pages": [
+        269
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+      "input_text": "Độc lập thống kê\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\nxác suất A xảy ra không thay đổi bởi sự kiện B.\n𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n• A: Tôi sẽ chơi bóng vào ngày mai.\n• B: Biển Thái Bình Dương có nhiều cá.\n• 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\nảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.",
+      "source_text": "Độc lập thống kê\n\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\n xác suất A xảy ra không thay đổi bởi sự kiện B.\n          𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n     • A: Tôi sẽ chơi bóng vào ngày mai.\n     • B: Biển Thái Bình Dương có nhiều cá.\n     • 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\n     ảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.\n\n\n\n\n\n                                                                                            18",
+      "generated": {
+        "question": "Hai sự kiện A và B được gọi là độc lập thống kê nếu xác suất A xảy ra không thay đổi bởi sự kiện B. Xác suất A xảy ra khi biết B đã xảy ra là gì?",
+        "answer": "P(A|B) = P(A)",
+        "distractors": [
+          "P(A|B) = P(B)",
+          "P(A|B) = P(A) + P(B)",
+          "P(A|B) = 1 - P(A)"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-50",
+        "lr5e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3190 p269 states P(A|B)=P(A) for independence. Other formulas substitute P(B), add P(B), or complement P(A), distinct plausible misconceptions."
+    },
+    "R200-185--db3ab86d227b": {
+      "id": "R200-185",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi T trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi trắc nghiệm: Thanh ghi T trỏ tới đâu?",
+        "answer": "T (top) : trỏ tới đỉnh của ngăn xếp",
+        "distractors": [
+          "B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình",
+          "lệnh hiện tại đang thực thi trên bộ đệm chương trình"
+        ]
+      },
+      "occurrences": [
+        "lr2e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports stack top. PC-current-instruction and bare current-instruction distractors are semantically equivalent despite distinct strings."
+    },
+    "R200-170--5919dec06d06": {
+      "id": "R200-170",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "generated": {
+        "question": "Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+        "answer": "0 ≤ P(A) ≤ 1",
+        "distractors": [
+          "P(A) = 1",
+          "P(A) = 0",
+          "P(A) = 2"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3190 p262 states the probability range 0<=P(A)<=1. Fixed values 0 or 1 confuse arbitrary-event probability with truth constants; 2 is outside the probability domain. These are distinct numeric misconceptions and only the interval gives the stated general axiom."
+    },
+    "R200-183--9b5d8a5c873f": {
+      "id": "R200-183",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi PC trỏ tới đối tượng nào?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi trắc nghiệm: Thanh ghi PC trỏ tới đối tượng nào?",
+        "answer": "Lệnh hiện tại đang thực thi trên bộ đệm",
+        "distractors": [
+          "Con trỏ lệnh trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "Con trỏ trỏ tới đỉnh của ngăn xếp",
+          "Con trỏ trỏ tới địa chỉ gốc của chương trình."
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3323 p287 explicitly says PC points to the current instruction in the code buffer. Local-memory base, stack top, and program base are distinct plausible pointer-destination confusions; none describes the general PC role."
+    },
+    "R200-184--c6de4cc38a47": {
+      "id": "R200-184",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi B là con trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi: Thanh ghi B là con trỏ tới đâu?",
+        "answer": "B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+        "distractors": [
+          "A (index) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "C (stack) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+          "D (stack) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports the local-memory base. All alternatives describe that same destination under fabricated A/C/D register names, so they do not create distinct false destination options under this stem."
+    },
+    "R200-185--64e9583938a7": {
+      "id": "R200-185",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi T trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Câu hỏi trắc nghiệm: Thanh ghi T trỏ tới đâu?",
+        "answer": "Đỉnh của ngăn xếp",
+        "distractors": [
+          "Lệnh hiện tại đang thực thi",
+          "Con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ",
+          "Con trỏ trỏ tới đỉnh của ngăn xếp"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-25"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 says T points at stack top. The answer and the distractor describing a pointer to stack top express the same T role; the alternatives are not unambiguously three false choices."
+    },
+    "R200-172--885ca1fb2f43": {
+      "id": "R200-172",
+      "course": "IT3190",
+      "pages": [
+        269
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+      "input_text": "Độc lập thống kê\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\nxác suất A xảy ra không thay đổi bởi sự kiện B.\n𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n• A: Tôi sẽ chơi bóng vào ngày mai.\n• B: Biển Thái Bình Dương có nhiều cá.\n• 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\nảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.",
+      "source_text": "Độc lập thống kê\n\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\n xác suất A xảy ra không thay đổi bởi sự kiện B.\n          𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n     • A: Tôi sẽ chơi bóng vào ngày mai.\n     • B: Biển Thái Bình Dương có nhiều cá.\n     • 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\n     ảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.\n\n\n\n\n\n                                                                                            18",
+      "generated": {
+        "question": "Hai sự kiện A và B được gọi là độc lập thống kê nếu xác suất A xảy ra không thay đổi bởi sự kiện B. Theo ví dụ, nếu biết rằng B xảy ra, thì xác suất A xảy ra sẽ như thế nào?",
+        "answer": "Không thay đổi",
+        "distractors": [
+          "Giảm 10%",
+          "Tăng 50%",
+          "Tăng 200%"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3190 p269 states that knowing B does not change P(A) under independence. Nonzero decreases or increases are distinct dependency misconceptions. The stem already gives a strong clue, so passing these four source/choice criteria is not a claim of strong pedagogical difficulty."
+    },
+    "R200-176--141726aaf5e1": {
+      "id": "R200-176",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "generated": {
+        "question": "Theo ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+        "answer": "Chiều nhỏ nhất bằng L",
+        "distractors": [
+          "Chiều lớn nhất bằng L",
+          "Chiều trung bình bằng L",
+          "Không có chiều nào bằng L"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT4653 p212 specifies resizing the smallest dimension to L. Largest, mean, or no dimension are distinct plausible resizing confusions and do not describe the general procedure."
+    },
+    "R200-178--6c4f38d7570b": {
+      "id": "R200-178",
+      "course": "IT4653",
+      "pages": [
+        214
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+      "input_text": "Các phép biến đổi khác…\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…",
+      "source_text": "Các phép biến đổi khác…\n\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…\n\n\n\n\n\n                                                                                                 48",
+      "generated": {
+        "question": "Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+        "answer": "Shearing",
+        "distractors": [
+          "Tịnh tiến",
+          "Xoay ảnh",
+          "Stretching"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p214 lists shearing, translation, rotation and stretching. All four satisfy the stem, so three alternatives are not false."
+    },
+    "R200-183--c5b2ef7d60cd": {
+      "id": "R200-183",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi PC trỏ tới đối tượng nào?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Thành phần nào trong máy ngăn xếp trỏ tới địa chỉ của đối tượng đang được xử lý?",
+        "answer": "B (base).",
+        "distractors": [
+          "C (code).",
+          "D (data).",
+          "E (error)."
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "The request targets PC's instruction destination, but the generated stem vaguely asks about an object being processed and answers B. IT3323 p287 defines B as local-memory base, not this vague role; C/code, D/data and E/error are invented register labels in this supplied machine description."
+    },
+    "R200-184--b7cd46a50fb0": {
+      "id": "R200-184",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi B là con trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Thành phần nào trong máy ngăn xếp là con trỏ tới địa chỉ gốc của vùng nhớ cục bộ?",
+        "answer": "B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này",
+        "distractors": [
+          "PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình",
+          "T (top): trỏ tới đỉnh của ngăn xếp",
+          "Các biến cục bộ được truy xuất gián tiếp qua con trỏ này"
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "The inverse question still tests B's local-memory-base role supported by IT3323 p287. B is the only named component answering this stem. The last distractor is a property about indirect variable access rather than a component, making it a poor, nonparallel alternative."
+    },
+    "R200-185--55ea8acb69f8": {
+      "id": "R200-185",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi T trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "generated": {
+        "question": "Thành phần nào trong máy ngăn xếp trỏ tới địa chỉ gốc của vùng nhớ cục bộ?",
+        "answer": "B (base).",
+        "distractors": [
+          "T (top).",
+          "PC (program counter).",
+          "Các biến cục bộ được truy xuất trực tiếp qua con trỏ này."
+        ]
+      },
+      "occurrences": [
+        "lr5e5-validation-step-50"
+      ],
+      "scope_correct": false,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports B/local-memory base, but the request targets T/stack top. The generator changes the target to B. The last choice is an access-method assertion rather than a component."
+    }
+  },
+  "variants": {
+    "lr2e5-validation-step-25": {
+      "generation": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\generations\\lr2e5-validation-step-25.json",
+      "generation_sha256": "445ff18e1560bbb8b32c008df93fcdd8e28df6422d8a3e261b013613621e5350",
+      "review": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\lr2e5-validation-step-25.review.json"
+    },
+    "lr2e5-validation-step-50": {
+      "generation": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\generations\\lr2e5-validation-step-50.json",
+      "generation_sha256": "0cf867065728a08d2504cc874e6e6547d702b8dce78346e3a278589ac15768fe",
+      "review": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\lr2e5-validation-step-50.review.json"
+    },
+    "lr5e5-validation-step-25": {
+      "generation": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\generations\\lr5e5-validation-step-25.json",
+      "generation_sha256": "8ef713ddd076ea01173a8440b8b2d82578c902a1b9de31f8f5ba0fc5a19ed38b",
+      "review": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\lr5e5-validation-step-25.review.json"
+    },
+    "lr5e5-validation-step-50": {
+      "generation": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\generations\\lr5e5-validation-step-50.json",
+      "generation_sha256": "58ea86464592be9023d39144668c144f8800980ee7485a23d12a6b06fa5c0c15",
+      "review": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\reviews\\lr5e5-validation-step-50.review.json"
+    }
+  }
+}

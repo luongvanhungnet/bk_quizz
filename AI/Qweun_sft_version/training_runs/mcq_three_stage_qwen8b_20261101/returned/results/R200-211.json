@@ -1,0 +1,158 @@
+{
+  "id": "R200-211",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"RA (return address) giúp tìm tới đâu khi callee kết thúc?\",\"explanation\":\"RA (return address) lưu trữ địa chỉ của lệnh tiếp theo trong caller, giúp chương trình biết phải thực thi lệnh nào sau khi callee kết thúc.\",\"evidence\":[\"Máy ngăn xếp\\nRA (return address): Sử dụng để tìm tới lệnh tiếp\\ntheo của caller khi callee kết thúc\"],\"distractors\":[\"Giá trị trả về của callee\",\"Biến phi cục bộ trong caller\",\"Địa chỉ của callee\"]}",
+      "seconds": 12.50920155200015,
+      "new_tokens": 114,
+      "input_tokens": 302,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\"}",
+      "seconds": 1.884589225999889,
+      "new_tokens": 15,
+      "input_tokens": 259,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi liên quan trực tiếp đến nội dung của nguồn.\",\"evidence\":[\"RA (return address): Sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc\"],\"reason\":\"Nguồn cung cấp thông tin rõ ràng về chức năng của RA.\"}",
+      "seconds": 8.431745901999875,
+      "new_tokens": 73,
+      "input_tokens": 352,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Giá trị trả về của callee\",\"Biến phi cục bộ của caller\",\"Địa chỉ của callee\"]}",
+      "seconds": 3.2973204410000108,
+      "new_tokens": 28,
+      "input_tokens": 359,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"RA được xác định rõ trong nguồn là để tìm tới lệnh tiếp theo của caller khi callee kết thúc.\"}",
+      "seconds": 7.6862594459998945,
+      "new_tokens": 64,
+      "input_tokens": 458,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"RA (return address) giúp tìm tới đâu khi callee kết thúc?\", \"answer\": \"Lệnh tiếp theo của caller.\", \"distractors\": [\"Giá trị trả về của callee\", \"Biến phi cục bộ trong caller\", \"Địa chỉ của callee\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi liên quan trực tiếp đến nội dung của nguồn.",
+    "evidence": [
+      "RA (return address): Sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc"
+    ],
+    "reason": "Nguồn cung cấp thông tin rõ ràng về chức năng của RA."
+  },
+  "backend_evidence": [
+    "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+  ],
+  "candidate_raw": "{\"question\": \"RA giúp tìm tới đâu khi callee kết thúc?\", \"answer\": \"Lệnh tiếp theo của caller.\", \"distractors\": [\"Giá trị trả về của callee\", \"Biến phi cục bộ của caller\", \"Địa chỉ của callee\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "RA giúp tìm tới đâu khi callee kết thúc?",
+    "options": [
+      {
+        "text": "Giá trị trả về của callee",
+        "correct": false
+      },
+      {
+        "text": "Lệnh tiếp theo của caller.",
+        "correct": true
+      },
+      {
+        "text": "Địa chỉ của callee",
+        "correct": false
+      },
+      {
+        "text": "Biến phi cục bộ của caller",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi liên quan trực tiếp đến nội dung của nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "RA được xác định rõ trong nguồn là để tìm tới lệnh tiếp theo của caller khi callee kết thúc."
+  },
+  "accepted_raw": "{\"question\": \"RA giúp tìm tới đâu khi callee kết thúc?\", \"answer\": \"Lệnh tiếp theo của caller.\", \"distractors\": [\"Giá trị trả về của callee\", \"Biến phi cục bộ của caller\", \"Địa chỉ của callee\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "RA giúp tìm tới đâu khi callee kết thúc?",
+    "options": [
+      {
+        "text": "Giá trị trả về của callee",
+        "correct": false
+      },
+      {
+        "text": "Lệnh tiếp theo của caller.",
+        "correct": true
+      },
+      {
+        "text": "Địa chỉ của callee",
+        "correct": false
+      },
+      {
+        "text": "Biến phi cục bộ của caller",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi liên quan trực tiếp đến nội dung của nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

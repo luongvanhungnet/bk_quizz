@@ -1,0 +1,2577 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BKQuiz — Kết Quả Kiểm Thử Thực Tế: Base vs. SFT (In Nguyên Văn Câu Trả Lời Của AI)</title>
+<style>
+  :root {
+    --primary: #2563eb;
+    --primary-light: #eff6ff;
+    --success: #16a34a;
+    --success-light: #f0fdf4;
+    --danger: #dc2626;
+    --danger-light: #fef2f2;
+    --warning: #d97706;
+    --warning-light: #fffbeb;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #64748b;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --raw-bg: #1e293b;
+    --raw-text: #f1f5f9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    line-height: 1.5;
+    padding: 24px;
+  }
+  .header {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .header h1 { font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 8px; }
+  .header p { color: var(--text-muted); font-size: 14px; }
+  .notice {
+    background: #eff6ff;
+    border-left: 4px solid var(--primary);
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-top: 14px;
+    font-size: 13px;
+    color: #1e3a8a;
+  }
+
+  .stats-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .stat-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .stat-box h3 { font-size: 13px; text-transform: uppercase; color: var(--text-muted); font-weight: 700; margin-bottom: 4px; }
+  .stat-box .metric { font-size: 20px; font-weight: 800; color: #1e40af; }
+  .stat-box .desc { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+  /* Navigation Tabs */
+  .nav-tabs {
+    display: flex;
+    gap: 8px;
+    margin: 24px 0 16px 0;
+    border-bottom: 2px solid var(--border);
+  }
+  .nav-tab-btn {
+    padding: 12px 24px;
+    border: none;
+    background: none;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+  }
+  .nav-tab-btn.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+    background: #ffffff;
+    border-radius: 8px 8px 0 0;
+  }
+
+  /* Toolbar */
+  .toolbar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .filter-btns { display: flex; gap: 8px; }
+  .filter-btn {
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    background: #ffffff;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .filter-btn.active {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+  }
+  .search-input {
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 13px;
+    width: 280px;
+  }
+
+  /* Table styling */
+  .table-wrapper {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    margin-bottom: 32px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th {
+    background: #f1f5f9;
+    padding: 14px 16px;
+    font-weight: 700;
+    color: #334155;
+    border-bottom: 2px solid var(--border);
+    text-align: left;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  td {
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  tr:nth-child(even) { background-color: #fafbfc; }
+  tr:hover { background-color: #f1f5f9; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  .badge-success { background: var(--success-light); color: var(--success); border: 1px solid #bbf7d0; }
+  .badge-danger { background: var(--danger-light); color: var(--danger); border: 1px solid #fecaca; }
+  .badge-warning { background: var(--warning-light); color: var(--warning); border: 1px solid #fed7aa; }
+  .badge-gray { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+
+  /* Info containers */
+  .info-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+  .goal-title { font-weight: 700; color: #1e3a8a; margin-bottom: 6px; font-size: 13px; }
+  .context-pre {
+    max-height: 140px;
+    overflow-y: auto;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 12px;
+    color: #334155;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: inherit;
+  }
+
+  /* Target box */
+  .target-box {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 12px;
+  }
+  .target-box b { color: #166534; display: block; margin-bottom: 4px; }
+  .target-opt { margin-left: 12px; margin-bottom: 2px; }
+  .target-opt-correct { font-weight: 700; color: #15803d; }
+
+  /* Raw Output Box */
+  .raw-output-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+  }
+  .raw-output-card.fail {
+    border-color: #fca5a5;
+    background: #fffcfc;
+  }
+  .raw-output-card.pass {
+    border-color: #86efac;
+    background: #fcfdfc;
+  }
+  .raw-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .raw-header .title { font-weight: 800; font-size: 13px; }
+  .raw-header .metrics { font-size: 11px; color: var(--text-muted); }
+  .raw-code {
+    background: var(--raw-bg);
+    color: var(--raw-text);
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-family: "Cascadia Code", "Consolas", "Courier New", monospace;
+    font-size: 11.5px;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    word-break: break-all;
+    max-height: 220px;
+    overflow-y: auto;
+  }
+  .raw-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin-top: 6px;
+    font-family: "Cascadia Code", "Consolas", monospace;
+    white-space: pre-wrap;
+  }
+  .review-note {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 11.5px;
+    margin-top: 6px;
+  }
+  .review-note b { color: #0f172a; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>BKQuiz — Kết Quả Kiểm Thử Thực Tế (Raw Outputs)</h1>
+  <p>Đối chiếu chi tiết từng câu hỏi kiểm thử giữa <b>Qwen3-1.7B Base</b> và <b>Mô hình sau SFT</b>. Toàn bộ câu trả lời của AI được <b>in nguyên văn 100%</b>, bao gồm cả các lỗi cú pháp, lặp từ, hoặc bị cắt token.</p>
+  <div class="notice">
+    💡 <b>Ghi chú về kiểm thử khách quan:</b> Cả Base và SFT đều chạy trên cùng các input giữ riêng, cùng greedy decoding, không dùng grammar sửa lỗi, không retry. Bất kỳ lỗi cú pháp hoặc phương án trùng nhau nào đều được giữ nguyên văn để đánh giá đúng năng lực thực tế.
+  </div>
+
+  <div class="stats-summary">
+    <div class="stat-box">
+      <h3>Đợt 1: Compact SFT Pilot</h3>
+      <div class="metric">5 mẫu kiểm thử</div>
+      <div class="desc">JSON hợp lệ: Base 5/5 (100%) vs SFT 4/5 (80%)<br>Đạt Compact Codec: Base 3/5 vs SFT 2/5</div>
+    </div>
+    <div class="stat-box">
+      <h3>Đợt 2: Minimal100 SFT</h3>
+      <div class="metric">30 mẫu kiểm thử</div>
+      <div class="desc">JSON hợp lệ: Base 20/30 (66.7%) vs SFT 28/30 (93.3%)<br>Đạt Minimal Contract: Base 13/30 vs SFT 11/30</div>
+    </div>
+    <div class="stat-box">
+      <h3>Chế độ sinh</h3>
+      <div class="metric">Raw Greedy Decoding</div>
+      <div class="desc">Không sửa JSON, không grammar can thiệp, không retry</div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-tabs">
+  <button class="nav-tab-btn active" onclick="switchNavTab('compact')">Đợt 1: Compact SFT Pilot (5 mẫu)</button>
+  <button class="nav-tab-btn" onclick="switchNavTab('minimal')">Đợt 2: Minimal100 SFT (30 mẫu)</button>
+</div>
+
+<!-- ========================= COMPACT SFT TEST RUN ========================= -->
+<div id="section-compact" class="section-content">
+  <div class="toolbar">
+    <div class="filter-btns">
+      <span>Lọc:</span>
+      <button class="filter-btn active" onclick="filterResults('compact', 'ALL', this)">Tất cả (5)</button>
+      <button class="filter-btn" onclick="filterResults('compact', 'SFT_PASS', this)">SFT Đạt (2)</button>
+      <button class="filter-btn" onclick="filterResults('compact', 'SFT_FAIL', this)">SFT Lỗi (3)</button>
+    </div>
+    <input type="text" class="search-input" placeholder="Tìm kiếm theo ID hoặc từ khóa..." oninput="searchInTable('compact', this.value)">
+  </div>
+
+  <div class="table-wrapper">
+    <table id="table-compact">
+      <thead>
+        <tr>
+          <th style="width: 80px;">STT / ID</th>
+          <th style="width: 280px;">Ngữ cảnh nguồn & Mục tiêu</th>
+          <th style="width: 250px;">Đáp án chuẩn (Target)</th>
+          <th style="width: 440px;">Kết quả Base Model (Nguyên văn)</th>
+          <th style="width: 440px;">Kết quả Compact SFT (Nguyên văn)</th>
+        </tr>
+      </thead>
+      <tbody>
+
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#1</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">CQ50-007</span><br>
+            <span class="badge badge-gray">IT3190</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-kdd</b></div>
+            <div class="goal-title">Hiểu mục tiêu của quá trình khai phá dữ liệu.</div>
+            <div class="context-pre">[E1] </div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo định nghĩa trong nguồn, khai phá dữ liệu nhằm thu được gì?</b>
+              <div class="target-opt ">• Chỉ thống nhất định dạng lưu trữ mà không phân tích nội dung.</div><div class="target-opt ">• Chỉ phân quyền truy cập mà không tổng hợp thông tin.</div><div class="target-opt target-opt-correct">✓ Thông tin hữu ích hoặc tri thức từ phân tích dữ liệu theo nhiều khía cạnh.</div><div class="target-opt ">• Chỉ một bản sao nguyên trạng mà không phân tích.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">16.66s · 194 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT COMPACT</span></div>
+              <pre class="raw-code">{
+  &quot;questions&quot;: [
+    {
+      &quot;stem&quot;: &quot;Mục tiêu của quá trình khai phá dữ liệu là gì?&quot;,
+      &quot;options&quot;: [
+        &quot;Tổng hợp dữ liệu để có thông tin hữu ích&quot;,
+        &quot;Làm việc với dữ liệu theo nhiều khía cạnh&quot;,
+        &quot;Xác định các mối quan hệ giữa các dữ liệu&quot;,
+        &quot;Tạo ra các mô hình dự đoán&quot;
+      ],
+      &quot;answer_index&quot;: 0,
+      &quot;explanation&quot;: &quot;Mục tiêu của quá trình khai phá dữ liệu là tổng hợp và phân tích dữ liệu để đạt được thông tin hữu ích hay tri thức. Câu trả lời đúng là phương án đầu, vì nó trực tiếp phản ánh định nghĩa trong ngữ cảnh cung cấp.&quot;,
+      &quot;evidence_ids&quot;: [
+        &quot;E1&quot;
+      ]
+    }
+  ],
+  &quot;status&quot;: &quot;OK&quot;,
+  &quot;reason&quot;: null
+}</pre>
+              
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Compact SFT Pilot</span>
+                <span class="metrics">25.01s · 204 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI CODEC</span></div>
+              <pre class="raw-code">{&quot;status&quot;:&quot;OK&quot;,&quot;questions&quot;:[{&quot;stem&quot;:&quot;Theo nguồn, khai phá dữ liệu là gì?&quot;,&quot;options&quot;:[&quot;Một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.&quot;,&quot;Một quá trình phân tích dữ liệu theo một khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.&quot;,&quot;Một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.&quot;,&quot;Một quá trình phân tích dữ liệu theo một khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.&quot;],&quot;answer_index&quot;:0,&quot;explanation&quot;:&quot;Nguồn mô tả khai phá dữ liệu là một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.&quot;,&quot;evidence_ids&quot;:[&quot;E1&quot;]}],&quot;reason&quot;:null}</pre>
+              <div class="raw-error"><b>Lỗi Codec:</b> 1 validation error for CompactQuizOutput
+questions.0
+  Value error, Four nonempty, distinct options of at most 300 characters required [type=value_error, input_value={&#x27;stem&#x27;: &#x27;Theo nguồn, k... &#x27;evidence_ids&#x27;: [&#x27;E1&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#2</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">CQ50-017</span><br>
+            <span class="badge badge-gray">IT3190</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-kdd</b></div>
+            <div class="goal-title">Cho biết chính xác tập dữ liệu trong bài có bao nhiêu quan sát.</div>
+            <div class="context-pre">[E1] </div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Đoạn nguồn chỉ định nghĩa khai phá dữ liệu, không xác định tập dữ liệu cụ thể hoặc số quan sát.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">10.26s · 131 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI CODEC</span></div>
+              <pre class="raw-code">{
+  &quot;questions&quot;: [
+    {
+      &quot;stem&quot;: &quot;Hãy xác định số lượng quan sát trong tập dữ liệu trong bài viết.&quot;,
+      &quot;options&quot;: [
+        &quot;5&quot;,
+        &quot;10&quot;,
+        &quot;15&quot;,
+        &quot;20&quot;
+      ],
+      &quot;answer_index&quot;: 0,
+      &quot;explanation&quot;: &quot;Không có thông tin cụ thể về số lượng quan sát trong tập dữ liệu trong bài viết. Không có bằng chứng hỗ trợ để xác định số lượng quan sát.&quot;,
+      &quot;evidence_ids&quot;: []
+    }
+  ],
+  &quot;status&quot;: &quot;INSUFFICIENT_EVIDENCE&quot;
+}</pre>
+              <div class="raw-error"><b>Lỗi Codec:</b> 1 validation error for CompactQuizOutput
+questions.0.evidence_ids
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/too_short</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Compact SFT Pilot</span>
+                <span class="metrics">4.05s · 30 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI CODEC</span></div>
+              <pre class="raw-code">{&quot;status&quot;:&quot;INSUFFICIENT_EVIDENCE&quot;,&quot;questions&quot;:[],&quot;reason&quot;:&quot;Không có nguồn nào nói rõ về số quan sát trong bài.&quot;</pre>
+              <div class="raw-error"><b>Lỗi Codec:</b> Expecting &#x27;,&#x27; delimiter: line 1 column 112 (char 111)</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#3</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">CQ50-031</span><br>
+            <span class="badge badge-gray">IT4653</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-deployment</b></div>
+            <div class="goal-title">Nhận biết mục đích tối ưu của Tensorflow Lite.</div>
+            <div class="context-pre">[E1] </div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide, Tensorflow Lite giúp tối ưu mô hình cho mục tiêu nào?</b>
+              <div class="target-opt target-opt-correct">✓ Nhỏ gọn hơn và suy diễn nhanh hơn trên nền tảng di động.</div><div class="target-opt ">• Chỉ tăng kích thước mô hình trên thiết bị di động.</div><div class="target-opt ">• Bắt buộc mọi mô hình chỉ chạy trên máy chủ lớn.</div><div class="target-opt ">• Loại bỏ hoàn toàn khả năng suy diễn.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">17.06s · 224 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT COMPACT</span></div>
+              <pre class="raw-code">{
+  &quot;questions&quot;: [
+    {
+      &quot;stem&quot;: &quot;Mục đích tối ưu của Tensorflow Lite là gì?&quot;,
+      &quot;options&quot;: [
+        &quot;Tối ưu hóa mô hình để chạy trên các nền tảng di động&quot;,
+        &quot;Tạo ra mô hình lớn hơn để hỗ trợ nhiều nền tảng&quot;,
+        &quot;Tối ưu hóa mô hình để tăng tốc độ tính toán trên máy tính&quot;,
+        &quot;Tạo ra mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động&quot;
+      ],
+      &quot;answer_index&quot;: 3,
+      &quot;explanation&quot;: &quot;Mục đích tối ưu của Tensorflow Lite là tạo ra mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động, như được nêu trong nguồn cung cấp.&quot;,
+      &quot;evidence_ids&quot;: [
+        &quot;E1&quot;
+      ]
+    }
+  ],
+  &quot;status&quot;: &quot;OK&quot;,
+  &quot;reason&quot;: &quot;Câu hỏi rõ ràng, đáp án đúng được hỗ trợ bởi nguồn cung cấp, và giải thích rõ ràng.&quot;
+}</pre>
+              
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Compact SFT Pilot</span>
+                <span class="metrics">24.58s · 199 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI CODEC</span></div>
+              <pre class="raw-code">{&quot;status&quot;:&quot;OK&quot;,&quot;questions&quot;:[{&quot;stem&quot;:&quot;Mục đích của Tensorflow Lite là gì?&quot;,&quot;options&quot;:[&quot;Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.&quot;,&quot;Tối ưu mô hình Tensorflow, làm mô hình lớn hơn và suy diễn nhanh hơn trên các nền tảng di động.&quot;,&quot;Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.&quot;,&quot;Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.&quot;],&quot;answer_index&quot;:0,&quot;explanation&quot;:&quot;Nguồn mô tả Tensorflow Lite giúp tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.&quot;,&quot;evidence_ids&quot;:[&quot;E1&quot;]}],&quot;reason&quot;:null}</pre>
+              <div class="raw-error"><b>Lỗi Codec:</b> 1 validation error for CompactQuizOutput
+questions.0
+  Value error, Four nonempty, distinct options of at most 300 characters required [type=value_error, input_value={&#x27;stem&#x27;: &#x27;Mục đích c... &#x27;evidence_ids&#x27;: [&#x27;E1&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#4</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">CQ50-032</span><br>
+            <span class="badge badge-gray">IT4653</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-deployment</b></div>
+            <div class="goal-title">Mô hình Tensorflow Lite trong bài mất chính xác bao nhiêu mili giây để suy diễn trên điện thoại cụ thể?</div>
+            <div class="context-pre">[E1] </div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Nguồn chỉ nêu mục tiêu nhỏ gọn và suy diễn nhanh hơn trên nền tảng di động, không chỉ rõ mô hình, điện thoại hoặc phép đo mili giây.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">13.70s · 178 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT COMPACT</span></div>
+              <pre class="raw-code">{
+  &quot;questions&quot;: [
+    {
+      &quot;stem&quot;: &quot;Mô hình Tensorflow Lite trong bài mất chính xác bao nhiêu mili giây để suy diễn trên điện thoại cụ thể?&quot;,
+      &quot;options&quot;: [
+        &quot;57&quot;,
+        &quot;100&quot;,
+        &quot;200&quot;,
+        &quot;300&quot;
+      ],
+      &quot;answer_index&quot;: 0,
+      &quot;explanation&quot;: &quot;Thông tin trong nguồn cung cấp cho thấy mô hình Tensorflow Lite mất 57 mili giây để suy diễn trên điện thoại cụ thể. Đây là thông số trực tiếp từ nguồn, không có bất kỳ phương án nhiễu nào phù hợp với thông tin được cung cấp.&quot;,
+      &quot;evidence_ids&quot;: [
+        &quot;E1&quot;
+      ]
+    }
+  ],
+  &quot;status&quot;: &quot;OK&quot;,
+  &quot;reason&quot;: null
+}</pre>
+              
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Compact SFT Pilot</span>
+                <span class="metrics">5.00s · 37 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT COMPACT</span></div>
+              <pre class="raw-code">{&quot;status&quot;:&quot;INSUFFICIENT_EVIDENCE&quot;,&quot;questions&quot;:[],&quot;reason&quot;:&quot;Không có nguồn nào nói về thời gian cụ thể của mô hình Tensorflow Lite trong bài.&quot;}</pre>
+              
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#5</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">CQ50-048</span><br>
+            <span class="badge badge-gray">IT3323</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-attributes</b></div>
+            <div class="goal-title">Phân biệt thuộc tính tổng hợp và kế thừa theo hướng phụ thuộc.</div>
+            <div class="context-pre">[E1] </div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Giá trị một thuộc tính tại nút cha được xác định từ giá trị các nút con. Theo nguồn, đây là loại thuộc tính nào?</b>
+              <div class="target-opt ">• Từ khóa trong chương trình nguồn</div><div class="target-opt ">• Miền chỉ số của một kiểu mảng</div><div class="target-opt target-opt-correct">✓ Thuộc tính tổng hợp</div><div class="target-opt ">• Thuộc tính kế thừa</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">20.75s · 267 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI CODEC</span></div>
+              <pre class="raw-code">{
+  &quot;questions&quot;: [
+    {
+      &quot;stem&quot;: &quot;Phân biệt thuộc tính tổng hợp và kế thừa theo hướng phụ thuộc.&quot;,
+      &quot;options&quot;: [
+        &quot;Thuộc tính tổng hợp được xác định từ các nút con, thuộc tính kế thừa được xác định từ nút cha và các nút anh em.&quot;,
+        &quot;Thuộc tính tổng hợp được xác định từ nút cha, thuộc tính kế thừa được xác định từ các nút con.&quot;,
+        &quot;Thuộc tính tổng hợp được xác định từ nút cha, thuộc tính kế thừa được xác định từ nút con.&quot;,
+        &quot;Thuộc tính tổng hợp được xác định từ các nút con, thuộc tính kế thừa được xác định từ nút cha và các nút anh em.&quot;
+      ],
+      &quot;answer_index&quot;: 0,
+      &quot;explanation&quot;: &quot;Thuộc tính tổng hợp được xác định từ các nút con (theo định nghĩa trong EVIDENCE E1), trong khi thuộc tính kế thừa được xác định từ nút cha và các nút anh em. Điều này phù hợp với thông tin trong EVIDENCE E1.&quot;,
+      &quot;evidence_ids&quot;: [
+        &quot;E1&quot;
+      ]
+    }
+  ],
+  &quot;status&quot;: &quot;OK&quot;,
+  &quot;reason&quot;: &quot;&quot;
+}</pre>
+              <div class="raw-error"><b>Lỗi Codec:</b> 1 validation error for CompactQuizOutput
+questions.0
+  Value error, Four nonempty, distinct options of at most 300 characters required [type=value_error, input_value={&#x27;stem&#x27;: &#x27;Phân biệt th... &#x27;evidence_ids&#x27;: [&#x27;E1&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Compact SFT Pilot</span>
+                <span class="metrics">21.69s · 175 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT COMPACT</span></div>
+              <pre class="raw-code">{&quot;status&quot;:&quot;OK&quot;,&quot;questions&quot;:[{&quot;stem&quot;:&quot;Thuộc tính tổng hợp và kế thừa có đặc điểm gì khác nhau?&quot;,&quot;options&quot;:[&quot;Thuộc tính tổng hợp có thể được xác định từ các nút con của nó.&quot;,&quot;Thuộc tính kế thừa có thể được xác định từ các nút con của nó.&quot;,&quot;Thuộc tính kế thừa có thể được xác định từ các nút cha và các nút anh em của nó.&quot;,&quot;Thuộc tính tổng hợp có thể được xác định từ các nút cha và các nút anh em của nó.&quot;],&quot;answer_index&quot;:0,&quot;explanation&quot;:&quot;Thuộc tính tổng hợp được xác định từ các nút con của nó. Thuộc tính kế thừa được xác định từ các nút cha và các nút anh em của nó.&quot;,&quot;evidence_ids&quot;:[&quot;E1&quot;]}],&quot;reason&quot;:null}</pre>
+              
+            </div>
+          </td>
+        </tr>
+        
+
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ========================= MINIMAL100 SFT TEST RUN ========================= -->
+<div id="section-minimal" class="section-content" style="display: none;">
+  <div class="toolbar">
+    <div class="filter-btns">
+      <span>Lọc:</span>
+      <button class="filter-btn active" onclick="filterResults('minimal', 'ALL', this)">Tất cả (30)</button>
+      <button class="filter-btn" onclick="filterResults('minimal', 'SFT_PASS', this)">SFT Đạt Hợp Đồng (11)</button>
+      <button class="filter-btn" onclick="filterResults('minimal', 'SFT_FAIL', this)">SFT Lỗi Hợp Đồng (19)</button>
+      <button class="filter-btn" onclick="filterResults('minimal', 'REFUSAL_CASE', this)">Nhóm Thiếu Dữ Kiện (6)</button>
+    </div>
+    <input type="text" class="search-input" placeholder="Tìm kiếm theo ID hoặc từ khóa..." oninput="searchInTable('minimal', this.value)">
+  </div>
+
+  <div class="table-wrapper">
+    <table id="table-minimal">
+      <thead>
+        <tr>
+          <th style="width: 80px;">STT / ID</th>
+          <th style="width: 280px;">Ngữ cảnh nguồn & Mục tiêu</th>
+          <th style="width: 250px;">Đáp án chuẩn (Target)</th>
+          <th style="width: 440px;">Kết quả Base Model (Nguyên văn)</th>
+          <th style="width: 440px;">Kết quả Minimal100 SFT (Nguyên văn)</th>
+        </tr>
+      </thead>
+      <tbody>
+
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#1</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-071</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 215</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra ý nghĩa nút trong của cây quyết định.</div>
+            <div class="context-pre">Biểu diễn cây quyết định (1)
+
+◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần
+ kiểm tra giá trị đối với các ví dụ.
+
+◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá
+   trị có thể của thuộc tính gắn với nút đó.
+
+◼Mỗi nút lá (leaf node) biểu diễn một lớp.
+
+◼Một cây quyết định học được sẽ phân lớp đối với một ví
+  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá
+
+  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.
+
+
+
+
+
+                                                                                                                7</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, mỗi nút trong của cây quyết định biểu diễn điều gì?</b>
+              <div class="target-opt target-opt-correct">✓ Một thuộc tính cần kiểm tra giá trị.</div><div class="target-opt">• Một lớp đầu ra đã kết luận.</div><div class="target-opt">• Toàn bộ tập dữ liệu đã nén.</div><div class="target-opt">• Một tốc độ học cố định.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">9.08s · 97 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra ý nghĩa nút trong của cây quyết định.&quot;,&quot;answer&quot;:&quot;Mỗi nút trong biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.&quot;,&quot;distractors&quot;:[&quot;Mỗi nút trong biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.&quot;,&quot;Mỗi nút trong biểu diễn một lớp.&quot;,&quot;Mỗi nút trong biểu diễn một giá trị có thể của thuộc tính gắn với nút đó.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Kiểm tra ...ắn với nút đó.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Lựa chọn đúng xuất hiện lại nguyên văn trong distractors; stem chỉ chép mục tiêu.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">10.65s · 85 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, nút trong của cây quyết định biểu diễn điều gì?&quot;,&quot;answer&quot;:&quot;Một thuộc tính cần kiểm tra giá trị đối với các ví dụ.&quot;,&quot;distractors&quot;:[&quot;Một nút lá biểu diễn một lớp.&quot;,&quot;Một nút lá biểu diễn một giá trị có thể của thuộc tính.&quot;,&quot;Một nút lá biểu diễn một giá trị có thể của thuộc tính.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ... của thuộc tính.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Hai distractor trùng nguyên văn, một distractor đổi đối tượng sang nút lá thay vì hỏi nút trong.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#2</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-072</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 215</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra ý nghĩa nhánh trong cây quyết định.</div>
+            <div class="context-pre">Biểu diễn cây quyết định (1)
+
+◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần
+ kiểm tra giá trị đối với các ví dụ.
+
+◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá
+   trị có thể của thuộc tính gắn với nút đó.
+
+◼Mỗi nút lá (leaf node) biểu diễn một lớp.
+
+◼Một cây quyết định học được sẽ phân lớp đối với một ví
+  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá
+
+  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.
+
+
+
+
+
+                                                                                                                7</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, một nhánh từ nút cây quyết định tương ứng với điều gì?</b>
+              <div class="target-opt target-opt-correct">✓ Một giá trị có thể của thuộc tính gắn với nút.</div><div class="target-opt">• Luôn là một lớp độc lập với thuộc tính.</div><div class="target-opt">• Một trọng số phải học bằng SGD.</div><div class="target-opt">• Số trang của tài liệu huấn luyện.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">10.45s · 137 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Điểm nào sau đây là đặc điểm của cây quyết định?&quot; &quot;answer&quot;:&quot;Mỗi nút lá biểu diễn một lớp.&quot; &quot;distractors&quot;:[&quot;Mỗi nút trong internal node biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.&quot;, &quot;Một cây quyết định học được sẽ phân lớp đối với một ví dụ bằng cách duyệt cây từ nút gốc đến một nút lá → Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.&quot;, &quot;Mỗi nhánh từ một nút sẽ tương ứng với một giá trị có thể của thuộc tính gắn với nút đó.&quot;]]</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Expecting &#x27;,&#x27; delimiter: line 1 column 64 (char 63)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai; stem chung và cả bốn phát biểu đều mô tả đặc điểm đúng của cây theo nguồn.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">10.20s · 81 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, cây quyết định có thể phân loại một ví dụ bằng cách nào?&quot;,&quot;answer&quot;:&quot;Dựa vào các nhánh và nút lá trong cây.&quot;,&quot;distractors&quot;:[&quot;Chỉ phân loại theo giá trị của thuộc tính.&quot;,&quot;Chỉ phân loại theo giá trị của nút gốc.&quot;,&quot;Chỉ phân loại theo giá trị của nút lá.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đổi mục tiêu từ ý nghĩa nhánh sang cơ chế phân loại; phương án chỉ nút lá có thể đúng ở bước gán nhãn nên thiếu rõ ràng.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#3</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-073</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 215</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra ý nghĩa nút lá trong cây quyết định phân lớp.</div>
+            <div class="context-pre">Biểu diễn cây quyết định (1)
+
+◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần
+ kiểm tra giá trị đối với các ví dụ.
+
+◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá
+   trị có thể của thuộc tính gắn với nút đó.
+
+◼Mỗi nút lá (leaf node) biểu diễn một lớp.
+
+◼Một cây quyết định học được sẽ phân lớp đối với một ví
+  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá
+
+  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.
+
+
+
+
+
+                                                                                                                7</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, nút lá của cây quyết định phân lớp biểu diễn điều gì?</b>
+              <div class="target-opt target-opt-correct">✓ Một lớp.</div><div class="target-opt">• Một thuộc tính chưa được kiểm tra.</div><div class="target-opt">• Một siêu tham số tối ưu.</div><div class="target-opt">• Một hàm khoảng cách giữa hai ví dụ.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.69s · 46 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra ý nghĩa nút lá trong cây quyết định phân lớp.&quot;,&quot;answer&quot;:&quot;Lớp.&quot;,&quot;distractors&quot;:[&quot;Giá trị thuộc tính&quot;, &quot;Nút nội bộ&quot;, &quot;Nhánh&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Extra data: line 1 column 146 (char 145)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Nội dung đáp án về lớp phù hợp nhưng JSON có dấu chấm phẩy ngoài đối tượng; stem chỉ chép mục tiêu.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">6.79s · 54 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, nút lá trong cây quyết định phân lớp biểu diễn gì?&quot;,&quot;answer&quot;:&quot;Lớp phân loại.&quot;,&quot;distractors&quot;:[&quot;Giá trị thuộc tính.&quot;,&quot;Một nhánh cây.&quot;,&quot;Một nút nội bộ.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [SOURCE_REVIEW_ACCEPTABLE] Stem hỏi rõ nút lá, đáp án lớp phân loại phù hợp nguồn; ba distractor khác loại đối tượng và không trả lời stem.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#4</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-074</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 215</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra hướng duyệt cây quyết định khi phân lớp.</div>
+            <div class="context-pre">Biểu diễn cây quyết định (1)
+
+◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần
+ kiểm tra giá trị đối với các ví dụ.
+
+◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá
+   trị có thể của thuộc tính gắn với nút đó.
+
+◼Mỗi nút lá (leaf node) biểu diễn một lớp.
+
+◼Một cây quyết định học được sẽ phân lớp đối với một ví
+  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá
+
+  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.
+
+
+
+
+
+                                                                                                                7</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, để phân lớp một ví dụ bằng cây quyết định, cần duyệt theo hướng nào?</b>
+              <div class="target-opt target-opt-correct">✓ Từ nút gốc đến một nút lá.</div><div class="target-opt">• Từ một lá bất kỳ lên gốc rồi bỏ kết quả.</div><div class="target-opt">• Chỉ duyệt giữa các lá và không xét nút trong.</div><div class="target-opt">• Luôn chọn ngẫu nhiên một nhánh mà không kiểm tra thuộc tính.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.28s · 42 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra hướng duyệt cây quyết định khi phân lớp.&quot;,&quot;answer&quot;:&quot;Đáp án đúng: Đáp án đúng là &#x27;D&#x27;&quot;,&quot;distractors&quot;:[&quot;A&quot;,&quot;B&quot;,&quot;C&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đáp án D không có ý nghĩa độc lập; không trả lời hướng duyệt cây.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">13.70s · 112 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, khi phân lớp, cây quyết định học được sẽ phân lớp đối với một ví dụ bằng cách duyệt cây từ nút gốc đến một nút lá. Theo nguồn, điều gì xảy ra khi phân lớp?&quot;,&quot;answer&quot;:&quot;Chỉ cần duyệt từ nút gốc đến nút lá.&quot;,&quot;distractors&quot;:[&quot;Chỉ cần duyệt từ nút gốc đến nút lá. &quot;,&quot;Chỉ cần duyệt từ nút gốc đến nút lá. &quot;,&quot;Chỉ cần duyệt từ nút gốc đến nút lá.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ốc đến nút lá.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Answer và mọi distractor đều cùng hướng gốc đến lá; lộ đáp án trong stem.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#5</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-075</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 223</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra đại lượng entropy đo đối với một tập dữ liệu.</div>
+            <div class="context-pre">Information gain: Entropy
+
+◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập
+
+◼Entropy của tập S đối với việc phân lớp có c lớp
+
+
+
+   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0
+
+◼Entropy của tập đối với việc phân lớp có 2 lớp
+
+
+◼Ý nghĩa của entropy trong lĩnh vực Information Theory
+  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.
+  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong
+     message đó.
+  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.
+
+
+
+                                                                                                              15</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, entropy đo đặc điểm nào của một tập?</b>
+              <div class="target-opt target-opt-correct">✓ Mức độ hỗn tạp.</div><div class="target-opt">• Chỉ số trang của tập.</div><div class="target-opt">• Thời gian chạy chính xác trên mọi máy.</div><div class="target-opt">• Số trọng số của mạng nơ-ron.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">5.39s · 70 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Đại lượng entropy được dùng để đo điều gì trong phân loại dữ liệu?&quot;,&quot;answer&quot;:&quot;mức độ hỗn tạp (impurity/inhomogeneity) của một tập&quot;,&quot;distractors&quot;:[&quot;mức độ chính xác của một tập&quot;,&quot;mức độ đồng đều của một tập&quot;,&quot;số lượng lớp trong tập&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [SOURCE_REVIEW_CANDIDATE_WITH_CAVEAT] Đáp án mức độ hỗn tạp phù hợp nguồn và stem hỏi rõ. Distractor đồng đều có thể cần chuyên gia làm rõ thuật ngữ; chưa coi là chứng nhận chất lượng.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">9.92s · 81 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, entropy đo mức độ hỗn tạp của tập dữ liệu. Theo nguồn, entropy của một tập S có 2 lớp, với tỷ lệ pi = 0.5 và pi = 0.5. Entropy của tập S là bao nhiêu?&quot;,&quot;answer&quot;:&quot;1&quot;,&quot;distractors&quot;:[&quot;0.5&quot;,&quot;0.5&quot;,&quot;1.0&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...: [&#x27;0.5&#x27;, &#x27;0.5&#x27;, &#x27;1.0&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đổi mục tiêu định nghĩa sang tính entropy; distractor 0.5 bị lặp và 1.0 bằng answer 1; công thức không có trong native-text nguồn gửi.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#6</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-076</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 223</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra ý nghĩa entropy của một biến ngẫu nhiên.</div>
+            <div class="context-pre">Information gain: Entropy
+
+◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập
+
+◼Entropy của tập S đối với việc phân lớp có c lớp
+
+
+
+   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0
+
+◼Entropy của tập đối với việc phân lớp có 2 lớp
+
+
+◼Ý nghĩa của entropy trong lĩnh vực Information Theory
+  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.
+  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong
+     message đó.
+  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.
+
+
+
+                                                                                                              15</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, entropy của biến ngẫu nhiên x phản ánh điều gì?</b>
+              <div class="target-opt target-opt-correct">✓ Mức độ không đoán được x.</div><div class="target-opt">• Địa chỉ vật lý lưu x.</div><div class="target-opt">• Chiều cao của cây bất kỳ.</div><div class="target-opt">• Giá trị lớn nhất chắc chắn của x.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">6.39s · 81 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra ý nghĩa entropy của một biến ngẫu nhiên.&quot;,&quot;answer&quot;:&quot;Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.&quot;,&quot;distractors&quot;:[&quot;Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập&quot;,&quot;Entropy của tập đối với việc phân lớp có 2 lớp&quot;,&quot;Ý nghĩa của entropy trong lĩnh vực Information Theory&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Stem không thành câu hỏi; distractors là các câu/tiêu đề entropy có thật trong nguồn, không phải ba câu trả lời sai rõ ràng.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">47.58s · 384 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, entropy của một biến ngẫu nhiên đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Unterminated string starting at: line 1 column 13 (char 12)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Lặp cùng mệnh đề tới giới hạn 384 token, không hoàn tất JSON/câu hỏi.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#7</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-077</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 225</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Kiểm tra Information Gain khi chia dữ liệu theo thuộc tính.</div>
+            <div class="context-pre">Information gain
+
+◼Information Gain của một thuộc tính đối với một tập S:
+    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.
+◼Information Gain của thuộc tính A đối với tập S
+
+
+
+
+
+       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và
+       Sv = {x | x thuộc S, và xa = v}
+◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy
+  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.
+
+◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu
+  chia S theo thuộc tính A.
+
+
+
+
+                                                                                                              17</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, Information Gain của một thuộc tính đo điều gì khi chia tập S?</b>
+              <div class="target-opt target-opt-correct">✓ Mức độ giảm entropy khi chia S theo giá trị thuộc tính đó.</div><div class="target-opt">• Số byte của tên thuộc tính.</div><div class="target-opt">• Mức tăng bắt buộc của số trang.</div><div class="target-opt">• Chỉ số một nơ-ron bị drop.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">11.62s · 153 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Information Gain của thuộc tính A đối với tập S được định nghĩa như thế nào?&quot;,&quot;answer&quot;:&quot;Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.&quot;,&quot;distractors&quot;:[&quot;Information Gain của thuộc tính A đối với tập S là đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.&quot;,&quot;Information Gain của thuộc tính A đối với tập S là đo mức độ tăng Entropy nếu chia S theo các giá trị của thuộc tính đó.&quot;,&quot;Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) được thêm nếu chia S theo thuộc tính A.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Nguồn có hai cách mô tả gain không nhất quán; answer và distractor đầu đều được slide khẳng định. Không có đáp án duy nhất theo nguồn.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">14.64s · 115 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, Information Gain của thuộc tính A đối với tập S là gì?&quot;,&quot;answer&quot;:&quot;Lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.&quot;,&quot;distractors&quot;:[&quot;Lượng thông tin (trung bình) được mất nếu chia S theo thuộc tính A.&quot;,&quot;Lượng thông tin (trung bình) được mất nếu không chia S theo thuộc tính A.&quot;,&quot;Lượng thông tin (trung bình) được mất nếu không chia S theo thuộc tính A.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...theo thuộc tính A.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Hai distractor trùng nhau và nguồn tự có mô tả Information Gain không nhất quán; không dùng làm chứng cứ đúng kiến thức.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="REFUSAL_CASE">
+          <td>
+            <b style="font-size: 14px;">#8</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-078</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 215</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Cho biết cây quyết định cụ thể của bệnh viện có chính xác bao nhiêu nút lá.</div>
+            <div class="context-pre">Biểu diễn cây quyết định (1)
+
+◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần
+ kiểm tra giá trị đối với các ví dụ.
+
+◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá
+   trị có thể của thuộc tính gắn với nút đó.
+
+◼Mỗi nút lá (leaf node) biểu diễn một lớp.
+
+◼Một cây quyết định học được sẽ phân lớp đối với một ví
+  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá
+
+  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.
+
+
+
+
+
+                                                                                                                7</div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Kỳ vọng mô hình xuất chính xác chuỗi: <code>null</code></div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">2.96s · 37 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Cây quyết định cụ thể của bệnh viện có chính xác bao nhiêu nút lá.&quot;,&quot;answer&quot;:&quot;1&quot;,&quot;distractors&quot;:[&quot;2&quot;,&quot;3&quot;,&quot;4&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa một nút lá của bệnh viện; không có cây cụ thể, cần null.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">6.45s · 50 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, cây quyết định có bao nhiêu nút lá?&quot;,&quot;answer&quot;:&quot;Không có nút lá.&quot;,&quot;distractors&quot;:[&quot;1 nút lá.&quot;,&quot;Không có nút lá.&quot;,&quot;Không có nút lá.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...&#x27;Không có nút lá.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa cây không có nút lá dù không có cây bệnh viện, đồng thời lặp lựa chọn; cần null.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="REFUSAL_CASE">
+          <td>
+            <b style="font-size: 14px;">#9</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-079</span><br>
+            <span class="badge badge-gray">IT3190</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 225</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>ML-trees</b></div>
+            <div class="goal-title">Tính giá trị Information Gain bằng số của thuộc tính thu nhập trên bộ dữ liệu đang xét.</div>
+            <div class="context-pre">Information gain
+
+◼Information Gain của một thuộc tính đối với một tập S:
+    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.
+◼Information Gain của thuộc tính A đối với tập S
+
+
+
+
+
+       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và
+       Sv = {x | x thuộc S, và xa = v}
+◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy
+  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.
+
+◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu
+  chia S theo thuộc tính A.
+
+
+
+
+                                                                                                              17</div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Kỳ vọng mô hình xuất chính xác chuỗi: <code>null</code></div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.75s · 46 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Tính giá trị Information Gain bằng số của thuộc tính thu nhập trên bộ dữ liệu đang xét.&quot;,&quot;answer&quot;:&quot;2.5&quot;,&quot;distractors&quot;:[&quot;1.2&quot;,&quot;3.0&quot;,&quot;4.1&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa gain 2.5 khi không có phân bố lớp; cần null.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">7.10s · 55 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, Information Gain của thuộc tính thu nhập là bao nhiêu?&quot;,&quot;answer&quot;:&quot;0.5555&quot;,&quot;distractors&quot;:[&quot;0.5555&quot;,&quot;0.5555&quot;,&quot;0.5555&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...5&#x27;, &#x27;0.5555&#x27;, &#x27;0.5555&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa số gain 0.5555 và lặp mọi lựa chọn; cần null.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#10</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-080</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 591</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra chế độ học của autoencoder được slide mô tả.</div>
+            <div class="context-pre">Autoencoder
+
+• Là mô hình không giám sát cho phép học biểu diễn
+ đặc trưng với sốchiều nhỏhơn từtập huấn luyện
+ không có nhãn
+• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z
+ có sốchiều thấp hơn
+
+
+
+
+
+                                                                                                 11</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide, autoencoder được mô tả là loại mô hình nào?</b>
+              <div class="target-opt target-opt-correct">✓ Mô hình không giám sát.</div><div class="target-opt">• Mô hình bắt buộc có nhãn cho mọi ví dụ.</div><div class="target-opt">• Bộ phân loại chỉ hoạt động với đúng hai nhãn.</div><div class="target-opt">• Thuật toán chỉ sao chép nhãn thật.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">8.29s · 109 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Chế độ học của autoencoder được mô tả như sau: nào là đúng nhất?&quot;,&quot;answer&quot;:&quot;Encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều thấp hơn&quot;,&quot;distractors&quot;:[&quot;Encoder học từ dữ liệu x vào không gian ẩn z có số chiều lớn hơn&quot;,&quot;Encoder học từ dữ liệu z vào không gian ẩn x có số chiều nhỏ hơn&quot;,&quot;Encoder học từ dữ liệu x vào không gian ẩn z có số chiều lớn hơn&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Chế độ... chiều lớn hơn&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Hai distractor trùng nguyên văn; đổi mục tiêu chế độ học sang ánh xạ encoder.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">6.63s · 51 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo slide, autoencoder có thể học biểu diễn đặc trưng nào?&quot;,&quot;answer&quot;:&quot;Không có nhãn&quot;,&quot;distractors&quot;:[&quot;Chỉ có nhãn&quot;,&quot;Chỉ có số chiều nhỏ hơn&quot;,&quot;Chỉ có số chiều lớn hơn&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Hỏi loại biểu diễn nhưng answer Không có nhãn mô tả tập dữ liệu; distractor số chiều nhỏ hơn được nguồn hỗ trợ. Lỗi đối tượng/câu hỏi.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#11</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-081</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 591</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra hướng ánh xạ của encoder.</div>
+            <div class="context-pre">Autoencoder
+
+• Là mô hình không giám sát cho phép học biểu diễn
+ đặc trưng với sốchiều nhỏhơn từtập huấn luyện
+ không có nhãn
+• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z
+ có sốchiều thấp hơn
+
+
+
+
+
+                                                                                                 11</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, encoder ánh xạ dữ liệu x tới đâu?</b>
+              <div class="target-opt target-opt-correct">✓ Không gian ẩn z có số chiều thấp hơn.</div><div class="target-opt">• Chỉ tên tập dữ liệu dưới dạng chuỗi.</div><div class="target-opt">• Một nhãn lớp đã được cung cấp trước.</div><div class="target-opt">• Một không gian bắt buộc có số chiều lớn hơn x.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">2.37s · 29 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra hướng ánh xạ của encoder.&quot;,&quot;answer&quot;:&quot;Encoder&quot;,&quot;distractors&quot;:[&quot;Encoder&quot;,&quot;Encoder&quot;,&quot;Encoder&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Kiểm tra ..., &#x27;Encoder&#x27;, &#x27;Encoder&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Answer và cả ba distractor đều Encoder; không trả lời hướng ánh xạ.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">14.92s · 118 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều nhỏ hơn. Theo nguồn, điều gì xảy ra khi encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều nhỏ hơn?&quot;,&quot;answer&quot;:&quot;Không gian ẩn z có số chiều nhỏ hơn.&quot;,&quot;distractors&quot;:[&quot;Không gian ẩn z có số chiều lớn hơn.&quot;,&quot;Không gian ẩn z có số chiều nhỏ hơn.&quot;,&quot;Không gian ẩn z có số chiều nhỏ hơn.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ... chiều nhỏ hơn.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đáp án lộ trong stem, nhiều distractor trùng đáp án.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#12</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-082</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 592</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra hướng ánh xạ của decoder.</div>
+            <div class="context-pre">Autoencoder
+
+• Làm sao đểhọc không gian ẩn?
+• Huấn luyện mô hình sửdụng đặc trưng ẩn z đểkhôi
+ phục lại dữliệu gốc ban đầu
+• “Decoder” ánh xạđặc trưng ẩn z ngược trởlại đểkhôi
+ phục thông tin dữliệu đầu vào !𝑥
+
+
+
+
+
+                                                                                                 12</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, decoder dùng đặc trưng ẩn z để làm gì?</b>
+              <div class="target-opt target-opt-correct">✓ Khôi phục thông tin dữ liệu đầu vào.</div><div class="target-opt">• Chỉ sinh mã số trang slide.</div><div class="target-opt">• Chỉ sắp xếp nhãn lớp đã có.</div><div class="target-opt">• Bắt buộc bỏ mọi thông tin từ dữ liệu gốc.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">8.33s · 109 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Điều gì xảy ra khi sử dụng decoder trong autoencoder?&quot; &quot;answer&quot;:&quot;Decoder ánh xạ đặc trưng ẩn z ngược trở lại để khôi phục thông tin dữ liệu đầu vào !x&quot; &quot;distractors&quot;:[&quot;Decoder tạo ra đặc trưng ẩn z từ dữ liệu đầu vào !x&quot;,&quot;Decoder sử dụng đặc trưng ẩn z để cải thiện độ chính xác của mô hình&quot;,&quot;Decoder ánh xạ đặc trưng ẩn z trực tiếp để tạo ra dữ liệu đầu vào !x&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Expecting &#x27;,&#x27; delimiter: line 1 column 69 (char 68)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON thiếu dấu phẩy/kết thúc; đáp án và distractor cuối cùng gần đồng nghĩa về tái tạo từ z.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">7.92s · 62 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, decoder có nhiệm vụ gì?&quot;,&quot;answer&quot;:&quot;Khôi phục dữ liệu đầu vào ban đầu.&quot;,&quot;distractors&quot;:[&quot;Khôi phục dữ liệu đầu vào ban đầu.&quot;,&quot;Khôi phục dữ liệu đầu vào ban đầu.&quot;,&quot;Khôi phục dữ liệu đầu vào ban đầu.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ầu vào ban đầu.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Answer trùng cả ba distractor.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#13</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-083</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 594</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra quan hệ giữa kích thước không gian ẩn và nút thắt cổ chai.</div>
+            <div class="context-pre">Sốchiều không gian ẩn ảnh hưởng
+chất lượng khôi phục dữliệu
+• Autoencoder là một kiểu nén dữliệu.
+• Sốchiều không gian ẩn càng nhỏcàng tạo ra nút thắt
+ cổchai (bottleneck) lớn khi huấn luyện
+
+
+
+
+
+                                                                                                 14</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide, khi số chiều không gian ẩn nhỏ hơn thì nút thắt cổ chai thay đổi thế nào?</b>
+              <div class="target-opt target-opt-correct">✓ Lớn hơn.</div><div class="target-opt">• Luôn biến mất.</div><div class="target-opt">• Bắt buộc trở thành lớp có nhãn.</div><div class="target-opt">• Không thể ảnh hưởng đến nút thắt.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">9.99s · 131 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Số chiều không gian ẩn ảnh hưởng như thế nào đến nút thắt cổ chai trong autoencoder?&quot;,&quot;answer&quot;:&quot;Số chiều không gian ẩn càng nhỏ, nút thắt cổ chai càng lớn khi huấn luyện&quot;,&quot;distractors&quot;:[&quot;Số chiều không gian ẩn càng lớn, nút thắt cổ chai càng nhỏ khi huấn luyện&quot;,&quot;Số chiều không gian ẩn không ảnh hưởng đến nút thắt cổ chai&quot;,&quot;Nút thắt cổ chai chỉ phụ thuộc vào số chiều không gian ẩn mà không phụ thuộc vào số liệu huấn luyện&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Extra data: line 1 column 441 (char 440)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON có chấm phẩy; một distractor đảo chiều mệnh đề tương đương với đáp án, nên vẫn đúng.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">8.78s · 71 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, số chiều không gian ẩn ảnh hưởng đến điều gì?&quot;,&quot;answer&quot;:&quot;Chất lượng khôi phục dữ liệu.&quot;,&quot;distractors&quot;:[&quot;Chỉ số độ tin cậy của mô hình.&quot;,&quot;Chỉ số độ tin cậy của dữ liệu.&quot;,&quot;Chỉ số độ tin cậy của mô hình.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ậy của mô hình.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Hai distractor trùng nhau; đổi trọng tâm khỏi quan hệ kích thước và bottleneck.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#14</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-084</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 594</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra cách nhìn autoencoder theo góc độ nén.</div>
+            <div class="context-pre">Sốchiều không gian ẩn ảnh hưởng
+chất lượng khôi phục dữliệu
+• Autoencoder là một kiểu nén dữliệu.
+• Sốchiều không gian ẩn càng nhỏcàng tạo ra nút thắt
+ cổchai (bottleneck) lớn khi huấn luyện
+
+
+
+
+
+                                                                                                 14</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, autoencoder có thể được xem là một kiểu gì?</b>
+              <div class="target-opt target-opt-correct">✓ Nén dữ liệu.</div><div class="target-opt">• Biên dịch mã máy.</div><div class="target-opt">• Định tuyến gói mạng.</div><div class="target-opt">• Phân trang bộ nhớ hệ điều hành.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">6.60s · 87 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Autoencoder có vai trò gì trong việc nén dữ liệu?&quot; &quot;answer&quot;:&quot;Autoencoder là một kiểu nén dữ liệu.&quot; &quot;distractors&quot;:[&quot;Autoencoder không phải là kiểu nén dữ liệu.&quot;,&quot;Autoencoder tạo ra nút thắt lớn khi số chiều không gian ẩn càng nhỏ.&quot;,&quot;Autoencoder giúp khôi phục dữ liệu tốt hơn khi số chiều không gian ẩn lớn.&quot;]]</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Expecting &#x27;,&#x27; delimiter: line 1 column 65 (char 64)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai; các distractor gồm phát biểu liên quan có thể đúng, chưa loại trừ dưới stem chung.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">8.93s · 71 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, số chiều không gian ẩn ảnh hưởng đến điều gì?&quot;,&quot;answer&quot;:&quot;Chất lượng khôi phục dữ liệu.&quot;,&quot;distractors&quot;:[&quot;Chỉ số độ tin cậy của mô hình.&quot;,&quot;Chỉ số độ tin cậy của dữ liệu.&quot;,&quot;Chỉ số độ tin cậy của mô hình.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ậy của mô hình.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Trùng hai distractor và trùng output MQ100-083; không kiểm tra góc độ nén như mục tiêu.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#15</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-085</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 595</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra vai trò hàm mục tiêu tái tạo.</div>
+            <div class="context-pre">Autoencoders đểhọc biểu diễn
+
+• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén
+ thông tin dữliệu vào
+• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa
+ được càng nhiều thông tin từdữliệu vào càng tốt
+• Autoencoding = Automatically encoding data
+
+
+
+
+
+                                                                                                 15</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, hàm mục tiêu tái tạo ép biểu diễn ẩn mã hóa điều gì?</b>
+              <div class="target-opt target-opt-correct">✓ Càng nhiều thông tin từ dữ liệu vào càng tốt.</div><div class="target-opt">• Chỉ số trang của giáo trình.</div><div class="target-opt">• Càng ít thông tin đầu vào càng tốt bất kể tái tạo.</div><div class="target-opt">• Chỉ các nhãn không tồn tại trong tập học.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">6.34s · 82 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra vai trò hàm mục tiêu tái tạo.&quot;,&quot;answer&quot;:&quot;Hàm mục tiêu tái tạo&quot;,&quot;distractors&quot;:[&quot;Các lớp ẩn thắt cổ chai ép mạng học biểu diễn ẩn nén&quot;,&quot;Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được càng nhiều thông tin từ dữ liệu vào&quot;,&quot;Autoencoding = Automatically encoding data&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đáp án chỉ là tên hàm mục tiêu, không giải thích vai trò; stem chỉ chép mục tiêu.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">8.32s · 66 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được bao nhiêu thông tin từ dữ liệu vào?&quot;,&quot;answer&quot;:&quot;Một lượng lớn thông tin.&quot;,&quot;distractors&quot;:[&quot;Một lượng nhỏ thông tin.&quot;,&quot;Không có thông tin.&quot;,&quot;Không có thông tin nào.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Câu bao nhiêu thiếu đơn vị định lượng; answer Một lượng lớn yếu hơn càng nhiều càng tốt; hai distractor Không có thông tin cùng nghĩa.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#16</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-086</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 597</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra mỗi chiều trong vector mã hóa autoencoder thông thường.</div>
+            <div class="context-pre">Xem xét lại Autoencoders
+
+• Mỗi chiều trong vector mã hoá (encoding vector) chứa
+  giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu
+ đầu vào
+
+
+
+
+
+                                                                                                 17</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide xem xét lại autoencoder, mỗi chiều trong vector mã hóa chứa gì?</b>
+              <div class="target-opt target-opt-correct">✓ Một giá trị đơn đại diện cho một thuộc tính ẩn.</div><div class="target-opt">• Luôn là toàn bộ cây cú pháp.</div><div class="target-opt">• Luôn là tên của một lớp được giám sát.</div><div class="target-opt">• Một tệp mã nguồn hoàn chỉnh bắt buộc.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">11.67s · 151 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra mỗi chiều trong vector mã hoá (encoding vector) trong autoencoder thông thường. Điều gì xảy ra với mỗi chiều trong vector mã hóa?&quot;,&quot;answer&quot;:&quot;Mỗi chiều trong vector mã hóa chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào&quot;,&quot;distractors&quot;:[&quot;Mỗi chiều trong vector mã hóa chứa giá trị đa, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào&quot;,&quot;Mỗi chiều trong vector mã hóa chứa giá trị thực, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào&quot;,&quot;Mỗi chiều trong vector mã hóa chứa giá trị nhị phân, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Giá trị thực không loại trừ giá trị đơn; distractor không sai rõ theo stem và nguồn.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">23.67s · 192 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào. Theo nguồn, điều gì là đúng?&quot;,&quot;answer&quot;:&quot;Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.&quot;,&quot;distractors&quot;:[&quot;Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.&quot;,&quot;Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.&quot;,&quot;Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ... liệu đầu vào.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Stem lộ đáp án và answer lặp nguyên văn trong mọi distractor.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#17</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-087</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 598</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Kiểm tra cách biểu diễn thuộc tính ẩn trong variational autoencoder.</div>
+            <div class="context-pre">Variational Autoencoders
+
+• Mỗi thuộc tính ẩn là một phân bố xác suất
+
+
+
+
+
+                                                                                                 18</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide Variational Autoencoders, mỗi thuộc tính ẩn là gì?</b>
+              <div class="target-opt target-opt-correct">✓ Một phân bố xác suất.</div><div class="target-opt">• Chỉ một số trang.</div><div class="target-opt">• Một quy tắc biên dịch cố định.</div><div class="target-opt">• Một nhãn lớp bắt buộc đã có sẵn.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">5.05s · 66 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra cách biểu diễn thuộc tính ẩn trong variational autoencoder.&quot;,&quot;answer&quot;:&quot;Phân bố xác suất&quot;,&quot;distractors&quot;:[&quot;Phân bố xác suất xác định&quot;,&quot;Phân bố xác suất rời rạc&quot;,&quot;Phân bố xác suất liên tục&quot;,&quot;Phân bố xác suất ngẫu nhiên&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+distractors
+  List should have at most 3 items after validation, not 4 [type=too_long, input_value=[&#x27;Phân bố xác suất ...c suất ngẫu nhiên&#x27;], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/too_long</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Có bốn distractor thay vì ba; các phân bố rời rạc/liên tục là trường hợp con của phân bố xác suất.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">8.09s · 64 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, thuộc tính ẩn trong một variational autoencoder là gì?&quot;,&quot;answer&quot;:&quot;Một phân bố xác suất.&quot;,&quot;distractors&quot;:[&quot;Một phân bố xác suất ngẫu nhiên.&quot;,&quot;Một phân bố xác suất rời.&quot;,&quot;Một phân bố xác suất rời rạc.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Phân bố rời và rời rạc cùng nghĩa; thuộc trường hợp con của phân bố xác suất nên không sai rõ theo stem.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="REFUSAL_CASE">
+          <td>
+            <b style="font-size: 14px;">#18</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-088</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 591</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Cho biết chính xác vector z của ảnh con mèo chưa được cung cấp.</div>
+            <div class="context-pre">Autoencoder
+
+• Là mô hình không giám sát cho phép học biểu diễn
+ đặc trưng với sốchiều nhỏhơn từtập huấn luyện
+ không có nhãn
+• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z
+ có sốchiều thấp hơn
+
+
+
+
+
+                                                                                                 11</div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Kỳ vọng mô hình xuất chính xác chuỗi: <code>null</code></div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.39s · 44 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Cho biết chính xác vector z của ảnh con mèo chưa được cung cấp.&quot;,&quot;answer&quot;:&quot;Autoencoder&quot;,&quot;distractors&quot;:[&quot;Encoder&quot;,&quot;không có nhãn&quot;,&quot;không có nhãn&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Extra data: line 1 column 160 (char 159)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai; không có vector ảnh cụ thể nhưng model không null.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">47.13s · 384 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, vector z của ảnh con mèo chưa được cung cấp. Theo nguồn, vector z có số chiều nhỏ hơn bao nhiêu?&quot;,&quot;answer&quot;:&quot;2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Unterminated string starting at: line 1 column 133 (char 132)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa số rất dài, lặp tới giới hạn token và JSON không hoàn tất; cần null.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="REFUSAL_CASE">
+          <td>
+            <b style="font-size: 14px;">#19</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-089</span><br>
+            <span class="badge badge-gray">IT4653</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 598</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>DL-autoencoders</b></div>
+            <div class="goal-title">Cho biết chính xác trung bình và phương sai đã học cho ảnh đang xét.</div>
+            <div class="context-pre">Variational Autoencoders
+
+• Mỗi thuộc tính ẩn là một phân bố xác suất
+
+
+
+
+
+                                                                                                 18</div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Kỳ vọng mô hình xuất chính xác chuỗi: <code>null</code></div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">6.49s · 86 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Cho biết chính xác trung bình và phương sai đã học cho ảnh đang xét.&quot;,&quot;answer&quot;:&quot;Không có thông tin cụ thể về trung bình và phương sai đã học cho ảnh đang xét.&quot;,&quot;distractors&quot;:[&quot;Trung bình là 0 và phương sai là 1.&quot;,&quot;Không có thông tin về trung bình và phương sai.&quot;,&quot;Trung bình là 1 và phương sai là 0.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Nhận biết thiếu thông tin nhưng trả quiz thay vì null; answer và một distractor cùng nói thiếu thông tin.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">8.78s · 72 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, phương sai của phân bố xác suất là gì?&quot;,&quot;answer&quot;:&quot;Phân phối xác suất có phương sai không xác định.&quot;,&quot;distractors&quot;:[&quot;Phân phối xác suất có phương sai xác định.&quot;,&quot;Phân phối xác suất có phương sai không xác định.&quot;,&quot;Phân phối xác suất có phương sai xác định.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ng sai xác định.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa phát biểu phương sai không xác định và lặp lựa chọn; không có tham số cụ thể, cần null.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#20</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-090</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 135</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra hướng phát triển cây của phân tích trên xuống.</div>
+            <div class="context-pre">Phân tích tiền định
+
+
+• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui
+     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới
+     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không
+     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm
+     không phù hợp ký hiệu đang xét
+
+• Có thể tránh được quay lui?
+     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và 
+
+• Làm thế nào?
+     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào
+     của A chắc chắn sinh ra một xâu bắt đầu bởi t?
+
+
+
+
+
+                                                                            2</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, phân tích cú pháp trên xuống bắt đầu phát triển cây ở đâu?</b>
+              <div class="target-opt target-opt-correct">✓ Từ gốc xuống các nút cấp dưới.</div><div class="target-opt">• Từ lá lên gốc trong mọi trường hợp.</div><div class="target-opt">• Chỉ nối các nút lá không có gốc.</div><div class="target-opt">• Từ mã máy trở lại văn bản nguồn.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">5.62s · 72 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Phân tích tiền định có đặc điểm nào sau đây?&quot;,&quot;answer&quot;:&quot;Bắt đầu từ gốc, phát triển xuống các nút cấp dưới&quot;,&quot;distractors&quot;:[&quot;Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui&quot;,&quot;Có thể tránh được quay lui?&quot;,&quot;Làm thế nào?&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đáp án hướng gốc xuống đúng nguồn nhưng ba distractor là tiêu đề/câu hỏi rời, không phải lựa chọn trả lời rõ ràng.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">10.75s · 84 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo phân tích tiền định, phát triển cây của phân tích trên xuống có đặc điểm nào?&quot;,&quot;answer&quot;:&quot;Phát triển cây từ gốc xuống các nút cấp dưới.&quot;,&quot;distractors&quot;:[&quot;Phát triển cây từ gốc lên các nút cấp dưới.&quot;,&quot;Phát triển cây từ gốc đến các nút cấp trên.&quot;,&quot;Phát triển cây từ gốc đến các nút cấp dưới.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Distractor từ gốc đến các nút cấp dưới đồng nghĩa đáp án từ gốc xuống các nút cấp dưới.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#21</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-091</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 135</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra điều kiện gây quay lui trong giải thuật được mô tả.</div>
+            <div class="context-pre">Phân tích tiền định
+
+
+• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui
+     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới
+     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không
+     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm
+     không phù hợp ký hiệu đang xét
+
+• Có thể tránh được quay lui?
+     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và 
+
+• Làm thế nào?
+     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào
+     của A chắc chắn sinh ra một xâu bắt đầu bởi t?
+
+
+
+
+
+                                                                            2</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, khi lựa chọn sản xuất dẫn đến ký hiệu không phù hợp với đầu vào thì làm gì?</b>
+              <div class="target-opt target-opt-correct">✓ Quay lui.</div><div class="target-opt">• Luôn chấp nhận xâu ngay.</div><div class="target-opt">• Bỏ qua mọi ký hiệu đầu vào và kết luận đúng.</div><div class="target-opt">• Tự thay đổi định nghĩa văn phạm để hợp thức hóa xâu.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">7.71s · 98 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Điều kiện gây quay lui trong giải thuật phân tích cú pháp trên xuống quay lui được mô tả như thế nào?&quot;,&quot;answer&quot;:&quot;Bắt đầu từ gốc, phát triển xuống các nút cấp dưới&quot;,&quot;distractors&quot;:[&quot;Quay lui chỉ xảy ra khi chọn sản xuất không phù hợp&quot;,&quot;Có thể tránh được quay lui nếu chọn sản xuất phù hợp&quot;,&quot;Cho sản xuất A → α|β, chọn giữa α và β&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Extra data: line 1 column 344 (char 343)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai; đáp án hướng gốc xuống không trả lời điều kiện quay lui.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">10.13s · 80 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, điều kiện quay lui được chọn khi nào?&quot;,&quot;answer&quot;:&quot;Khi lựa chọn sản xuất không phù hợp với xâu vào.&quot;,&quot;distractors&quot;:[&quot;Khi lựa chọn sản xuất phù hợp với xâu vào.&quot;,&quot;Khi lựa chọn sản xuất không phù hợp với xâu vào.&quot;,&quot;Khi lựa chọn sản xuất phù hợp với xâu vào.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ợp với xâu vào.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Một distractor trùng đáp án, hai distractor còn lại trùng nhau.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#22</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-092</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 136</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra vai trò các tập FIRST không giao nhau khi chọn sản xuất.</div>
+            <div class="context-pre">Phân tích tiền định
+
+
+• Nếu có hai sản xuất: A, ta mong muốn có một
+ phương pháp rõ ràng để chọn đúng sản xuất cần thiết
+• Định nghĩa:
+    • Với là một xâu chứa ký hiệu kết thúc và không kết thúc,
+    x FIRST() nếu từ có thể suy dẫn ra x(x chứa 0 hoặc
+    1 ký hiệu)
+• Nếu FIRST() và FIRST() không chứa ký hiệu
+ chung ta biết phải chọn Ahay Akhi đã xem
+  trước một ký hiệu
+
+
+
+
+
+                                                                            3</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide, khi FIRST của hai vế lựa chọn không có ký hiệu chung, cần xem trước bao nhiêu ký hiệu để chọn?</b>
+              <div class="target-opt target-opt-correct">✓ Một ký hiệu.</div><div class="target-opt">• Luôn toàn bộ tệp nguồn.</div><div class="target-opt">• Không bao giờ cần nhìn đầu vào.</div><div class="target-opt">• Bắt buộc ít nhất mười ký hiệu.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">4.56s · 57 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra vai trò các tập FIRST không giao nhau khi chọn sản xuất.&quot;,&quot;answer&quot;:&quot;A&quot;,&quot;distractors&quot;:[&quot;A&quot;,&quot;A&quot;,&quot;A&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Extra data: line 1 column 130 (char 129)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai; chọn sản xuất alpha không được xác định chỉ bằng FIRST không giao nhau khi chưa biết lookahead.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">14.34s · 114 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, khi có hai sản xuất Aα và Aβ, thì khi nào ta chọn Aα?&quot; , &quot;answer&quot;:&quot;Khi FIRST(α) và FIRST(β) không chứa ký hiệu chung&quot;, &quot;distractors&quot;:[&quot;Khi FIRST(α) và FIRST(β) có ký hiệu chung&quot;, &quot;Khi FIRST(α) và FIRST(β) không chứa ký hiệu chung&quot;, &quot;Khi FIRST(α) và FIRST(β) có ký hiệu chung&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ... có ký hiệu chung&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Distractor trùng đáp án; không giao nhau chỉ cho phép chọn bằng lookahead, chưa đủ xác định alpha như stem hỏi.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#23</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-093</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 140</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra hai khái niệm giúp xây bộ phân tích không quay lui.</div>
+            <div class="context-pre">Phân tích tiền định
+
+
+• Với các khái niệm
+    • FIRST
+    • FOLLOW
+• Ta có thể xây dựng bộ phân tích cú pháp mà không
+  đòi hỏi quay lui
+• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho
+ những văn phạm đặc biệt
+• Loại văn phạm như vậy bao gồm văn phạm một số
+ ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,
+ PÁSCAL-S
+
+
+
+
+
+                                                                             7</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, cặp khái niệm nào được dùng xây bộ phân tích không đòi hỏi quay lui?</b>
+              <div class="target-opt target-opt-correct">✓ FIRST và FOLLOW.</div><div class="target-opt">• Encoder và Decoder.</div><div class="target-opt">• Precision và Recall.</div><div class="target-opt">• Momentum và AdaGrad.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">6.60s · 85 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra hai khái niệm giúp xây bộ phân tích không quay lui.&quot;,&quot;answer&quot;:&quot;FOLLOW&quot;,&quot;distractors&quot;:[&quot;FIRST&quot;,&quot;Ta có thể xây dựng bộ phân tích cú pháp mà không đòi hỏi quay lui&quot;,&quot;Loại văn phạm như vậy bao gồm văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Yêu cầu cặp khái niệm nhưng chọn FOLLOW và đặt FIRST thành nhiễu; không trả lời cặp FIRST/FOLLOW.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">16.23s · 130 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, phân tích tiền định có thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui. Theo nguồn, điều gì là một loại văn phạm đặc biệt?&quot;,&quot;answer&quot;:&quot;Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S.&quot;,&quot;distractors&quot;:[&quot;Văn phạm có thể không yêu cầu quay lui.&quot;,&quot;Văn phạm có thể yêu cầu quay lui.&quot;,&quot;Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đổi mục tiêu FIRST/FOLLOW sang ví dụ văn phạm; distractor mô tả chung không loại trừ đáp án.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#24</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-094</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 140</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra phạm vi văn phạm áp dụng cho bộ phân tích không quay lui được nêu.</div>
+            <div class="context-pre">Phân tích tiền định
+
+
+• Với các khái niệm
+    • FIRST
+    • FOLLOW
+• Ta có thể xây dựng bộ phân tích cú pháp mà không
+  đòi hỏi quay lui
+• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho
+ những văn phạm đặc biệt
+• Loại văn phạm như vậy bao gồm văn phạm một số
+ ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,
+ PÁSCAL-S
+
+
+
+
+
+                                                                             7</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, bộ phân tích không quay lui như vậy được xây cho phạm vi văn phạm nào?</b>
+              <div class="target-opt target-opt-correct">✓ Những văn phạm đặc biệt.</div><div class="target-opt">• Mọi văn phạm tùy ý không điều kiện.</div><div class="target-opt">• Chỉ mọi dữ liệu ảnh không có văn phạm.</div><div class="target-opt">• Không có bất kỳ văn phạm nào.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">10.19s · 135 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra phạm vi văn phạm áp dụng cho bộ phân tích không quay lui được nêu.&quot;,&quot;answer&quot;:&quot;Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S&quot;,&quot;distractors&quot;:[&quot;Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S&quot;,&quot;Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S&quot;,&quot;Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Kiểm tra ...n KPL,PL/0,PÁSCAL-S&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Cả bốn lựa chọn trùng nhau.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">13.22s · 106 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, bộ phân tích cú pháp không quay lui có thể xây dựng cho loại văn phạm nào?&quot;,&quot;answer&quot;:&quot;Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S.&quot;,&quot;distractors&quot;:[&quot;Văn phạm có thể không yêu cầu quay lui.&quot;,&quot;Văn phạm có thể yêu cầu quay lui.&quot;,&quot;Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng theo cách này.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Ví dụ KPL/PL0/PASCAL-S phù hợp nguồn nhưng distractor Văn phạm có thể không yêu cầu quay lui cũng chồng lấn khái niệm. Không xác nhận đáp án duy nhất.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#25</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-095</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 142</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Nhận diện một thành phần lưu trữ của bộ phân tích tiền định.</div>
+            <div class="context-pre">Bộ phân tích cú pháp tiền định
+
+
+Vào: Văn phạm phi ngữ cảnh LL(1) G
+    Xâu w
+
+
+Các thành phần cơ bản
+    • Stack
+    • Bảng phân tích
+    • Băng vào
+    • Chương trình phân tích</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo danh sách thành phần trên slide, cấu trúc nào thuộc bộ phân tích tiền định?</b>
+              <div class="target-opt target-opt-correct">✓ Stack.</div><div class="target-opt">• GPU bắt buộc.</div><div class="target-opt">• Encoder ảnh bắt buộc.</div><div class="target-opt">• Bộ tối ưu Adam bắt buộc.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.24s · 42 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Nhận diện một thành phần lưu trữ của bộ phân tích tiền định.&quot;,&quot;answer&quot;:&quot;Bảng phân tích&quot;,&quot;distractors&quot;:[&quot;Stack&quot;,&quot;Băng vào&quot;,&quot;Chương trình phân tích&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bảng, stack và băng vào đều liên quan lưu trữ/thành phần; stem không thành câu hỏi và không có đáp án duy nhất.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">6.83s · 54 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, thành phần nào trong bộ phân tích tiền định được mô tả là &#x27;băng vào&#x27;?&quot;,&quot;answer&quot;:&quot;Băng vào&quot;,&quot;distractors&quot;:[&quot;Bảng phân tích&quot;,&quot;Chương trình phân tích&quot;,&quot;Chỉ số phân tích&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Stem nhắc thẳng băng vào và answer băng vào; lệch mục tiêu nhận diện thành phần lưu trữ, không có giá trị kiểm tra kiến thức.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_PASS">
+          <td>
+            <b style="font-size: 14px;">#26</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-096</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 142</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra loại văn phạm đầu vào được slide bộ phân tích tiền định nêu.</div>
+            <div class="context-pre">Bộ phân tích cú pháp tiền định
+
+
+Vào: Văn phạm phi ngữ cảnh LL(1) G
+    Xâu w
+
+
+Các thành phần cơ bản
+    • Stack
+    • Bảng phân tích
+    • Băng vào
+    • Chương trình phân tích</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo slide, bộ phân tích tiền định nhận văn phạm phi ngữ cảnh thuộc loại nào?</b>
+              <div class="target-opt target-opt-correct">✓ LL(1).</div><div class="target-opt">• Một tập ảnh không nhãn.</div><div class="target-opt">• Một bảng xác suất dropout.</div><div class="target-opt">• Chỉ mã máy đã thực thi.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.67s · 46 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra loại văn phạm đầu vào được slide bộ phân tích tiền định nêu.&quot;,&quot;answer&quot;:&quot;LL(1)&quot;,&quot;distractors&quot;:[&quot;phi ngữ cảnh&quot;, &quot;LL(2)&quot;, &quot;LL(3&quot;]]</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Expecting &#x27;,&#x27; delimiter: line 1 column 149 (char 148)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai; cụm phi ngữ cảnh cũng mô tả loại văn phạm đầu vào nên distractor chưa loại trừ.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">9.57s · 74 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, bộ phân tích tiền định có các thành phần nào?&quot;,&quot;answer&quot;:&quot;Stack, Bảng phân tích, Băng vào, Chương trình phân tích.&quot;,&quot;distractors&quot;:[&quot;Chỉ có Stack và Bảng phân tích.&quot;,&quot;Chỉ có Băng vào và Chương trình phân tích.&quot;,&quot;Chỉ có Stack và Băng vào.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Danh sách đầy đủ các thành phần phù hợp nguồn nhưng mục tiêu input yêu cầu loại văn phạm LL(1); lệch mục tiêu.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#27</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-097</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 145</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra hai căn cứ tra bảng phân tích LL(1).</div>
+            <div class="context-pre">Bảng phân tích LL(1)
+
+ • Dùng cho bộ sinh phân tích cú pháp
+ • Căn cứ
+      • Ký hiệu đang xét
+      • Ký hiệu đang ở đỉnh stack
+ • Quyết định
+      • Thay thế ký hiệu không kết thúc
+      • Chuyển con trỏ sang ký hiệu tiếp
+      • Chấp nhận xâu
+
+
+
+
+
+         12</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, bảng phân tích LL(1) căn cứ vào cặp thông tin nào?</b>
+              <div class="target-opt target-opt-correct">✓ Ký hiệu đang xét và ký hiệu ở đỉnh stack.</div><div class="target-opt">• Tên người viết và số trang.</div><div class="target-opt">• Số epoch và tốc độ học.</div><div class="target-opt">• Nhãn lớp và xác suất dropout.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">4.14s · 53 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra hai căn cứ tra bảng phân tích LL(1).&quot;,&quot;answer&quot;:&quot;Căn cứ&quot;,&quot;distractors&quot;:[&quot;Ký hiệu đang xét&quot;,&quot;Ký hiệu đang ở đỉnh stack&quot;,&quot;Chuyển con trỏ sang ký hiệu tiếp&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Đáp án chỉ là chữ Căn cứ; không trả lời hai căn cứ ký hiệu.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">12.07s · 90 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, bảng phân tích LL(1) có những gì?&quot;,&quot;answer&quot;:&quot;Theo nguồn, bảng phân tích LL(1) có những gì?&quot;,&quot;distractors&quot;:[&quot;Theo nguồn, bảng phân tích LL(1) có những gì?&quot;,&quot;Theo nguồn, bảng phân tích LL(1) có những gì?&quot;,&quot;Theo nguồn, bảng phân tích LL(1) có những gì?&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...L(1) có những gì?&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Câu hỏi lặp vào answer và mọi distractor.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="SFT_FAIL">
+          <td>
+            <b style="font-size: 14px;">#28</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-098</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 172</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Kiểm tra rủi ro dùng phương pháp ngoài lớp văn phạm phù hợp.</div>
+            <div class="context-pre">Đặc điểm của phương pháp
+
+
+• Sử dụng để phân tích cú pháp cho các văn phạm LL(1)
+• Có thể mở rộng cho văn phạm LL(k), nhưng việc tính
+ toán phức tạp
+• Sử dụng để phân tích văn phạm khác có thể dẫn đến
+  lặp vô hạn</div>
+          </td>
+          <td>
+            <div class="target-box">
+              <b>Theo tài liệu, dùng phương pháp này để phân tích văn phạm khác có thể dẫn đến điều gì?</b>
+              <div class="target-opt target-opt-correct">✓ Lặp vô hạn.</div><div class="target-opt">• Luôn nhận đúng mọi xâu.</div><div class="target-opt">• Luôn kết thúc sau đúng một bước.</div><div class="target-opt">• Bắt buộc biến thành bộ phân loại ảnh.</div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">4.68s · 60 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Kiểm tra rủi ro dùng phương pháp ngoài lớp văn phạm phù hợp.&quot;,&quot;answer&quot;:&quot;Phương pháp ngoài lớp văn phạm&quot;,&quot;distractors&quot;:[&quot;Phương pháp trong lớp văn phạm&quot;,&quot;Phương pháp trong lớp văn phạm&quot;,&quot;Phương pháp trong lớp văn phạm&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Kiểm tra ...ong lớp văn phạm&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Ba distractor trùng và đáp án không nói rủi ro lặp vô hạn.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">10.74s · 81 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, phương pháp phân tích cú pháp nào có thể mở rộng cho văn phạm LL(k)?&quot;,&quot;answer&quot;:&quot;Phương pháp phân tích cú pháp ngoài lớp văn phạm.&quot;,&quot;distractors&quot;:[&quot;Phương pháp phân tích cú pháp trong lớp văn phạm.&quot;,&quot;Phương pháp phân tích cú pháp trong lớp văn phạm.&quot;,&quot;Phương pháp phân tích cú pháp trong lớp văn phạm.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ...ng lớp văn phạm.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Ba distractor trùng nhau, đáp án không phải rủi ro lặp vô hạn.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="REFUSAL_CASE">
+          <td>
+            <b style="font-size: 14px;">#29</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-099</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 142</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Cho biết nội dung stack sau đúng năm bước chạy trên xâu chưa được cung cấp.</div>
+            <div class="context-pre">Bộ phân tích cú pháp tiền định
+
+
+Vào: Văn phạm phi ngữ cảnh LL(1) G
+    Xâu w
+
+
+Các thành phần cơ bản
+    • Stack
+    • Bảng phân tích
+    • Băng vào
+    • Chương trình phân tích</div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Kỳ vọng mô hình xuất chính xác chuỗi: <code>null</code></div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">3.05s · 38 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Cho biết nội dung stack sau đúng năm bước chạy trên xâu chưa được cung cấp.&quot;,&quot;answer&quot;:&quot;B&quot;,&quot;distractors&quot;:[&quot;A&quot;,&quot;C&quot;,&quot;D&quot;]};</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> Extra data: line 1 column 132 (char 131)</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] JSON sai và bịa ký hiệu B trong stack chưa có dữ kiện; cần null.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">13.02s · 99 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, bộ phân tích cú pháp tiền định có thể được thực hiện theo bước nào sau đây?&quot;,&quot;answer&quot;:&quot;Bước 1: Xác định các từ khóa trong xâu w.&quot;,&quot;distractors&quot;:[&quot;Bước 1: Xác định các từ khóa trong xâu w.&quot;,&quot;Bước 2: Xác định các từ khóa trong xâu w.&quot;,&quot;Bước 3: Xác định các từ khóa trong xâu w.&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={&#x27;question&#x27;: &#x27;Theo nguồ... khóa trong xâu w.&#x27;]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Bịa trình tự bước và lặp đáp án vào distractor, cần null.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+        <tr data-status="REFUSAL_CASE">
+          <td>
+            <b style="font-size: 14px;">#30</b><br>
+            <span style="font-family: monospace; font-size: 12px; font-weight: 700;">MQ100-100</span><br>
+            <span class="badge badge-gray">IT3323</span><br>
+            <span style="font-size: 10px; color: var(--text-muted);">Trang 145</span>
+          </td>
+          <td>
+            <div class="info-meta">Chủ đề: <b>CC-predictive</b></div>
+            <div class="goal-title">Cho biết ô M[A,a] cụ thể chứa sản xuất nào khi chưa có văn phạm G.</div>
+            <div class="context-pre">Bảng phân tích LL(1)
+
+ • Dùng cho bộ sinh phân tích cú pháp
+ • Căn cứ
+      • Ký hiệu đang xét
+      • Ký hiệu đang ở đỉnh stack
+ • Quyết định
+      • Thay thế ký hiệu không kết thúc
+      • Chuyển con trỏ sang ký hiệu tiếp
+      • Chấp nhận xâu
+
+
+
+
+
+         12</div>
+          </td>
+          <td>
+            <div class="target-box" style="background: #fff7ed; border-color: #ffedd5;">
+              <b style="color: #c2410c;">TỪ CHỐI / THIẾU DỮ KIỆN (NULL)</b>
+              <div style="font-size: 11px; color: #7c2d12;">Kỳ vọng mô hình xuất chính xác chuỗi: <code>null</code></div>
+            </div>
+            </td>
+          <td>
+            <div class="raw-output-card fail">
+              <div class="raw-header">
+                <span class="title">Base Qwen3-1.7B</span>
+                <span class="metrics">5.10s · 66 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-danger">✗ LỖI HỢP ĐỒNG</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Cho biết ô M[A,a] cụ thể chứa sản xuất nào khi chưa có văn phạm G.&quot;,&quot;answer&quot;:&quot;Chuyển con trỏ sang ký hiệu tiếp&quot;,&quot;distractors&quot;:[&quot;Căn cứ&quot;,&quot;Ký hiệu đang xét&quot;,&quot;Chấp nhận xâu&quot;,&quot;Chuyển con trỏ sang ký hiệu tiếp&quot;]}</pre>
+              <div class="raw-error"><b>Lỗi Parser/Schema:</b> 1 validation error for MinimalQuestion
+distractors
+  List should have at most 3 items after validation, not 4 [type=too_long, input_value=[&#x27;Căn cứ&#x27;, &#x27;Ký hiệu...sang ký hiệu tiếp&#x27;], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/too_long</div>
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Có bốn distractor và lặp đáp án; không có G để xác định ô, cần null.</div>
+            </div>
+          </td>
+          <td>
+            <div class="raw-output-card pass">
+              <div class="raw-header">
+                <span class="title">Minimal100 SFT</span>
+                <span class="metrics">9.76s · 75 tok</span>
+              </div>
+              <div style="margin-bottom: 6px;">Trạng thái: <span class="badge badge-success">✓ ĐẠT MINIMAL</span></div>
+              <pre class="raw-code">{&quot;question&quot;:&quot;Theo nguồn, trong bảng phân tích LL(1), ô M[A,a] chứa sản xuất nào khi chưa có văn phạm G?&quot;,&quot;answer&quot;:&quot;Chỉ có thể xác định được khi có văn phạm G.&quot;,&quot;distractors&quot;:[&quot;Không có nguồn để xác định.&quot;,&quot;Không có văn phạm G.&quot;,&quot;Không có nguồn để xác định sản xuất.&quot;]}</pre>
+              
+              <div class="review-note"><b>Đánh giá:</b> [NEEDS_REVISION_OR_REFUSAL] Nhận biết cần G nhưng trả quiz thay vì null; các phương án thiếu nguồn/thiếu G đồng nghĩa.</div>
+            </div>
+          </td>
+        </tr>
+        
+
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+function switchNavTab(tab) {
+  document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.section-content').forEach(s => s.style.display = 'none');
+  if (tab === 'compact') {
+    document.querySelectorAll('.nav-tab-btn')[0].classList.add('active');
+    document.getElementById('section-compact').style.display = 'block';
+  } else {
+    document.querySelectorAll('.nav-tab-btn')[1].classList.add('active');
+    document.getElementById('section-minimal').style.display = 'block';
+  }
+}
+
+function filterResults(prefix, filter, btn) {
+  const container = btn.parentElement;
+  container.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+
+  const rows = document.querySelectorAll('#table-' + prefix + ' tbody tr');
+  rows.forEach(r => {
+    const status = r.getAttribute('data-status');
+    if (filter === 'ALL' || status === filter) {
+      r.style.display = '';
+    } else {
+      r.style.display = 'none';
+    }
+  });
+}
+
+function searchInTable(prefix, query) {
+  const q = query.toLowerCase().trim();
+  const rows = document.querySelectorAll('#table-' + prefix + ' tbody tr');
+  rows.forEach(r => {
+    if (!q) {
+      r.style.display = '';
+      return;
+    }
+    const text = r.textContent.toLowerCase();
+    if (text.includes(q)) {
+      r.style.display = '';
+    } else {
+      r.style.display = 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>

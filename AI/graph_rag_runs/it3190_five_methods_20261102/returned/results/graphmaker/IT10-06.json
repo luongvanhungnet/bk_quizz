@@ -1,0 +1,24 @@
+{
+  "id": "IT10-06",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-06",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn."
+  },
+  "raw": "{\n  \"question\": \"Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes?\",\n  \"answer\": \"Một PGM có xác suất tiên nghiệm trên các tham số mô hình.\",\n  \"distractors\": [\n    \"Một PGM có ít nhất 1 biến ẩn.\",\n    \"Một PGM có các cạnh không có chiều.\",\n    \"Một PGM có các biến được biểu diễn bằng màu xám.\"\n  ],\n  \"explanation\": \"Đáp án đúng là 'Một PGM có xác suất tiên nghiệm trên các tham số mô hình.' vì theo nguồn, mô hình Bayes được định nghĩa như vậy. Các đáp án khác không phản ánh chính xác đặc điểm của mô hình Bayes theo thông tin trong nguồn.\"\n}",
+  "quiz": {
+    "question": "Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes?",
+    "answer": "Một PGM có xác suất tiên nghiệm trên các tham số mô hình.",
+    "distractors": [
+      "Một PGM có ít nhất 1 biến ẩn.",
+      "Một PGM có các cạnh không có chiều.",
+      "Một PGM có các biến được biểu diễn bằng màu xám."
+    ],
+    "explanation": "Đáp án đúng là 'Một PGM có xác suất tiên nghiệm trên các tham số mô hình.' vì theo nguồn, mô hình Bayes được định nghĩa như vậy. Các đáp án khác không phản ánh chính xác đặc điểm của mô hình Bayes theo thông tin trong nguồn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

@@ -1,0 +1,105 @@
+{
+  "id": "R200-213",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+        "new_tokens": 40,
+        "input_tokens": 221,
+        "seconds": 4.159687385000325,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Lấy địa chỉ/giá trị biến\\nKhi lấy địa chỉ/giá trị một biến cần tính\\nđến phạm vi của biến\\nBiến cục bộ được lấy từ frame hiện tại\\nBiến phi cục bộ được lấy theo các\\nStaticLink với cấp độ lấy theo “độ sâu”\\ncủa phạm vi hiện tại so với phạm vi\\ncủa biến\\ncomputeNestedLevel(Scope* scope)\"]}",
+        "new_tokens": 135,
+        "input_tokens": 354,
+        "seconds": 14.573792830999992,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Lấy địa chỉ/giá trị biến\nKhi lấy địa chỉ/giá trị một biến cần tính\nđến phạm vi của biến\nBiến cục bộ được lấy từ frame hiện tại\nBiến phi cục bộ được lấy theo các\nStaticLink với cấp độ lấy theo “độ sâu”\ncủa phạm vi hiện tại so với phạm vi\ncủa biến\ncomputeNestedLevel(Scope* scope)"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+        "new_tokens": 40,
+        "input_tokens": 478,
+        "seconds": 5.1022392189997845,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+        "new_tokens": 40,
+        "input_tokens": 478,
+        "seconds": 5.1022392189997845,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Lấy địa chỉ/giá trị biến\\nKhi lấy địa chỉ/giá trị một biến cần tính\\nđến phạm vi của biến\\nBiến cục bộ được lấy từ frame hiện tại\\nBiến phi cục bộ được lấy theo các\\nStaticLink với cấp độ lấy theo “độ sâu”\\ncủa phạm vi hiện tại so với phạm vi\\ncủa biến\\ncomputeNestedLevel(Scope* scope)\"]}",
+        "new_tokens": 135,
+        "input_tokens": 354,
+        "seconds": 15.08259168900031,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Lấy địa chỉ/giá trị biến\nKhi lấy địa chỉ/giá trị một biến cần tính\nđến phạm vi của biến\nBiến cục bộ được lấy từ frame hiện tại\nBiến phi cục bộ được lấy theo các\nStaticLink với cấp độ lấy theo “độ sâu”\ncủa phạm vi hiện tại so với phạm vi\ncủa biến\ncomputeNestedLevel(Scope* scope)"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+        "new_tokens": 40,
+        "input_tokens": 478,
+        "seconds": 4.593664524999895,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+        "new_tokens": 40,
+        "input_tokens": 478,
+        "seconds": 4.593664524999895,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

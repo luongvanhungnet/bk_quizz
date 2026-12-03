@@ -1,0 +1,18 @@
+{
+  "key": "self_refinement-IT10-07-critic1",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\nMức: Vận dụng. Vận dụng: dùng điều kiện/khái niệm cho tình huống mới.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ (thứ tự lựa chọn đã xáo, không cho key):\n{\"question\": \"Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.6, và xác suất quan sát D khi biết θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?\", \"choices\": [\"0.667\", \"0.45\", \"0.75\", \"0.533\"], \"explanation\": \"Áp dụng định lý Bayes: P(θ|D) = [P(D|θ) * P(θ)] / P(D) = (0.8 * 0.4) / 0.6 = 0.533\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 0.533 không phải là kết quả của công thức Bayes được nêu trong nguồn. Công thức đúng là P(θ|D) = [P(D|θ) * P(θ)] / P(D), nhưng trong nguồn, P(D) không phải là xác suất tiên nghiệm của D mà là xác suất tổng quát để quan sát D, có thể được tính bằng tổng P(D|θ)P(θ) cho tất cả các θ có thể. Trong trường hợp này, nếu chỉ có một θ duy nhất, P(D) = P(D|θ)P(θ) = 0.8 * 0.4 = 0.32, không phải 0.6 như trong câu hỏi.\"\n  ],\n  \"suggestion\": \"Câu hỏi cần cung cấp đầy đủ thông tin để tính P(D), bao gồm các giá trị P(D|θ) và P(θ) cho tất cả các giá trị θ có thể, hoặc xác định rõ P(D) là giá trị đã cho. Nếu chỉ có một θ, P(D) = P(D|θ)P(θ) = 0.32, dẫn đến P(θ|D) = (0.8 * 0.4) / 0.32 = 1.0, không phải 0.533.\"\n}\n```",
+  "input_tokens": 547,
+  "new_tokens": 311,
+  "hit_token_cap": false,
+  "seconds": 35.105427799999916
+}

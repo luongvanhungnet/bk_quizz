@@ -1,0 +1,98 @@
+[
+  {
+    "id": "AB-01",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác định công thức tính P(D|θ) theo các đại lượng đã cho.\" \n,\"answer\":\"P(D|θ) = P(θ) * P(D|θ) * P(D)\" \n,\"distractors\":[\"P(D|θ) = P(θ) * P(D|θ) * P(D) - 1\", \"P(D|θ) = P(θ) * P(D|θ) * P(D) + 1\", \"P(D|θ) = P(θ) * P(D|θ) * P(D) - 2\"]}"
+  },
+  {
+    "id": "AB-02",
+    "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) = P(θ|D) * P(D) / P(D|θ) ?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Sai\"]}"
+  },
+  {
+    "id": "AB-03",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ) = P(D|θ) * P(D) / P(θ)\",\"P(D) = P(θ) * P(D|θ) / P(θ)\",\"P(θ) = P(D|θ) * P(D) / P(θ)\"]}"
+  },
+  {
+    "id": "AB-04",
+    "raw": "{\"question\":\"Tính giá trị số của P(D|θ) cho một θ cụ thể trong bài toán trên trang này.\" ,\"answer\":\"0.5467891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234\",\"distractors\":[\"0.5467891234567891234567891234567891234567891234"
+  },
+  {
+    "id": "AB-05",
+    "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, ý nghĩa của một đỉnh là gì?\",\"answer\":\"Một đỉnh đại diện cho một biến ngẫu nhiên.\",\"distractors\":[\"Một đỉnh đại diện cho một biến ngẫu nhiên hoặc một biến quan sát được.\",\"Một đỉnh đại diện cho một biến ngẫu nhiên hoặc một biến ẩn.\",\"Một đỉnh đại diện cho một biến ngẫu nhiên hoặc một biến quan sát được.\"]}"
+  },
+  {
+    "id": "AB-06",
+    "raw": "{\"question\":\"Theo sơ đồ PGM, màu trắng biểu thị điều gì?\",\"answer\":\"Biến ẩn\",\"distractors\":[\"Biến quan sát được\",\"Biến quan sát được\",\"Biến quan sát được\"]}"
+  },
+  {
+    "id": "AB-07",
+    "raw": "{\"question\":\"Một đồ thị có hướng có thể có những đặc điểm nào?\",\"answer\":\"Có thể có chiều của cạnh.\" , \"distractors\":[\"Không có chiều của cạnh.\" , \"Có thể có chiều của cạnh.\" , \"Có thể có chiều của cạnh.\" ]}"
+  },
+  {
+    "id": "AB-08",
+    "raw": "{\"question\":\"Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.\",\"answer\":\"30\",\"distractors\":[\"15\",\"20\",\"35\"]}"
+  },
+  {
+    "id": "AB-09",
+    "raw": "{\"question\":\"Theo tài liệu, yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Các từ thường xuất hiện gần nó\",\"Các từ thường xuất hiện gần nó\",\"Các từ thường xuất hiện gần nó\"]}"
+  },
+  {
+    "id": "AB-10",
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Theo tài liệu, cách xác định tập từ thuộc ngữcảnh của một từ được thực hiện bằng cách nào?\",\"answer\":\"Dựa vào các từ thường xuất hiện gần nó.\",\"distractors\":[\"Dựa vào các từ thường xuất hiện gần nó. (Sai, vì đây là cách xác định tập từ thuộc ngữcảnh của một từ.)\",\"Dựa vào các từ thường xuất hiện gần nó. (Sai, vì đây là cách xác định tập từ thuộc ngữcảnh của một từ.)\",\"Dựa vào các từ thường xuất hiện gần nó. (Sai, vì đây là cách xác định tập từ thuộc ngữcảnh của một từ.)\"]}"
+  },
+  {
+    "id": "AB-11",
+    "raw": "{\"question\":\"Theo bạn, từ 'know' có thể được hiểu như thế nào?\" \n,\"answer\":\"Có thể hiểu như một động từ\"\n,\"distractors\":[\"Có thể hiểu như một danh từ\", \"Có thể hiểu như một trạng từ\", \"Có thể hiểu như một tính từ\"]}"
+  },
+  {
+    "id": "AB-12",
+    "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nCửa sổ ngữ cảnh được chọn là:\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10"
+  },
+  {
+    "id": "AB-13",
+    "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. Ví dụ về từ\\nB. Dữ liệu từ văn bản\\nC. Dữ liệu từ bảng\\nD. Dữ liệu từ hình ảnh\\nE. Dữ liệu từ video\\nF. Dữ liệu từ âm thanh\\nG. Dữ liệu từ file\\nH. Dữ liệu từ máy tính\\nI. Dữ liệu từ mạng xã hội\\nJ. Dữ liệu từ website\\nK. Dữ liệu từ khoa học\\nL. Dữ liệu từ công nghệ\\nM. Dữ liệu từ thời gian\\nN. Dữ liệu từ không gian\\nO. Dữ liệu từ cảm xúc\\nP. Dữ liệu từ ngôn ngữ\\nQ. Dữ liệu từ văn bản\\nR. Dữ liệu từ hệ thống\\nS. Dữ liệu từ người dùng\\nT. Dữ liệu từ thiết bị\\nU. Dữ liệu từ bộ nhớ\\nV. Dữ liệu từ hệ thống\\nW. Dữ liệu từ hệ thống\\nX. Dữ liệu từ hệ số\"\n\n    ,\"answer\":\"Q\"\n\n    ,\"distractors\": [\"A\", \"B\", \"C\"]}"
+  },
+  {
+    "id": "AB-14",
+    "raw": "{\"question\":\"Theo tài liệu, Word2vec sử dụng phương pháp nào để học biểu diễn từ?\",\"answer\":\"Tinh chỉnh vector biểu diễn từ theo hướng cực đại hóa xác suất xuất hiện từ khi có từ trước đó.\",\"distractors\":[\"Từ khóa không được dùng trong tài liệu\",\"Từ khóa không được dùng trong tài liệu\",\"Từ khóa không được dùng trong tài liệu\"]}"
+  },
+  {
+    "id": "AB-15",
+    "raw": "{\"question\":\"Theo tài liệu, Word2vec sử dụng phương pháp nào để học biểu diễn từ?\",\"answer\":\"Sử dụng phương pháp học từ điển.\",\"distractors\":[\"Sử dụng phương pháp học từ điển.\" , \"Sử dụng phương pháp học từ điển.\" , \"Sử dụng phương pháp học từ điển.\" ]}"
+  },
+  {
+    "id": "AB-16",
+    "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\" ,\"answer\":\"100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\" , \"distractors\":[\"100000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "AB-17",
+    "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi từ chương trình chính\",\"Khi chương trình con được gọi từ chương trình chính\",\"Khi chương trình con được gọi từ chương trình chính\"]}"
+  },
+  {
+    "id": "AB-18",
+    "raw": "{\"question\":\"Theo tài liệu, DL là gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller) – DL\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài – SL\",\"Giá trị trả về của hàm – RV\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\"]}"
+  },
+  {
+    "id": "AB-19",
+    "raw": "{\"question\":\"Theo tài liệu, khả năng một chương trình con có nhiều bản hoạt động theo trang này là đúng hay sai?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Sai\"]}"
+  },
+  {
+    "id": "AB-20",
+    "raw": "{\"question\":\"Xác định địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này. \\n\\nTrang này là phần tử của chương trình con, có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\" , \"answer\":\"1000\", \"distractors\":[\"1001\", \"1002\", \"1003\"]}"
+  },
+  {
+    "id": "AB-21",
+    "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Giá trị trả về cho mỗi hàm\",\"Giá trị trả về cho mỗi hàm\",\"Giá trị trả về cho mỗi hàm\"]}"
+  },
+  {
+    "id": "AB-22",
+    "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Cả hai đều là nhiệm vụ của DL.\" ,\"distractors\":[\"Cả hai đều là nhiệm vụ của DL.\" , \"Cả hai đều là nhiệm vụ của RA.\" , \"Cả hai đều là nhiệm vụ của SL.\" ]}"
+  },
+  {
+    "id": "AB-23",
+    "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy cập là gì?\",\"answer\":\"SL là static link, dùng để truy cập các biến phi cục bộ\",\"distractors\":[\"SL là dynamic link, dùng để truy cập các biến phi cục bộ\",\"SL là return value, dùng để truy cập các biến phi cục bộ\",\"SL là return address, dùng để truy cập các biến phi cục bộ\"]}"
+  },
+  {
+    "id": "AB-24",
+    "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\" ,\"answer\":\"0x00000000\" , \"distractors\": [\"0x00000001\", \"0x00000002\", \"0x00000003\"]}"
+  }
+]

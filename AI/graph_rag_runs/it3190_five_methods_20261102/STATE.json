@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "bridge_session": 68753,
+  "colab_tab": "1684790921",
+  "browser": "3",
+  "root": "/content/bkquiz_it3190_five_20261102",
+  "status_cell": "9AG3U_5oMZyP",
+  "upload_cell": "US8UQBneMM46",
+  "recovery_cell": "RLbVRNs8Mk3r",
+  "process_variable": "proc",
+  "local_import_script": "tmp/import-five-methods-web.py",
+  "runtime_release_required": true,
+  "web_import_done": true,
+  "observed_counts": {
+    "base": 10,
+    "self_refinement": 10,
+    "three_stage": 10,
+    "graphmaker": 10,
+    "multi_examiner": 10
+  },
+  "control_fallback": "After transient Colab reconnect, SDK run_code_cell response stalled; continued on the SAME notebook/runtime using supported CUA UI, no generation restart.",
+  "export_cell_index": 3,
+  "transfer_cell_index": 4,
+  "export_cell_id": "lIYdn1woOS1n",
+  "transfer_cell_id": "AmmoOiaxTI-0",
+  "runtime_released": true,
+  "no_active_sessions_verified": true,
+  "web_ui_verified": true,
+  "total_mcq": 50,
+  "url": "http://localhost:5173/workspace/e76970fc-e0a5-448e-8a26-37c95be77594",
+  "archive_sha256": "15abd9559f77218aac5b5115c01b6e16d16027a0f59214df638fbf0bf7d5508d"
+}

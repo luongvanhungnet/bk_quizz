@@ -10,6 +10,8 @@
 
 BKQuiz là monorepo gồm frontend React/Vite và backend Spring Boot/PostgreSQL dùng để tạo, quản lý và làm quiz từ tài liệu.
 
+[Mục lục tài liệu BKQuiz](docs/index.md) tập hợp hướng dẫn bắt đầu, vận hành, tra cứu và kiến trúc.
+
 ## Cấu trúc
 
 - `frontend/`: React 18, Vite và TypeScript.
@@ -19,7 +21,7 @@ BKQuiz là monorepo gồm frontend React/Vite và backend Spring Boot/PostgreSQL
 ## Chạy bằng Docker
 
 Hướng dẫn đầy đủ cho ba cách chạy (từng service, Docker Compose và Google
-Cloud Run) nằm tại [`docs/deploy/11-cach-chay-du-an.md`](docs/deploy/11-cach-chay-du-an.md).
+Cloud Run) nằm tại [`docs/tutorials/11-cach-chay-du-an.md`](docs/tutorials/11-cach-chay-du-an.md).
 
 1. Sao chép `.env.example` thành `.env` và thay toàn bộ secret mặc định.
 2. Chạy `docker compose up --build`.
@@ -87,7 +89,7 @@ bình thường, xác minh email và bảo đảm tài khoản đang hoạt đ�
 `ADMIN_BOOTSTRAP_USER_ID=<uuid-cua-tai-khoan>`. Bootstrap chỉ nâng tài khoản có
 sẵn thành `OWNER`, không nhận email hoặc password và không thể chạy lại sau khi
 đã hoàn tất. Tắt `ADMIN_BOOTSTRAP_ENABLED` ngay sau revision bootstrap. Xem quy
-trình đầy đủ tại [`docs/admin-security-architecture.md`](docs/admin-security-architecture.md).
+trình đầy đủ tại [`docs/architecture/admin-security-architecture.md`](docs/architecture/admin-security-architecture.md).
 
 ## Bảo mật
 

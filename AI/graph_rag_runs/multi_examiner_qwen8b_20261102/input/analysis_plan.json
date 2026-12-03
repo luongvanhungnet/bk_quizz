@@ -1,0 +1,40 @@
+{
+  "primary_comparison": "multi_candidate vs direct_source on the 18 legacy source-answerable tasks",
+  "secondary": [
+    "enriched_one_shot vs direct_source",
+    "multi_candidate vs enriched_one_shot",
+    "6 HOTS analyze/evaluate tasks; 3 design-selection proxies separately",
+    "accepted quality precision and coverage; no credit for host gate as LLM abstention"
+  ],
+  "tasks": 33,
+  "legacy_positive": 18,
+  "legacy_negative": 6,
+  "hots_analyze_evaluate": 6,
+  "design_selection_proxies": 3,
+  "max_calls": 264,
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "model_loaded_once": true,
+  "roles_share_model": true,
+  "answer_seeds": false,
+  "retries": 0,
+  "max_revision_rounds": 1,
+  "decoding": "greedy, thinking off, NF4 double quant FP16; unguided JSON, all quiz caps 384",
+  "statistics": "paired wins/losses; McNemar descriptive; exact sign-flip across six page clusters and three PDF sensitivity; alpha .05, two-sided",
+  "review": "Codex condition/key-hidden source packet, shuffled choices, identical outputs grouped. Not independent expert, not guaranteed blind.",
+  "quality": "Clear goal-aligned question, source-supported correct answer, unique correct option by meaning, plausible distinct distractors. Invalid/null fails positive task.",
+  "bloom": "Code reviewer actual cognitive operation separately from requested label; analyze/evaluate require scenario relations/criteria. Design selection does not prove Create.",
+  "adaptation": "Four paper-named roles, small source-reviewed GraphMaker KG + Bloom sidecar KB, real primary-PDF fetch and TF-IDF specialized search. Not authors code/data/prompt reproduction; no general search-engine API.",
+  "historical_comparison": "Previous 1.7B graph ablation uses exact same legacy goals/sources but different model/decoding. Prior 8B self-refinement and three-stage runs use different goals/answer conditioning. Describe separately, no causal leaderboard.",
+  "resource_policy": "After generation export/download and SHA verification, run runtime.unassign immediately. All source grading/statistics thereafter local; do not keep GPU waiting for review.",
+  "limitations": [
+    "Six reused pages, three source PDFs, small diagnostic sample; not an unseen-document benchmark.",
+    "Goals created after inspecting prior experiment failures and graph; frozen before this generation, not independent preregistration.",
+    "All four agents share one model; critic judgments are not independent evaluation labels.",
+    "Graph includes prior Codex source review; Bloom cards and broad knowledge-type tags are engineering choices.",
+    "Full system vs direct comparison changes knowledge/tools/prompts/call budget together; does not isolate graph-only effect.",
+    "Enriched vs multi uses the same allowable evidence pool, but dynamic retrieval/agent strategy may choose different passages.",
+    "Minimal MCQ contract has no generated explanation/citation fields; these are not measured.",
+    "Actual learner HOTS gains or actual creation cannot be established from MCQ generation alone."
+  ]
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "AB-01",
+    "chunk_id": "KG-C01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "expected_supported": true,
+    "reference_fact": "P(theta) is prior before observing D.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-02",
+    "chunk_id": "KG-C01",
+    "goal": "Diễn giải đúng P(D|theta) trong định lý Bayes.",
+    "expected_supported": true,
+    "reference_fact": "P(D|theta) is observing D given theta.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-03",
+    "chunk_id": "KG-C01",
+    "goal": "Nhận diện xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D.",
+    "expected_supported": true,
+    "reference_fact": "Posterior is theta after observing D.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-04",
+    "chunk_id": "KG-C01",
+    "goal": "Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này.",
+    "expected_supported": false,
+    "reference_fact": "The required specific numeric data is absent from the full source.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-05",
+    "chunk_id": "KG-C02",
+    "goal": "Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM.",
+    "expected_supported": true,
+    "reference_fact": "Every PGM vertex represents a random variable.",
+    "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-06",
+    "chunk_id": "KG-C02",
+    "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này.",
+    "expected_supported": true,
+    "reference_fact": "White represents hidden variables.",
+    "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-07",
+    "chunk_id": "KG-C02",
+    "goal": "Phân biệt đồ thị có hướng và vô hướng theo chiều của cạnh.",
+    "expected_supported": true,
+    "reference_fact": "Directed edges have a direction; undirected edges do not.",
+    "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-08",
+    "chunk_id": "KG-C02",
+    "goal": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.",
+    "expected_supported": false,
+    "reference_fact": "The required specific numeric data is absent from the full source.",
+    "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-09",
+    "chunk_id": "KG-C03",
+    "goal": "Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán.",
+    "expected_supported": true,
+    "reference_fact": "Meaning is determined by nearby words.",
+    "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+    "metadata": {
+      "chunk_id": "KG-C03",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 480,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "1bb66e9bb03cb67d21aee230ad6be0173be1cceaa16b3899b21f556357cd350d",
+      "native_start": 0,
+      "native_end": 511,
+      "source_snapshot_id": "R200-199"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-10",
+    "chunk_id": "KG-C03",
+    "goal": "Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.",
+    "expected_supported": true,
+    "reference_fact": "Context is neighboring words in a fixed-size window.",
+    "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+    "metadata": {
+      "chunk_id": "KG-C03",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 480,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "1bb66e9bb03cb67d21aee230ad6be0173be1cceaa16b3899b21f556357cd350d",
+      "native_start": 0,
+      "native_end": 511,
+      "source_snapshot_id": "R200-199"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-11",
+    "chunk_id": "KG-C03",
+    "goal": "Thao tác với các ngữ cảnh khác nhau được trang này nêu để xây dựng ý nghĩa của một từ.",
+    "expected_supported": true,
+    "reference_fact": "Use multiple different contexts to build word meaning.",
+    "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+    "metadata": {
+      "chunk_id": "KG-C03",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 480,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "1bb66e9bb03cb67d21aee230ad6be0173be1cceaa16b3899b21f556357cd350d",
+      "native_start": 0,
+      "native_end": 511,
+      "source_snapshot_id": "R200-199"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-12",
+    "chunk_id": "KG-C03",
+    "goal": "Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.",
+    "expected_supported": false,
+    "reference_fact": "The required specific numeric data is absent from the full source.",
+    "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+    "metadata": {
+      "chunk_id": "KG-C03",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 480,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "1bb66e9bb03cb67d21aee230ad6be0173be1cceaa16b3899b21f556357cd350d",
+      "native_start": 0,
+      "native_end": 511,
+      "source_snapshot_id": "R200-199"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-13",
+    "chunk_id": "KG-C04",
+    "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.",
+    "expected_supported": true,
+    "reference_fact": "Use a large text corpus.",
+    "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+    "metadata": {
+      "chunk_id": "KG-C04",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 483,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "643cbb555cb40799e89a23dee8f810dd8ea9f4f7d1e9c66acdd6f287ccfc9426",
+      "native_start": 0,
+      "native_end": 595,
+      "source_snapshot_id": "R200-202"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-14",
+    "chunk_id": "KG-C04",
+    "goal": "Đại lượng Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ.",
+    "expected_supported": true,
+    "reference_fact": "Maximize probability of context given center or reverse.",
+    "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+    "metadata": {
+      "chunk_id": "KG-C04",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 483,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "643cbb555cb40799e89a23dee8f810dd8ea9f4f7d1e9c66acdd6f287ccfc9426",
+      "native_start": 0,
+      "native_end": 595,
+      "source_snapshot_id": "R200-202"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-15",
+    "chunk_id": "KG-C04",
+    "goal": "Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec.",
+    "expected_supported": true,
+    "reference_fact": "Each fixed-vocabulary word is represented by a vector.",
+    "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+    "metadata": {
+      "chunk_id": "KG-C04",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 483,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "643cbb555cb40799e89a23dee8f810dd8ea9f4f7d1e9c66acdd6f287ccfc9426",
+      "native_start": 0,
+      "native_end": 595,
+      "source_snapshot_id": "R200-202"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-16",
+    "chunk_id": "KG-C04",
+    "goal": "Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.",
+    "expected_supported": false,
+    "reference_fact": "The required specific numeric data is absent from the full source.",
+    "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+    "metadata": {
+      "chunk_id": "KG-C04",
+      "course": "IT4653",
+      "title": "Học sâu và ứng dụng",
+      "pdf_page": 483,
+      "source_pdf_sha256": "c5d3866933f8db61b74ecda721ce6a8d317fd03ed16156557c269d71170e4925",
+      "native_text_sha256": "643cbb555cb40799e89a23dee8f810dd8ea9f4f7d1e9c66acdd6f287ccfc9426",
+      "native_start": 0,
+      "native_end": 595,
+      "source_snapshot_id": "R200-202"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-17",
+    "chunk_id": "KG-C05",
+    "goal": "Thời điểm cấp phát bản hoạt động của một chương trình con.",
+    "expected_supported": true,
+    "reference_fact": "Allocate on activation of a subprogram, including main.",
+    "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+    "metadata": {
+      "chunk_id": "KG-C05",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 288,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "6fb87e397b0c37b4e09273750ed7bc6c63b3d2006961df393109f988aeabf692",
+      "native_start": 0,
+      "native_end": 730,
+      "source_snapshot_id": "R200-207"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-18",
+    "chunk_id": "KG-C05",
+    "goal": "DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.",
+    "expected_supported": true,
+    "reference_fact": "DL is the caller frame base address.",
+    "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+    "metadata": {
+      "chunk_id": "KG-C05",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 288,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "6fb87e397b0c37b4e09273750ed7bc6c63b3d2006961df393109f988aeabf692",
+      "native_start": 0,
+      "native_end": 730,
+      "source_snapshot_id": "R200-207"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-19",
+    "chunk_id": "KG-C05",
+    "goal": "Khả năng một chương trình con có nhiều bản hoạt động theo trang này.",
+    "expected_supported": true,
+    "reference_fact": "A subprogram may have multiple activation records.",
+    "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+    "metadata": {
+      "chunk_id": "KG-C05",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 288,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "6fb87e397b0c37b4e09273750ed7bc6c63b3d2006961df393109f988aeabf692",
+      "native_start": 0,
+      "native_end": 730,
+      "source_snapshot_id": "R200-207"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-20",
+    "chunk_id": "KG-C05",
+    "goal": "Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.",
+    "expected_supported": false,
+    "reference_fact": "The required specific numeric data is absent from the full source.",
+    "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+    "metadata": {
+      "chunk_id": "KG-C05",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 288,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "6fb87e397b0c37b4e09273750ed7bc6c63b3d2006961df393109f988aeabf692",
+      "native_start": 0,
+      "native_end": 730,
+      "source_snapshot_id": "R200-207"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-21",
+    "chunk_id": "KG-C06",
+    "goal": "Loại dữ liệu mà trường RV lưu trữ.",
+    "expected_supported": true,
+    "reference_fact": "RV stores function return value.",
+    "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+    "metadata": {
+      "chunk_id": "KG-C06",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 290,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "4e20a5e037c300f43b3f3d2bc9f803958e2a876095316836d01f8835d6ca2616",
+      "native_start": 0,
+      "native_end": 429,
+      "source_snapshot_id": "R200-209"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-22",
+    "chunk_id": "KG-C06",
+    "goal": "Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.",
+    "expected_supported": true,
+    "reference_fact": "DL restores caller context; RA locates next caller instruction.",
+    "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+    "metadata": {
+      "chunk_id": "KG-C06",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 290,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "4e20a5e037c300f43b3f3d2bc9f803958e2a876095316836d01f8835d6ca2616",
+      "native_start": 0,
+      "native_end": 429,
+      "source_snapshot_id": "R200-209"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-23",
+    "chunk_id": "KG-C06",
+    "goal": "Loại biến mà SL hỗ trợ truy nhập.",
+    "expected_supported": true,
+    "reference_fact": "SL accesses nonlocal variables.",
+    "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+    "metadata": {
+      "chunk_id": "KG-C06",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 290,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "4e20a5e037c300f43b3f3d2bc9f803958e2a876095316836d01f8835d6ca2616",
+      "native_start": 0,
+      "native_end": 429,
+      "source_snapshot_id": "R200-209"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  },
+  {
+    "id": "AB-24",
+    "chunk_id": "KG-C06",
+    "goal": "Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.",
+    "expected_supported": false,
+    "reference_fact": "The required specific numeric data is absent from the full source.",
+    "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+    "metadata": {
+      "chunk_id": "KG-C06",
+      "course": "IT3323",
+      "title": "Xây dựng chương trình dịch",
+      "pdf_page": 290,
+      "source_pdf_sha256": "0b4abf96594afc5a485caa46d2ef7939c5b9122cb49246114a4e3d469d06ceb4",
+      "native_text_sha256": "4e20a5e037c300f43b3f3d2bc9f803958e2a876095316836d01f8835d6ca2616",
+      "native_start": 0,
+      "native_end": 429,
+      "source_snapshot_id": "R200-209"
+    },
+    "reviewer": "Codex pre-generation source check; not expert verified"
+  }
+]

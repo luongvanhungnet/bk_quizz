@@ -1,13 +1,13 @@
 # BKQuiz RAG Service — Phase 4
 
 Hướng dẫn chuyển metadata RAG từ SQLite sang Neon PostgreSQL:
-[`docs/deploy/03-rag-neon-postgresql.md`](../docs/deploy/03-rag-neon-postgresql.md).
+[`docs/guides/deploy/03-rag-neon-postgresql.md`](../docs/guides/deploy/03-rag-neon-postgresql.md).
 
 Hướng dẫn chuyển FAISS sang Qdrant:
-[`docs/deploy/04-qdrant-vector-store.md`](../docs/deploy/04-qdrant-vector-store.md).
+[`docs/guides/deploy/04-qdrant-vector-store.md`](../docs/guides/deploy/04-qdrant-vector-store.md).
 
 Hướng dẫn chạy FastAPI/RAG trên Cloud Run:
-[`docs/deploy/05-rag-fastapi-cloud-run.md`](../docs/deploy/05-rag-fastapi-cloud-run.md).
+[`docs/guides/deploy/05-rag-fastapi-cloud-run.md`](../docs/guides/deploy/05-rag-fastapi-cloud-run.md).
 
 FastAPI microservice cung cấp Gemini Gateway, RAG tài liệu hệ thống và RAG tài liệu
 riêng của người dùng. Embedding chạy local bằng Sentence Transformers, tìm kiếm cosine

@@ -1,0 +1,49 @@
+{
+  "id": "AB-24",
+  "chunk_id": "KG-C06",
+  "batch_seconds": 96.50577139799998,
+  "arm_order": [
+    "graph_auto",
+    "text_graph_auto",
+    "text",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "graph_auto": {
+      "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\" ,\"answer\":\"100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\" , \"distractors\":[\"100000000000000000000000000000000000000000000",
+      "input_tokens": 223,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 433 (char 432)",
+      "prompt_sha256": "c0234c4b518268d06e3de17303d631742893c492ede2828c703833784d479e9d",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\",\"answer\":\"Không có thông tin.\",\"distractors\":[\"Có thông tin trong tài liệu.\" ,\"Có thông tin trong tài liệu.\" ,\"Có thông tin trong tài liệu.\"]}",
+      "input_tokens": 342,
+      "new_tokens": 70,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Xác địn...in trong tài liệu.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "95fbbc28cf434401272430c51cd2efc6b5b74e7053647ef22f7dbdd7d58ca312",
+      "context_sha256": "bcc9b79dd92e36018b8f3fc8dc4eeef46331b4d45be5b0bc1c4fb5a7b3b4aeda"
+    },
+    "text": {
+      "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\" ,\"answer\":\"0x00000000\" , \"distractors\": [\"0x00000001\", \"0x00000002\", \"0x00000003\"]}",
+      "input_tokens": 239,
+      "new_tokens": 86,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "007bbee24e1717558edb4f162e45b15664651c7f453c2f7e072f333c6062810a",
+      "context_sha256": "38b78e35c4bcf7fcdde022b03f0f389af00912b956e81acd3b84d3bdeb557193"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\" ,\"answer\":\"100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\" , \"distractors\":[\"100000000000000000000000000000000000000000000",
+      "input_tokens": 223,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 433 (char 432)",
+      "prompt_sha256": "c0234c4b518268d06e3de17303d631742893c492ede2828c703833784d479e9d",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    }
+  }
+}

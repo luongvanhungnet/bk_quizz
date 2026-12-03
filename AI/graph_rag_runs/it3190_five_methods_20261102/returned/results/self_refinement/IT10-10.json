@@ -1,0 +1,24 @@
+{
+  "id": "IT10-10",
+  "method": "self_refinement",
+  "task": {
+    "id": "IT10-10",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L5",
+    "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+  },
+  "raw": "{\n  \"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, nhằm đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án sửa nào là đúng?\",\n  \"answer\": \"Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình\",\n  \"distractors\": [\n    \"Thay đổi hướng của các cạnh trong PGM\",\n    \"Chuyển PGM thành mô hình vô hướng\",\n    \"Loại bỏ tất cả các biến ẩn\"\n  ],\n  \"explanation\": \"Để đáp ứng mô hình biến ẩn, cần thêm ít nhất một biến ẩn. Để đáp ứng mô hình Bayes, cần xác định prior cho các tham số mô hình. Các phương án còn lại không đáp ứng đủ cả hai điều kiện.\"\n}",
+  "quiz": {
+    "question": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, nhằm đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án sửa nào là đúng?",
+    "answer": "Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình",
+    "distractors": [
+      "Thay đổi hướng của các cạnh trong PGM",
+      "Chuyển PGM thành mô hình vô hướng",
+      "Loại bỏ tất cả các biến ẩn"
+    ],
+    "explanation": "Để đáp ứng mô hình biến ẩn, cần thêm ít nhất một biến ẩn. Để đáp ứng mô hình Bayes, cần xác định prior cho các tham số mô hình. Các phương án còn lại không đáp ứng đủ cả hai điều kiện."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

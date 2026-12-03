@@ -1,0 +1,49 @@
+{
+  "id": "AB-18",
+  "chunk_id": "KG-C05",
+  "batch_seconds": 30.626664754999865,
+  "arm_order": [
+    "graph_auto",
+    "text",
+    "text_graph_auto",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "graph_auto": {
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+      "input_tokens": 265,
+      "new_tokens": 105,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Câu hỏi ...trình con bao ngoài']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "b335ec77a29388f09e8a1501a6ed458a4aeeb90b98b88c2a5b71731893d3f2e6",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo tài liệu, DL là gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller) – DL\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài – SL\",\"Giá trị trả về của hàm – RV\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\"]}",
+      "input_tokens": 289,
+      "new_tokens": 87,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "235a444d68966efc010b86b82ae2dc336b46bc4da4c4cc66214b9082a43ed03d",
+      "context_sha256": "1ac8a86e20819cff272b6e0f6a0d7c6eb8ed17b4517fbc946782bd65d84fdecf"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: DL là gì trong bản hoạt động?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller).\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài (SL).\",\"Giá trị trả về của hàm (RV).\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con (RA).\"]}",
+      "input_tokens": 440,
+      "new_tokens": 94,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "b0e26885d84aad2ed4d8daa5d70943131a739dbf5eaf2966465ed73358d1dbde",
+      "context_sha256": "951cb830bc2249c5e35e3c1d21959994b545ef38f634e4fc628aa37acec673db"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+      "input_tokens": 265,
+      "new_tokens": 105,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Câu hỏi ...trình con bao ngoài']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "b335ec77a29388f09e8a1501a6ed458a4aeeb90b98b88c2a5b71731893d3f2e6",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    }
+  }
+}

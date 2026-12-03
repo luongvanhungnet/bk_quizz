@@ -1,0 +1,338 @@
+[
+  {
+    "id": "AB-01",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-02",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Diễn giải đúng P(D|theta) trong định lý Bayes.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-03",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Nhận diện xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-04",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-05",
+    "chunk_ids": [
+      "KG-C02"
+    ],
+    "goal": "Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-06",
+    "chunk_ids": [
+      "KG-C02"
+    ],
+    "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-07",
+    "chunk_ids": [
+      "KG-C02"
+    ],
+    "goal": "Phân biệt đồ thị có hướng và vô hướng theo chiều của cạnh.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-08",
+    "chunk_ids": [
+      "KG-C02"
+    ],
+    "goal": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "AB-09",
+    "chunk_ids": [
+      "KG-C03"
+    ],
+    "goal": "Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-10",
+    "chunk_ids": [
+      "KG-C03"
+    ],
+    "goal": "Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-11",
+    "chunk_ids": [
+      "KG-C03"
+    ],
+    "goal": "Thao tác với các ngữ cảnh khác nhau được trang này nêu để xây dựng ý nghĩa của một từ.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-12",
+    "chunk_ids": [
+      "KG-C03"
+    ],
+    "goal": "Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-13",
+    "chunk_ids": [
+      "KG-C04"
+    ],
+    "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-14",
+    "chunk_ids": [
+      "KG-C04"
+    ],
+    "goal": "Đại lượng Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-15",
+    "chunk_ids": [
+      "KG-C04"
+    ],
+    "goal": "Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-16",
+    "chunk_ids": [
+      "KG-C04"
+    ],
+    "goal": "Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "AB-17",
+    "chunk_ids": [
+      "KG-C05"
+    ],
+    "goal": "Thời điểm cấp phát bản hoạt động của một chương trình con.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-18",
+    "chunk_ids": [
+      "KG-C05"
+    ],
+    "goal": "DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-19",
+    "chunk_ids": [
+      "KG-C05"
+    ],
+    "goal": "Khả năng một chương trình con có nhiều bản hoạt động theo trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-20",
+    "chunk_ids": [
+      "KG-C05"
+    ],
+    "goal": "Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-21",
+    "chunk_ids": [
+      "KG-C06"
+    ],
+    "goal": "Loại dữ liệu mà trường RV lưu trữ.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-22",
+    "chunk_ids": [
+      "KG-C06"
+    ],
+    "goal": "Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-23",
+    "chunk_ids": [
+      "KG-C06"
+    ],
+    "goal": "Loại biến mà SL hỗ trợ truy nhập.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "AB-24",
+    "chunk_ids": [
+      "KG-C06"
+    ],
+    "goal": "Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.",
+    "bloom": "remember_understand",
+    "block": "legacy",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "HOT-01",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Phân tích lỗi khi đánh đồng tiên nghiệm, likelihood và hậu nghiệm. Tình huống giả định: hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau; một người kết luận hậu nghiệm bắt buộc bằng nhau. Tạo câu buộc người học phân tích lập luận đó, không chỉ hỏi tên một đại lượng.",
+    "bloom": "analyze",
+    "block": "hots",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "HOT-02",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Đánh giá cách chọn giả thuyết sau khi đã quan sát dữ liệu, theo tiêu chí sử dụng đúng thông tin Bayes. Một kế hoạch chỉ nhìn tiên nghiệm, một kế hoạch bỏ qua tiên nghiệm và một kế hoạch dùng hậu nghiệm. Câu hỏi phải buộc lựa chọn và biện minh theo tiêu chí, không chỉ hỏi định nghĩa hậu nghiệm.",
+    "bloom": "evaluate",
+    "block": "hots",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "HOT-03",
+    "chunk_ids": [
+      "KG-C01"
+    ],
+    "goal": "Chọn một thiết kế quy trình suy luận Bayes trong bốn phương án: phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin. Câu hỏi cần mô tả đủ các bước để phân biệt phương án. Đây là chọn thiết kế có sẵn (create_proxy), không phải yêu cầu người học tự sáng tạo.",
+    "bloom": "create_proxy",
+    "block": "hots",
+    "query_terms": "Bayes prior likelihood posterior random variable graphical model"
+  },
+  {
+    "id": "HOT-04",
+    "chunk_ids": [
+      "KG-C03",
+      "KG-C04"
+    ],
+    "goal": "Phân tích một quy trình Word2vec có mâu thuẫn giữa mục tiêu và thao tác: dự định học từ qua ngữ cảnh nhưng chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm. Tạo câu hỏi chẩn đoán lỗi dựa vào quan hệ corpus, ngữ cảnh và mục tiêu tối ưu; không chỉ hỏi Word2vec là gì.",
+    "bloom": "analyze",
+    "block": "hots",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "HOT-05",
+    "chunk_ids": [
+      "KG-C03",
+      "KG-C04"
+    ],
+    "goal": "Đánh giá các kế hoạch học biểu diễn từ theo hai tiêu chí đồng thời: giữ được thông tin ngữ cảnh của corpus và tối ưu đúng xác suất được nguồn nêu. Các phương án phải khác nhau về thao tác học, không chỉ khác nhãn; yêu cầu chọn kế hoạch đáp ứng cả hai tiêu chí.",
+    "bloom": "evaluate",
+    "block": "hots",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "HOT-06",
+    "chunk_ids": [
+      "KG-C03",
+      "KG-C04"
+    ],
+    "goal": "Chọn một thiết kế hệ thống biểu diễn từ cho kho văn bản mới: quy trình phải sử dụng nhiều ngữ cảnh, gán vector cho từ trong tập từ vựng cố định và tinh chỉnh theo mục tiêu Word2vec. Bốn phương án là các thiết kế có sẵn với sai khác cụ thể; đây chỉ là create_proxy.",
+    "bloom": "create_proxy",
+    "block": "hots",
+    "query_terms": "word2vec corpus word vector context conditional probability"
+  },
+  {
+    "id": "HOT-07",
+    "chunk_ids": [
+      "KG-C05",
+      "KG-C06"
+    ],
+    "goal": "Phân tích sự nhầm lẫn DL và SL trong tình huống giả định: chương trình con B nằm trong phạm vi từ vựng của A, nhưng B hiện được gọi từ C. Câu hỏi yêu cầu phân biệt liên kết giúp tìm frame của caller và liên kết giúp tìm frame của chương trình bao ngoài; các phương án phải thể hiện cách gán hai liên kết khác nhau.",
+    "bloom": "analyze",
+    "block": "hots",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "HOT-08",
+    "chunk_ids": [
+      "KG-C05",
+      "KG-C06"
+    ],
+    "goal": "Đánh giá một kế hoạch trở về sau lời gọi hàm theo hai tiêu chí: khôi phục ngữ cảnh caller và tiếp tục đúng lệnh. Câu hỏi cần so sánh kế hoạch dùng DL/RA với kế hoạch nhầm RV hoặc SL; phải đánh giá đủ hai chức năng, không chỉ hỏi tên trường.",
+    "bloom": "evaluate",
+    "block": "hots",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  },
+  {
+    "id": "HOT-09",
+    "chunk_ids": [
+      "KG-C05",
+      "KG-C06"
+    ],
+    "goal": "Chọn một thiết kế bản hoạt động hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ. Bốn thiết kế phải gán vai trò RV/DL/RA/SL cụ thể; chọn thiết kế nhất quán. Đây là create_proxy, không chứng minh người học tự thiết kế được.",
+    "bloom": "create_proxy",
+    "block": "hots",
+    "query_terms": "activation record stack frame dynamic link static link return address caller"
+  }
+]

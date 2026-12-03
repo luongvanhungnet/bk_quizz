@@ -1,0 +1,24 @@
+{
+  "id": "IT10-09",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-09",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L4",
+    "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+  },
+  "raw": "{\n  \"question\": \"Trong phân tích hai thiết kế PGM, thiết kế nào có biến ẩn nhưng không có prior tham số, và thiết kế nào có prior tham số nhưng tất cả biến được quan sát?\",\n  \"answer\": \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.\",\n  \"distractors\": [\n    \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn.\",\n    \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn không phải mô hình Bayes.\",\n    \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.\"\n  ],\n  \"explanation\": \"Câu hỏi yêu cầu phân tích hai thiết kế PGM dựa trên sự có mặt của biến ẩn và prior tham số. Đáp án xác định rằng thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes, và thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes. Điều này phù hợp với định nghĩa trong tài liệu nguồn: 'Mô hình Bayes: một PGM có xác suất tiên nghiệm trên các tham số mô hình'.\"\n}",
+  "quiz": {
+    "question": "Trong phân tích hai thiết kế PGM, thiết kế nào có biến ẩn nhưng không có prior tham số, và thiết kế nào có prior tham số nhưng tất cả biến được quan sát?",
+    "answer": "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.",
+    "distractors": [
+      "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn.",
+      "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn không phải mô hình Bayes.",
+      "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes."
+    ],
+    "explanation": "Câu hỏi yêu cầu phân tích hai thiết kế PGM dựa trên sự có mặt của biến ẩn và prior tham số. Đáp án xác định rằng thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes, và thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes. Điều này phù hợp với định nghĩa trong tài liệu nguồn: 'Mô hình Bayes: một PGM có xác suất tiên nghiệm trên các tham số mô hình'."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-10-final-check",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn.\nMức: Vận dụng cao. Đánh giá: chọn và biện minh phương án sửa theo đủ tiêu chí; tình huống phải làm thay đổi quyết định.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nMCQ:\n{\"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, cần thực hiện điều gì để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes?\", \"choices\": [\"Thay đổi hướng của các cạnh trong PGM và thêm prior cho các biến ẩn\", \"Chuyển PGM thành mô hình vô hướng và thêm prior cho các biến quan sát\", \"Thay đổi prior cho các biến quan sát và giữ nguyên cấu trúc PGM\", \"Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.\"], \"explanation\": \"Câu trả lời đúng yêu cầu thêm biến ẩn (để đáp ứng mô hình biến ẩn) và xác định prior tham số (để đáp ứng mô hình Bayes). Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện, hoặc thay đổi yếu tố không liên quan như hướng cạnh, prior cho biến quan sát, hoặc cấu trúc PGM.\"}"
+    }
+  ],
+  "raw": "{\"pass\":false,\"issues\":[\"Đáp án 'Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.' không đầy đủ. Vì theo nguồn, 'mô hình Bayes' yêu cầu có 'xác suất tiên nghiệm trên các tham số mô hình', chứ không phải 'prior tham số cho các tham số mô hình' (đây là cách diễn đạt không chính xác).\",\"Câu trả lời đúng phải là: 'Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.' nhưng cần sửa lại thành 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình.' để chính xác với định nghĩa trong nguồn.\"],\"suggestion\":\"Đáp án đúng phải là: 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình.'\"}",
+  "input_tokens": 625,
+  "new_tokens": 192,
+  "hit_token_cap": false,
+  "seconds": 21.76327432500011
+}

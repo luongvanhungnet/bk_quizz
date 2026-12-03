@@ -1,0 +1,49 @@
+{
+  "id": "AB-17",
+  "chunk_id": "KG-C05",
+  "batch_seconds": 24.48435633400004,
+  "arm_order": [
+    "text_graph_auto",
+    "text",
+    "graph_reviewed",
+    "graph_auto"
+  ],
+  "outputs": {
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi bởi chương trình chính\",\"Khi chương trình con được gọi bởi chương trình con khác\",\"Khi chương trình con được gọi bởi chương trình con khác.\"]}",
+      "input_tokens": 433,
+      "new_tokens": 83,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "0d16ee8260d78d3cf2f65611b3b5fdd28cc7bc6d9e28d4b7cc937a2c14d4603a",
+      "context_sha256": "951cb830bc2249c5e35e3c1d21959994b545ef38f634e4fc628aa37acec673db"
+    },
+    "text": {
+      "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi từ chương trình chính\",\"Khi chương trình con được gọi từ chương trình chính\",\"Khi chương trình con được gọi từ chương trình chính\"]}",
+      "input_tokens": 282,
+      "new_tokens": 74,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Thời đi...hương trình chính']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "effe5616d9920cd92ab898f7ab6b96b9f1921211cc989bc67d8f7e049c89bfe9",
+      "context_sha256": "1ac8a86e20819cff272b6e0f6a0d7c6eb8ed17b4517fbc946782bd65d84fdecf"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Theo tài liệu, thời điểm cấp phát bản hoạt động của một chương trình con là gì?\",\"answer\":\"Khi chương trình con được gọi.\",\"distractors\":[\"Khi chương trình con được gọi. (đúng)\",\"Khi chương trình con được gọi. (đúng)\",\"Khi chương trình con được gọi. (đúng)\"]}",
+      "input_tokens": 258,
+      "new_tokens": 79,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...ợc gọi. (đúng)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "cdc14b27db61ab2ac1f6a776121a866a6ef45020ea8c037916e253a5dba6a5f5",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo tài liệu, thời điểm cấp phát bản hoạt động của một chương trình con là gì?\",\"answer\":\"Khi chương trình con được gọi.\",\"distractors\":[\"Khi chương trình con được gọi. (đúng)\",\"Khi chương trình con được gọi. (đúng)\",\"Khi chương trình con được gọi. (đúng)\"]}",
+      "input_tokens": 258,
+      "new_tokens": 79,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...ợc gọi. (đúng)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "cdc14b27db61ab2ac1f6a776121a866a6ef45020ea8c037916e253a5dba6a5f5",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    }
+  }
+}

@@ -76,6 +76,16 @@ export const router = createBrowserRouter([
             }),
           },
           {
+            path: "/quiz/compare",
+            lazy: async () => ({
+              Component: (await import("./pages/ModelComparison")).default,
+            }),
+          },
+          {
+            path: "/quiz/results",
+            lazy: async () => ({ Component: (await import("./pages/GenerationResults")).default }),
+          },
+          {
             path: "/workspace/:id",
             lazy: async () => ({
               Component: (await import("./pages/Workspace")).default,

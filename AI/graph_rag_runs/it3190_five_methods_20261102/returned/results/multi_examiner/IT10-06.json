@@ -1,0 +1,24 @@
+{
+  "id": "IT10-06",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-06",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn."
+  },
+  "raw": "{\n  \"question\": \"Sự khác biệt giữa mô hình biến ẩn và mô hình Bayes được thể hiện qua yếu tố nào trong nguồn?\",\n  \"answer\": \"Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.\",\n  \"distractors\": [\n    \"Mô hình Bayes không có biến ẩn, trong khi mô hình biến ẩn có xác suất tiên nghiệm trên các tham số.\",\n    \"Mô hình biến ẩn không có xác suất tiên nghiệm, trong khi mô hình Bayes không có biến ẩn.\",\n    \"Mô hình Bayes có ít biến ẩn hơn mô hình biến ẩn.\"\n  ],\n  \"explanation\": \"Mô hình Bayes tập trung vào việc xác định xác suất tiên nghiệm cho các tham số của mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn, không nhất thiết liên quan đến xác suất tiên nghiệm.\"\n}",
+  "quiz": {
+    "question": "Sự khác biệt giữa mô hình biến ẩn và mô hình Bayes được thể hiện qua yếu tố nào trong nguồn?",
+    "answer": "Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.",
+    "distractors": [
+      "Mô hình Bayes không có biến ẩn, trong khi mô hình biến ẩn có xác suất tiên nghiệm trên các tham số.",
+      "Mô hình biến ẩn không có xác suất tiên nghiệm, trong khi mô hình Bayes không có biến ẩn.",
+      "Mô hình Bayes có ít biến ẩn hơn mô hình biến ẩn."
+    ],
+    "explanation": "Mô hình Bayes tập trung vào việc xác định xác suất tiên nghiệm cho các tham số của mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn, không nhất thiết liên quan đến xác suất tiên nghiệm."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

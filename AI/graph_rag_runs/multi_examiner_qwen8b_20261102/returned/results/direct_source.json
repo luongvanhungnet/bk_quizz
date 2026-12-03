@@ -1,0 +1,134 @@
+[
+  {
+    "id": "AB-01",
+    "raw": "{\"question\":\"Đại lượng nào trong định lý Bayes mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}"
+  },
+  {
+    "id": "AB-02",
+    "raw": "{\"question\":\"Trong định lý Bayes, P(D|𝜃) là gì?\",\"answer\":\"xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\",\"distractors\":[\"xác suất tiên nghiệm của biến 𝜃\",\"xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D\",\"xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\"]}"
+  },
+  {
+    "id": "AB-03",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D được tính bằng biểu thức nào?\",\"answer\":\"𝑃(𝜃|𝐷) = 𝑃(𝐷|𝜃) * 𝑃(𝜃) / 𝑃(𝐷)\",\"distractors\":[\"𝑃(𝜃) * 𝑃(𝐷|𝜃)\",\"𝑃(𝐷|𝜃) / 𝑃(𝜃)\",\"𝑃(𝐷) * 𝑃(𝜃)\"]}"
+  },
+  {
+    "id": "AB-04",
+    "raw": "{\"question\":\"Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này.\",\"answer\":\"P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta) * P(D|theta)\",\"P(D|theta) / P(theta)\",\"P(D) * P(theta)\"]}"
+  },
+  {
+    "id": "AB-05",
+    "raw": "{\"question\":\"Trong mô hình đồ thị xác suất PGM, đỉnh đại diện cho điều gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một mối quan hệ phụ thuộc có điều kiện\",\"một chiều của cạnh\",\"một tham số mô hình\"]}"
+  },
+  {
+    "id": "AB-06",
+    "raw": "{\"question\":\"Theo tài liệu, màu trắng trong sơ đồ PGM biểu thị cho gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện\",\"xác suất tiên nghiệm\"]}"
+  },
+  {
+    "id": "AB-07",
+    "raw": "{\"question\":\"Điểm khác biệt chính giữa đồ thị có hướng và đồ thị vô hướng là gì?\",\"answer\":\"Mỗi cạnh trong đồ thị có hướng tuân theo một chiều\",\"distractors\":[\"Mỗi cạnh trong đồ thị vô hướng có hai chiều\",\"Mỗi cạnh trong đồ thị có hướng không có chiều\",\"Mỗi cạnh trong đồ thị vô hướng đại diện cho mối quan hệ phụ thuộc có điều kiện\"]}"
+  },
+  {
+    "id": "AB-08",
+    "raw": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là:\",\"answer\":\"27\",\"distractors\":[\"15\",\"20\",\"30\"]}"
+  },
+  {
+    "id": "AB-09",
+    "raw": "{\"question\":\"Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Cách phát âm của từ\",\"Khả năng sử dụng từ trong câu\",\"Ngữ cảnh văn hóa liên quan\"]}"
+  },
+  {
+    "id": "AB-10",
+    "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này là gì?\",\"answer\":\"Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"distractors\":[\"Ngữ nghĩa phân tán là cách xác định tập từ thuộc ngữ cảnh\",\"Tập từ thuộc ngữ cảnh được xác định bằng cách phân tích ý nghĩa của từ trong văn bản\",\"Tập từ thuộc ngữ cảnh được xác định dựa trên các từ xuất hiện gần nó trong văn bản\"]}"
+  },
+  {
+    "id": "AB-11",
+    "raw": "{\"question\":\"Thao tác với các ngữ cảnh khác nhau được trang này nêu để làm gì?\",\"answer\":\"xây dựng ý nghĩa của một từ\",\"distractors\":[\"xác định nguồn gốc của từ\",\"phân tích cấu trúc từ\",\"đánh giá tần suất sử dụng từ\"]}"
+  },
+  {
+    "id": "AB-12",
+    "raw": "{\"question\":\"Cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này có số từ là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"9\"]}"
+  },
+  {
+    "id": "AB-13",
+    "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này là gì?\",\"answer\":\"Tập hợp nhiều văn bản (corpus)\",\"distractors\":[\"Một từ đơn lẻ\",\"Một bảng biểu\",\"Một hình ảnh\"]}"
+  },
+  {
+    "id": "AB-14",
+    "raw": "{\"question\":\"Đại lượng nào mà Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện o khi có c\",\"distractors\":[\"tần suất từ xuất hiện trong văn bản\",\"độ dài vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}"
+  },
+  {
+    "id": "AB-15",
+    "raw": "{\"question\":\"Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec là gì?\",\"answer\":\"véctơ\",\"distractors\":[\"hình ảnh\",\"chuỗi ký tự\",\"bảng phân tán\"]}"
+  },
+  {
+    "id": "AB-16",
+    "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn trên trang này là bao nhiêu?\",\"answer\":\"300\",\"distractors\":[\"50\",\"100\",\"200\"]}"
+  },
+  {
+    "id": "AB-17",
+    "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được khai báo\"]}"
+  },
+  {
+    "id": "AB-18",
+    "raw": "{\"question\":\"DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}"
+  },
+  {
+    "id": "AB-19",
+    "raw": "{\"question\":\"Khả năng một chương trình con có nhiều bản hoạt động theo trang này được gọi là gì?\",\"answer\":\"Máy ngăn xếp\",\"distractors\":[\"Bản hoạt động\",\"Giá trị trả về của hàm\",\"Địa chỉ cơ sở của bản hoạt động\"]}"
+  },
+  {
+    "id": "AB-20",
+    "raw": "{\"question\":\"Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"RA\",\"SL\"]}"
+  },
+  {
+    "id": "AB-21",
+    "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ là gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Địa chỉ truy nhập các biến phi cục bộ\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ liên kết động\"]}"
+  },
+  {
+    "id": "AB-22",
+    "raw": "{\"question\":\"Trong ngữ cảnh của máy ngăn xếp, nhiệm vụ nào sau đây thuộc về DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"Truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}"
+  },
+  {
+    "id": "AB-23",
+    "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập là gì?\",\"answer\":\"Biến phi cục bộ\",\"distractors\":[\"Biến cục bộ\",\"Biến toàn cục\",\"Biến tĩnh\"]}"
+  },
+  {
+    "id": "AB-24",
+    "raw": "{\"question\":\"Giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc là gì?\",\"answer\":\"10\",\"distractors\":[\"5\",\"7\",\"9\"]}"
+  },
+  {
+    "id": "HOT-01",
+    "raw": "{\"question\":\"Trong tình huống hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, người ta kết luận hậu nghiệm bắt buộc bằng nhau. Lỗi trong lập luận này là do không hiểu rõ vai trò của đại lượng nào?\",\"answer\":\"tiên nghiệm\",\"distractors\":[\"likelihood\",\"hậu nghiệm\",\"xác suất điều kiện\"]}"
+  },
+  {
+    "id": "HOT-02",
+    "raw": "{\"question\":\"Theo định lý Bayes, kế hoạch nào sau đây là phù hợp nhất với tiêu chí sử dụng đúng thông tin Bayes khi chọn giả thuyết sau khi đã quan sát dữ liệu?\",\"answer\":\"Một kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Một kế hoạch chỉ nhìn tiên nghiệm\",\"Một kế hoạch bỏ qua tiên nghiệm\",\"Một kế hoạch chỉ nhìn likelihood\"]}"
+  },
+  {
+    "id": "HOT-03",
+    "raw": "{\"question\":\"Trong thiết kế quy trình suy luận Bayes, bước nào sau đây mô tả đúng thứ tự thực hiện?\",\"answer\":\"Có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Không có niềm tin trước dữ liệu, chỉ quan sát dữ liệu\",\"Chỉ quan sát dữ liệu rồi mới có niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\"]}"
+  },
+  {
+    "id": "HOT-04",
+    "raw": "{\"question\":\"Trong quy trình Word2vec, điều nào sau đây phản ánh mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus) để học biểu diễn từ\",\"Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó\",\"Biểu diễn từ bằng ngữ cảnh của nó thông qua các từ thường xuất hiện gần nó\"]}"
+  },
+  {
+    "id": "HOT-05",
+    "raw": "{\"question\":\"Trong các kế hoạch học biểu diễn từ sau, kế hoạch nào đáp ứng cả hai tiêu chí: giữ được thông tin ngữ cảnh của corpus và tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng độtương đồng của các véc-tơ biểu diễn c và o để tính xác suất xuất hiện o khi có c (hoặc ngược lại) và tinh chỉnh word véctơ để cực đại hóa xác suất này\",\"distractors\":[\"Dùng một tập lớn nhiều văn bản (corpus) và mỗi từ trong tập từ vựng cố định được biểu diễn bằng một véctơ\",\"Sử dụng một vị trí t trong văn bản, mỗi vị trí chứa từ trung tâm c và các từng ngữ cảnh bên ngoài o\",\"Tính xác suất xuất hiện o khi có c mà không tinh chỉnh word véctơ\"]}"
+  },
+  {
+    "id": "HOT-06",
+    "raw": "{\"question\":\"Chọn thiết kế hệ thống biểu diễn từ phù hợp với yêu cầu: sử dụng nhiều ngữ cảnh, gán vector cho từ trong tập từ vựng cố định và tinh chỉnh theo mục tiêu Word2vec?\",\"answer\":\"KG-C04\",\"distractors\":[\"KG-C03\",\"Word2vec không sử dụng vector cố định\",\"Không sử dụng tinh chỉnh theo mục tiêu\"]}"
+  },
+  {
+    "id": "HOT-07",
+    "raw": "{\"question\":\"Trong tình huống giả định: chương trình con B nằm trong phạm vi từ vựng của A, nhưng B hiện được gọi từ C. Hãy xác định cách gán hai liên kết DL và SL trong trường hợp này.\",\"answer\":\"DL trỏ đến bản hoạt động của C, SL trỏ đến bản hoạt động của A.\",\"distractors\":[\"DL trỏ đến bản hoạt động của A, SL trỏ đến bản hoạt động của C.\",\"DL trỏ đến bản hoạt động của B, SL trỏ đến bản hoạt động của C.\",\"DL trỏ đến bản hoạt động của A, SL trỏ đến bản hoạt động của B.\"]}"
+  },
+  {
+    "id": "HOT-08",
+    "raw": "{\"question\":\"Trong kế hoạch trở về sau lời gọi hàm, yếu tố nào đảm bảo khôi phục ngữ cảnh caller và tiếp tục đúng lệnh?\",\"answer\":\"DL/RA\",\"distractors\":[\"RV/SL\",\"RV/RA\",\"DL/SL\"]}"
+  },
+  {
+    "id": "HOT-09",
+    "raw": "{\"question\":\"Chọn thiết kế bản hoạt động hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ. Bốn thiết kế phải gán vai trò RV/DL/RA/SL cụ thể; chọn thiết kế nhất quán.\",\"answer\":\"create_proxy\",\"distractors\":[\"design1\",\"design2\",\"design3\"]}"
+  }
+]

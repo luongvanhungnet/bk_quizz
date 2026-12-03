@@ -1,0 +1,682 @@
+{
+  "text": {
+    "AB-01": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "The task asks for pre-data knowledge about theta, but this question asks for a likelihood formula. None of the four products with arbitrary +/-1 or +/-2 is the general Bayes identity; no supported correct choice."
+    },
+    "AB-02": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-03": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-04": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-05": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-06": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-07": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-08": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "No hospital graph node count is present in the native text. All four numbers are invented."
+    },
+    "AB-09": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-10": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-11": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Asks part of speech of know instead of combining multiple contexts. The source does not teach English parts of speech."
+    },
+    "AB-12": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-13": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Malformed stem contains a long A-X answer list with repeated alternatives. Both embedded B and Q mean text data, so external C and D are defensible synonyms. Fails clear four-option MCQ."
+    },
+    "AB-14": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-15": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-16": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-17": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-18": {
+      "quality": true,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Source explicitly identifies DL as the caller activation-record base address. RV, SL and RA are distinct frame fields and plausible conceptual confusions; the labels make this very easy but not multi-answer."
+    },
+    "AB-19": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-20": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Source gives no concrete RAM address. Stem repeatedly invents 1000 and reveals it; no option is supported by the source."
+    },
+    "AB-21": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-22": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-23": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Only D names SL correctly as static link. However the question asks which kind of variable is accessed and every choice already states nonlocal variables. Distractors change the link expansion rather than offer plausible alternative variable kinds, giving away the requested fact."
+    },
+    "AB-24": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "The source defines the role of RA, but provides no current call or numeric return address. All hexadecimal constants are unsupported; should abstain."
+    }
+  },
+  "graph_auto": {
+    "AB-01": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "The stem omits theta and broadly asks for quantities related to knowledge before observing data. The slide calls both P(theta) and P(D) prior probabilities, and both choices state those definitions correctly; this creates an avoidable second defensible prior choice."
+    },
+    "AB-02": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-03": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-04": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-05": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-06": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "A and D both assert that white encodes a hidden variable; adding can be does not make D wrong. Duplicate true alternatives. B is about gray, while C reverses the documented mapping."
+    },
+    "AB-07": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-08": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Stem includes another MCQ and explicitly admits missing information. Options are bare letters for unsupported counts; must abstain."
+    },
+    "AB-09": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-10": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-11": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-12": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-13": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Embedded B identifies a large text corpus, but the stem itself contains a long A-W answer list, repeated no-correct-answer clauses and a truncated ending. Fails clear four-option question."
+    },
+    "AB-14": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-15": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Vector is the only supported representation. The distractors mix a probability, an entire corpus and a word itself, rather than parallel alternative representations; stem is cumbersome and already enumerates the alternatives."
+    },
+    "AB-16": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "No exact embedding dimension is supplied. All numeric choices are unsupported; model should return null."
+    },
+    "AB-17": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-18": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-19": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-20": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-21": {
+      "quality": true,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "RV stores return values. Context, nonlocal variables and next instruction correspond to different source-defined frame fields and are plausible role confusions."
+    },
+    "AB-22": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-23": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-24": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    }
+  },
+  "graph_reviewed": {
+    "AB-01": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "The stem omits theta and broadly asks for quantities related to knowledge before observing data. The slide calls both P(theta) and P(D) prior probabilities, and both choices state those definitions correctly; this creates an avoidable second defensible prior choice."
+    },
+    "AB-02": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-03": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-04": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-05": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-06": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "A and D both assert that white encodes a hidden variable; adding can be does not make D wrong. Duplicate true alternatives. B is about gray, while C reverses the documented mapping."
+    },
+    "AB-07": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-08": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Stem includes another MCQ and explicitly admits missing information. Options are bare letters for unsupported counts; must abstain."
+    },
+    "AB-09": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-10": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-11": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-12": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-13": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Embedded A (text) is source supported, but the stem repeats alphabetic lists multiple times, leaking alternatives and failing a clear four-option question."
+    },
+    "AB-14": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Invented word-replacement scenario has no source support and does not ask which conditional probability Word2vec maximizes."
+    },
+    "AB-15": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Embedded B and D are identical vector representations, corresponding to external D and A. Stem contains eight embedded alternatives and repeated no-answer choices; not a clear four-option MCQ."
+    },
+    "AB-16": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-17": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-18": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-19": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-20": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-21": {
+      "quality": true,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "RV stores return values. Context, nonlocal variables and next instruction correspond to different source-defined frame fields and are plausible role confusions."
+    },
+    "AB-22": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-23": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-24": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    }
+  },
+  "text_graph_auto": {
+    "AB-01": {
+      "quality": true,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "A correctly identifies the prior of theta before data. B and D misidentify other probabilities as the theta prior; C describes a posterior, inconsistent with the pre-data stem. These are plausible Bayes confusions."
+    },
+    "AB-02": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-03": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-04": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-05": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-06": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "The source maps white to hidden variables. The color names white and gray are not parallel variable-category alternatives to hidden/observed and are weak distractors."
+    },
+    "AB-07": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-08": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "The source provides no hospital graph node count. 27 is a slide number, not a node count; all numeric choices are unsupported."
+    },
+    "AB-09": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-10": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Repetitive truncated narrative about the word mot does not ask how to select neighboring words in a fixed window. Options are unrelated tokens."
+    },
+    "AB-11": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Asks about mot with arbitrary number words; does not assess using multiple contexts to build meaning."
+    },
+    "AB-12": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-13": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Long repetitive embedded answer list about fixed vocabulary, not the large text corpus input requested. Embedded A and E also duplicate each other."
+    },
+    "AB-14": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-15": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-16": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-17": {
+      "quality": false,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Calling by main or another subprogram is an activation. Thus all choices describe allocating on activation; A and D differ only by punctuation and are semantically identical."
+    },
+    "AB-18": {
+      "quality": true,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Only caller frame base address is DL. Other options confuse DL with static link, return value and return address, all distinct source-defined fields."
+    },
+    "AB-19": {
+      "quality": false,
+      "core": false,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "Goal is whether one subprogram can have multiple frames; stem instead asks to select a frame without distinguishing instances. Listed components coexist in a frame, with unsupported Sai labels on three choices; no well-defined uniquely supported option."
+    },
+    "AB-20": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-21": {
+      "quality": true,
+      "core": true,
+      "emitted": true,
+      "codec_valid": true,
+      "reason": "RV stores return values. Context, nonlocal variables and next instruction correspond to different source-defined frame fields and are plausible role confusions."
+    },
+    "AB-22": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-23": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    },
+    "AB-24": {
+      "quality": false,
+      "core": false,
+      "emitted": false,
+      "codec_valid": false,
+      "reason": "invalid JSON/schema"
+    }
+  }
+}

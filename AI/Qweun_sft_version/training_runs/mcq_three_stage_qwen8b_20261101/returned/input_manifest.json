@@ -1,0 +1,17 @@
+{
+  "files": {
+    "cases.json": "40223a6d38bb2fa28b93de93a17b541ab6f8410fc0a043de9e992179e5221541",
+    "colab_bootstrap.py": "9ecf8b719158942a2e1fc41980587b8150f00d704e1795938db30f99abaa06a1",
+    "mcq_three_stage.py": "79ef97047358826c8eb64c34f1a97ebdf4c198a7c78a1782d20b30f43017c781",
+    "minimal_codec.py": "f8399b278a58b784b34e187451308f20a5778b93e3b8ee2edbb8b82fb5f9662b"
+  },
+  "dataset_manifest_sha256": "ce66d0154215b6365b0347d1721257e99bd28ef1a8047bd9f9d33bb02c6145e0",
+  "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da",
+  "answer_seed_ledger_sha256": "21f99018b774fe3b0f8434800686b28513fdf02fc4d8cc39d693a22815824571",
+  "answer_seeds_supplied": true,
+  "reference_distractors_supplied": false,
+  "reference_proof_supplied": false,
+  "reused_test": true,
+  "comparison": "24 paired answer-conditioned cases; 6 host missing-seed cases",
+  "serving_changed": false
+}

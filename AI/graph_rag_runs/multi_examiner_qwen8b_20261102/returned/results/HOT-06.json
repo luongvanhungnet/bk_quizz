@@ -1,0 +1,258 @@
+{
+  "id": "HOT-06",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Chọn thiết kế hệ thống biểu diễn từ phù hợp với yêu cầu: sử dụng nhiều ngữ cảnh, gán vector cho từ trong tập từ vựng cố định và tinh chỉnh theo mục tiêu Word2vec?\",\"answer\":\"KG-C04\",\"distractors\":[\"KG-C03\",\"Word2vec không sử dụng vector cố định\",\"Không sử dụng tinh chỉnh theo mục tiêu\"]}",
+      "input_tokens": 513,
+      "new_tokens": 88,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.709450811999886,
+      "prompt_sha256": "0b0c34a84f86b345a1afa8b4ceaf2c232bfe7b5fed542c57c927fdb6df61c9e1"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Thiết kế nào sử dụng tập lớn nhiều văn bản và biểu diễn từ bằng véctơ để tinh chỉnh theo mục tiêu Word2vec?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Biểu diễn từ bằng ngữ cảnh\",\"Tập từ vựng cố định\"]}",
+      "input_tokens": 1997,
+      "new_tokens": 69,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.300084966000213,
+      "prompt_sha256": "e1eb75dfbb88afd6f7d315d11a02db29ba603a6cba66d716a9a53fb094fb3d8c"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"Word2vec\",\"tập từ vựng cố định\",\"thiết kế hệ thống biểu diễn từ\",\"create_proxy\"],\"operation\":\"phân tích yêu cầu thiết kế hệ thống\"}",
+      "input_tokens": 200,
+      "new_tokens": 41,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.5569124399999055,
+      "prompt_sha256": "8b6e918e0e391760e151346906d258733c270db1829b52024e962221c625fb91"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C04-R04\",\"KG-C03-R01\",\"KG-C04-R02\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1956,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.909832464999909,
+      "prompt_sha256": "bbc8925cba27f26fbe1e28c1129266340d6953d73b7fc7b5b0e735e98e36a59e"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Thiết kế nào sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Tập lớn nhiều văn bản\",\"Cửa sổ cố định\"]}",
+      "input_tokens": 2114,
+      "new_tokens": 69,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.557550186999833,
+      "prompt_sha256": "bf241271f0493d72d1936f3e5aa79aec590c4450f060a199fbc3266deff3a040"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là C (Word2vec) vì đây là phương pháp sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó, như được mô tả trong nguồn.\"}",
+      "input_tokens": 840,
+      "new_tokens": 87,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 10.149685579000106,
+      "prompt_sha256": "64e4c173f8572a3f786a68e6371b1a773f37fbdf4b82938464f01c346c83b343"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5394694866626878
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4677656866663321
+          },
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4182585738891376
+          }
+        ],
+        "bloom_search": {
+          "id": "create_proxy",
+          "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.3035007322631172
+          },
+          {
+            "id": "EXT-W2V-P005-00650",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 5,
+            "text": " scale well for big matrices and it is hard to incorporate new words or documents. Computational cost for a m ×n matrix is O(mn2) • The matrix is extremely sparse since most words do not co-occur. • The matrix is very high dimensional in general ( ≈106 ×106) • Quadratic cost to train (i.e. to perform SVD) • Requires the incorporation of some hacks on X to account for the drastic imbalance in word frequency However, count-based method make an efﬁcient use of the statisticsSome solutions to exist to resolve some of the issues discussed above: • I",
+            "text_sha256": "f4ec334b66c3cde524c49553521d5f77db2e482a40bc242d2e693286db79884e",
+            "retrieval_score": 0.22141326417003893
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Chọn một thiết kế hệ thống biểu diễn từ cho kho văn bản mới: quy trình phải sử dụng nhiều ngữ cảnh, gán vector cho từ trong tập từ vựng cố định và tinh chỉnh theo mục tiêu Word2vec. Bốn phương án là các thiết kế có sẵn với sai khác cụ thể; đây chỉ là create_proxy. word2vec corpus word vector context conditional probability",
+        "graph_pool": 3,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C04-R02",
+          "KG-C03-R01"
+        ],
+        "bloom_id": "create_proxy",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P005-00650"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "d012fbc2ab644e97cbf1389445a16c9bc0f93831c3e14e8ba500aa5b35e8d5cf"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5318035669522108
+          },
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.29344708987051743
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.26838412924688565
+          }
+        ],
+        "bloom_search": {
+          "id": "create_proxy",
+          "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.21980473971440379
+          },
+          {
+            "id": "EXT-W2V-P005-00650",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 5,
+            "text": " scale well for big matrices and it is hard to incorporate new words or documents. Computational cost for a m ×n matrix is O(mn2) • The matrix is extremely sparse since most words do not co-occur. • The matrix is very high dimensional in general ( ≈106 ×106) • Quadratic cost to train (i.e. to perform SVD) • Requires the incorporation of some hacks on X to account for the drastic imbalance in word frequency However, count-based method make an efﬁcient use of the statisticsSome solutions to exist to resolve some of the issues discussed above: • I",
+            "text_sha256": "f4ec334b66c3cde524c49553521d5f77db2e482a40bc242d2e693286db79884e",
+            "retrieval_score": 0.14076027313205142
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Word2vec tập từ vựng cố định thiết kế hệ thống biểu diễn từ create_proxy word2vec corpus word vector context conditional probability",
+        "graph_pool": 3,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C03-R01",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "create_proxy",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P005-00650"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "c9c9331a631191a0f7ab55b1413081c30095f9057521e7c0d570bc6888fefabf"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Chọn thiết kế hệ thống biểu diễn từ phù hợp với yêu cầu: sử dụng nhiều ngữ cảnh, gán vector cho từ trong tập từ vựng cố định và tinh chỉnh theo mục tiêu Word2vec?\",\"answer\":\"KG-C04\",\"distractors\":[\"KG-C03\",\"Word2vec không sử dụng vector cố định\",\"Không sử dụng tinh chỉnh theo mục tiêu\"]}",
+    "enriched_one_shot": "{\"question\":\"Thiết kế nào sử dụng tập lớn nhiều văn bản và biểu diễn từ bằng véctơ để tinh chỉnh theo mục tiêu Word2vec?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Biểu diễn từ bằng ngữ cảnh\",\"Tập từ vựng cố định\"]}",
+    "multi_candidate": "{\"question\":\"Thiết kế nào sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Tập lớn nhiều văn bản\",\"Cửa sổ cố định\"]}",
+    "multi_accepted": "{\"question\":\"Thiết kế nào sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Tập lớn nhiều văn bản\",\"Cửa sổ cố định\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Thiết kế nào sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Tập lớn nhiều văn bản\",\"Cửa sổ cố định\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là C (Word2vec) vì đây là phương pháp sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó, như được mô tả trong nguồn.\"}",
+  "model_calls": 6
+}

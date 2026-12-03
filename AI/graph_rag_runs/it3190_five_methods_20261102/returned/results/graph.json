@@ -1,0 +1,250 @@
+[
+  {
+    "node_1": {
+      "label": "Đại lượng",
+      "name": "P(𝜃)"
+    },
+    "node_2": {
+      "label": "Khái niệm",
+      "name": "xác suất tiên nghiệm"
+    },
+    "relationship": "P(𝜃) là xác suất tiên nghiệm của biến 𝜃",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "order": 0,
+    "id": "KG-C01-R01",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+      "start": 67,
+      "end": 116
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Đại lượng",
+      "name": "P(D|𝜃)"
+    },
+    "node_2": {
+      "label": "Khái niệm",
+      "name": "xác suất (likelihood)"
+    },
+    "relationship": "P(D|𝜃) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "order": 0,
+    "id": "KG-C01-R02",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+      "start": 264,
+      "end": 359
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Đại lượng",
+      "name": "P(D)"
+    },
+    "node_2": {
+      "label": "Khái niệm",
+      "name": "xác suất tiên nghiệm"
+    },
+    "relationship": "P(D) là xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "order": 0,
+    "id": "KG-C01-R03",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+      "start": 193,
+      "end": 263
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Đại lượng",
+      "name": "P(𝜃|D)"
+    },
+    "node_2": {
+      "label": "Khái niệm",
+      "name": "xác suất hậu nghiệm"
+    },
+    "relationship": "P(𝜃|D) là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+    "metadata": {
+      "chunk_id": "KG-C01",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 274,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "native_start": 0,
+      "native_end": 577,
+      "source_snapshot_id": "R200-187"
+    },
+    "order": 0,
+    "id": "KG-C01-R04",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+      "start": 360,
+      "end": 425
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Phương pháp",
+      "name": "Mô hình đồ thị xác suất (PGM)"
+    },
+    "node_2": {
+      "label": "Thành phần",
+      "name": "đỉnh"
+    },
+    "relationship": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "order": 1,
+    "id": "KG-C02-R01",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+      "start": 55,
+      "end": 102
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Phương pháp",
+      "name": "Mô hình đồ thị xác suất (PGM)"
+    },
+    "node_2": {
+      "label": "Thành phần",
+      "name": "cạnh"
+    },
+    "relationship": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "order": 1,
+    "id": "KG-C02-R02",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+      "start": 190,
+      "end": 264
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Phương pháp",
+      "name": "Mô hình đồ thị xác suất (PGM)"
+    },
+    "node_2": {
+      "label": "Thành phần",
+      "name": "biến quan sát được"
+    },
+    "relationship": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "order": 1,
+    "id": "KG-C02-R03",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "màu xám biểu diễn\n      biến quan sát được,",
+      "start": 107,
+      "end": 150
+    },
+    "semantic_review": "pending"
+  },
+  {
+    "node_1": {
+      "label": "Phương pháp",
+      "name": "Mô hình đồ thị xác suất (PGM)"
+    },
+    "node_2": {
+      "label": "Thành phần",
+      "name": "biến ẩn"
+    },
+    "relationship": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+    "metadata": {
+      "chunk_id": "KG-C02",
+      "course": "IT3190",
+      "title": "Nhập môn học máy và khai phá dữ liệu",
+      "pdf_page": 278,
+      "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+      "native_text_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "native_start": 0,
+      "native_end": 606,
+      "source_snapshot_id": "R200-190"
+    },
+    "order": 1,
+    "id": "KG-C02-R04",
+    "evidence_valid": true,
+    "evidence": {
+      "quote": "màu trắng biểu diễn biến ẩn",
+      "start": 155,
+      "end": 182
+    },
+    "semantic_review": "pending"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "R200-187",
+    "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}}",
+        "new_tokens": 68,
+        "input_tokens": 296,
+        "seconds": 9.05855274999999,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-188",
+    "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 290,
+        "seconds": 6.998264388000052,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-189",
+    "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Cả xác suất tiên nghiệm của theta, xác suất của dữ liệu, và xác suất likelihood.\",\"distractors\":[\"Chỉ xác suất tiên nghiệm của theta\",\"Chỉ xác suất của dữ liệu\",\"Chỉ xác suất likelihood\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Cả xác suất tiên nghiệm của theta, xác suất của dữ liệu, và xác suất likelihood.\",\"distractors\":[\"Chỉ xác suất tiên nghiệm của theta\",\"Chỉ xác suất của dữ liệu\",\"Chỉ xác suất likelihood\"]}",
+        "new_tokens": 66,
+        "input_tokens": 289,
+        "seconds": 7.579905106000069,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-190",
+    "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 289,
+        "seconds": 6.785731542000121,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-191",
+    "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 289,
+        "seconds": 5.7002608880000025,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-192",
+    "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 266,
+        "seconds": 8.03627348200007,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-193",
+    "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 356,
+        "seconds": 5.392667906000042,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-194",
+    "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 347,
+        "seconds": 6.429888973000061,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-195",
+    "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Cần thêm thông tin về prior và likelihood.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Cần thêm thông tin về prior và likelihood.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}}",
+        "new_tokens": 66,
+        "input_tokens": 286,
+        "seconds": 7.476194046000046,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-196",
+    "raw": "{\"question\":\"Đồ thị PGM của bệnh viện cụ thể có chính xác bao nhiêu đỉnh?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Đồ thị PGM của bệnh viện cụ thể có chính xác bao nhiêu đỉnh?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+        "new_tokens": 37,
+        "input_tokens": 286,
+        "seconds": 4.090316704000088,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-197",
+    "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 156,
+        "seconds": 5.719932163000067,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-198",
+    "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 240,
+        "seconds": 5.585116751999976,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "R200-170--5919dec06d06": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3190 p262 states the probability range 0<=P(A)<=1. Fixed values 0 or 1 confuse arbitrary-event probability with truth constants; 2 is outside the probability domain. These are distinct numeric misconceptions and only the interval gives the stated general axiom."
+  },
+  "R200-183--9b5d8a5c873f": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3323 p287 explicitly says PC points to the current instruction in the code buffer. Local-memory base, stack top, and program base are distinct plausible pointer-destination confusions; none describes the general PC role."
+  },
+  "R200-184--c6de4cc38a47": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "IT3323 p287 supports the local-memory base. All alternatives describe that same destination under fabricated A/C/D register names, so they do not create distinct false destination options under this stem."
+  },
+  "R200-185--64e9583938a7": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "IT3323 p287 says T points at stack top. The answer and the distractor describing a pointer to stack top express the same T role; the alternatives are not unambiguously three false choices."
+  }
+}

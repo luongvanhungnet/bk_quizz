@@ -1,0 +1,10 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "versions": {
+    "transformers": "4.57.1",
+    "accelerate": "1.11.0",
+    "bitsandbytes": "0.48.1"
+  },
+  "model_memory_bytes": 5962819840
+}

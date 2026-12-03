@@ -1,0 +1,49 @@
+{
+  "id": "AB-07",
+  "chunk_id": "KG-C02",
+  "batch_seconds": 34.9150763670001,
+  "arm_order": [
+    "text_graph_auto",
+    "graph_auto",
+    "graph_reviewed",
+    "text"
+  ],
+  "outputs": {
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Mô hình đồ thị có hướng và vô hướng khác nhau ở điểm nào?\",\"answer\":\"Mô hình đồ thị có hướng có thể có chiều của cạnh, trong khi mô hình vô hướng không có chiều của cạnh.\",\"distractors\":[\"Mô hình vô hướng có thể có chiều của cạnh, trong khi mô hình có hướng không có chiều của cạnh.\" ,\"Mô hình vô hướng có thể có chiều của cạnh, trong khi mô hình có hướng không có chiều của cạnh.\" ,\"Mô hình vô hướng có thể có chiều của cạnh, trong khi mô hình có hướng không có chiều của cạnh.\"]}",
+      "input_tokens": 440,
+      "new_tokens": 130,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Mô hình ...chiều của cạnh.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "99482877731d91b0ce735c6e4fbaf92f896b2d7171aae321eea982f6eebef110",
+      "context_sha256": "d4ee7dd7f63bc00dc278f9599cb5b41ba90a13c5921d9ad6279c4d3ff480aaab"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Một đồ thị có hướng có thể được biểu diễn như thế nào?\",\"answer\":\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"distractors\":[\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\"]}",
+      "input_tokens": 265,
+      "new_tokens": 110,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Một đồ...u trình lặp lại.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "cf7909d929ca54ccf7302b0b7515a99c127274cd4e4de131041019e0bead625e",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Một đồ thị có hướng có thể được biểu diễn như thế nào?\",\"answer\":\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"distractors\":[\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\"]}",
+      "input_tokens": 265,
+      "new_tokens": 110,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Một đồ...u trình lặp lại.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "cf7909d929ca54ccf7302b0b7515a99c127274cd4e4de131041019e0bead625e",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    },
+    "text": {
+      "raw": "{\"question\":\"Một đồ thị có hướng có thể có những đặc điểm nào?\",\"answer\":\"Có thể có chiều của cạnh.\" , \"distractors\":[\"Không có chiều của cạnh.\" , \"Có thể có chiều của cạnh.\" , \"Có thể có chiều của cạnh.\" ]}",
+      "input_tokens": 285,
+      "new_tokens": 63,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Một đồ...chiều của cạnh.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "f322809b7d4ddb165e27aa2f8e2c074515bde858e3de44489110e32cb4b931f2",
+      "context_sha256": "6545dbaaaee29dc0dd6ddd818de1f1f65bef29227ff2449909730789ef66b17d"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "trained_and_evaluated_pilot",
+  "base_model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "variant": "fresh_base_plus_compact_SFT",
+  "cpt_weights_loaded": false,
+  "workspace": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\compact_quiz_seed50_v3_20261030",
+  "export": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\compact_quiz_seed50_v3_20261030\\exports\\codex_reviewed_v2",
+  "files_sha256": {
+    "dataset_manifest": "d109a3137d69cc0aa5706283470fd787e932852ece481e30d18231e0a8e247a5",
+    "export_manifest": "9e79a6ccd726f2cc0e86e76d0392c472a225fe83a6a7b742336cb61d65162c8d",
+    "tokenization_report": "e4ad987b55448226cae49aad8bfe8ad69472b5eb11ca7731f1101f69be351e78",
+    "input_zip": "f87bf2d49a90a1ffb26d159a18870d2ad0304abfc08ecc4dd1267c17b0ca0e4b",
+    "result_zip": "e395de725b21c37e2ad32ab68a6e7cc1378134218e8fe2595e75b3fea6e14751",
+    "adapter": "8e18f5cc4c9c911a27220d0ceeb3d84c2bffce34509b90644ba82fd36f7d27db"
+  },
+  "gpu": "Tesla T4",
+  "train": 40,
+  "validation": 5,
+  "test": 5,
+  "global_step": 30,
+  "all_adapter_tensors_finite": true,
+  "nonzero_lora_B_tensors": 196,
+  "expert_verified": false,
+  "improvement_demonstrated": false,
+  "serving_model_changed": false,
+  "scope": "raw greedy generation plus canonical codec and old rules; no grammar/retry/full REST evaluation"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "IT10-04",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-04",
+    "source_id": "KG-C01",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+  },
+  "raw": "{\n  \"question\": \"Trong định lý Bayes, khái niệm nào diễn tả xác suất của biến trước khi quan sát dữ liệu?\",\n  \"answer\": \"Tiên nghiệm\",\n  \"distractors\": [\"Hậu nghiệm\", \"Xác suất điều kiện\", \"Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\"],\n  \"explanation\": \"Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất sau khi đã quan sát dữ liệu.\"\n}",
+  "quiz": {
+    "question": "Trong định lý Bayes, khái niệm nào diễn tả xác suất của biến trước khi quan sát dữ liệu?",
+    "answer": "Tiên nghiệm",
+    "distractors": [
+      "Hậu nghiệm",
+      "Xác suất điều kiện",
+      "Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D"
+    ],
+    "explanation": "Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất sau khi đã quan sát dữ liệu."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

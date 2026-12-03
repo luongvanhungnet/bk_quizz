@@ -1,0 +1,306 @@
+{
+  "id": "AB-04",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Câu nào sau đây mô tả đúng P(theta|D) trong định lý Bayes?\",\"answer\":\"xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D\",\"distractors\":[\"xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"xác suất tiên nghiệm của biến 𝜃\",\"xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\"]}",
+      "input_tokens": 1956,
+      "new_tokens": 105,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 15.419783983000002,
+      "prompt_sha256": "dd75e7fb0991a26585383a228984d3d418f4a84ebfe80459434e08c508e28d64"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này.\",\"answer\":\"P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta) * P(D|theta)\",\"P(D|theta) / P(theta)\",\"P(D) * P(theta)\"]}",
+      "input_tokens": 313,
+      "new_tokens": 73,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.29169764400001,
+      "prompt_sha256": "757e231593f3801b806737dc60727bd43955652451109980bea8e825dc8f5002"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"P(theta|D)\",\"xác suất điều kiện\"],\"operation\":\"tính giá trị số\"}",
+      "input_tokens": 153,
+      "new_tokens": 23,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 2.640673799999945,
+      "prompt_sha256": "3d5030d48130a30dfd31c6442bd25272ada9bec8bad244c2e96bb1c1c50a59d8"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C01-R03\",\"KG-C01-R02\",\"KG-C01-R01\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1891,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.736675047999938,
+      "prompt_sha256": "cee00ec183c5d60bf3a9a65445449afa955c01148cfef49d96f8348c3e467227"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Công thức tính giá trị số của P(theta|D) là gì?\",\"answer\":\"P(theta|D) = P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta|D) = P(D|theta) + P(theta) / P(D)\",\"P(theta|D) = P(D|theta) * P(theta) * P(D)\",\"P(theta|D) = P(D|theta) / P(theta)\"]}",
+      "input_tokens": 2049,
+      "new_tokens": 100,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 13.94434465300003,
+      "prompt_sha256": "ee4d2ddfcea2230a185c89e1ecdb0abc8fb9afeb41225bcdf5caaa50ffdb4a09"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lỗi ở lựa chọn A: Công thức không chính xác, thiếu dấu nhân giữa P(D|theta) và P(theta). Lựa chọn B là đúng vì nó phản ánh đúng công thức Bayes: P(theta|D) = P(D|theta) * P(theta) / P(D).\"}",
+      "input_tokens": 638,
+      "new_tokens": 96,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 11.10196845500002,
+      "prompt_sha256": "805becfc0a160f353a8bc6e7be8900b51cd08d3859e26788184025c13480a142"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Công thức tính giá trị số của P(theta|D) là gì?\",\"answer\":\"P(theta|D) = P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta|D) = P(D|theta) + P(theta) / P(D)\",\"P(theta|D) = P(D|theta) * P(theta) * P(D)\",\"P(theta|D) = P(D|theta) / P(theta)\"]}",
+      "input_tokens": 2330,
+      "new_tokens": 100,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 14.737272765999933,
+      "prompt_sha256": "4d55200aed2380d50b165dd871f0ab242d109d29e5adddb72d8c8a84b7936d92"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lỗi ở lựa chọn A: Công thức không chính xác, thiếu dấu nhân giữa P(D|theta) và P(theta). Lựa chọn B là đúng vì nó phản ánh đúng công thức Bayes: P(theta|D) = P(D|theta) * P(theta) / P(D).\"}",
+      "input_tokens": 638,
+      "new_tokens": 96,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 11.035692615999892,
+      "prompt_sha256": "805becfc0a160f353a8bc6e7be8900b51cd08d3859e26788184025c13480a142"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.35239321419971303
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3066114526701289
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.27263831788193493
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.17307138704272462
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P001-01950",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 1,
+            "text": "d the class priors ) and p(x|y), our algorithm 1",
+            "text_sha256": "ba7d6664d74a35fc35c4b02d158ac8cebf7520ec321ced1eff63ec82c2d3fc60",
+            "retrieval_score": 0.1755061270911752
+          },
+          {
+            "id": "EXT-BAYES-P009-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 9,
+            "text": "9 feature vector is called the vocabulary, so the dimension of x is equal to the size of the vocabulary. Having chosen our feature vector, we now want to build a genera tive model. So, we have to model p(x|y). But if we have, say, a vocabulary of 50000 words, then x ∈ { 0, 1}50000 (x is a 50000-dimensional vector of 0’s and 1’s), and if we were to model x explicitly with a multinomial distribution over the 2 50000 possible outcomes, then we’d end up with a (2 50000 −1)-dimensional parameter vector. This is clearly too many parameters. To model ",
+            "text_sha256": "217e371fbf89b5c094c8a6c91a7bae16248f14568ab8af867fa59f109f6f44d3",
+            "retrieval_score": 0.16204950686323827
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R03",
+          "KG-C01-R04",
+          "KG-C01-R02",
+          "KG-C01-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P001-01950",
+          "EXT-BAYES-P009-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "74d1ac23237c3fa0c1159103c81930632f86b5e19c33a0f4acbee3366c96f2bc"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3621632496523889
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.23778002050856265
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.22757495126882626
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2219180170126833
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P001-01950",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 1,
+            "text": "d the class priors ) and p(x|y), our algorithm 1",
+            "text_sha256": "ba7d6664d74a35fc35c4b02d158ac8cebf7520ec321ced1eff63ec82c2d3fc60",
+            "retrieval_score": 0.16931811401402755
+          },
+          {
+            "id": "EXT-BAYES-P002-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "2 can then use Bayes rule to derive the posterior distribution on y given x: p(y|x) = p(x|y)p(y) p(x) . Here, the denominator is given by p(x) = p(x|y = 1) p(y = 1) + p(x|y = 0)p(y = 0) (you should be able to verify that this is true from the sta ndard properties of probabilities), and thus can also be expresse d in terms of the quantities p(x|y) and p(y) that we’ve learned. Actually, if were calculating p(y|x) in order to make a prediction, then we don’t actually need to calculate the denominator, since arg max y p(y|x) = arg max y p(x|y)p(y) ",
+            "text_sha256": "13eb3eff8a7a9e18e75a3c57f80a0841ba1af875eec890d653ad4ab43a8b9c60",
+            "retrieval_score": 0.14647429777327742
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "P(theta|D) xác suất điều kiện Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R03",
+          "KG-C01-R02",
+          "KG-C01-R01",
+          "KG-C01-R04"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P001-01950",
+          "EXT-BAYES-P002-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "2b73ec72f1ef4385c74172c45b35586abf25ac8474fc4c598690b9fbea9073b0"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này.\",\"answer\":\"P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta) * P(D|theta)\",\"P(D|theta) / P(theta)\",\"P(D) * P(theta)\"]}",
+    "enriched_one_shot": "{\"question\":\"Câu nào sau đây mô tả đúng P(theta|D) trong định lý Bayes?\",\"answer\":\"xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D\",\"distractors\":[\"xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"xác suất tiên nghiệm của biến 𝜃\",\"xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\"]}",
+    "multi_candidate": "{\"question\":\"Công thức tính giá trị số của P(theta|D) là gì?\",\"answer\":\"P(theta|D) = P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta|D) = P(D|theta) + P(theta) / P(D)\",\"P(theta|D) = P(D|theta) * P(theta) * P(D)\",\"P(theta|D) = P(D|theta) / P(theta)\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Công thức tính giá trị số của P(theta|D) là gì?\",\"answer\":\"P(theta|D) = P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta|D) = P(D|theta) + P(theta) / P(D)\",\"P(theta|D) = P(D|theta) * P(theta) * P(D)\",\"P(theta|D) = P(D|theta) / P(theta)\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lỗi ở lựa chọn A: Công thức không chính xác, thiếu dấu nhân giữa P(D|theta) và P(theta). Lựa chọn B là đúng vì nó phản ánh đúng công thức Bayes: P(theta|D) = P(D|theta) * P(theta) / P(D).\"}",
+  "model_calls": 8
+}

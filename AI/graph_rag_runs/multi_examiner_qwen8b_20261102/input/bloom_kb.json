@@ -1,0 +1,34 @@
+{
+  "remember_understand": {
+    "id": "remember_understand",
+    "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+    "knowledge_types": [
+      "factual",
+      "conceptual"
+    ]
+  },
+  "analyze": {
+    "id": "analyze",
+    "operation": "Phân rã một tình huống, chỉ ra quan hệ hoặc mâu thuẫn giữa các thành phần. Phải cần phân tích quan hệ; chỉ nhớ thuật ngữ, thế số hay thêm động từ phân tích không đạt.",
+    "knowledge_types": [
+      "conceptual",
+      "procedural"
+    ]
+  },
+  "evaluate": {
+    "id": "evaluate",
+    "operation": "So sánh lựa chọn theo tiêu chí được nêu rõ và chọn lập luận/kế hoạch phù hợp. Cần đánh giá ít nhất hai yếu tố hoặc nhận xét một lập luận; không chỉ chọn định nghĩa đúng.",
+    "knowledge_types": [
+      "conceptual",
+      "procedural"
+    ]
+  },
+  "create_proxy": {
+    "id": "create_proxy",
+    "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+    "knowledge_types": [
+      "conceptual",
+      "procedural"
+    ]
+  }
+}

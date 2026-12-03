@@ -1,0 +1,105 @@
+{
+  "id": "R200-192",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 266,
+        "seconds": 8.03627348200007,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Một số mô hình phổ biến\\n• Mô hình hỗn hợp Gaussian (GMM)\\n• Mô hình dữ liệu có giá trị thực\\n• Mô hình Latent Dirichlet Allocation\\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản\\n• Mô hình Markov ẩn (HMM)\\n• Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\\ntuần tự\\n• Trường ngẫu nhiên có điều kiện (CRF)\\n• Cho dự đoán cấu trúc\\n• Mô hình sinh sâu (Deep generative models)\\n• Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo\"]}",
+        "new_tokens": 182,
+        "input_tokens": 436,
+        "seconds": 19.119280567000033,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Một số mô hình phổ biến\n• Mô hình hỗn hợp Gaussian (GMM)\n• Mô hình dữ liệu có giá trị thực\n• Mô hình Latent Dirichlet Allocation\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản\n• Mô hình Markov ẩn (HMM)\n• Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\ntuần tự\n• Trường ngẫu nhiên có điều kiện (CRF)\n• Cho dự đoán cấu trúc\n• Mô hình sinh sâu (Deep generative models)\n• Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 613,
+        "seconds": 8.33564489399987,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 613,
+        "seconds": 8.33564489399987,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Một số mô hình phổ biến\\n• Mô hình hỗn hợp Gaussian (GMM)\\n• Mô hình dữ liệu có giá trị thực\\n• Mô hình Latent Dirichlet Allocation\\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản\\n• Mô hình Markov ẩn (HMM)\\n• Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\\ntuần tự\\n• Trường ngẫu nhiên có điều kiện (CRF)\\n• Cho dự đoán cấu trúc\\n• Mô hình sinh sâu (Deep generative models)\\n• Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo\"]}",
+        "new_tokens": 182,
+        "input_tokens": 436,
+        "seconds": 19.671796014000165,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Một số mô hình phổ biến\n• Mô hình hỗn hợp Gaussian (GMM)\n• Mô hình dữ liệu có giá trị thực\n• Mô hình Latent Dirichlet Allocation\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản\n• Mô hình Markov ẩn (HMM)\n• Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\ntuần tự\n• Trường ngẫu nhiên có điều kiện (CRF)\n• Cho dự đoán cấu trúc\n• Mô hình sinh sâu (Deep generative models)\n• Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 613,
+        "seconds": 7.849600537000015,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 613,
+        "seconds": 7.849600537000015,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

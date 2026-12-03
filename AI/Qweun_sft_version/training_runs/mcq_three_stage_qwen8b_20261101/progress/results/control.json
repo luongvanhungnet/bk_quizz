@@ -1,0 +1,62 @@
+[
+  {
+    "id": "R200-187",
+    "raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Sau khi quan sát dữ liệu.\", \"Trong quá trình quan sát dữ liệu.\", \"Khi đã có kết quả phân tích.\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Sau khi quan sát dữ liệu.\", \"Trong quá trình quan sát dữ liệu.\", \"Khi đã có kết quả phân tích.\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-188",
+    "raw": "{\"question\": \"Likelihood P(D|theta) biểu diễn khả năng nào?\", \"answer\": \"Quan sát dữ liệu D khi biết theta.\", \"distractors\": [\"Khả năng của theta được quan sát khi biết D\", \"Xác suất tiên nghiệm của theta\", \"Xác suất hậu nghiệm của D\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Likelihood P(D|theta) biểu diễn khả năng nào?\", \"answer\": \"Quan sát dữ liệu D khi biết theta.\", \"distractors\": [\"Khả năng của theta được quan sát khi biết D\", \"Xác suất tiên nghiệm của theta\", \"Xác suất hậu nghiệm của D\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-189",
+    "raw": "{\"question\": \"Xác suất hậu nghiệm của theta xét thông tin nào?\", \"answer\": \"Dữ liệu D đã được quan sát.\", \"distractors\": [\"Xác suất tiên nghiệm của theta\", \"Thông tin về biến theta trước khi quan sát dữ liệu\", \"Cách tiếp cận Bayesian không dựa trên thông số\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Xác suất hậu nghiệm của theta xét thông tin nào?\", \"answer\": \"Dữ liệu D đã được quan sát.\", \"distractors\": [\"Xác suất tiên nghiệm của theta\", \"Thông tin về biến theta trước khi quan sát dữ liệu\", \"Cách tiếp cận Bayesian không dựa trên thông số\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-190",
+    "raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong đồ thị có hướng hoặc vô hướng\", \"Một tham số mô hình có xác suất tiên nghiệm\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong đồ thị có hướng hoặc vô hướng\", \"Một tham số mô hình có xác suất tiên nghiệm\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-191",
+    "raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến xác định\", \"Biến có điều kiện\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến xác định\", \"Biến có điều kiện\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-192",
+    "raw": "{\"question\": \"Mô hình LDA được gắn với đối tượng nào trong các mô hình sau?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình sinh sâu (Deep generative models)\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Mô hình LDA được gắn với đối tượng nào trong các mô hình sau?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình sinh sâu (Deep generative models)\"]}"
+      }
+    ],
+    "guided": false
+  }
+]

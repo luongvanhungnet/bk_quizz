@@ -1,0 +1,24 @@
+{
+  "id": "IT10-05",
+  "method": "self_refinement",
+  "task": {
+    "id": "IT10-05",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả."
+  },
+  "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), cạnh biểu thị mối quan hệ nào sau đây?\",\n  \"answer\": \"Mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\n  \"distractors\": [\n    \"Mối quan hệ nhân quả giữa hai biến\",\n    \"Mối quan hệ không có hướng giữa hai biến\",\n    \"Mối quan hệ định hướng giữa hai biến\"\n  ],\n  \"explanation\": \"Theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không suy diễn quan hệ nhân quả. Các đáp án còn lại không chính xác vì không phản ánh đúng ý nghĩa của cạnh trong PGM.\"\n}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất (PGM), cạnh biểu thị mối quan hệ nào sau đây?",
+    "answer": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+    "distractors": [
+      "Mối quan hệ nhân quả giữa hai biến",
+      "Mối quan hệ không có hướng giữa hai biến",
+      "Mối quan hệ định hướng giữa hai biến"
+    ],
+    "explanation": "Theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không suy diễn quan hệ nhân quả. Các đáp án còn lại không chính xác vì không phản ánh đúng ý nghĩa của cạnh trong PGM."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

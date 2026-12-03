@@ -1,0 +1,49 @@
+{
+  "id": "AB-22",
+  "chunk_id": "KG-C06",
+  "batch_seconds": 32.76967548699986,
+  "arm_order": [
+    "graph_reviewed",
+    "text_graph_auto",
+    "text",
+    "graph_auto"
+  ],
+  "outputs": {
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Dưới đây là các bước để phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"distractors\": [\"Câu hỏi không liên quan đến nội dung được cung cấp.\" , \"Câu hỏi không liên quan đến nội dung được cung cấp.\" , \"Câu hỏi không liên quan đến nội dung được cung cấp.\"]}",
+      "input_tokens": 219,
+      "new_tokens": 113,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Phân biệ... được cung cấp.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "e0879f22a5d9c2c1f23b8b531b6d8fc93c66e3e7e27f377e1cc8021194ab4a66",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Dòng lệnh tiếp theo của RA.\",\"distractors\":[\"Dòng lệnh tiếp theo của SL.\",\"Dòng lệnh tiếp theo của DL.\",\"Dòng lệnh tiếp theo của SL.\"]}",
+      "input_tokens": 338,
+      "new_tokens": 73,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Phân biệ...tiếp theo của SL.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "d104523f616d235b522946c20378a42627d1cefa579704a2f188544dcd11b733",
+      "context_sha256": "bcc9b79dd92e36018b8f3fc8dc4eeef46331b4d45be5b0bc1c4fb5a7b3b4aeda"
+    },
+    "text": {
+      "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Cả hai đều là nhiệm vụ của DL.\" ,\"distractors\":[\"Cả hai đều là nhiệm vụ của DL.\" , \"Cả hai đều là nhiệm vụ của RA.\" , \"Cả hai đều là nhiệm vụ của SL.\" ]}",
+      "input_tokens": 235,
+      "new_tokens": 80,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Phân biệ...hiệm vụ của SL.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "16f80a2e0d3d0576089293ae480f3a2748d2830feaec08e047987a7c81cd9689",
+      "context_sha256": "38b78e35c4bcf7fcdde022b03f0f389af00912b956e81acd3b84d3bdeb557193"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Dưới đây là các bước để phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"distractors\": [\"Câu hỏi không liên quan đến nội dung được cung cấp.\" , \"Câu hỏi không liên quan đến nội dung được cung cấp.\" , \"Câu hỏi không liên quan đến nội dung được cung cấp.\"]}",
+      "input_tokens": 219,
+      "new_tokens": 113,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Phân biệ... được cung cấp.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "e0879f22a5d9c2c1f23b8b531b6d8fc93c66e3e7e27f377e1cc8021194ab4a66",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    }
+  }
+}

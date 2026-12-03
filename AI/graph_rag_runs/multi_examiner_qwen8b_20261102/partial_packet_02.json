@@ -1,0 +1,100 @@
+[
+  {
+    "signature": "579c4f58e89813ef140396ca3f439339ba8ef7cd226a2ca039121c4ccfbb8f5e",
+    "task_id": "AB-01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Đại lượng nào trong định lý Bayes mô tả tri thức về theta trước khi quan sát dữ liệu?",
+    "options": {
+      "A": "𝑃(𝜃|𝐷)",
+      "B": "𝑃(𝐷|𝜃)",
+      "C": "𝑃(𝐷)",
+      "D": "𝑃(𝜃)"
+    }
+  },
+  {
+    "signature": "596dab06e4915384aa56a8d2cdfa078b22a8736c4bd23cf4f9d7273476095991",
+    "task_id": "AB-01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?",
+    "options": {
+      "A": "𝑃(𝜃|𝐷)",
+      "B": "𝑃(𝐷|𝜃)",
+      "C": "𝑃(𝜃)",
+      "D": "𝑃(𝐷)"
+    }
+  },
+  {
+    "signature": "8985cc2841c06e4ee73a7ba42a2c0ce5420fac9f64f4e2553795bfb2da5bab0c",
+    "task_id": "AB-02",
+    "goal": "Diễn giải đúng P(D|theta) trong định lý Bayes.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Trong định lý Bayes, P(D|𝜃) là gì?",
+    "options": {
+      "A": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+      "B": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+      "C": "xác suất tiên nghiệm của biến 𝜃",
+      "D": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D"
+    }
+  },
+  {
+    "signature": "a63e0ec3106c1663b485fb50c69f7f4ea2640dfd866111a70b2ab033221cc5a2",
+    "task_id": "AB-02",
+    "goal": "Diễn giải đúng P(D|theta) trong định lý Bayes.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Trong định lý Bayes, P(D|theta) là gì?",
+    "options": {
+      "A": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+      "B": "xác suất hậu nghiệm của theta khi đã quan sát được tập dữ liệu D",
+      "C": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta",
+      "D": "xác suất tiên nghiệm (Prior) của biến theta"
+    }
+  },
+  {
+    "signature": "f6a13e5e4e903e93a81a993c940717c41b5722acde06897fec88fc6d5446205d",
+    "task_id": "AB-02",
+    "goal": "Diễn giải đúng P(D|theta) trong định lý Bayes.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Trong định lý Bayes, P(D|theta) là gì?",
+    "options": {
+      "A": "xác suất hậu nghiệm của theta khi đã quan sát được tập dữ liệu D",
+      "B": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+      "C": "xác suất tiên nghiệm của biến theta",
+      "D": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta"
+    }
+  },
+  {
+    "signature": "354000cb4a014d1091b572c0e985fbebce6c88accdcd16606090b83735831f05",
+    "task_id": "AB-03",
+    "goal": "Nhận diện xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D được tính bằng biểu thức nào?",
+    "options": {
+      "A": "𝑃(𝜃|𝐷) = 𝑃(𝐷|𝜃) * 𝑃(𝜃) / 𝑃(𝐷)",
+      "B": "𝑃(𝐷) * 𝑃(𝜃)",
+      "C": "𝑃(𝜃) * 𝑃(𝐷|𝜃)",
+      "D": "𝑃(𝐷|𝜃) / 𝑃(𝜃)"
+    }
+  },
+  {
+    "signature": "17f1430797a0e90f47033c92e780e3a7db1619a62f04c97a906aed4cb9bc76ba",
+    "task_id": "AB-03",
+    "goal": "Nhận diện xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D.",
+    "target_bloom": "remember_understand",
+    "source": "[KG-C01]\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D được ký hiệu là gì?",
+    "options": {
+      "A": "𝑃(𝜃)",
+      "B": "𝑃(𝐷|𝜃)",
+      "C": "𝑃(𝐷)",
+      "D": "𝑃(𝜃|𝐷)"
+    }
+  }
+]

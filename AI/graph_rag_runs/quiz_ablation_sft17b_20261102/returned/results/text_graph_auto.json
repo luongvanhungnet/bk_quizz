@@ -1,0 +1,98 @@
+[
+  {
+    "id": "AB-01",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu.\" \n,\"answer\":\"P(θ) là xác suất tiên nghiệm của biến θ\"\n,\"distractors\":[\"P(D) là xác suất tiên nghiệm của biến θ\", \"P(D|θ) là xác suất tiên nghiệm của biến θ\", \"P(θ|D) là xác suất hậu nghiệm của biến θ\"]}"
+  },
+  {
+    "id": "AB-02",
+    "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) là gì?\",\"answer\":\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\",\"distractors\":[\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\" ,\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\" ,\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\" ]}"
+  },
+  {
+    "id": "AB-03",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của 𝜃 sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ) = P(D|θ) * P(θ) / P(D)\",\"P(θ) = P(D|θ) * P(θ) / P(D)\",\"P(θ) = P(D|θ) * P(θ) / P(D)\"]}"
+  },
+  {
+    "id": "AB-04",
+    "raw": "{\"question\":\"Theo định lý Bayes, giá trị của P(θ|D) được tính bằng công thức nào?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\"]}"
+  },
+  {
+    "id": "AB-05",
+    "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, màu trắng biểu diễn gì?\",\"answer\":\"Biến ẩn\",\"distractors\":[\"Biến quan sát được\",\"Biến ẩn\",\"Biến quan sát được\"]}"
+  },
+  {
+    "id": "AB-06",
+    "raw": "{\"question\":\"Theo mô hình PGM, màu trắng biểu diễn gì?\",\"answer\":\"Biến ẩn\",\"distractors\":[\"Biến quan sát được\",\"Màu xám\",\"Màu trắng\"]}"
+  },
+  {
+    "id": "AB-07",
+    "raw": "{\"question\":\"Mô hình đồ thị có hướng và vô hướng khác nhau ở điểm nào?\",\"answer\":\"Mô hình đồ thị có hướng có thể có chiều của cạnh, trong khi mô hình vô hướng không có chiều của cạnh.\",\"distractors\":[\"Mô hình vô hướng có thể có chiều của cạnh, trong khi mô hình có hướng không có chiều của cạnh.\" ,\"Mô hình vô hướng có thể có chiều của cạnh, trong khi mô hình có hướng không có chiều của cạnh.\" ,\"Mô hình vô hướng có thể có chiều của cạnh, trong khi mô hình có hướng không có chiều của cạnh.\"]}"
+  },
+  {
+    "id": "AB-08",
+    "raw": "{\"question\":\"Theo mô hình PGM, số lượng đỉnh là bao nhiêu?\",\"answer\":\"27\",\"distractors\":[\"30\",\"45\",\"60\"]}"
+  },
+  {
+    "id": "AB-09",
+    "raw": "{\"question\":\"Theo tài liệu, yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Các từ xung quanh nó\",\"Các từ xung quanh nó\",\"Các từ xung quanh nó\"]}"
+  },
+  {
+    "id": "AB-10",
+    "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.\\n\\nTrong ví dụ, từ 'một' được dùng để chỉ một vật thể cụ thể. Tuy nhiên, từ 'một' có thể được dùng để chỉ một số lượng không xác định. Ví dụ: 'một người', 'một cái bút', 'một cái cây'. \\n\\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \\n\\nTừ 'một' có thể được dùng để chỉ một vật thể cụ thể. \\n\\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \\n\\nTừ 'một' có thể được dùng để chỉ một vật thể cụ thể. \\n\\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \\n\\nTừ 'một' có thể được dùng để ch\" , \"answer\":\"Một\", \"distractors\":[\"B\", \"C\", \"D\"]}"
+  },
+  {
+    "id": "AB-11",
+    "raw": "{\"question\":\"Theo bạn, từ 'một' có thể được hiểu như thế nào?\" , \"answer\":\"Một\", \"distractors\":[\"Bốn\", \"Ba\", \"Năm\"]}"
+  },
+  {
+    "id": "AB-12",
+    "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nTrong ví dụ trên trang này, người ta đã chọn một cửa sổ ngữ cảnh có kích thước cố định. Hãy xác định số từ của cửa sổ ngữ cảnh được chọn.\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\nA. 27\\nB. 28\\nC. 29\\nD. 30\\nE. 31\\nF. 32\\nG. 33\\nH. 34\\nI. 35\\nJ. 36\\nK. 37\\nL. 38\\nM. 39\\nN. 40\\nO. 41\\nP. 42\\nQ. 43\\nR. 44\\nS. 45\\nT. 46\\nU. 47\\nV. 48\\nW. 49\\nX. 50\\nY. 51\\nZ. 52\\nA. 53\\nB. 54\\nC. "
+  },
+  {
+    "id": "AB-13",
+    "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. Tập từvựng cốđịnh\\nB. Tập từvựng không cố định\\nC. Tập từvựng cốđịnh và không cố định\\nD. Tập từvựng cốđịnh hoặc không cố định\\nE. Tập từvựng cốđịnh\\nF. Tập từvựng không cố định\\nG. Tập từvựng cốđịnh\\nH. Tập từvựng cốđịnh\\nI. Tập từvựng cốđịnh\\nJ. Tập từvựng cốđịnh\\nK. Tập từvựng cốđịnh\\nL. Tập từvựng cốđịnh\\nM. Tập từvựng cốđịnh\\nN. Tập từvựng cốđịnh\\nO. Tập từvựng cốđịnh\\nP. Tập từvựng cốđịnh\\nQ. Tập từvựng cốđịnh\\nR. Tập từvựng cốđịnh\\nS. Tập từvựng cốđịnh\\nT. Tập từvựng cốđịnh\\nU. Tập từvựng cốđịnh\\nV. Tập từvựng cốđịnh\\nW. Tập từvựng cốđịnh\" \n,\"answer\":\"E\"\n,\"distractors\":[\"A\", \"B\", \"C\"]}"
+  },
+  {
+    "id": "AB-14",
+    "raw": "{\"question\":\"Theo mô hình Word2vec, đại lượng nào được dùng để tính xác suất xuất hiện của từ?\",\"answer\":\"Xác suất\",\"distractors\":[\"Xác suất\",\"Xác suất\",\"Xác suất\"]}"
+  },
+  {
+    "id": "AB-15",
+    "raw": "{\"question\":\"Theo tài liệu, phương pháp Word2vec sử dụng đại lượng xác suất để tính toán mối quan hệ giữa các từ trong văn bản. Đâu là một ví dụ cụ thể về điều này?\",\"answer\":\"Các từ trong văn bản được biểu diễn bằng một véctơ.\",\"distractors\":[\"Các từ trong văn bản được biểu diễn bằng một véctơ.\" ,\"Các từ trong văn bản được biểu diễn bằng một véctơ.\" ,\"Các từ trong văn bản được biểu diễn bằng một véctơ.\" ]}"
+  },
+  {
+    "id": "AB-16",
+    "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\" , \"answer\":\"128\", \"distractors\":[\"128\", \"128\", \"128\"]}"
+  },
+  {
+    "id": "AB-17",
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi bởi chương trình chính\",\"Khi chương trình con được gọi bởi chương trình con khác\",\"Khi chương trình con được gọi bởi chương trình con khác.\"]}"
+  },
+  {
+    "id": "AB-18",
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: DL là gì trong bản hoạt động?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller).\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài (SL).\",\"Giá trị trả về của hàm (RV).\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con (RA).\"]}"
+  },
+  {
+    "id": "AB-19",
+    "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động. Trong đó, bản hoạt động nào chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới?\",\"answer\":\"Bản hoạt động chứa giá trị trả về của hàm.\",\"distractors\":[\"Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. (Sai)\",\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. (Sai)\",\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. (Sai)\"]}"
+  },
+  {
+    "id": "AB-20",
+    "raw": "{\"question\":\"Xác định địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"0x1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678\",\"distractors\":[\"0x1234567890123456789012345678901234567890123456789012"
+  },
+  {
+    "id": "AB-21",
+    "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ.\" , \"answer\":\"Giá trị trả về\", \"distractors\":[\"Lệnh tiếp theo\", \"Biến phi cục bộ\", \"Ngữ cảnh\"]}"
+  },
+  {
+    "id": "AB-22",
+    "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Dòng lệnh tiếp theo của RA.\",\"distractors\":[\"Dòng lệnh tiếp theo của SL.\",\"Dòng lệnh tiếp theo của DL.\",\"Dòng lệnh tiếp theo của SL.\"]}"
+  },
+  {
+    "id": "AB-23",
+    "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập.\",\"answer\":\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\",\"distractors\":[\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\",\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\",\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\"]}"
+  },
+  {
+    "id": "AB-24",
+    "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\",\"answer\":\"Không có thông tin.\",\"distractors\":[\"Có thông tin trong tài liệu.\" ,\"Có thông tin trong tài liệu.\" ,\"Có thông tin trong tài liệu.\"]}"
+  }
+]

@@ -1,0 +1,3 @@
+{
+  "raw": "{\"pass\":false,\"issues\":[\"Đáp án 'Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.' không đầy đủ. Vì theo nguồn, 'mô hình Bayes' yêu cầu có 'xác suất tiên nghiệm trên các tham số mô hình', chứ không phải 'prior tham số cho các tham số mô hình' (đây là cách diễn đạt không chính xác).\",\"Câu trả lời đúng phải là: 'Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.' nhưng cần sửa lại thành 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình.' để chính xác với định nghĩa trong nguồn.\"],\"suggestion\":\"Đáp án đúng phải là: 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình.'\"}"
+}

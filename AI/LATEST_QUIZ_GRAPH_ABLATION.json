@@ -1,0 +1,15 @@
+{
+  "run": "D:\\BKQuiz\\AI\\graph_rag_runs\\quiz_ablation_sft17b_20261102",
+  "report": "D:\\BKQuiz\\AI\\graph_rag_runs\\quiz_ablation_sft17b_20261102\\REPORT.md",
+  "model": "Qwen/Qwen3-1.7B",
+  "status": "complete",
+  "quality_mcq": {
+    "text": 1,
+    "graph_auto": 1,
+    "graph_reviewed": 1,
+    "text_graph_auto": 3
+  },
+  "source_answerable": 18,
+  "primary_improvement_supported": false,
+  "serving_changed": false
+}

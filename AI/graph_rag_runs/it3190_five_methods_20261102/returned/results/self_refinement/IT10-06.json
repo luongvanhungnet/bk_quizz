@@ -1,0 +1,24 @@
+{
+  "id": "IT10-06",
+  "method": "self_refinement",
+  "task": {
+    "id": "IT10-06",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn."
+  },
+  "raw": "{\"question\":\"Theo nguồn, điều nào sau đây là đặc điểm khác biệt giữa mô hình Bayes và mô hình biến ẩn?\",\"answer\":\"Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình\",\"distractors\":[\"Mô hình Bayes có ít nhất 1 biến ẩn\",\"Mô hình Bayes là một PGM có chiều trên các cạnh\",\"Mô hình Bayes không có biến ẩn\"],\"explanation\":\"Theo nguồn, mô hình Bayes được xác định là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.\"}",
+  "quiz": {
+    "question": "Theo nguồn, điều nào sau đây là đặc điểm khác biệt giữa mô hình Bayes và mô hình biến ẩn?",
+    "answer": "Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình",
+    "distractors": [
+      "Mô hình Bayes có ít nhất 1 biến ẩn",
+      "Mô hình Bayes là một PGM có chiều trên các cạnh",
+      "Mô hình Bayes không có biến ẩn"
+    ],
+    "explanation": "Theo nguồn, mô hình Bayes được xác định là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

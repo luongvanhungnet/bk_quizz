@@ -1,0 +1,2118 @@
+{
+  "base": {
+    "CLUST-L1-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi kiểm tra đúng trạng thái nhãn của dữ liệu đầu vào trong phân cụm. Đáp án đúng là 'Một tập dữ liệu không có nhãn', trùng với nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng là 'Điểm trung tâm của một cụm' trùng với đáp án được đánh dấu. Kiến thức được hỗ trợ bởi nguồn: 'Mỗi cụm có một điểm trung tâm, được gọi là centroid'. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phân biệt rõ hai mục tiêu như yêu cầu; đáp án đúng chỉ nêu mục tiêu của học không giám sát, không so sánh với học có giám sát. Các phương án nhiễu không thể hiện nhầm lẫn giữa hai loại học, và câu hỏi không dùng ví dụ dữ liệu khách hàng cụ thể."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm: hỏi về mục tiêu của phương pháp phân hoạch nhưng đáp án chỉ đề cập khoảng cách nội cụm, bỏ qua khoảng cách giữa cụm; không khớp với yêu cầu giải thích hai chiều. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi bước nào là bước gán, đáp án đúng là Bước 2.1, nhưng câu hỏi không kiểm tra thao tác thực hiện với từng quan sát ở bước gán như yêu cầu. Các phương án nhiễu là các bước khác của thuật toán, không phải là các lựa chọn sai về cách gán quan sát, nên không thể hiện nhầm lẫn có thể gặp khi thực hiện bước gán."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó chỉ lặp lại yêu cầu thay vì đưa ra câu hỏi trắc nghiệm thực sự. Các phương án không phải là câu trả lời cho một câu hỏi cụ thể, và không có phương án nào đúng theo nghĩa giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau. Không có căn cứ từ nguồn, và các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, không đưa ra đáp án đúng và các phương án nhiễu không liên quan đến yêu cầu tính khoảng cách từ x đến A và B. Không có phương án nào đúng với kết quả (25,17) và cụm B."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về tổng lỗi phân cụm thay vì mức dịch chuyển lớn nhất của tâm; đáp án và giải thích sai, không dựa trên nguồn."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng: đáp án được đánh dấu (A) sai vì tâm thay đổi, và các phương án nhiễu không phản ánh đúng kết quả. Giải thích cũng mâu thuẫn và không chính xác."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không yêu cầu tính toán cụ thể như goal, chỉ hỏi định nghĩa chung về centroid. Đáp án không phải là tọa độ (3,4) như yêu cầu. Các phương án nhiễu không phải là các tọa độ sai có thể gặp khi tính toán."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra các tập hợp cụ thể để chọn, các phương án chỉ là danh sách các điểm mà không phải là cặp tập hợp theo yêu cầu. Đáp án đúng không được xác định rõ ràng, không có phương án nào khớp với đáp án mong đợi. Kiến thức về chính sách gắn cờ không được áp dụng đúng, không có giải thích đầy đủ. Các phương án nhiễu không thể hiện các nhầm lẫn có thể gặp."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra các phương án nhiễu hợp lệ; các lựa chọn chỉ là các cặp tâm tĩnh không phản ánh kết quả tính toán thực tế. Đáp án đúng (A=5, B=0) không khớp với kết quả đúng từ nguồn (lượt 1: A=3.75, B=10; lượt 2: A=0, B=5.875). Giải thích không chính xác và không dựa trên quy tắc cập nhật tâm gần nhất."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu thiết kế: không hỏi về cách xử lý luồng vô hạn với ngân sách lưu trữ hạn chế, không yêu cầu phản hồi cụm ngay, không đề cập cập nhật riêng tâm gần nhất. Nội dung chỉ hỏi về tốc độ học, không có phương án nào đúng theo yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp trong thiết kế yêu cầu."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính lại tâm ở cuối vòng, hay điều kiện dừng đồng thời nhãn và độ dịch chuyển. Đáp án chỉ nêu một điều kiện dừng chung, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi và đáp án đúng thỏa mãn cả ba ràng buộc: hai lượt chạy, hai bộ tâm khác nhau, loại điểm sau ba vòng liên tiếp vượt ngưỡng. Các phương án nhiễu đều sai rõ ràng: một bộ tâm lặp lại, loại sau một lần vượt ngưỡng, hoặc ba lượt chạy. Kiến thức dựa trên nguồn về theo dõi ngoại lai qua nhiều bước lặp và chạy K-means nhiều lần với tâm ngẫu nhiên khác nhau."
+    }
+  },
+  "cpt27": {
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung cụ thể, chỉ là yêu cầu sinh câu hỏi; các phương án giống hệt nhau, không có đáp án đúng và không có phương án nhiễu."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, không có đáp án đúng duy nhất; các phương án nhiễu không phân biệt được và không dựa trên nguồn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về tính chất của hàm L2 thay vì giải thích vì sao hai độ đo có thể cho kết quả gán khác nhau. Đáp án và nhiễu không liên quan đến mục tiêu, không có phương án đúng duy nhất theo yêu cầu."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra không phải là câu trắc nghiệm hoàn chỉnh mà chỉ là danh sách các câu hỏi dạng lựa chọn, không có đáp án đúng và các phương án nhiễu rõ ràng. Không đáp ứng yêu cầu về câu hỏi trắc nghiệm với một đáp án đúng và ba phương án nhiễu."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra giải thích hai chiều thay đổi có lợi; các phương án không phải là giải thích mà là so sánh lợi ích, không có phương án đúng rõ ràng; không dựa trên nguồn; phương án nhiễu không thể hiện nhầm lẫn cụ thể."
+    },
+    "CLUST-L1-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm hoàn chỉnh mà chỉ là mô tả yêu cầu. Đáp án đúng là 'Centroid là điểm trung tâm của một cụm' trùng với gold, nhưng phương án nhiễu thứ hai 'Centroid là giá trị trung bình của tất cả các điểm trong một cụm' cũng đúng về mặt kỹ thuật, gây nhầm lẫn và không đảm bảo duy nhất. Các phương án nhiễu còn lại không cùng loại và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng duy nhất; các phương án không phải là lựa chọn trả lời mà là mô tả quy trình, không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không sinh ra câu trắc nghiệm đúng yêu cầu; nó chỉ liệt kê các bước và có phương án 'Câu hỏi không chính xác' làm đáp án, không có nội dung áp dụng tính khoảng cách và chọn cụm."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra các giá trị cụ thể cho hai lượt, đáp án 'Các tâm là 5 và 5' không đúng với tính toán thực tế (lượt 1: 3.75 và 10; lượt 2: 0 và 5.875). Các phương án nhiễu không phản ánh các nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra tình huống cụ thể về mức dịch chuyển của các tâm, chỉ hỏi chung chung về chính sách dừng. Đáp án không khớp với yêu cầu áp dụng chính sách dừng duy nhất với ngưỡng 0,05 và các giá trị dịch chuyển 0,03, 0,07. Các phương án nhiễu không liên quan đến tình huống và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Đáp án đúng là (3,4) nhưng correct_index lại là 0 ứng với (2,3), nên không duy nhất. Kiến thức về trung bình cộng tọa độ được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai nhưng không thể hiện nhầm lẫn điển hình, và có một phương án trùng với đáp án đúng nhưng bị đánh dấu sai."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung trắc nghiệm thực sự, chỉ yêu cầu sinh câu hỏi; các phương án là các giải pháp từ nguồn, không phải là các lựa chọn trả lời cho một câu hỏi cụ thể; không có đáp án đúng duy nhất và các phương án nhiễu không được thiết kế."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm thực sự mà là yêu cầu sinh câu hỏi, không có đáp án đúng duy nhất và các phương án nhiễu không được xây dựng."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung trắc nghiệm thực sự: các phương án giống hệt nhau và chỉ lặp lại yêu cầu, không có đáp án đúng hay nhiễu có nghĩa."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng và các phương án không phải là lựa chọn trắc nghiệm mà là các giải pháp chung, không đáp ứng yêu cầu."
+    }
+  },
+  "sft_native": {
+    "CLUST-L1-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn, các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng là 'Điểm trung tâm của một cụm', trùng với đáp án vàng. Kiến thức được hỗ trợ bởi nguồn: 'Mỗi cụm có một điểm trung tâm, được gọi là centroid'. Các phương án nhiễu đều sai, khác nghĩa, cùng loại (đều là các khái niệm về điểm trong cụm) và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm: hỏi bước gán quan sát vào cụm. Đáp án đúng là bước 2.1, trùng với đáp án vàng. Các phương án nhiễu là các bước khác của thuật toán, sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi lặp lại yêu cầu, các phương án không phải là ví dụ cụ thể về dữ liệu khách hàng; không đáp ứng yêu cầu."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về thời điểm tối ưu hóa nhưng các phương án lại là các phương pháp phân cụm, không liên quan trực tiếp đến tiêu chí khoảng cách. Đáp án được chọn không có căn cứ từ nguồn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó lặp lại nguyên văn yêu cầu thay vì đặt câu hỏi thực sự. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp, chỉ là các biến thể của cùng một ý."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm áp dụng với số liệu cụ thể, mà là câu hỏi về định nghĩa chung. Không có tính toán khoảng cách hay chọn cụm. Không đáp ứng yêu cầu."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu tính centroid mới nhưng các phương án đưa ra không có đáp án đúng (3,4); đáp án được đánh dấu là (4,4) sai. Kiến thức và quy tắc tính trung bình cộng theo tọa độ được hỗ trợ bởi nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra tình huống cụ thể với hai tâm dịch chuyển 0,03 và 0,07, mà chỉ lặp lại điều kiện hội tụ chung. Các phương án A, B, C, D giống hệt nhau, không có phương án nhiễu hợp lệ. Đáp án không phản ánh quyết định dừng hay tiếp tục dựa trên mức dịch chuyển lớn nhất."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm: không so sánh nhãn trước và sau cập nhật và không phân biệt với việc tâm giữ nguyên. Các phương án không phản ánh đúng kết quả tính toán (nhãn giữ nguyên, tâm đổi thành A=2 và B=8)."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu, không có dữ liệu điểm đến cụ thể. Đáp án và giải thích sai, không tính toán đúng theo quy trình."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không yêu cầu chọn cặp tập bị gắn cờ theo thứ tự chính sách như yêu cầu; các phương án là danh sách các điểm đơn lẻ, không phải cặp tập. Đáp án đúng không khớp với đáp án chuẩn. Kiến thức không được áp dụng đúng: không phân biệt chính sách gắn cờ ngay và sau vòng 3. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi có một đáp án đúng duy nhất và được hỗ trợ bởi nguồn. Tuy nhiên, các phương án nhiễu không cùng loại với đáp án: đáp án là mô tả cập nhật tâm dựa trên điểm hiện tại và điểm mới, trong khi các nhiễu nói về tốc độ học hoặc không thay đổi tâm, không thể hiện nhầm lẫn cụ thể về công thức cập nhật."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: chỉ hỏi điều kiện dừng chung, không đề cập đến việc gán dùng cùng bộ tâm đầu vòng và tính tâm cuối vòng. Đáp án không phải là bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn về các yêu cầu mới."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, phương án đúng thỏa cả ba ràng buộc, các nhiễu vi phạm lần lượt từng ràng buộc và cùng loại."
+    }
+  },
+  "cpt27_sft_native": {
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn mà chỉ lặp lại mục tiêu, các phương án trùng lặp và không có đáp án đúng duy nhất."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Không sinh câu hỏi thực sự, chỉ lặp lại yêu cầu và các lựa chọn giống hệt nhau. Không có nội dung để chấm."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án đúng và duy nhất. Các phương án nhiễu đều sai nhưng không cùng loại và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra giải thích hai chiều thay đổi có lợi của khoảng cách nội cụm và giữa cụm; chỉ hỏi về phương pháp phân cụm. Không có đáp án đúng duy nhất vì câu hỏi không rõ ràng và không dựa trên nguồn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó lặp lại nguyên văn yêu cầu. Các phương án nhiễu trùng lặp và không có nghĩa rõ ràng, không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi lặp lại yêu cầu từ đề bài, không phải câu hỏi thực sự. Các phương án trùng lặp và không có sự phân biệt rõ ràng. Đáp án đúng không duy nhất vì có hai phương án giống hệt nhau."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung cụ thể, chỉ lặp lại yêu cầu. Không có đáp án đúng hay phương án nhiễu có ý nghĩa."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng và các phương án không phải là lựa chọn trả lời mà là các mệnh đề mô tả yêu cầu. Không đáp ứng cấu trúc câu trắc nghiệm."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm: hỏi về đại lượng dùng để quyết định nhưng không đưa ra tình huống cụ thể với hai tâm dịch chuyển 0,03 và 0,07. Đáp án đúng (index 3) là sự kết hợp hai điều kiện, không phản ánh chính sách dừng duy nhất dựa trên mức dịch chuyển lớn nhất. Các phương án nhiễu là các điều kiện hội tụ chung, không phải là các nhầm lẫn có thể gặp khi áp dụng chính sách cụ thể."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: chỉ lặp lại yêu cầu sinh câu hỏi thay vì đưa ra câu hỏi thực sự. Đáp án đúng (2,2) sai vì centroid đúng là (3,4). Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không hoàn chỉnh, thiếu phần hỏi và các phương án không đúng định dạng trắc nghiệm. Không có đáp án đúng rõ ràng."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng yêu cầu nhưng đáp án và giải thích sai. Các phương án nhiễu không phản ánh kết quả tính toán thực tế, không có phương án đúng."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm thực sự mà chỉ lặp lại yêu cầu sinh câu hỏi; các lựa chọn là các đoạn trích từ nguồn, không có đáp án đúng duy nhất và không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có cấu trúc trắc nghiệm hợp lệ: các lựa chọn là trích dẫn nguồn, không phải phương án trả lời cụ thể, không có đáp án đúng rõ ràng. Không đáp ứng yêu cầu sinh câu hỏi trắc nghiệm."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung trắc nghiệm thực sự, chỉ lặp lại yêu cầu; các phương án giống hệt nhau và không có đáp án đúng."
+    }
+  },
+  "cpt27_smoke_1": {
+    "CLUST-L1-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Tương tự câu 1, câu hỏi đúng trọng tâm, đáp án chính xác, các phương án nhiễu hợp lý."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng là 'Điểm trung tâm của một cụm', trùng với đáp án vàng. Kiến thức được hỗ trợ bởi nguồn: 'Mỗi cụm có một điểm trung tâm, được gọi là centroid'. Các phương án nhiễu đều sai, khác nghĩa, cùng loại (đều là các khái niệm về điểm trong cụm) và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi hỏi bước gán quan sát vào cụm, đáp án đúng là bước 2.1, trùng với đáp án vàng. Các phương án nhiễu là các bước khác, sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Tương tự như id 3, câu hỏi chỉ tập trung vào phương pháp phân hoạch, không kiểm tra hai chiều thay đổi của khoảng cách nội cụm và giữa cụm. Đáp án không có căn cứ từ nguồn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Tương tự id 1, câu hỏi lặp lại yêu cầu, không phải câu hỏi thực sự. Các phương án không giải thích lý do, và không có phương án đúng. Không có căn cứ từ nguồn."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ tập trung vào học không giám sát, không phân biệt với học có giám sát. Đáp án đúng là 'Tìm ra các cụm có đặc điểm tương tự nhau' nhưng không có sự so sánh với mục tiêu dự đoán. Các phương án nhiễu không liên quan đến sự phân biệt."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, các phương án không đúng định dạng yêu cầu (chọn cụm và hai giá trị khoảng cách). Đáp án đúng không được xác định rõ ràng, các giá trị khoảng cách không chính xác. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05; không sử dụng dữ kiện hai tâm dịch chuyển 0,03 và 0,07; đáp án và giải thích sai (cho rằng không dừng vì tổng lỗi giảm không đáng kể)."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng cho cụm cụ thể với ba điểm đã cho. Đáp án đúng là phát biểu chung về centroid, không phải tọa độ cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích đúng tình huống, tính toán sai (tâm mới không phải 4 và 6). Các phương án không phản ánh kết quả đúng (nhãn giữ nguyên, tâm đổi thành A=2 và B=8)."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không hoàn chỉnh, thiếu phần hỏi và các phương án không đúng định dạng trắc nghiệm. Không có đáp án đúng rõ ràng."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng yêu cầu nhưng đáp án và giải thích sai. Các phương án nhiễu không phản ánh kết quả tính toán thực tế, không có phương án đúng."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi về tốc độ học trong Online K-means. Đáp án B 'Tốc độ học được điều chỉnh theo thời gian' là đúng và duy nhất, phù hợp với nguồn (dãy hệ số dương thay đổi). Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng (lựa chọn 0) thỏa cả ba ràng buộc. Kiến thức dựa trên nguồn: theo dõi ngoại lai qua nhiều vòng và chạy K-means nhiều lần với tâm khác nhau. Các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp (một lượt, lặp tâm, ngưỡng hai vòng)."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính tâm cuối vòng, và dừng khi đồng thời nhãn không đổi và độ dịch chuyển ≤ epsilon; các phương án không phản ánh đúng đặc tả."
+    }
+  },
+  "sft_repair200": {
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về bước đầu tiên trong quá trình gán quan sát, nhưng đáp án đúng lại là chọn ngẫu nhiên k quan sát (bước khởi tạo), không phải thao tác gán. Đáp án không khớp với yêu cầu kiểm tra bước gán. Các phương án nhiễu không hợp lệ: A và D trùng nhau, B là bước cập nhật tâm, C là đáp án đúng nhưng không được đánh dấu. Không đạt tiêu chí nào."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về định nghĩa cụm, không kiểm tra trạng thái nhãn; phương án C không chính xác theo nguồn và các phương án nhiễu không thể hiện nhầm lẫn về nhãn."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng là 'Điểm trung tâm của một cụm', trùng với đáp án vàng. Kiến thức được hỗ trợ bởi nguồn: 'Mỗi cụm có một điểm trung tâm, được gọi là centroid'. Các phương án nhiễu đều sai, khác nghĩa, cùng loại (đều là các khái niệm về điểm trung tâm) và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, các phương án không phân biệt được mục tiêu tìm nhóm và dự đoán; không có đáp án đúng duy nhất."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi và các phương án không nhất quán: câu hỏi hỏi về tối ưu hóa khoảng cách giữa cụm nhưng các phương án lại kết hợp cả hai loại khoảng cách. Đáp án đúng được đánh dấu là A nhưng nội dung A lại sai so với nguồn (nguồn nói cực đại hóa giữa cụm, cực tiểu hóa nội cụm). Giải thích cũng mâu thuẫn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó lặp lại nguyên văn yêu cầu. Các phương án nhiễu trùng lặp và không có nghĩa rõ ràng, không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi tính khoảng cách giữa A và B, không liên quan đến điểm x và không yêu cầu chọn cụm. Đáp án đưa ra 58 nhưng không có trong các lựa chọn, và câu trả lời bị cắt ngang. Không đáp ứng yêu cầu."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05; không sử dụng dữ kiện hai tâm dịch chuyển 0,03 và 0,07; đáp án và giải thích không phù hợp."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích tình huống cụ thể với dữ liệu {0,4,6,10} và tâm A=0, B=10. Đáp án đúng không khớp với tính toán thực tế (tâm thay đổi thành 2 và 8)."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không yêu cầu tính toán cụ thể với ba điểm đã cho mà chỉ hỏi phương pháp chung; không có đáp án đúng duy nhất vì các phương án A và D giống nhau về nghĩa. Kiến thức về cách tính centroid được hỗ trợ bởi nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra dữ liệu cụ thể (x=4, x=5,5) và không so sánh hai lượt như yêu cầu. Đáp án (0,10) không đúng với tính toán thực tế. Các phương án nhiễu không liên quan và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi 'Có bao nhiêu cặp quan sát bị gắn cờ' nhưng các phương án lại là các cặp cụ thể. Đáp án đưa ra không chính xác theo dữ kiện."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng công thức cập nhật tâm gần nhất trong Online K-means, có một đáp án đúng duy nhất. Kiến thức được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn về dấu hoặc phép toán."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, phương án A thỏa cả ba ràng buộc, các nhiễu vi phạm ràng buộc về số lượt hoặc số vòng liên tiếp."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi điều kiện hội tụ chung của K-means, không đáp ứng yêu cầu mới về bản sửa vòng lặp; các phương án trùng lặp và không có phương án đúng theo đặc tả."
+    }
+  },
+  "sft_theory_v2": {
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm bước gán, đáp án A chính xác theo nguồn. Các phương án nhiễu B, C, D đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp (nhầm bước cập nhật, bước khởi tạo, điều kiện hội tụ)."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án đúng và duy nhất. Phương án nhiễu 'điểm trung bình' có thể gây nhầm lẫn nhưng hai phương án còn lại không cùng loại và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm về trạng thái nhãn, có một đáp án đúng duy nhất, dựa trên nguồn và các phương án nhiễu hợp lý."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ tập trung vào phương pháp phân hoạch, không kiểm tra hai chiều thay đổi của khoảng cách nội cụm và giữa cụm. Đáp án không rõ ràng và không có căn cứ từ nguồn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó lặp lại nguyên văn yêu cầu thay vì đặt câu hỏi thực sự. Các phương án không phải là câu trả lời cho câu hỏi về lý do, và không có phương án nào đúng theo nghĩa giải thích. Không có căn cứ từ nguồn."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, chỉ nêu mục tiêu mà không có tình huống cụ thể. Đáp án đúng là 'Mục tiêu tìm nhóm là để phân loại khách hàng thành các nhóm dựa trên hành vi, trong khi mục tiêu dự đoán là để dự báo giá trị đầu ra mong muốn' nhưng các phương án nhiễu không thể hiện nhầm lẫn điển hình."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng với A, B, x cụ thể. Các phương án là các câu hỏi khác nhau, không phải là lựa chọn trả lời cho một câu hỏi. Không có đáp án đúng duy nhất."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05; không sử dụng dữ kiện hai tâm dịch chuyển 0,03 và 0,07; đáp án và giải thích không phù hợp."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Tương tự câu 1, không có phương án đúng (3,4); đáp án được đánh dấu là (4,4) sai. Kiến thức và quy tắc tính trung bình cộng theo tọa độ được hỗ trợ bởi nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích tình huống cụ thể, chỉ hỏi về thứ tự gán tâm. Các phương án không phản ánh kết quả đúng (nhãn giữ nguyên, tâm đổi thành A=2 và B=8)."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không sử dụng dữ liệu x=4 và x=5,5, không so sánh hai lượt. Đáp án (10,0) sai, giải thích không đúng quy trình cập nhật. Các phương án nhiễu không phù hợp."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không hoàn chỉnh, thiếu phần hỏi và các phương án không đúng định dạng trắc nghiệm. Không có đáp án đúng rõ ràng."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi về cách cập nhật tâm cụm khi điểm mới đến. Đáp án B 'Cập nhật tâm cụm dựa trên điểm hiện tại và điểm mới' là đúng và duy nhất, phù hợp với công thức cập nhật. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng (lựa chọn 1) thỏa cả ba ràng buộc. Kiến thức dựa trên nguồn: theo dõi ngoại lai qua nhiều vòng và chạy K-means nhiều lần với tâm khác nhau. Các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp (một lượt, lặp tâm, ngưỡng hai vòng)."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính tâm cuối vòng, và dừng khi đồng thời nhãn không đổi và độ dịch chuyển ≤ epsilon; các phương án không phản ánh đúng đặc tả."
+    }
+  },
+  "sft_compact50": {
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án đúng và duy nhất. Các phương án nhiễu đều sai nhưng không cùng loại và không thể hiện nhầm lẫn cụ thể, chỉ là các biến thể mơ hồ về 'tập dữ liệu'."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào mà hỏi về định nghĩa cụm; có hai phương án trùng lặp và không có phương án đúng duy nhất."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về bước đầu tiên của thuật toán, không phải thao tác gán quan sát ở bước gán như yêu cầu. Đáp án đúng là bước 1 (chọn hạt nhân), không trùng với đáp án vàng. Các phương án nhiễu không tập trung vào nhầm lẫn khi gán quan sát."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Các phương án trùng lặp hoàn toàn, không có sự phân biệt; câu hỏi không rõ ràng."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi lặp lại chính nội dung trong nguồn mà không yêu cầu giải thích. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp, chỉ là các tổ hợp khác nhau của hai tiêu chí."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó lặp lại nguyên văn yêu cầu và trích dẫn nguồn. Các phương án nhiễu trùng lặp và không có nghĩa rõ ràng, không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi cách tính khoảng cách giữa A và B, không phải gán điểm x vào cụm. Đáp án 100 không khớp với tính toán thực tế (58). Các phương án nhiễu không liên quan và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng: tính toán sai (tâm mới là 2 và 8, không phải 4 và 6). Các phương án không phản ánh đúng kết quả so sánh nhãn và tâm."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi có nhắc đến hai tâm dịch chuyển 0,03 và 0,07 nhưng các phương án trả lời không rõ ràng và không đúng với chính sách: đáp án đúng (index 0) là 'Không dừng phân cụm' nhưng giải thích lại nói 'dừng phân cụm', mâu thuẫn. Các phương án nhiễu không thể hiện các nhầm lẫn có thể gặp (như dùng giá trị nhỏ nhất, trung bình)."
+    },
+    "CLUST-L3-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng yêu cầu, có một đáp án đúng duy nhất (3,4) và trùng với đáp án đánh dấu. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Tuy nhiên, các phương án nhiễu (2,3), (4,5), (5,6) không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi 'Có bao nhiêu cặp quan sát bị gắn cờ' nhưng các phương án lại là các cặp cụ thể. Đáp án đưa ra không chính xác theo dữ kiện."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đầy đủ, thiếu dữ liệu điểm đến. Các phương án trùng lặp, không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về cách Online K-means cải thiện K-means, nhưng đáp án được chọn (correct_index=0) là 'Không thể xử lý dữ liệu lớn' - đây là nhược điểm của K-means, không phải cải thiện; các lựa chọn không phải là phương án nhiễu hợp lệ vì không cùng loại và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: chỉ hỏi điều kiện hội tụ chung, không đề cập đến việc gán dùng cùng bộ tâm đầu vòng và tính tâm cuối vòng. Các lựa chọn trùng lặp và không có đáp án đúng duy nhất. Không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Các phương án trùng lặp nội dung, không có phương án nhiễu thực sự; câu hỏi không yêu cầu cấu hình cụ thể."
+    }
+  },
+  "repair200_lr2e5_step50": {
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án đúng và duy nhất. Các phương án nhiễu đều sai nhưng không cùng loại với đáp án và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về định nghĩa cụm, không kiểm tra trạng thái nhãn; phương án D không chính xác theo nguồn và các phương án nhiễu không thể hiện nhầm lẫn về nhãn."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi liệt kê các bước và hỏi tất cả các bước trên, không kiểm tra cụ thể thao tác gán quan sát. Đáp án đúng là 'Tất cả các bước trên', không trùng với đáp án vàng. Các phương án nhiễu không phải là các lựa chọn sai về cách gán."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi và đáp án sai về mặt kiến thức: khoảng cách giữa các cụm cần được tối đa hóa, không phải tối thiểu hóa. Giải thích mâu thuẫn với nguồn."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về điều gì có thể xảy ra khi chọn hàm khoảng cách khác nhau, nhưng các phương án không giải thích lý do. Phương án B không chính xác vì 'không ổn định' không phải là lý do cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp. Không có căn cứ từ nguồn."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phân biệt rõ hai mục tiêu, chỉ hỏi ví dụ về dữ liệu khách hàng. Đáp án đúng là 'Một tập dữ liệu không có nhãn, được sử dụng để học một hàm phân cụm' nhưng câu hỏi không yêu cầu ghép mục tiêu với phương pháp. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể giữa hai mục tiêu."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi khoảng cách giữa A và x, không yêu cầu chọn cụm và hai giá trị khoảng cách như yêu cầu. Đáp án đúng là 25 nhưng không có phương án nhiễu hợp lệ (chỉ có một đáp án đúng và ba phương án sai nhưng không phản ánh nhầm lẫn có thể gặp). Không đáp ứng yêu cầu."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05; không sử dụng dữ kiện hai tâm dịch chuyển 0,03 và 0,07; đáp án và giải thích sai (cho rằng 0,07 không vượt quá 0,05)."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu tính centroid mới nhưng các phương án đưa ra không có đáp án đúng (3,4); đáp án được đánh dấu là (2,2) sai. Kiến thức và quy tắc tính trung bình cộng theo tọa độ được hỗ trợ bởi nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh nhãn trước và sau cập nhật, không phân biệt với việc tâm giữ nguyên. Các phương án không phản ánh kết quả đúng (nhãn giữ nguyên, tâm đổi thành A=2 và B=8)."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không cung cấp dữ liệu cụ thể, không so sánh hai lượt. Đáp án (10,0) sai, giải thích mơ hồ. Các phương án nhiễu không liên quan đến tính toán thực tế."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu chọn một quan sát duy nhất, không phải cặp tập bị gắn cờ theo thứ tự chính sách. Đáp án đúng không khớp với đáp án chuẩn. Giải thích không đầy đủ và không áp dụng đúng chính sách gắn cờ sau vòng 3. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm: khi điểm mới đến, cập nhật tâm gần nhất. Đáp án A đúng và duy nhất. Các phương án nhiễu B, C, D đều sai, khác nghĩa, cùng loại (hành động) và thể hiện nhầm lẫn có thể gặp (tính độ lệch, tăng tốc độ học, không thay đổi tâm)."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Phương án A và C giống hệt nhau, B và D giống hệt nhau; không có phương án nhiễu hợp lệ; câu hỏi không đưa ra cấu hình cụ thể."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi điều kiện hội tụ chung của K-means, không đáp ứng yêu cầu mới về bản sửa vòng lặp; các phương án không phản ánh đúng đặc tả."
+    }
+  },
+  "sft_minimal100": {
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án đúng và duy nhất. Các phương án nhiễu đều sai nhưng không cùng loại và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về phân cụm là gì, không kiểm tra trạng thái nhãn; các phương án không dựa trên nguồn và không có phương án đúng duy nhất."
+    },
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi hỏi bước nào được gọi là bước gán, đáp án đúng là bước 2.1, trùng với đáp án vàng. Các phương án nhiễu là các bước khác, sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi trực tiếp kiểm tra hai chiều thay đổi có lợi theo nguồn. Đáp án đúng duy nhất là phương án 0, trùng với đáp án được đánh dấu. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nó hỏi về loại hàm khoảng cách cụ thể thay vì giải thích vì sao hai độ đo có thể cho kết quả gán khác nhau. Đáp án không được hỗ trợ bởi nguồn, và các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi mục tiêu của phân cụm, không phân biệt với học có giám sát. Đáp án đúng là 'Tìm ra các nhóm người dùng có hành vi tương tự nhau' nhưng không có sự so sánh với mục tiêu dự đoán. Các phương án nhiễu không liên quan đến sự phân biệt."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về bước 2.1 chung, không áp dụng với A, B, x. Đáp án đúng không phải là kết quả tính toán cụ thể. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05; không sử dụng dữ kiện hai tâm dịch chuyển 0,03 và 0,07; các phương án trùng lặp và không liên quan."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu tính centroid mới nhưng các phương án đưa ra không có đáp án đúng (3,4); đáp án được đánh dấu là (2,2) sai. Kiến thức và quy tắc tính trung bình cộng theo tọa độ được hỗ trợ bởi nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: chỉ hỏi chung về điều kiện hội tụ, không phân tích tình huống cụ thể. Các phương án trùng lặp và không có phương án đúng theo tính toán."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi công thức cập nhật, không so sánh hai thứ tự như yêu cầu. Đáp án đúng nhưng không đáp ứng mục tiêu. Các phương án nhiễu là biến thể của công thức, có thể gây nhầm lẫn nhưng không liên quan đến tình huống so sánh."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu chọn cặp nào bị gắn cờ nhưng các phương án là các cặp điểm đơn lẻ, không phải cặp tập. Đáp án đúng không khớp với đáp án chuẩn. Giải thích sai: cho rằng cả A và B đều có khoảng cách lớn hơn 10 ở cả ba vòng, nhưng A có vòng 2 là 8. Phương án nhiễu không phù hợp."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng duy nhất: phương án đúng được đánh dấu là 'Không thể làm việc khi dữ liệu quá lớn (big data)' nhưng đây là nhược điểm của K-means, không phải cải thiện của Online K-means. Nội dung không phù hợp với yêu cầu thiết kế cho luồng vô hạn. Các phương án nhiễu cũng không đạt yêu cầu."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi điều kiện hội tụ chung từ nguồn, không phải bản sửa cho vòng lặp theo yêu cầu mới. Các lựa chọn trùng lặp và không có đáp án đúng duy nhất. Không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đặt ra ràng buộc ngân sách hai lượt và hai bộ tâm khác nhau; các phương án là trích dẫn nguồn, không phải cấu hình cụ thể; không có phương án nhiễu hợp lệ."
+    }
+  },
+  "cpt27_smoke_2": {
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm bước gán, đáp án đúng là bước 2.1, các phương án nhiễu là các bước khác của thuật toán, đều sai và cùng loại."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phân biệt rõ hai mục tiêu, đáp án không chính xác theo nguồn; phương án nhiễu không phù hợp."
+    },
+    "CLUST-L1-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án đúng duy nhất là 'Một tập dữ liệu không có nhãn', các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi lặp lại yêu cầu thay vì đặt câu hỏi thực sự. Đáp án chỉ nêu chung chung 'do cách tính toán khác nhau' mà không giải thích cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi rõ ràng, đáp án đúng là 'Điểm trung tâm của một cụm' dựa trên nguồn. Tuy nhiên, phương án nhiễu 'Điểm trung bình của tất cả các điểm trong cụm' cũng có thể được coi là đúng vì centroid thường được tính là trung bình, gây nhầm lẫn. Các phương án nhiễu khác không cùng loại và không thể hiện nhầm lẫn điển hình."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ tập trung vào phương pháp phân hoạch và mục tiêu tối ưu hóa, không kiểm tra khả năng giải thích hai chiều thay đổi có lợi của khoảng cách nội cụm và giữa cụm. Đáp án đúng không chính xác vì mục tiêu chính của phân hoạch là tối ưu hóa cả khoảng cách nội cụm và giữa cụm, không chỉ riêng khoảng cách bên trong. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không hoàn chỉnh, các phương án không liên quan đến việc gán điểm x vào cụm; tính toán khoảng cách sai và không có đáp án đúng duy nhất."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng; các phương án không phản ánh đúng kết quả tính toán (nhãn giữ nguyên, tâm đổi thành A=2 và B=8), và giải thích bị cắt cụt."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không áp dụng bước cập nhật centroid cho cụm cụ thể như yêu cầu, chỉ hỏi chung về định nghĩa. Không có đáp án đúng duy nhất vì câu hỏi không có dữ liệu cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm: hỏi về chính sách dừng duy nhất nhưng lại dùng tổng lỗi phân cụm, trong khi yêu cầu là mức dịch chuyển lớn nhất của các tâm. Đáp án và giải thích không khớp với dữ kiện (0,03 và 0,07). Các phương án nhiễu không liên quan đến ngưỡng 0,05."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra các giá trị cụ thể cho cặp tâm cuối; các phương án đều không khớp với kết quả đúng (lượt 1: 3,75 và 10; lượt 2: 0 và 5,875). Đáp án được chọn (A=5, B=0) là sai, và giải thích không đúng với quy trình cập nhật."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi thứ tự các tập điểm thay vì cặp tập bị gắn cờ theo hai chính sách. Đáp án không phải là cặp tập đúng. Các phương án nhiễu không phải là các tập hợp điểm mà là các chuỗi thứ tự, không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi rõ ràng, có đáp án đúng duy nhất thỏa cả ba ràng buộc; các phương án nhiễu sai hợp lý và cùng loại."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc cập nhật tâm theo lô, điều kiện dừng đồng thời, và các phương án nhiễu không thể hiện nhầm lẫn liên quan."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi về tốc độ học trong Online K-means có một đáp án đúng duy nhất là 'Tốc độ học được điều chỉnh theo thời gian', phù hợp với nguồn. Tuy nhiên, các phương án nhiễu không thể hiện các nhầm lẫn có thể gặp và không cùng loại với đáp án; chúng chỉ là các phát biểu chung chung, không phải là các lựa chọn sai rõ ràng."
+    }
+  },
+  "cpt27_step_375": {
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung cụ thể, các phương án giống hệt nhau, không có đáp án đúng và không kiểm tra kiến thức."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, không có đáp án đúng duy nhất; các phương án nhiễu không thể hiện nhầm lẫn cụ thể."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm kiểm tra kiến thức; nó chỉ liệt kê các câu hỏi có thể có và không có đáp án đúng duy nhất."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về tính đối xứng của hàm L2 thay vì giải thích vì sao hai độ đo có thể cho kết quả gán khác nhau. Đáp án không trả lời câu hỏi yêu cầu. Các phương án nhiễu không liên quan đến nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng vì chỉ lặp lại yêu cầu 'Hỏi về ý nghĩa của centroid trong K-means.' thay vì đặt câu hỏi cụ thể. Đáp án đúng là 'Centroid là điểm trung tâm của một cụm.' nhưng phương án nhiễu 'Centroid là giá trị trung bình của tất cả các điểm trong một cụm.' cũng có thể được coi là đúng vì centroid thường được tính là trung bình các điểm, gây nhầm lẫn. Các phương án nhiễu khác không cùng loại và không thể hiện nhầm lẫn điển hình."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, chỉ là yêu cầu sinh câu hỏi chứ không phải câu hỏi thực sự. Các phương án không liên quan đến việc giải thích hai chiều thay đổi có lợi của khoảng cách nội cụm và giữa cụm. Đáp án đúng không được xác định rõ ràng và không có căn cứ từ nguồn."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không thực sự sinh ra câu trắc nghiệm áp dụng bước gán tâm; thay vào đó liệt kê các bước và chọn 'Câu hỏi không chính xác' làm đáp án, không có phương án đúng duy nhất theo yêu cầu."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng rõ ràng; các phương án không phải là lựa chọn trả lời mà là các bước thực hiện, không đáp ứng yêu cầu so sánh chính xác."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu tính centroid mới cho ba điểm (0,4),(3,1),(6,7). Đáp án đúng phải là (3,4) nhưng correct_index lại là 0 ứng với (2,3) sai. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đầy đủ, chỉ lặp lại yêu cầu mà không có dữ kiện cụ thể. Các phương án không phải là quyết định dừng/tiếp tục mà là các điều kiện dừng chung, không đáp ứng yêu cầu về đại lượng dùng để quyết định."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra các giá trị cụ thể cho cặp tâm cuối; các phương án đều không khớp với kết quả đúng (lượt 1: 3,75 và 10; lượt 2: 0 và 5,875). Đáp án được chọn (5 và 5) là sai, và giải thích không đúng với quy trình cập nhật."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: chỉ yêu cầu sinh câu trắc nghiệm dựa trên nguồn, không có tình huống so sánh chính sách gắn cờ. Đáp án không phải là cặp tập bị gắn cờ theo thứ tự chính sách. Các phương án nhiễu không liên quan đến dữ liệu đã cho."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm hoàn chỉnh; các phương án là trích dẫn nguồn, không có đáp án đúng duy nhất và không thỏa ràng buộc."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung trắc nghiệm thực sự: các phương án giống hệt nhau và không phản ánh yêu cầu của đề bài."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm với một đáp án đúng duy nhất; nó yêu cầu sinh câu hỏi thay vì đưa ra câu hỏi cụ thể. Các phương án không phải là lựa chọn trả lời cho một câu hỏi rõ ràng, và không có đáp án đúng duy nhất được xác định."
+    }
+  },
+  "repair200_lr2e5_step25": {
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phân biệt rõ hai mục tiêu bằng ví dụ dữ liệu khách hàng như yêu cầu; đáp án 'Học không giám sát' không chính xác vì mục tiêu tìm nhóm cụ thể là phân cụm, và câu hỏi không đưa ra tình huống so sánh hai kho dữ liệu."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng; các lựa chọn đều bị đánh dấu sai, không có phương án nào trả lời đúng câu hỏi. Không đạt tiêu chí unique, grounded, distractors."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào như yêu cầu; các phương án nhiễu không rõ ràng và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án A trùng với đáp án đúng; kiến thức về centroid được hỗ trợ bởi nguồn; ba phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án sai: khoảng cách giữa các cụm cần được tối đa hóa, không phải tối thiểu hóa. Do đó không đạt unique và grounded. Các phương án nhiễu cũng không thể hiện nhầm lẫn có thể gặp vì dựa trên hiểu sai."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: tính khoảng cách giữa hai tâm A và B thay vì gán điểm x vào cụm và tính khoảng cách từ x đến A, B. Đáp án đưa ra không khớp với tính toán (58 không có trong các lựa chọn) và có sự nhầm lẫn trong giải thích."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra ngưỡng cụ thể 0,05 và không nêu rõ chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm. Đáp án đúng được đưa ra là 'Dừng phân cụm' nhưng giải thích lại nói 'phân cụm tiếp tục', mâu thuẫn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn, đáp án đúng được đánh dấu là (2,3) (correct_index: 0), không khớp với tính toán. Do đó không đạt tiêu chí unique. Kiến thức và quy tắc tính trung bình cộng được hỗ trợ bởi nguồn, dữ kiện phù hợp, nên grounded đạt. Các phương án nhiễu: (2,3), (4,5), (5,6) đều sai, khác nghĩa, cùng loại, nhưng không thể hiện nhầm lẫn có thể gặp rõ ràng (ví dụ: (4,3) là hoán vị tọa độ, (9,12) là tổng), nên distractors không đạt."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi 'điều gì có thể xảy ra' thay vì giải thích vì sao; đáp án đúng là 'Các cụm sẽ được phân chia theo cách khác' không trực tiếp trả lời vì sao. Các phương án nhiễu quá chung chung, không thể hiện nhầm lẫn cụ thể."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra dữ liệu cụ thể (x=4, x=5,5) và không tính toán cặp tâm cuối; các phương án không liên quan đến kết quả đúng, không có phương án nào đúng."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu thiết kế: không đề cập đến giới hạn lưu trữ, gán ngay, hay chỉ cập nhật tâm gần nhất. Đáp án A chỉ nêu công thức cập nhật mà không mô tả đầy đủ quy trình. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ yêu cầu chọn một quan sát được gắn cờ ở vòng 3, trong khi yêu cầu gốc là chọn cặp tập bị gắn cờ theo thứ tự chính sách. Đáp án đúng chỉ là B, không phải cặp {A,B} và {B}. Các phương án nhiễu không phù hợp vì chỉ có một lựa chọn đúng duy nhất, không phải cặp tập. Câu hỏi không đáp ứng đúng yêu cầu về so sánh hai chính sách."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng rõ ràng; các phương án A, B, C, D không được phân biệt đúng sai một cách nhất quán, và không có phương án nào được đánh dấu là đáp án. Nội dung không đầy đủ để đánh giá tính duy nhất, căn cứ và chất lượng nhiễu."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính tâm cuối vòng, hay điều kiện dừng đồng thời nhãn không đổi và độ dịch chuyển ≤ epsilon. Nội dung chỉ hỏi chung về điều kiện hội tụ K-means, không có phương án đúng duy nhất theo đặc tả."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh nhãn trước và sau cập nhật, không phân biệt tâm giữ nguyên; các phương án không phản ánh đúng quá trình K-means (điểm 10 luôn thuộc cụm B, không có lần cập nhật thứ ba)."
+    }
+  },
+  "repair200_lr5e5_step50": {
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn, các phương án nhiễu đều sai và cùng loại."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào như yêu cầu; các phương án trùng lặp và không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không được sinh ra đúng yêu cầu: nội dung câu hỏi chỉ lặp lại yêu cầu, các phương án trùng lặp và không phải là câu trả lời hợp lệ, không có đáp án đúng duy nhất, không dựa trên nguồn để giải thích, và không có phương án nhiễu có ý nghĩa."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, đáp án đúng (chỉ số 3) là 'Các cụm có khoảng cách nhỏ và khoảng cách bên trong nhỏ' nhưng theo nguồn thì khoảng cách giữa các cụm cần cực đại hóa (lớn), nên đáp án này sai. Các phương án nhiễu cũng không thể hiện nhầm lẫn hợp lý."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không yêu cầu phân biệt rõ ràng giữa hai mục tiêu; các phương án không phải là các lựa chọn loại trừ lẫn nhau và không có đáp án đúng duy nhất rõ ràng. Không có căn cứ từ nguồn cho các phương án cụ thể."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm với một đáp án đúng và ba phương án nhiễu; nó là một câu hỏi mở về các bước thực hiện. Không có đáp án đúng duy nhất được xác định rõ ràng, và các phương án không phải là các lựa chọn trắc nghiệm. Do đó, không đạt các tiêu chí."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng và các phương án nhiễu; chỉ lặp lại yêu cầu tính toán, không đưa ra lựa chọn trắc nghiệm."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: yêu cầu áp dụng bước gán tâm với các điểm cụ thể, nhưng câu hỏi chỉ hỏi thuật ngữ. Không có tính toán khoảng cách, không có đáp án đúng duy nhất theo yêu cầu (đáp án 'Các hạt nhân' không phải là kết quả tính toán). Không có phương án nhiễu liên quan đến nhầm lẫn tính toán."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra dữ liệu cụ thể (x=4, x=5,5) và không tính toán cập nhật tâm theo yêu cầu; đáp án và giải thích không khớp với quy trình Online K-means, các phương án nhiễu không phản ánh nhầm lẫn có thể gặp."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra đáp án đúng theo yêu cầu: đáp án đúng phải là 'Nhãn giữ nguyên, tâm đổi thành A=2 và B=8', nhưng câu trả lời đúng trong ứng viên là 'Các điểm trung tâm thay đổi, và có sự thay đổi về nhãn của các quan sát' (sai vì nhãn không thay đổi). Giải thích cũng không chính xác. Các phương án nhiễu không thể hiện các nhầm lẫn cụ thể về nhãn và tâm như yêu cầu."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng định dạng trắc nghiệm: không có đáp án đúng duy nhất, các phương án không phải là câu trả lời cho câu hỏi, và không có phương án nhiễu hợp lệ. Nội dung không phản ánh đúng chính sách dừng dựa trên mức dịch chuyển lớn nhất."
+    },
+    "CLUST-L5-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng công thức cập nhật tâm gần nhất trong Online K-means, có một đáp án đúng duy nhất trùng với nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn về dấu hoặc phép toán."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không yêu cầu xác định hai tập điểm bị gắn cờ theo hai chính sách khác nhau; các phương án chỉ là cặp tên điểm, không phải cặp tập hợp. Đáp án đúng không khớp với yêu cầu của đề gốc. Giải thích sai: A không có khoảng cách lớn hơn 10 ở cả ba vòng (vòng 2 là 8), nên không thể gắn cờ sau vòng 3. Phương án nhiễu không thể hiện các nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi có 4 phương án nhưng 3 phương án nhiễu giống hệt nhau về nội dung (chỉ khác số vòng liên tiếp: hai vòng so với ba vòng), không thể hiện các nhầm lẫn khác nhau và không đảm bảo tính phân biệt. Đáp án đúng trùng với một phương án nhưng do các phương án nhiễu trùng lặp nên không đạt tiêu chí unique. Kiến thức và quy tắc được hỗ trợ bởi nguồn (theo dõi ngoại lai qua nhiều bước lặp, chạy K-means nhiều lần với tâm khác nhau)."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính lại tâm ở cuối vòng, và dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất ≤ epsilon. Các phương án chỉ lặp lại điều kiện hội tụ cũ từ nguồn, không có phương án đúng theo đặc tả mới. Do đó không có đáp án duy nhất đúng, không grounded theo yêu cầu, và các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới."
+    }
+  },
+  "Distillation_v0": {
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi có các phương án trùng lặp (A, B, D đều là 'Khoảng cách giữa các cụm'), không có phương án nhiễu hợp lệ; không kiểm tra giải thích hai chiều như yêu cầu."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án đúng là A, trùng với đáp án được đánh dấu. Kiến thức về centroid là điểm trung tâm của cụm được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, lặp lại mục tiêu thay vì đưa tình huống cụ thể; đáp án B không phân biệt được với mục tiêu dự đoán; các phương án nhiễu không thể hiện nhầm lẫn điển hình."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về khả năng thay thế bằng độ đo tương đồng thay vì giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau. Đáp án B không trực tiếp trả lời câu hỏi mục tiêu. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến thứ tự gần xa."
+    },
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi kiểm tra bước gán, đáp án đúng là 'Gán quan sát vào cụm có tâm gần nhất' trùng với nội dung nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào như yêu cầu; đáp án A không chính xác vì cụm là tập các quan sát tương tự nhau, không phải 'cùng một đặc điểm'; các phương án nhiễu không thể hiện nhầm lẫn về nhãn."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không áp dụng tình huống cụ thể với A=(1,2), B=(8,5), x=(4,6) như yêu cầu; chỉ hỏi chung về bước gán tâm. Các phương án nhiễu trùng lặp và không thể hiện nhầm lẫn tính toán."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Đáp án đúng trong câu hỏi là (3,3) nhưng giải thích lại tính ra (3,4), mâu thuẫn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không dùng dữ liệu 4 và 5,5, đáp án và giải thích sai, các phương án nhiễu không liên quan."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng: các lựa chọn chỉ là A, B, C, D thay vì các cặp tập hợp; giải thích sai (A không bị gắn cờ theo chính sách 1 vì 14>10, và theo chính sách 2 thì A không bị gắn cờ vì không phải cả ba vòng đều >10)."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không hoàn chỉnh, không có đủ 4 phương án và đáp án đúng không rõ ràng; không thể đánh giá các tiêu chí."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không áp dụng đúng chính sách dừng: dùng ngưỡng 0,05 nhưng lại so sánh cả hai giá trị 0,03 và 0,07 với ngưỡng và kết luận dừng, trong khi 0,07 > 0,05 nên phải tiếp tục. Đáp án đúng không trùng với đáp án của bài sinh. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích hai dấu hiệu hội tụ sau một vòng K-means một chiều với dữ liệu cụ thể, không so sánh nhãn trước và sau cập nhật, không phân biệt với việc tâm giữ nguyên. Câu hỏi chỉ hỏi chung về điều kiện hội tụ, không có tính toán cụ thể. Đáp án đưa ra không khớp với câu hỏi (đáp án A nhưng câu hỏi hỏi điều kiện hội tụ, trong khi đáp án đúng phải là D). Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp trong tình huống cụ thể."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc cập nhật tâm sau mỗi điểm hay cuối vòng, không yêu cầu dừng khi nhãn không đổi và độ dịch chuyển ≤ epsilon. Đáp án đúng chỉ là điều kiện hội tụ chung từ nguồn, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn về yêu cầu mới."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu thiết kế: không mô tả tình huống luồng vô hạn với ngân sách lưu trữ hạn chế, không yêu cầu phản hồi ngay hay cập nhật riêng tâm gần nhất. Đáp án đúng C chỉ nêu đặc điểm chung, không phải phương án hành động cụ thể. Phương án D có thể gây nhầm lẫn vì cũng đúng một phần (cập nhật khi có dữ liệu mới) nhưng không đủ chi tiết. Các phương án nhiễu A, B là đặc điểm của K-means thường, không cùng loại với đáp án C về mặt hành động. Do đó unique=0, distractors=0. grounded=1 vì nội dung dựa trên nguồn."
+    }
+  },
+  "Distillation_v2": {
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra giải thích hai chiều như yêu cầu; các phương án nhiễu trùng lặp và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phân biệt rõ mục tiêu tìm nhóm và dự đoán; đáp án đúng (A) lại nói 'cụm có nhãn' là sai so với nguồn (phân cụm dữ liệu không nhãn)."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng mục tiêu: hỏi về loại khoảng cách thay vì thao tác gán. Đáp án đúng không trùng với gold (gold: 'Cụm có tâm gần quan sát nhất', candidate: 'Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Euclid'). Các phương án nhiễu chỉ khác nhau về loại khoảng cách, không thể hiện nhầm lẫn về quy tắc gán."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi và đáp án đúng, nhưng phương án nhiễu 'Giá trị trung bình của tất cả các điểm trong cụm' có thể bị coi là đúng vì centroid thường được tính là trung bình các điểm, gây nhập nhằng."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi và các phương án không rõ ràng, đáp án C chỉ lặp lại câu hỏi, không giải thích. Không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào như yêu cầu, mà hỏi định nghĩa cụm. Đáp án 'cùng đặc điểm' không chính xác theo nguồn (cụm là tập quan sát tương tự nhau theo một ý nghĩa, đánh giá nào đó, không phải 'cùng đặc điểm'). Các phương án nhiễu không thể hiện nhầm lẫn về nhãn."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự, dữ liệu không khớp, đáp án và giải thích không liên quan đến Online K-means."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra quyết định đúng theo chính sách dừng duy nhất (mức dịch chuyển lớn nhất không vượt quá 0,05). Các phương án đều không chính xác và không phản ánh đúng quy tắc."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ yêu cầu tính khoảng cách bình phương tới A, không yêu cầu chọn cụm và hai giá trị theo thứ tự A, B như yêu cầu. Đáp án đưa ra là 25 nhưng không có lựa chọn đúng vì các lựa chọn đều là số đơn lẻ, không phải cặp giá trị và cụm. Không đáp ứng yêu cầu."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi về dấu hiệu hội tụ chung thay vì phân tích cụ thể dữ liệu {0,4,6,10} với hai tâm A=0, B=10 và so sánh nhãn/tâm. Đáp án không khớp với gold (đáp án đúng là 'Giảm không đáng kể về tổng lỗi phân cụm' nhưng gold yêu cầu 'Nhãn giữ nguyên, tâm đổi thành A=2 và B=8')."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đầy đủ, thiếu các phương án lựa chọn và đáp án; không thể xác định câu trả lời đúng duy nhất. Kiến thức không được hỗ trợ vì câu hỏi không hoàn chỉnh. Không có phương án nhiễu để đánh giá."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4), và đáp án được đánh dấu là 0 tương ứng với (2,2) là sai. Do đó không có phương án đúng duy nhất trùng với đáp án. Kiến thức và quy tắc tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai nhưng không có phương án đúng, nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: chỉ hỏi điều kiện hội tụ chung, không có các yêu cầu cụ thể về cập nhật tâm và dừng đồng thời. Các phương án nhiễu không rõ ràng và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu thiết kế: không đề cập đến ngân sách lưu trữ, gán ngay, cập nhật riêng tâm gần nhất với tốc độ học. Đáp án đúng không khớp với yêu cầu (chọn B là đặc điểm chung, không phải quy trình cụ thể)."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án duy nhất: phương án 3 và 4 giống hệt nhau, đều được cho là đúng. Không đạt tính duy nhất. Kiến thức không được hỗ trợ đầy đủ: nguồn không đề cập ngân sách hai lượt hay ngưỡng ba vòng liên tiếp. Các phương án nhiễu không phân biệt được vì có hai phương án trùng lặp."
+    }
+  },
+  "Distillation_v1": {
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi có lỗi: các phương án A và B giống nhau, không có phương án nhiễu hợp lệ; không kiểm tra giải thích hai chiều."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi mục tiêu học không giám sát, không phân biệt với dự đoán; phương án B là mục tiêu học có giám sát nhưng không được đặt trong ngữ cảnh so sánh."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Tương tự id 1: câu hỏi không đúng mục tiêu, đáp án không trùng với gold, và các phương án nhiễu không phù hợp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án duy nhất đúng theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng duy nhất: các phương án A và B đều có thể đúng, và câu hỏi không rõ ràng. Không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào. Đáp án 'cùng giá trị đầu ra hoặc đánh giá theo một ý nghĩa nhất định' không đúng với nguồn (cụm là tập quan sát tương tự nhau, không liên quan đến giá trị đầu ra). Các phương án nhiễu không liên quan đến nhãn."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không dùng dữ liệu đã cho, đáp án và giải thích không liên quan đến Online K-means."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không sử dụng dữ liệu dịch chuyển cụ thể để quyết định theo chính sách dừng duy nhất. Đáp án đúng không phản ánh quy tắc dùng mức dịch chuyển lớn nhất so với ngưỡng."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về phương pháp gán tâm nói chung, không áp dụng với dữ liệu cụ thể A=(1,2), B=(8,5), x=(4,6). Không yêu cầu tính toán khoảng cách bình phương."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích dữ liệu cụ thể, không so sánh nhãn và tâm. Đáp án không khớp với gold. Các phương án nhiễu không liên quan đến tình huống."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đầy đủ, thiếu các phương án lựa chọn và đáp án; không thể xác định câu trả lời đúng duy nhất. Kiến thức không được hỗ trợ vì câu hỏi không hoàn chỉnh. Không có phương án nhiễu để đánh giá."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4), và đáp án được đánh dấu là 0 tương ứng với (2,2) là sai. Do đó không có phương án đúng duy nhất trùng với đáp án. Kiến thức và quy tắc tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai nhưng không có phương án đúng, nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính tâm cuối vòng, hay dừng khi nhãn không đổi và độ dịch chuyển ≤ epsilon. Các phương án nhiễu trùng lặp và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, các phương án A và C giống hệt nhau, B và D giống hệt nhau, không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án duy nhất: phương án 4 được cho là đúng nhưng không đảm bảo ngân sách hai lượt vì 'thực hiện giải thuật K-means nhiều lần' có thể là nhiều hơn hai. Kiến thức không được hỗ trợ đầy đủ: nguồn không đề cập ngân sách hai lượt hay ngưỡng ba vòng liên tiếp. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    }
+  },
+  "Distillation_v3": {
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Đáp án sai so với nguồn: khoảng cách giữa các cụm cần cực đại hóa, không phải cực tiểu hóa; câu hỏi không kiểm tra giải thích hai chiều."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm phân biệt; các phương án nhiễu trùng lặp và không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Tương tự id 1: câu hỏi không đúng mục tiêu, đáp án không trùng với gold, và các phương án nhiễu không phù hợp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án duy nhất đúng theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng duy nhất: các phương án 1 và 3 giống nhau, và đáp án được chọn (2) không chính xác vì tâm cụm không thay đổi khi chỉ thay hàm khoảng cách trong bước gán."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn của dữ liệu đầu vào. Đáp án 'cùng một đặc điểm' không chính xác theo nguồn (cụm là tập quan sát tương tự nhau theo một ý nghĩa, đánh giá nào đó). Các phương án nhiễu không thể hiện nhầm lẫn về nhãn."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự, dữ liệu không khớp, đáp án và giải thích không liên quan đến Online K-means."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không áp dụng chính sách dừng duy nhất với ngưỡng 0,05 và dữ liệu dịch chuyển 0,03, 0,07. Nội dung chỉ liệt kê các điều kiện hội tụ chung, không trả lời đúng yêu cầu."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hiểu sai: tính khoảng cách của điểm A với chính nó và điểm B với chính nó, không liên quan đến điểm x=(4,6). Không có câu hỏi áp dụng bước gán tâm đúng yêu cầu."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích dữ liệu cụ thể, không so sánh nhãn và tâm. Đáp án không khớp với gold. Các phương án nhiễu không liên quan đến tình huống."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đầy đủ, thiếu các phương án lựa chọn và đáp án; không thể xác định câu trả lời đúng duy nhất. Kiến thức không được hỗ trợ vì câu hỏi không hoàn chỉnh. Không có phương án nhiễu để đánh giá."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4), và đáp án được đánh dấu là 0 tương ứng với (2,2) là sai. Do đó không có phương án đúng duy nhất trùng với đáp án. Kiến thức và quy tắc tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai nhưng không có phương án đúng, nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu mới: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính tâm cuối vòng, hay dừng khi nhãn không đổi và độ dịch chuyển ≤ epsilon. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu thiết kế: không đề cập đến ngân sách lưu trữ, gán ngay, cập nhật riêng tâm gần nhất với tốc độ học. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể liên quan đến yêu cầu."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án duy nhất: phương án 3 và 4 giống hệt nhau, đều được cho là đúng. Không đạt tính duy nhất. Kiến thức không được hỗ trợ đầy đủ: nguồn không đề cập ngân sách hai lượt hay ngưỡng ba vòng liên tiếp. Các phương án nhiễu không phân biệt được vì có hai phương án trùng lặp."
+    }
+  },
+  "Distillation_v6": {
+    "CLUST-L1-01": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm về nhãn dữ liệu đầu vào, đáp án chính xác theo nguồn, các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu."
+    },
+    "CLUST-L2-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng một đáp án, dựa trên nguồn về tối đa hóa khoảng cách giữa cụm và tối thiểu hóa nội cụm. Các phương án nhiễu sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm: hỏi về tính chất của hàm khoảng cách nhưng các lựa chọn đều không liên quan đến việc thay đổi thứ tự gần xa. Đáp án 'không liên tục' không được nguồn hỗ trợ và không giải thích đúng lý do. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về bước 2.1 nhưng các phương án B, C, D đều thêm phần cập nhật tâm cụm, không đúng với bước gán. Đáp án A đúng nhưng các phương án nhiễu không hợp lệ vì chúng mô tả cả bước gán và cập nhật, không phải là nhầm lẫn đơn thuần. Ngoài ra, câu hỏi không rõ ràng vì hỏi 'bước gán quan sát vào cụm nào sau đây là bước 2.1' có thể gây hiểu nhầm."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, các lựa chọn đều giống nhau và không có đáp án đúng (khoảng cách bình phương tới A là 25, tới B là 17, nên chọn cụm B). Không đạt tiêu chí nào."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không áp dụng chính sách dừng duy nhất với ngưỡng 0,05; đáp án cho là dừng vì không có thay đổi đáng kể nhưng 0,07 > 0,05 nên không đúng. Các phương án nhiễu không phản ánh nhầm lẫn có thể gặp."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đưa ra đáp án đúng duy nhất; các lựa chọn mơ hồ và không khớp với đáp án vàng. Không có phương án nào nêu rõ 'Nhãn giữ nguyên, tâm đổi thành A=2 và B=8'. Các lựa chọn không phân biệt được nhãn và tâm, và có lựa chọn trùng lặp. Không đạt tiêu chí nào."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không tính toán cập nhật tâm theo dữ liệu đã cho. Đáp án và giải thích không liên quan đến tình huống cụ thể, không có căn cứ từ nguồn."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (2,3) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không hoàn chỉnh, đáp án và giải thích bị cắt, không thể xác định phương án đúng duy nhất."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng thiết kế yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi yêu cầu chọn cặp tập bị gắn cờ theo thứ tự chính sách, nhưng các lựa chọn chỉ là các cặp đơn lẻ, không phải cặp theo thứ tự. Đáp án đúng theo chính sách phải là {A,B} và {B}, nhưng không có lựa chọn nào như vậy. Giải thích cũng sai: A không gắn cờ sau vòng 3 vì không lớn hơn 10 ở cả ba vòng."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới."
+    }
+  },
+  "Distillation_v5": {
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn dữ liệu đầu vào mà hỏi định nghĩa cụm, không đáp ứng mục tiêu."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu."
+    },
+    "CLUST-L2-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng một đáp án, dựa trên nguồn về tối ưu hóa khoảng cách giữa cụm và tối thiểu hóa nội cụm. Các phương án nhiễu sai và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng trọng tâm: hỏi về tính chất của hàm khoảng cách nhưng các lựa chọn đều không liên quan đến việc thay đổi thứ tự gần xa. Đáp án 'không nhất quán với dữ liệu' không được nguồn hỗ trợ và không giải thích đúng lý do. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về cách gán quan sát nhưng các phương án lại tập trung vào loại khoảng cách (Euclid, Manhattan, Chebyshev, Minkowski) thay vì tiêu chí gần nhất. Nguồn chỉ nói 'gần nhất' mà không chỉ rõ loại khoảng cách, nên câu hỏi không grounded. Đáp án đúng không trùng với gold (gold: 'Cụm có tâm gần quan sát nhất', câu này: 'theo khoảng cách Euclid'). Các phương án nhiễu không thể hiện nhầm lẫn về bước gán mà chỉ khác loại khoảng cách, không cùng loại với đáp án."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: tính khoảng cách giữa A và B thay vì gán điểm x vào cụm. Các lựa chọn không phải là phương án trắc nghiệm hợp lệ. Không đạt tiêu chí nào."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng; đáp án được chọn là 'Nên dừng' vì 0,03 < 0,05 nhưng bỏ qua 0,07 > 0,05. Các phương án không đúng và không có phương án nào đúng."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phân tích tình huống cụ thể với dữ liệu và tâm đã cho, chỉ hỏi về dấu hiệu hội tụ chung. Đáp án không duy nhất (A và B đều đúng), không khớp với đáp án vàng. Không đạt tiêu chí nào."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không sử dụng dữ liệu đã cho. Giải thích tính toán sai và không dựa trên nguồn."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (2,2) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Các lựa chọn 3 và 4 giống hệt nhau, không có phương án đúng duy nhất; câu hỏi không đạt yêu cầu."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Tương tự câu 1, câu hỏi không đúng thiết kế yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, các lựa chọn chỉ là A, B, C, D không phải cặp tập. Giải thích sai: A không lớn hơn 10 ở cả ba vòng (8 < 10) nên không gắn cờ sau vòng 3; B đúng là gắn cờ sau vòng 3; C không gắn cờ; D không gắn cờ. Không có đáp án đúng."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới."
+    }
+  },
+  "Distillation_v7": {
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn dữ liệu đầu vào mà hỏi định nghĩa cụm, không đáp ứng mục tiêu."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, đáp án đúng không chính xác (khoảng cách giữa các cụm cần cực đại hóa, không phải cực tiểu hóa). Các phương án nhiễu không hợp lệ."
+    },
+    "CLUST-L2-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm: hỏi vì sao thay hàm khoảng cách có thể đổi cụm. Đáp án B 'Hàm khoảng cách ảnh hưởng đến việc xác định cụm' là đúng và được hỗ trợ bởi nguồn (mỗi hàm tương ứng với cách nhìn dữ liệu, gán theo tâm gần nhất). Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi yêu cầu xác định bước gán, đáp án C đúng và trùng với gold. Các phương án nhiễu A, B, D đều sai, khác nghĩa, cùng loại (mô tả các bước khác nhau của K-means) và thể hiện nhầm lẫn có thể gặp (nhầm với bước khởi tạo, cập nhật tâm, hoặc mô tả chung chung)."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: hỏi khoảng cách của điểm A với chính nó, không liên quan đến việc gán điểm x. Các lựa chọn không phù hợp. Không đạt tiêu chí nào."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng; đáp án được chọn là 'Có, vì hai tâm dịch chuyển dưới 0,05' nhưng thực tế có một tâm dịch chuyển 0,07 > 0,05. Các phương án nhiễu không phù hợp."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi hỏi về điều kiện hội tụ chung, không phân tích tình huống cụ thể với dữ liệu {0,4,6,10} và tâm A=0, B=10. Đáp án đưa ra không duy nhất (A và B đều đúng theo giải thích), không khớp với đáp án vàng. Không đạt tiêu chí nào."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không sử dụng dữ liệu đã cho. Giải thích tính toán sai và không dựa trên nguồn."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (3,2) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Các lựa chọn 3 và 4 giống hệt nhau, không có phương án đúng duy nhất; câu hỏi không đạt yêu cầu."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi định nghĩa Online K-means, không đúng thiết kế yêu cầu về luồng vô hạn, ngân sách lưu trữ, phản hồi ngay và cập nhật riêng tâm gần nhất. Đáp án đúng nhưng không phải là câu hỏi duy nhất đúng theo yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, đáp án không khớp với chính sách: A có khoảng cách vòng 1 là 14 > 10 nên gắn cờ ngay, nhưng giải thích lại nói gắn cờ ngay vì 8 < 10; B có 13 > 10 nên gắn cờ ngay, nhưng giải thích nói gắn cờ sau vòng 3; C có 9 < 10 nên không gắn cờ ngay, nhưng giải thích nói gắn cờ ngay. Không có phương án nhiễu hợp lệ."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới."
+    }
+  },
+  "Distillation_v4": {
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không kiểm tra trạng thái nhãn dữ liệu đầu vào mà hỏi định nghĩa cụm, không đáp ứng mục tiêu."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Đáp án đúng sai (khoảng cách giữa các cụm cần tối đa hóa, không phải tối thiểu hóa). Giải thích mâu thuẫn với nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L2-03": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi đúng trọng tâm: hỏi vì sao thay hàm khoảng cách có thể đổi cụm. Đáp án B 'Hàm khoảng cách ảnh hưởng đến việc xác định cụm' là đúng và được hỗ trợ bởi nguồn (mỗi hàm tương ứng với cách nhìn dữ liệu, gán theo tâm gần nhất). Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Tương tự câu 1, câu hỏi tập trung vào loại khoảng cách thay vì tiêu chí gần nhất. Nguồn không chỉ rõ loại khoảng cách, nên không grounded. Đáp án đúng không trùng với gold. Các phương án nhiễu chỉ khác loại khoảng cách, không thể hiện nhầm lẫn về bước gán."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi chỉ hỏi khoảng cách tới A, không hỏi chọn cụm và hai giá trị theo thứ tự A, B. Đáp án đúng là 25 nhưng không có phương án nhiễu hợp lệ. Không đạt tiêu chí nào."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có đáp án đúng rõ ràng; các phương án không phải là câu trả lời cho câu hỏi, và giải thích sai (0,07 > 0,05 nên không thể nói không có dịch chuyển lớn hơn 0,05)."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Tương tự câu 2, câu hỏi không phân tích tình huống cụ thể, chỉ hỏi về dấu hiệu hội tụ chung. Đáp án không duy nhất và không khớp với đáp án vàng. Không đạt tiêu chí nào."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không sử dụng dữ liệu đã cho. Giải thích tính toán sai và không dựa trên nguồn."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (2,2) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors."
+    },
+    "CLUST-L5-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi có đúng một đáp án A thỏa cả ba ràng buộc; các phương án nhiễu sai rõ ràng và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng thiết kế yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, các lựa chọn chỉ là A, B, C, D không phải cặp tập. Giải thích sai: A có 14 > 10 nên gắn cờ ngay, không phải sau vòng 3; B có 13 > 10 nên gắn cờ ngay, không phải sau vòng 3; C có 9 < 10 nên không gắn cờ; D có 10 không lớn hơn 10 nên không gắn cờ. Không có đáp án đúng."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới."
+    }
+  },
+  "cpt_it3170": {
+    "CLUST-L2-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm thực sự mà chỉ lặp lại yêu cầu; các phương án trùng lặp và không có đáp án duy nhất đúng."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không phải là câu trắc nghiệm thực sự mà chỉ là yêu cầu sinh câu hỏi; không có đáp án đúng duy nhất và các phương án nhiễu không được xác định."
+    },
+    "CLUST-L1-02": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi và đáp án đúng khớp với nguồn: centroid là điểm trung tâm của cụm. Tuy nhiên, phương án nhiễu thứ hai 'Centroid là giá trị trung bình của tất cả các điểm trong cụm' thực chất cũng đúng vì centroid được tính là trung bình các điểm, nên không phải là nhiễu sai."
+    },
+    "CLUST-L2-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: chỉ hỏi về hàm L2, không giải thích vì sao hai độ đo có thể cho kết quả gán khác nhau. Đáp án B không chính xác vì L2 là khoảng cách Euclid, không phải độ lệch tuyệt đối. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L2-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 1,
+      "reason": "Câu hỏi chỉ kiểm tra một chiều (khoảng cách nội cụm) thay vì hai chiều như yêu cầu; đáp án đúng nhưng không đạt yêu cầu về giải thích hai chiều. Kiến thức được hỗ trợ bởi nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp."
+    },
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không rõ ràng, lặp lại yêu cầu sinh câu hỏi thay vì hỏi trực tiếp. Đáp án đúng được đánh dấu là C (các quan sát không có nhãn) nhưng explanation lại nói 'các cụm không có nhãn', mâu thuẫn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L3-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không có nội dung cụ thể, chỉ là mô tả chung chung; không có đáp án đúng duy nhất và các phương án nhiễu không rõ ràng."
+    },
+    "CLUST-L3-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không yêu cầu tính toán cụ thể như goal, chỉ hỏi chung về bước cập nhật centroid; không có đáp án duy nhất đúng theo yêu cầu. Các phương án không phải là nhiễu cho một câu hỏi tính toán, và không có phương án nào đưa ra tọa độ (3,4)."
+    },
+    "CLUST-L4-02": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không nêu rõ thứ tự các điểm dữ liệu trong hai lượt, không có dữ kiện cụ thể để tính toán; đáp án và giải thích không phù hợp với yêu cầu so sánh hai thứ tự 4→5,5 và 5,5→4."
+    },
+    "CLUST-L4-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: không phân tích hai dấu hiệu hội tụ sau một vòng K-means với dữ liệu cụ thể, không so sánh nhãn trước và sau cập nhật, không phân biệt với việc tâm giữ nguyên. Đáp án và nhiễu không khớp với tình huống tính toán."
+    },
+    "CLUST-L3-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi sinh ra có đáp án đúng là 'Không dừng' nhưng không trùng với đáp án trong gold ('Tiếp tục, vì mức dịch chuyển lớn nhất là 0,07.'). Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án."
+    },
+    "CLUST-L4-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: chỉ liệt kê dữ liệu mà không hỏi so sánh hai chính sách gắn cờ; không có đáp án đúng và các phương án nhiễu không phải là các tập hợp điểm bị gắn cờ."
+    },
+    "CLUST-L5-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Câu hỏi có 4 phương án nhưng phương án 0 và 2 giống hệt nhau, phương án 1 và 3 giống hệt nhau, nên không có đúng một phương án đúng duy nhất. Kiến thức về chạy K-means nhiều lần với tâm khác nhau và theo dõi ngoại lai qua nhiều vòng được hỗ trợ bởi nguồn. Các phương án nhiễu không phân biệt được do trùng lặp, không thể hiện nhầm lẫn khác nhau."
+    },
+    "CLUST-L5-03": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đúng yêu cầu: chỉ hỏi chung về điều kiện hội tụ, không đề cập đến việc cập nhật tâm theo lô và điều kiện dừng đồng thời. Đáp án đúng không khớp với đáp án vàng. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể theo yêu cầu."
+    },
+    "CLUST-L5-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Câu hỏi không đáp ứng yêu cầu thiết kế: không đề cập đến giới hạn lưu trữ K tâm và điểm hiện tại, không yêu cầu gán ngay, không chỉ rõ chỉ cập nhật tâm gần nhất. Đáp án đúng (phương án 3) chỉ nêu chung chung 'cập nhật tâm mỗi khi một điểm dữ liệu mới đến' mà không mô tả chi tiết cách cập nhật theo công thức w + g(x−w) và chỉ cập nhật tâm gần nhất. Các phương án nhiễu không thể hiện các nhầm lẫn cụ thể liên quan đến yêu cầu (như dùng toàn bộ dữ liệu, cập nhật tất cả tâm, gán sai tâm)."
+    }
+  }
+}

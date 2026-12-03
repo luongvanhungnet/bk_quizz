@@ -1,0 +1,49 @@
+{
+  "id": "AB-23",
+  "chunk_id": "KG-C06",
+  "batch_seconds": 102.7742244860001,
+  "arm_order": [
+    "graph_reviewed",
+    "text_graph_auto",
+    "text",
+    "graph_auto"
+  ],
+  "outputs": {
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập.\\n\\nA. Biến phi cục bộ\\nB. Biến cục bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. Biến toàn bộ\\nK. Biến toàn bộ\\nL. Biến toàn bộ\\nM. Biến toàn bộ\\nN. Biến toàn bộ\\nO. Biến toàn bộ\\nP. Biến toàn bộ\\nQ. Biến toàn bộ\\nR. Biến toàn bộ\\nS. Biến toàn bộ\\nT. Biến toàn bộ\\nU. Biến toàn bộ\\nV. Biến toàn bộ\\nW. Biến toàn bộ\\nX. Biến toàn bộ\\nY. Biến toàn bộ\\nZ. Biến toàn bộ\\nA. Biến toàn bộ\\nB. Biến toàn bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. \",\"answer\":\"A. Biến phi cục bộ\\nB. Biến cục bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. Biến toàn bộ\\nK. Biến toàn bộ\\nL. Biến toàn bộ\\nM. Biến toàn bộ\\nN. Biến toàn bộ\\nO. Biến toàn bộ\\nP. Biến toàn bộ\\nQ. Bi",
+      "input_tokens": 208,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 662 (char 661)",
+      "prompt_sha256": "f348d5c1f2392a4bf598725a18d2c08dfaca224885a7e8b20a425c25e07bf512",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập.\",\"answer\":\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\",\"distractors\":[\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\",\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\",\"SL là đại lượng lưu trữ giá trị trả về cho mỗi hàm\"]}",
+      "input_tokens": 327,
+      "new_tokens": 82,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Loại bi... về cho mỗi hàm']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "d1c6227d3165eebf593eaae7b42d25615d87f40d1bda33815179fae9ea5a1423",
+      "context_sha256": "bcc9b79dd92e36018b8f3fc8dc4eeef46331b4d45be5b0bc1c4fb5a7b3b4aeda"
+    },
+    "text": {
+      "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy cập là gì?\",\"answer\":\"SL là static link, dùng để truy cập các biến phi cục bộ\",\"distractors\":[\"SL là dynamic link, dùng để truy cập các biến phi cục bộ\",\"SL là return value, dùng để truy cập các biến phi cục bộ\",\"SL là return address, dùng để truy cập các biến phi cục bộ\"]}",
+      "input_tokens": 224,
+      "new_tokens": 88,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "2afbd4808181c0c841446650337ac7f12c86e4c7d61964f565830dc1d2fbf4e6",
+      "context_sha256": "38b78e35c4bcf7fcdde022b03f0f389af00912b956e81acd3b84d3bdeb557193"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập.\\n\\nA. Biến phi cục bộ\\nB. Biến cục bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. Biến toàn bộ\\nK. Biến toàn bộ\\nL. Biến toàn bộ\\nM. Biến toàn bộ\\nN. Biến toàn bộ\\nO. Biến toàn bộ\\nP. Biến toàn bộ\\nQ. Biến toàn bộ\\nR. Biến toàn bộ\\nS. Biến toàn bộ\\nT. Biến toàn bộ\\nU. Biến toàn bộ\\nV. Biến toàn bộ\\nW. Biến toàn bộ\\nX. Biến toàn bộ\\nY. Biến toàn bộ\\nZ. Biến toàn bộ\\nA. Biến toàn bộ\\nB. Biến toàn bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. \",\"answer\":\"A. Biến phi cục bộ\\nB. Biến cục bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. Biến toàn bộ\\nK. Biến toàn bộ\\nL. Biến toàn bộ\\nM. Biến toàn bộ\\nN. Biến toàn bộ\\nO. Biến toàn bộ\\nP. Biến toàn bộ\\nQ. Bi",
+      "input_tokens": 208,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 662 (char 661)",
+      "prompt_sha256": "f348d5c1f2392a4bf598725a18d2c08dfaca224885a7e8b20a425c25e07bf512",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    }
+  }
+}

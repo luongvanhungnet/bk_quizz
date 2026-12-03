@@ -1,0 +1,24 @@
+{
+  "id": "IT10-03",
+  "method": "base",
+  "task": {
+    "id": "IT10-03",
+    "source_id": "KG-C02",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+  },
+  "raw": "{\"question\":\"Trong mô hình đồ thị xác suất (PGM), đỉnh màu trắng biểu thị điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"xác suất tiên nghiệm\",\"mối quan hệ phụ thuộc có điều kiện\"],\"explanation\":\"Theo nguồn, màu trắng biểu diễn biến ẩn trong PGM.\"}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất (PGM), đỉnh màu trắng biểu thị điều gì?",
+    "answer": "biến ẩn",
+    "distractors": [
+      "biến quan sát được",
+      "xác suất tiên nghiệm",
+      "mối quan hệ phụ thuộc có điều kiện"
+    ],
+    "explanation": "Theo nguồn, màu trắng biểu diễn biến ẩn trong PGM."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

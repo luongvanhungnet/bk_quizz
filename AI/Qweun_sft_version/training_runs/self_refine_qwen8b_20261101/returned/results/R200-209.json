@@ -1,0 +1,102 @@
+{
+  "id": "R200-209",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Địa chỉ truy nhập các biến phi cục bộ\",\"Địa chỉ lệnh tiếp theo của caller\",\"Liên kết động để hồi phục ngữ cảnh caller\"]}",
+        "new_tokens": 61,
+        "input_tokens": 225,
+        "seconds": 6.329605702000208,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý và không phản ánh đầy đủ nội dung tài liệu\"],\"evidence\":[\"Máy ngăn xếp\\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\\ncủa chương trình gọi (caller) khi chương trình được\\ngọi (callee) kết thúc\\nRA (return address): Sử dụng để tìm tới lệnh tiếp\\ntheo của caller khi callee kết thúc\\nSL (static link): Sử dụng để truy nhập các biến phi\\ncục bộ\"]}",
+        "new_tokens": 155,
+        "input_tokens": 379,
+        "seconds": 17.2538138660002,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý và không phản ánh đầy đủ nội dung tài liệu"
+            ],
+            "evidence": [
+              "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Liên kết động để hồi phục ngữ cảnh caller\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ truy nhập các biến phi cục bộ\"]}",
+        "new_tokens": 61,
+        "input_tokens": 523,
+        "seconds": 6.682563204999951,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Liên kết động để hồi phục ngữ cảnh caller\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ truy nhập các biến phi cục bộ\"]}",
+        "new_tokens": 61,
+        "input_tokens": 523,
+        "seconds": 6.682563204999951,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"RV (return value): Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 29,
+        "input_tokens": 379,
+        "seconds": 3.6088274399999136,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Liên kết động để hồi phục ngữ cảnh caller\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ truy nhập các biến phi cục bộ\"]}",
+        "new_tokens": 61,
+        "input_tokens": 390,
+        "seconds": 6.824118660000295,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Liên kết động để hồi phục ngữ cảnh caller\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ truy nhập các biến phi cục bộ\"]}",
+        "new_tokens": 61,
+        "input_tokens": 390,
+        "seconds": 6.824118660000295,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

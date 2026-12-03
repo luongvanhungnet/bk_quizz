@@ -88,3 +88,7 @@ htmlcov/
 
 # Generated spreadsheet export
 /train.samples.xlsx
+
+# Local Playwright artifacts and generated AI dataset
+/.playwright-mcp/
+/AI/graph_rag_runs/it3190_five_methods_20261102/spacing_repair_v2/it3190_clean_pages.jsonl

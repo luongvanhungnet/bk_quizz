@@ -23,7 +23,11 @@ def tokenizer_data(tokenizer):
 class Prefix:
     def __init__(self, data, schema):
         from lmformatenforcer import JsonSchemaParser, TokenEnforcer
-        self.enforcer = TokenEnforcer(data, JsonSchemaParser(schema))
+        from lmformatenforcer.characterlevelparser import CharacterLevelParserConfig
+        # Nested anyOf parsers must receive the alphabet during construction.
+        # Updating the root config later can leave Vietnamese characters blocked.
+        config = CharacterLevelParserConfig(alphabet=data.tokenizer_alphabet)
+        self.enforcer = TokenEnforcer(data, JsonSchemaParser(schema, config=config))
 
     def __call__(self, batch_id, sent):
         return self.enforcer.get_allowed_tokens(sent.tolist()).allowed_tokens

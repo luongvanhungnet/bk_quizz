@@ -1,0 +1,21 @@
+{
+  "updated_local": "2026-11-12T01:23:10.042635",
+  "built_in_connector": "Transport closed",
+  "alternative": "Existing FastMCP SDK client plus verified Windows dual-stack wrapper",
+  "sdk_connection_succeeded_once": true,
+  "active_sdk_proxy_port": 50088,
+  "active_sdk_state": "previous SDK session ended; setup and probe completed via edge-playwright MCP",
+  "compatibility_self_test": "PASS IPv4+IPv6 on one loopback port; invalid tokens rejected",
+  "cancellation_safe_wait_test": "PASS",
+  "hf_peft_colab_setup_executed": true,
+  "gpu_probe_executed": true,
+  "gpu": "Tesla T4",
+  "probe_contract_valid": true,
+  "evidence": "evidence/t4-sft-repair200-probe.json",
+  "setup_log": "evidence/t4-setup.log",
+  "local_rag_integration_deployed": false,
+  "mass_generation_started": false,
+  "notebook": "bkquiz_hf_research_20261112_sft_repair200.ipynb",
+  "active_controller_session": null,
+  "gpu_inspection_cell_id": "lIYdn1woOS1n"
+}

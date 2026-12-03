@@ -1,0 +1,100 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "metrics": {
+    "round-0": {
+      "semantic_pass": 16,
+      "correct_quizzes": 16,
+      "core_correct_quizzes": 18,
+      "correct_refusals": 0,
+      "total": 30,
+      "final_json_valid": 28,
+      "final_contract_valid": 28,
+      "quiz_legacy_pass": 23,
+      "false_refusal": 0,
+      "null_string_as_answer_on_missing_data": 0
+    },
+    "round-1": {
+      "semantic_pass": 16,
+      "correct_quizzes": 16,
+      "core_correct_quizzes": 18,
+      "correct_refusals": 0,
+      "total": 30,
+      "final_json_valid": 30,
+      "final_contract_valid": 30,
+      "quiz_legacy_pass": 24,
+      "false_refusal": 0,
+      "null_string_as_answer_on_missing_data": 1
+    },
+    "round-2": {
+      "semantic_pass": 16,
+      "correct_quizzes": 16,
+      "core_correct_quizzes": 18,
+      "correct_refusals": 0,
+      "total": 30,
+      "final_json_valid": 30,
+      "final_contract_valid": 30,
+      "quiz_legacy_pass": 24,
+      "false_refusal": 0,
+      "null_string_as_answer_on_missing_data": 1
+    }
+  },
+  "transitions": {
+    "0_to_1": {
+      "wrong_to_right": 0,
+      "right_to_wrong": 0,
+      "right_to_right": 16,
+      "wrong_to_wrong": 14,
+      "structurally_rejected": 0,
+      "critic_schema_valid": 29,
+      "critic_quotes_exact": 9,
+      "critic_false_pass": 2,
+      "critic_pass": 5,
+      "revise_but_same_content": 20,
+      "revise_but_same_failing_content": 8
+    },
+    "1_to_2": {
+      "wrong_to_right": 0,
+      "right_to_wrong": 0,
+      "right_to_right": 16,
+      "wrong_to_wrong": 14,
+      "structurally_rejected": 0,
+      "critic_schema_valid": 29,
+      "critic_quotes_exact": 9,
+      "critic_false_pass": 2,
+      "critic_pass": 6,
+      "revise_but_same_content": 22,
+      "revise_but_same_failing_content": 10
+    }
+  },
+  "costs": {
+    "round-0": {
+      "calls": 30,
+      "seconds": 202.33554583400178,
+      "new_tokens": 1782,
+      "input_tokens": 7736,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    },
+    "round-1": {
+      "calls": 60,
+      "seconds": 637.5188134229995,
+      "new_tokens": 5734,
+      "input_tokens": 28377,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    },
+    "round-2": {
+      "calls": 60,
+      "seconds": 611.7560335120013,
+      "new_tokens": 5511,
+      "input_tokens": 28150,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "review": "Codex source review, not independent expert",
+  "reused_test": true,
+  "serving_changed": false,
+  "improved_on_this_diagnostic": false
+}

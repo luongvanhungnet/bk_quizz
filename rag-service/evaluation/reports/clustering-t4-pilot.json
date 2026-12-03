@@ -1,0 +1,21 @@
+﻿{
+    "model":  "Qwen/Qwen3-1.7B",
+    "revision":  "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "gpu":  "Tesla T4",
+    "runtime":  "Colab",
+    "precision":  "FP16",
+    "batch_size":  5,
+    "case_ids":  [
+                     "CLUST-L1-01",
+                     "CLUST-L2-01",
+                     "CLUST-L3-01",
+                     "CLUST-L4-01",
+                     "CLUST-L5-01"
+                 ],
+    "load_seconds":  68.978297837000014,
+    "generation_seconds":  18.743211992999989,
+    "evidence":  "Colab Variables panel inspected through Playwright extension",
+    "load_includes":  "Tokenizer and model from_pretrained plus GPU transfer",
+    "generation_includes":  "CUDA-synchronized model.generate after a 4-token warmup",
+    "max_new_tokens":  384
+}

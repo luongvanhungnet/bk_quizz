@@ -1,0 +1,105 @@
+{
+  "id": "R200-190",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 289,
+        "seconds": 6.785731542000121,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Các loại mô hình\\n• Mô hình đồthịxác suất (PGM)\\n• Mỗi đỉnh đại diện cho\\nmột biến ngẫu nhiên,\\nmàu xám biểu diễn\\nbiến quan sát được,\\nmàu trắng biểu diễn biến ẩn\"]}",
+        "new_tokens": 95,
+        "input_tokens": 438,
+        "seconds": 10.61904034500003,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Các loại mô hình\n• Mô hình đồthịxác suất (PGM)\n• Mỗi đỉnh đại diện cho\nmột biến ngẫu nhiên,\nmàu xám biểu diễn\nbiến quan sát được,\nmàu trắng biểu diễn biến ẩn"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 522,
+        "seconds": 6.01425048599981,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 522,
+        "seconds": 6.01425048599981,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Các loại mô hình\\n• Mô hình đồthịxác suất (PGM)\\n• Mỗi đỉnh đại diện cho\\nmột biến ngẫu nhiên,\\nmàu xám biểu diễn\\nbiến quan sát được,\\nmàu trắng biểu diễn biến ẩn\"]}",
+        "new_tokens": 95,
+        "input_tokens": 438,
+        "seconds": 10.696340886999906,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Các loại mô hình\n• Mô hình đồthịxác suất (PGM)\n• Mỗi đỉnh đại diện cho\nmột biến ngẫu nhiên,\nmàu xám biểu diễn\nbiến quan sát được,\nmàu trắng biểu diễn biến ẩn"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 522,
+        "seconds": 6.685506735999979,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 522,
+        "seconds": 6.685506735999979,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

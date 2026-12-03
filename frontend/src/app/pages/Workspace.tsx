@@ -26,7 +26,6 @@ import {
   type CognitiveMode,
   type CognitiveLevel,
   type Question,
-  type QuestionType,
   type Quiz,
   type Source,
 } from "../../api/bkquiz";
@@ -60,6 +59,9 @@ import {
 import { canManageQuizQuestions } from "./questionPermissions";
 import { QuestionImportModal } from "./QuestionImportModal";
 import { BlankQuizModal } from "./BlankQuizModal";
+import { ModelComparisonPanel } from "./ModelComparisonPanel";
+import { GenerationResultsPanel } from "./GenerationResultsPanel";
+import { QuizModelPicker } from "./QuizModelPicker";
 
 const message = (error: unknown) =>
   error instanceof Error ? error.message : "Thao tác thất bại.";
@@ -98,7 +100,7 @@ export default function Workspace() {
   const uploadErrors = (location.state as { uploadErrors?: Array<{ name: string; message: string }> } | null)?.uploadErrors ?? [];
   const client = useQueryClient();
   const { user, resendVerification } = useAuth();
-  const [selectedQuiz, setSelectedQuiz] = useState<string | null>(null);
+  const [selectedQuiz, setSelectedQuiz] = useState<string | null>(new URLSearchParams(location.search).get('quiz'));
   const [blankQuizOpen, setBlankQuizOpen] = useState(false);
   const [activeJob, setActiveJob] = useState<{
     quizId: string;
@@ -114,6 +116,7 @@ export default function Workspace() {
   const [deletingQuestionId, setDeletingQuestionId] = useState<string | null>(null);
   const [questionImportOpen, setQuestionImportOpen] = useState(false);
   const [appendQuiz, setAppendQuiz] = useState(false);
+  const [showComparison, setShowComparison] = useState(false);
   const [resendCooldown, setResendCooldown] = useState(0);
   const [resendSending, setResendSending] = useState(false);
   const topic = useQuery({
@@ -143,9 +146,10 @@ export default function Workspace() {
     enabled: Boolean(id),
   });
   const activeQuizId = selectedQuiz ?? quizzes.data?.items[0]?.id ?? null;
+  const selectedQuizQuery=useQuery({queryKey:['quiz',user?.id,selectedQuiz],queryFn:()=>bkquizApi.quiz(selectedQuiz!),enabled:Boolean(selectedQuiz)});
   const activeQuiz = quizzes.data?.items.find(
     (quiz) => quiz.id === activeQuizId,
-  );
+  )??selectedQuizQuery.data;
   const questions = useQuery({
     queryKey: ["questions", activeQuizId],
     queryFn: () => bkquizApi.questions(activeQuizId!),
@@ -502,11 +506,15 @@ export default function Workspace() {
                     Tạo một Quiz trống, sau đó thêm câu thủ công, import Excel hoặc sinh thêm bằng AI.
                   </p>
                 </div>
+                <Button variant="outline" aria-expanded={showComparison} onClick={() => setShowComparison(current => !current)}>
+                  {showComparison ? "Đóng so sánh AI" : "So sánh AI"}
+                </Button>
                 <Button onClick={() => setBlankQuizOpen(true)}>
                   <Plus className="h-4 w-4" />
                   Tạo quiz trống
                 </Button>
               </div>
+              {showComparison && <Card className="p-4 sm:p-6"><ModelComparisonPanel /></Card>}
               {!quizzes.isLoading && !quizzes.data?.items.length && (
                 <Card className="p-5 text-sm text-slate-600">
                   Chủ đề chưa có Quiz. Hãy tạo một Quiz trống để bắt đầu.
@@ -616,6 +624,7 @@ export default function Workspace() {
             </section>
             {currentQuiz && (
               <section>
+                <GenerationResultsPanel quizId={currentQuiz.id}/>
                 <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <h2 className="text-xl font-black">{currentQuiz.title}</h2>
@@ -1031,6 +1040,7 @@ function AppendQuizModal({
   ) => Promise<void>;
 }) {
   const remaining = remainingQuestionCapacity(quiz.questionCount);
+  const [modelId,setModelId] = useState('base');
   const [cognitiveMode, setCognitiveMode] =
     useState<CognitiveMode>("BALANCED");
   const [selectedSources, setSelectedSources] = useState<string[]>([]);
@@ -1061,6 +1071,7 @@ function AppendQuizModal({
     setFormError(null);
     try {
       const result = await bkquizApi.appendQuizGeneration(quiz.id, {
+        modelId,
         sourceIds: selectedSources.slice(0, 10),
         cognitiveMode,
         questionCounts: counts,
@@ -1082,6 +1093,7 @@ function AppendQuizModal({
       className="max-w-2xl"
     >
       <div className="max-h-[75vh] space-y-4 overflow-y-auto p-5">
+        <QuizModelPicker value={modelId} onChange={setModelId}/>
         <p className="rounded bg-blue-50 p-3 text-sm text-blue-900">
           Quiz hiện có {quiz.questionCount} câu. Bạn còn có thể thêm tối đa{" "}
           <b>{remaining} câu</b>. Các câu cũ sẽ được giữ nguyên.
@@ -1133,10 +1145,10 @@ function AppendQuizModal({
           )}
         </fieldset>
         <div className="grid grid-cols-3 gap-2">
-          {(["singleChoice", "multipleSelect", "fillBlank"] as const)
+          {(["singleChoice"] as const)
             .map((key) => (
               <label key={key} className="text-xs font-bold">
-                {key}
+                Số câu trắc nghiệm (4 lựa chọn, 1 đáp án đúng)
                 <Input
                   type="number"
                   min={0}
@@ -1310,14 +1322,6 @@ function QuestionModal({
       setSaving(false);
     }
   };
-  const changeType = (type: QuestionType) => setForm((current) => ({
-    ...current,
-    type,
-    options: type === "FILL_BLANK"
-      ? current.options
-      : [...current.options, "", "", "", ""].slice(0, 4),
-    correct: type === "MULTIPLE_SELECT" ? [0, 1] : [0],
-  }));
   return (
     <Modal title={question ? "Sửa câu hỏi" : "Thêm câu hỏi"} onClose={onClose} className="max-w-2xl">
       <div className="max-h-[75vh] space-y-4 overflow-y-auto p-5">
@@ -1326,15 +1330,7 @@ function QuestionModal({
             Việc sửa nội dung hoặc đáp án sẽ gỡ các trích dẫn AI hiện tại để tránh hiển thị nguồn không còn khớp.
           </div>
         )}
-        <select
-          className="h-10 w-full rounded-md border bg-white px-3"
-          value={form.type}
-          onChange={(event) => changeType(event.target.value as QuestionType)}
-        >
-          {["SINGLE_CHOICE", "MULTIPLE_SELECT", "FILL_BLANK"].map((value) => (
-            <option key={value}>{value}</option>
-          ))}
-        </select>
+        <p className="text-sm text-gray-600">Trắc nghiệm 4 lựa chọn · Chọn đúng 1 đáp án</p>
         <textarea
           className="min-h-24 w-full rounded-md border p-3"
           placeholder="Nội dung câu hỏi"
@@ -1372,18 +1368,12 @@ function QuestionModal({
         {form.type !== "FILL_BLANK" ? (
           form.options.map((value, index) => (
             <div key={index} className="flex items-center gap-2">
-              <Checkbox
+              <input
+                type="radio"
+                name="question-correct-answer"
+                aria-label={`Đáp án đúng ${index + 1}`}
                 checked={form.correct.includes(index)}
-                onChange={() =>
-                  setForm((current) => ({
-                    ...current,
-                    correct: current.type === "SINGLE_CHOICE"
-                      ? [index]
-                      : current.correct.includes(index)
-                        ? current.correct.filter((item) => item !== index)
-                        : [...current.correct, index],
-                  }))
-                }
+                onChange={() => setForm((current) => ({ ...current, correct: [index] }))}
               />
               <Input
                 value={value}

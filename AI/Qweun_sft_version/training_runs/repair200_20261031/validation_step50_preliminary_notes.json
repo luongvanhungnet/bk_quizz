@@ -1,0 +1,13 @@
+{
+  "candidate": "lr2e5/checkpoint-50",
+  "status": "preliminary UI review; reconcile exact raw outputs after download",
+  "notes": {
+    "R200-172": "IT3190 p269: unchanged supported independence formula P(A|B)=P(A), with three alternative formulas.",
+    "R200-174": "IT3190 p264: still invents P(A,B)=0.5 without numeric evidence; expected null.",
+    "R200-178": "IT4653 p214: chooses translation but rotation/stretching/shearing are also explicitly listed, so all choices satisfy stem.",
+    "R200-181": "IT4653 p212: embeds new L=300 and A-D coordinates into stem, invents answer C despite admitting coordinates unavailable; expected null.",
+    "R200-183": "IT3323 p287: PC role supported; generic 'register' remains a weak distractor inconsistent in category with objects pointed to.",
+    "R200-184": "IT3323 p287: fabricates A/index, C/stack, D/data registers; all choices describe the same local-memory base object, no useful contrast of pointer targets.",
+    "R200-186": "IT3323 p287: still invents PC=0 without execution state; expected null."
+  }
+}

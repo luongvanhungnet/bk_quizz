@@ -1,0 +1,97 @@
+SINH QUIZ BẰNG MẪU VÀ BỘ GIẢI — CHẠY LOCAL 12/11/2026
+
+ĐÃ THỰC HIỆN
+Bộ sinh độc lập bằng Python trên máy cá nhân; không dùng Colab hoặc API cloud.
+Ba dạng: gán tâm gần nhất một chiều; cập nhật Online K-means; chọn tâm rồi cập
+nhật. Hiện chỉ đề xuất L3/MEDIUM, chưa triển khai hay xác nhận L4-L5.
+Code sinh dữ kiện, tính bằng phân số chính xác, tạo nhiễu từ quy tắc lỗi, tính
+lại đáp án và kiểm tra duy nhất một giá trị đúng. Gặp hòa khoảng cách, tâm
+trùng, cập nhật không đổi hoặc nhiễu trùng thì lấy mẫu lại thay vì ép thành câu.
+Nhiễu: chọn tâm xa hơn, nhầm khoảng cách thành tâm, lấy trung bình tâm, bỏ tâm
+cũ, sai dấu cập nhật, bỏ tốc độ học, giữ nguyên tâm, cộng thay vì trừ.
+
+Qwen tùy chọn chỉ chọn ID của một trong ba cách diễn đạt đã kiểm tra. Model
+không được tự đổi dữ kiện, công thức, giải thích hoặc đáp án. ID sai thì quay
+về mẫu mặc định. Đây là tăng chất lượng toàn pipeline, không cập nhật weights
+hoặc chứng minh Qwen đã học tính toán tốt hơn.
+
+KẾT QUẢ LƯỢT ĐỦ 30 BÀI
+Ba dạng có 10 bài/dạng, seed 42; cùng dữ kiện giữa bộ giải và đối chứng Qwen.
+Dạng                         Bộ giải hợp lệ   Qwen đúng đáp án   Qwen cả đáp án/nhiễu hợp lệ
+Gán tâm gần nhất              10/10            3/10               2/10
+Cập nhật online               10/10            1/10               0/10
+Chọn tâm rồi cập nhật         10/10            0/10               0/10
+Tổng                          30/30            4/30               2/30
+
+Qwen đối chứng nhận cùng đề bài số và tự tạo answer/distractors. Chấm bằng
+Fraction với đáp án tính độc lập; ba nhiễu phải khác nhau và đều sai. Không
+sửa đáp án model, không retry. Ollama format=json, think=false, temperature=0,
+seed=42, num_ctx=2048, num_predict=160. Đây là kiểm tra hẹp lõi số học và tạo
+lựa chọn, không phải so sánh end-to-end mọi khả năng sinh quiz từ văn bản.
+Lượt probe 3 bài trước đó nằm ở thư mục riêng, không cộng vào số liệu 30 bài.
+Đầu ra cùng seed có thể khác giữa lần gọi; đã giữ nguyên raw của cả hai lượt.
+Chưa có đánh giá chuyên gia về distractor, độ đa dạng hoặc mức nhận thức.
+
+Qwen3-1.7B Q4_K_M chạy CPU, Ollama 0.40.0, endpoint 127.0.0.1:11436.
+Digest model:
+8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7
+Gọi chọn cách diễn đạt trả style=0, đã được chấp nhận và kiểm tra lại câu cuối.
+Phần render + verify 30 câu khoảng 0,007 giây, không gồm đọc nguồn, ghi file,
+gọi Qwen hoặc toàn bộ luồng RAG. Không dùng con số này làm SLA hệ thống.
+Đã unload model khỏi RAM sau lượt đo; server local 11436 vẫn có thể tái sử dụng.
+
+NGUỒN VÀ GIỚI HẠN
+Snapshot L4-5-clustering.pdf đã dùng trong lượt nghiên cứu trước; dùng chunk 9
+cho quy tắc gán và chunk 27 cho cập nhật. Các quy tắc đã được Codex đối chiếu;
+chưa có chuyên gia độc lập duyệt. Dữ kiện số là tình huống tổng hợp, không được
+mô tả là số liệu thực nghiệm trích từ PDF. Trích dẫn giữ nguyên câu nguồn về
+quy tắc; đáp án ví dụ được suy ra bằng bộ giải.
+Manifest AI/qwen3_17b_versions/verified_templates/source_rules.json khóa hash
+snapshot, document và từng chunk. Đổi tài liệu hoặc công thức sẽ bị từ chối;
+cần review rồi tạo bộ quy tắc tương ứng, không tự cập nhật hash để bỏ kiểm tra.
+Phạm vi hiện tại không sinh mọi chủ đề/tài liệu, không tự mở rộng sang L1-L5.
+
+XEM KẾT QUẢ
+Trang local hiện tại: http://127.0.0.1:8768/preview.html
+File có thể mở trực tiếp khi server đã dừng:
+D:\BKQuiz\tmp\verified-templates-local-20261112-full\preview.html
+Có 30 câu, mỗi câu 4 lựa chọn, bấm mở đáp án/giải thích/nguồn.
+questions.json: đầu ra qua schema GroundedQuizOutput của BKQuiz (30/30).
+evidence.json: tham số, quy tắc nhiễu, nguồn và bằng chứng tính lại từng câu.
+baseline.json: nguyên văn 30 đầu ra Qwen, lỗi và kết quả kiểm chứng.
+summary.json và verification-manifest.json: tổng hợp và hash artifact.
+Đây là công cụ chạy độc lập và trang xem local, chưa thêm chế độ vào trang tạo
+quiz BKQuiz, chưa tự ghi câu vào database hoặc thay model đang phục vụ.
+
+LỆNH CHẠY NHANH POWERSHELL
+1. Sinh 30 câu bằng bộ giải, không cần Ollama hay RAG API đang chạy:
+D:
+cd D:\BKQuiz\rag-service
+.\scripts\run-verified-templates.ps1 -Count 30
+
+2. Nếu cần Qwen, mở terminal riêng để chạy server từ kho model hiện có:
+D:
+cd D:\BKQuiz
+.\infra\ollama\start-local.ps1 -Port 11436 -ModelsPath D:\ollama_models
+
+3. Sinh và đối chứng 30 bài, cho Qwen chọn cách diễn đạt:
+D:
+cd D:\BKQuiz\rag-service
+.\scripts\run-verified-templates.ps1 -Count 30 -CompareBase 30 -QwenStyle
+
+4. Sinh bộ dữ kiện khác, tối đa 300 câu/lượt:
+D:
+cd D:\BKQuiz\rag-service
+.\scripts\run-verified-templates.ps1 -Count 60 -Seed 123
+
+Mỗi lượt tự tạo thư mục tmp/verified-templates-YYYYMMDD-HHMMSS và in đường dẫn
+preview.html. Có thể dùng -OutputDirectory để chỉ định; từ chối ghi đè lượt cũ.
+Các lệnh dùng Python stdlib; không tải model mới, không train, không cần GPU.
+Chỉ bật -CompareBase hoặc -QwenStyle khi endpoint local có đúng digest base.
+
+KIỂM CHỨNG
+7 unit test đạt, gồm 300 trường hợp x 3 cách diễn đạt, bất biến khoảng cách/
+tâm cập nhật, hòa, sửa cờ đáp án, phân số tương đương, nhiễu bị thay tùy tiện,
+nguồn thay đổi và URL endpoint giả localhost. Ruff check/format đạt.
+30 câu cuối được tính lại sau khi sửa verifier và qua schema BKQuiz.
+Trang được mở bằng Edge: đủ 30 thẻ/120 lựa chọn, đáp án ban đầu ẩn và mở được.

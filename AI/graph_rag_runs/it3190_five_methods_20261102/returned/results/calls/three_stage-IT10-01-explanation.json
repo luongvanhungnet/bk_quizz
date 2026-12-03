@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-01-explanation",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kiểm chứng câu hỏi và đáp án bằng nguồn. Giải thích ngắn kiến thức cụ thể và trích một đoạn nguyên văn. Trả JSON {\"supported\":true/false,\"explanation\":\"...\",\"evidence_quote\":\"...\",\"issues\":[...]}. Nếu sai hãy chỉ rõ."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nBản câu hỏi/đáp án:\n{\"question\":\"Xác suất tiên nghiệm P(theta) là gì?\",\"answer\":\"Xác suất tiên nghiệm P(theta) là sự không chắc chắn của chúng ta về biến theta trước khi quan sát dữ liệu.\"}"
+    }
+  ],
+  "raw": "{\n  \"supported\": true,\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu KG-C01, IT3190, trang PDF 274. Trong tài liệu, xác suất tiên nghiệm P(theta) được định nghĩa là 'sự không chắc chắn của chúng ta về theta trước khi quan sát dữ liệu', phù hợp với câu trả lời được cung cấp.\",\n  \"evidence_quote\": \"• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃 • Sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu.\",\n  \"issues\": []\n}",
+  "input_tokens": 363,
+  "new_tokens": 145,
+  "hit_token_cap": false,
+  "seconds": 16.90474567000001
+}

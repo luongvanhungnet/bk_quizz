@@ -23,8 +23,8 @@ public final class QuizDtos {
 
     public record QuestionCounts(
             @Min(0) @Max(QuizLimits.MAX_QUESTIONS_PER_QUIZ) int singleChoice,
-            @Min(0) @Max(QuizLimits.MAX_QUESTIONS_PER_QUIZ) int multipleSelect,
-            @Min(0) @Max(QuizLimits.MAX_QUESTIONS_PER_QUIZ) int fillBlank) {
+            @Min(0) @Max(0) int multipleSelect,
+            @Min(0) @Max(0) int fillBlank) {
         public int total() { return singleChoice + multipleSelect + fillBlank; }
     }
 
@@ -36,7 +36,10 @@ public final class QuizDtos {
             CognitiveMode cognitiveMode,
             @Min(1) @Max(300) int durationMinutes,
             @NotNull Visibility visibility,
-            @NotNull @Valid QuestionCounts questionCounts) {
+            @NotNull @Valid QuestionCounts questionCounts, @Size(max = 160) String modelId) {
+        public GenerateRequest(UUID topicId, List<UUID> sourceIds, String title, Difficulty difficulty, CognitiveMode cognitiveMode, int durationMinutes, Visibility visibility, QuestionCounts questionCounts) {
+            this(topicId, sourceIds, title, difficulty, cognitiveMode, durationMinutes, visibility, questionCounts, null);
+        }
         public CognitiveMode resolvedCognitiveMode() {
             return cognitiveMode != null ? cognitiveMode : legacyMode(difficulty);
         }
@@ -74,7 +77,9 @@ public final class QuizDtos {
     public record AppendGenerateRequest(
             @NotEmpty @Size(max = 10) List<UUID> sourceIds,
             @NotNull CognitiveMode cognitiveMode,
-            @NotNull @Valid QuestionCounts questionCounts) {}
+            @NotNull @Valid QuestionCounts questionCounts, @Size(max = 160) String modelId) {
+        public AppendGenerateRequest(List<UUID> sourceIds, CognitiveMode cognitiveMode, QuestionCounts questionCounts) {this(sourceIds,cognitiveMode,questionCounts,null);}
+    }
     public record OptionRequest(@NotBlank @Size(max = 2000) String text, boolean correct) {}
 
     public record QuestionRequest(

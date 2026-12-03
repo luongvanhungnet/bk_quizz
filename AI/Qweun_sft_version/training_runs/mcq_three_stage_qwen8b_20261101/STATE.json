@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "input_sha256": "7d26a829920e0ca578325e18a4146f0a17071d19adaf7ac35005d1c180c0971e",
+  "paired_answer_seeded_cases": 24,
+  "host_gate_cases": 6,
+  "serving_changed": false,
+  "reused_test": true,
+  "answer_conditioned_comparison": true,
+  "mcp_connected": true,
+  "cloud_root": "/content/bkquiz_mcq_three_stage_20261101",
+  "cloud_pid": 2376,
+  "protocol_tests_passed": 11,
+  "recovery_date": "2026-11-02",
+  "recovery_archive_sha256": "d4d389f426eeab356bfbaf5d873d389ead337c32bd288d7e1be082b2f9a409c3",
+  "restored_records": 15,
+  "restored_complete": 15,
+  "generation_complete": true,
+  "source_review_complete": true,
+  "component_review_complete": true,
+  "result_variants": {
+    "control.json": "f3d91e7b9d7523cc41b5d2680f54c83c71d0fc7ed46b0acb39ec22443f14bb23",
+    "candidate.json": "d8a3f56767a46b0e4cb64d0816bdd52339e20368cddc5a4d42aebcc7937677fe",
+    "accepted.json": "d8a3f56767a46b0e4cb64d0816bdd52339e20368cddc5a4d42aebcc7937677fe"
+  },
+  "result_zip_sha256": "1b2c3274800e28befae637ab8170a46362b0fea354b508471b7be14e741e0306",
+  "evaluation_sha256": "57898cb041eab3b9c928a63afa1c9b0e1c2d541e18aedb5ef969c33f972f28f7",
+  "completed_date": "2026-11-02",
+  "recovery_preserved_stage_hashes": true,
+  "evidence": "evidence/colab-results.jpg",
+  "evidence_sha256": "caef8818ebe7f8ff30e90edc42ace7aa277345deddb849d4f4c8ca590c8ee2bd"
+}

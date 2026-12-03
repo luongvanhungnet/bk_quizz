@@ -63,6 +63,20 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(DataIntegrityViolationException.class)
     ResponseEntity<ApiEnvelope<Void>> handleConflict(DataIntegrityViolationException exception,
                                                       HttpServletRequest request) {
+        for (Throwable cause = exception; cause != null; cause = cause.getCause()) {
+            if (cause instanceof org.hibernate.exception.ConstraintViolationException violation) {
+                if ("uq_users_username".equals(violation.getConstraintName())) {
+                    String message = "Tên hiển thị đã được sử dụng.";
+                    return response(HttpStatus.CONFLICT, message,
+                            List.of(new ApiFieldError("USERNAME_ALREADY_EXISTS", "username", message)), request);
+                }
+                if ("uq_users_email".equals(violation.getConstraintName())) {
+                    String message = "Email đã được sử dụng.";
+                    return response(HttpStatus.CONFLICT, message,
+                            List.of(new ApiFieldError("EMAIL_ALREADY_EXISTS", "email", message)), request);
+                }
+            }
+        }
         return response(HttpStatus.CONFLICT, "Dữ liệu đã tồn tại hoặc đang được sử dụng.",
                 List.of(new ApiFieldError("DATA_CONFLICT", "Dữ liệu đã tồn tại hoặc đang được sử dụng.")), request);
     }

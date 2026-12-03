@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "input_sha256": "e1ffcf13b209308775204688be14fd34c76f668bcaa768fd8922ecb8cbb426c4",
+  "pages": 6,
+  "model": "Qwen/Qwen3-8B",
+  "serving_changed": false,
+  "cloud_root": "/content/bkquiz_graphmaker_20261102",
+  "cloud_pid": 3148,
+  "setup_repair": "neomodel 7.0.0 lacks install_labels; pinned 5.3.0 (neo4j 5.19.0)",
+  "protocol_tests_passed": 3,
+  "generation_complete": true,
+  "source_review_complete": true,
+  "exported_relations": 19,
+  "evaluation_sha256": "1aaed8551086c99671757c9e3352bb507834780cd9d0fcb1912268d313019cf0",
+  "completed_date": "2026-11-02",
+  "raw_result_zip_sha256": "bb830d23104e1f0abea329a006675f7c1a2db9f09031063c6115c143b935fcd3",
+  "evidence": "evidence/colab-results.jpg",
+  "evidence_sha256": "581b3c5a92ee260a66a9435f057b594bbf33ed186b1c954c54557c8ba8edf004"
+}

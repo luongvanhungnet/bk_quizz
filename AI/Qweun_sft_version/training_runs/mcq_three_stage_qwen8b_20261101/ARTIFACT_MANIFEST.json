@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "files": {
+    "mcq_three_stage_input.zip": "7d26a829920e0ca578325e18a4146f0a17071d19adaf7ac35005d1c180c0971e",
+    "mcq_three_stage_mid.zip": "d4d389f426eeab356bfbaf5d873d389ead337c32bd288d7e1be082b2f9a409c3",
+    "mcq_three_stage_results.zip": "1b2c3274800e28befae637ab8170a46362b0fea354b508471b7be14e741e0306",
+    "EVALUATION.json": "57898cb041eab3b9c928a63afa1c9b0e1c2d541e18aedb5ef969c33f972f28f7",
+    "REPORT.md": "967a181b4bc98492209cfce30193173e7b411eb70458eef24fc94452abece298",
+    "component_reviews.json": "13218f6ac7dc165b9a0791d0c72265b2f2f2d9ee9e977981da86676b077fd6e6",
+    "reviews/source_groups.json": "092952d5881ebcbea5555be6664140755701514e5660e016b36b7c17bca3a09c",
+    "decisions_complete.json": "b48b56a710f870c77776cd48ec1b9f4cb04932ce2c8d7298b66dfa2e7fa1aba5",
+    "evidence/colab-results.jpg": "caef8818ebe7f8ff30e90edc42ace7aa277345deddb849d4f4c8ca590c8ee2bd"
+  }
+}

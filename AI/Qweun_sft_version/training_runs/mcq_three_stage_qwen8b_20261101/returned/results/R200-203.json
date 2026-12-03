@@ -1,0 +1,199 @@
+{
+  "id": "R200-203",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Theo slide, mỗi từ w được sử dụng mấy vector với hai vai trò trung tâm và ngữ cảnh?\",\"explanation\":\"Theo slide, mỗi từ w được sử dụng hai vector: một vector khi w là từ trung tâm (vw) và một vector khi w là từ ngữ cảnh (uw). Điều này cho thấy mỗi từ có hai vector khác nhau tùy theo vai trò trong câu.\",\"evidence\":[\"Word2vec\\n• Làm sao đểtính\\n• Ta sẽdùng hai véctơ cho mỗi từw:\\n• vw khi w là từtrung tâm\\n• uw khi w là từngữcảnh ngoài\\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:\"],\"distractors\":[\"Một.\",\"Ba.\",\"Không có vector.\"]}",
+      "seconds": 19.183200012000043,
+      "new_tokens": 174,
+      "input_tokens": 266,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\"}",
+      "seconds": 2.9479789990000427,
+      "new_tokens": 26,
+      "input_tokens": 223,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và đáp án được kiểm chứng.\",\"evidence\":[\"• Ta sẽdùng hai véctơ cho mỗi từw:\\n• vw khi w là từtrung tâm\\n• uw khi w là từngữcảnh ngoài\"],\"reason\":\"Nội dung nguồn xác nhận mỗi từ w sử dụng hai vector tương ứng với hai vai trò trung tâm và ngữ cảnh.\"}",
+      "seconds": 10.967358711999964,
+      "new_tokens": 99,
+      "input_tokens": 327,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Một.\",\"Ba.\",\"Không có vector.\"]}",
+      "seconds": 2.0238098600000285,
+      "new_tokens": 16,
+      "input_tokens": 348,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng là 'Hai' vì nguồn chỉ ra rằng mỗi từ w dùng hai vector: một khi w là từ trung tâm (vw) và một khi w là từ ngữ cảnh (uw). Các lựa chọn khác không phù hợp với nội dung nguồn.\"}",
+      "seconds": 10.946863767999957,
+      "new_tokens": 97,
+      "input_tokens": 429,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Theo slide, mỗi từ w được sử dụng mấy vector với hai vai trò trung tâm và ngữ cảnh?\", \"answer\": \"Hai.\", \"distractors\": [\"Một.\", \"Ba.\", \"Không có vector.\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo slide, mỗi từ w được sử dụng mấy vector với hai vai trò trung tâm và ngữ cảnh?",
+    "options": [
+      {
+        "text": "Ba.",
+        "correct": false
+      },
+      {
+        "text": "Một.",
+        "correct": false
+      },
+      {
+        "text": "Không có vector.",
+        "correct": false
+      },
+      {
+        "text": "Hai.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Theo slide, mỗi từ w được sử dụng hai vector: một vector khi w là từ trung tâm (vw) và một vector khi w là từ ngữ cảnh (uw). Điều này cho thấy mỗi từ có hai vector khác nhau tùy theo vai trò trong câu.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word2vec\n\n• Làm sao đểtính\n\n\n• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word2vec\n\n• Làm sao đểtính\n\n\n• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word2vec\n\n• Làm sao đểtính\n\n\n• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và đáp án được kiểm chứng.",
+    "evidence": [
+      "• Ta sẽdùng hai véctơ cho mỗi từw:\n• vw khi w là từtrung tâm\n• uw khi w là từngữcảnh ngoài"
+    ],
+    "reason": "Nội dung nguồn xác nhận mỗi từ w sử dụng hai vector tương ứng với hai vai trò trung tâm và ngữ cảnh."
+  },
+  "backend_evidence": [
+    "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+  ],
+  "candidate_raw": "{\"question\": \"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\", \"answer\": \"Hai.\", \"distractors\": [\"Một.\", \"Ba.\", \"Không có vector.\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?",
+    "options": [
+      {
+        "text": "Ba.",
+        "correct": false
+      },
+      {
+        "text": "Một.",
+        "correct": false
+      },
+      {
+        "text": "Không có vector.",
+        "correct": false
+      },
+      {
+        "text": "Hai.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và đáp án được kiểm chứng.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng là 'Hai' vì nguồn chỉ ra rằng mỗi từ w dùng hai vector: một khi w là từ trung tâm (vw) và một khi w là từ ngữ cảnh (uw). Các lựa chọn khác không phù hợp với nội dung nguồn."
+  },
+  "accepted_raw": "{\"question\": \"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\", \"answer\": \"Hai.\", \"distractors\": [\"Một.\", \"Ba.\", \"Không có vector.\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?",
+    "options": [
+      {
+        "text": "Ba.",
+        "correct": false
+      },
+      {
+        "text": "Một.",
+        "correct": false
+      },
+      {
+        "text": "Không có vector.",
+        "correct": false
+      },
+      {
+        "text": "Hai.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và đáp án được kiểm chứng.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

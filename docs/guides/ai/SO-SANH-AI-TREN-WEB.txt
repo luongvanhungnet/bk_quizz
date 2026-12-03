@@ -1,0 +1,59 @@
+SO SÁNH KẾT QUẢ AI TRÊN BKQUIZ
+
+Truy cập: http://127.0.0.1:5173/quiz/compare
+Hoặc Dashboard -> So sánh AI sinh quiz.
+Trong Workspace/trang tạo quiz -> So sánh AI để mở khu đối chiếu ngay tại chỗ.
+Mọi tài khoản đã đăng nhập đều truy cập được, không cần quyền admin hoặc xác minh email.
+
+DỮ LIỆU
+Migration V29 đã tạo bảng PostgreSQL ai_comparison_runs và lưu mẫu T4 đã đo
+cho sft_repair200. Mẫu chung không thuộc tài khoản cá nhân, mọi tài khoản xem được.
+Ngày 12/11/2026 đã bổ sung đủ 9 phiên bản x L1-L5 (45 bản ghi) cho tài khoản
+luongvanhungnet1@gmail.com, đợt rag-clustering-20261112-v3. Có 34/45 đầu ra
+đạt codec gốc; 11 đầu ra lỗi vẫn được lưu đầy đủ. Dữ liệu RAG cá nhân chỉ chủ
+tài khoản xem được. Xem BAO-CAO-RAG-9-PHIEN-BAN-20261112.txt để biết giới hạn.
+Đây là dữ liệu nghiên cứu, không tạo thêm quiz/câu hỏi trong kho học tập cá nhân.
+
+NHẬP THÊM KẾT QUẢ
+Chọn file JSON tại Nhập kết quả Colab (JSON).
+Chấp nhận file đầu ra research_worker.py (adapter-probe-v1.json) hoặc envelope
+{"environment": {...}, "request": {...}, "result": {...}}.
+request là tùy chọn; nên đính kèm để đối chiếu đầu vào. result phải có
+base_model = Qwen/Qwen3-1.7B, variant đúng một trong 9 ID của registry,
+request_id và raw dạng chuỗi. File tối đa 1 MiB; số đo phải không âm.
+POST /api/ai-comparisons lưu vào PostgreSQL; GET /api/ai-comparisons đọc lại.
+Kết quả người dùng nhập chỉ tài khoản đó xem được. Không được tự khai báo kết quả chung.
+Nhập lặp cùng dữ liệu chuẩn hóa trong cùng tài khoản không tạo thêm bản ghi.
+Danh sách API giới hạn 200 kết quả gần nhất, gồm mẫu chung và kết quả của tài khoản.
+
+SO SÁNH
+Chọn đợt chạy và mức L1-L5. Ma trận phân biệt số ô đã chạy, đạt cấu trúc và
+lỗi nội dung qua đọc sơ bộ. Không gộp v1/v2/v3 vì khác giao thức sinh.
+Chọn các phiên bản và lượt chạy cần đối chiếu. Xem thời gian nạp/sinh, token,
+token/giây, VRAM allocated đỉnh, thiết bị, lượng tử hóa, quiz và JSON gốc.
+Các cờ kiểm tra định dạng là thông tin theo báo cáo nhập, không phải backend chạy
+lại model hoặc xác minh độc lập chất lượng. Không xếp hạng từ một mẫu hay giữa
+những lượt khác đầu vào, GPU, lượng tử hóa hoặc pipeline.
+Trang chưa có nút chạy model trên Colab; không mở API Colab công khai.
+
+CHẠY LOCAL
+Terminal 1:
+D:
+cd D:\BKQuiz\backend
+.\run-local.ps1 -Mode Api
+
+Terminal 2:
+D:
+cd D:\BKQuiz\frontend
+npm run dev -- --host 127.0.0.1
+
+KIỂM CHỨNG ĐÃ THỰC HIỆN
+- Backend compile và 4 unit test ComparisonServiceTest đạt.
+- Frontend test hiển thị số đo, phân biệt chưa đo, tách cache theo tài khoản,
+  nhập JSON và tải lại kết quả; typecheck và build đạt.
+- Build local với VITE_API_BASE_URL=/api và VITE_API_SAME_ORIGIN_PROXY=true;
+  production thực tế phải dùng cấu hình API/reverse proxy đúng môi trường.
+- PostgreSQL local: Flyway V29 thành công, mẫu chung Tesla T4 có trong database.
+- HTTP: chưa đăng nhập trả 401; Student/Teacher chưa xác minh email xem được;
+  nhập/lưu/đọc lại, chống trùng và tách dữ liệu giữa hai tài khoản đạt.
+- Các tài khoản và dữ liệu riêng tạm dùng để smoke test đã xóa.

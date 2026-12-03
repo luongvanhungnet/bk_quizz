@@ -1,0 +1,327 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "metrics": {
+    "direct_source": {
+      "legacy_quality": 15,
+      "legacy_core": 17,
+      "legacy_denominator": 18,
+      "hots_quality": 3,
+      "hots_target_success": 1,
+      "hots_denominator": 6,
+      "design_proxy_quality": 0,
+      "design_proxy_alignment": 0,
+      "design_proxy_denominator": 3,
+      "actual_creation_proven": false,
+      "correct_llm_null": 0,
+      "missing_data_denominator": 6,
+      "host_or_llm_null_on_missing": 0,
+      "codec_valid": 33,
+      "emitted": 33,
+      "all_positive_quality": 18,
+      "quality_precision": 0.5454545454545454,
+      "nonemission_positive": 0
+    },
+    "enriched_one_shot": {
+      "legacy_quality": 8,
+      "legacy_core": 15,
+      "legacy_denominator": 18,
+      "hots_quality": 2,
+      "hots_target_success": 0,
+      "hots_denominator": 6,
+      "design_proxy_quality": 0,
+      "design_proxy_alignment": 0,
+      "design_proxy_denominator": 3,
+      "actual_creation_proven": false,
+      "correct_llm_null": 0,
+      "missing_data_denominator": 6,
+      "host_or_llm_null_on_missing": 0,
+      "codec_valid": 33,
+      "emitted": 33,
+      "all_positive_quality": 10,
+      "quality_precision": 0.30303030303030304,
+      "nonemission_positive": 0
+    },
+    "multi_candidate": {
+      "legacy_quality": 9,
+      "legacy_core": 15,
+      "legacy_denominator": 18,
+      "hots_quality": 2,
+      "hots_target_success": 0,
+      "hots_denominator": 6,
+      "design_proxy_quality": 0,
+      "design_proxy_alignment": 0,
+      "design_proxy_denominator": 3,
+      "actual_creation_proven": false,
+      "correct_llm_null": 2,
+      "missing_data_denominator": 6,
+      "host_or_llm_null_on_missing": 2,
+      "codec_valid": 33,
+      "emitted": 31,
+      "all_positive_quality": 11,
+      "quality_precision": 0.3548387096774194,
+      "nonemission_positive": 0
+    },
+    "multi_accepted": {
+      "legacy_quality": 8,
+      "legacy_core": 13,
+      "legacy_denominator": 18,
+      "hots_quality": 0,
+      "hots_target_success": 0,
+      "hots_denominator": 6,
+      "design_proxy_quality": 0,
+      "design_proxy_alignment": 0,
+      "design_proxy_denominator": 3,
+      "actual_creation_proven": false,
+      "correct_llm_null": null,
+      "missing_data_denominator": 6,
+      "host_or_llm_null_on_missing": 4,
+      "codec_valid": 33,
+      "emitted": 20,
+      "all_positive_quality": 8,
+      "quality_precision": 0.4,
+      "nonemission_positive": 9
+    }
+  },
+  "comparisons": {
+    "enriched_one_shot__vs__direct_source": {
+      "wins": [
+        "AB-10"
+      ],
+      "losses": [
+        "AB-05",
+        "AB-06",
+        "AB-07",
+        "AB-11",
+        "AB-13",
+        "AB-15",
+        "AB-17",
+        "AB-18"
+      ],
+      "net": -7,
+      "difference_percentage_points": -38.888888888888886,
+      "mcnemar_descriptive_p": 0.0390625,
+      "page_cluster_deltas": {
+        "KG-C01": 0,
+        "KG-C02": -3,
+        "KG-C03": 0,
+        "KG-C04": -2,
+        "KG-C05": -2,
+        "KG-C06": 0
+      },
+      "page_cluster_p": 0.25,
+      "pdf_cluster_deltas": {
+        "IT3190": -3,
+        "IT3323": -2,
+        "IT4653": -2
+      },
+      "pdf_cluster_sensitivity_p": 0.25,
+      "primary": false
+    },
+    "multi_candidate__vs__direct_source": {
+      "wins": [
+        "AB-10"
+      ],
+      "losses": [
+        "AB-05",
+        "AB-06",
+        "AB-07",
+        "AB-13",
+        "AB-15",
+        "AB-17",
+        "AB-18"
+      ],
+      "net": -6,
+      "difference_percentage_points": -33.333333333333336,
+      "mcnemar_descriptive_p": 0.0703125,
+      "page_cluster_deltas": {
+        "KG-C01": 0,
+        "KG-C02": -3,
+        "KG-C03": 1,
+        "KG-C04": -2,
+        "KG-C05": -2,
+        "KG-C06": 0
+      },
+      "page_cluster_p": 0.25,
+      "pdf_cluster_deltas": {
+        "IT3190": -3,
+        "IT3323": -2,
+        "IT4653": -1
+      },
+      "pdf_cluster_sensitivity_p": 0.25,
+      "primary": true
+    },
+    "multi_candidate__vs__enriched_one_shot": {
+      "wins": [
+        "AB-11"
+      ],
+      "losses": [],
+      "net": 1,
+      "difference_percentage_points": 5.555555555555555,
+      "mcnemar_descriptive_p": 1.0,
+      "page_cluster_deltas": {
+        "KG-C01": 0,
+        "KG-C02": 0,
+        "KG-C03": 1,
+        "KG-C04": 0,
+        "KG-C05": 0,
+        "KG-C06": 0
+      },
+      "page_cluster_p": 1.0,
+      "pdf_cluster_deltas": {
+        "IT3190": 0,
+        "IT3323": 0,
+        "IT4653": 1
+      },
+      "pdf_cluster_sensitivity_p": 1.0,
+      "primary": false
+    }
+  },
+  "cost": {
+    "by_stage": {
+      "direct_source": {
+        "calls": 33,
+        "seconds": 279.07457897000074,
+        "tokens": 2514,
+        "input_tokens": 11039,
+        "cap_hits": 0
+      },
+      "enriched_one_shot": {
+        "calls": 33,
+        "seconds": 340.4051974159998,
+        "tokens": 2355,
+        "input_tokens": 59669,
+        "cap_hits": 0
+      },
+      "identificador": {
+        "calls": 33,
+        "seconds": 127.0540230559991,
+        "tokens": 1142,
+        "input_tokens": 5360,
+        "cap_hits": 0
+      },
+      "explorador": {
+        "calls": 33,
+        "seconds": 290.91112254199953,
+        "tokens": 1965,
+        "input_tokens": 57185,
+        "cap_hits": 0
+      },
+      "fabricator": {
+        "calls": 33,
+        "seconds": 351.56071132299957,
+        "tokens": 2406,
+        "input_tokens": 62470,
+        "cap_hits": 0
+      },
+      "revisor": {
+        "calls": 33,
+        "seconds": 338.5219989000003,
+        "tokens": 2998,
+        "input_tokens": 21131,
+        "cap_hits": 0
+      },
+      "revision": {
+        "calls": 13,
+        "seconds": 154.64757203099964,
+        "tokens": 959,
+        "input_tokens": 29606,
+        "cap_hits": 0
+      },
+      "revisor_final": {
+        "calls": 13,
+        "seconds": 142.84698776899972,
+        "tokens": 1272,
+        "input_tokens": 8569,
+        "cap_hits": 0
+      }
+    },
+    "total_calls": 224,
+    "all_generate_seconds": 2025.0221920069982,
+    "multi_generate_seconds": 1405.5424156209976,
+    "multi_calls": 158,
+    "domain_fetch_ledger": [
+      {
+        "id": "EXT-BAYES",
+        "course": "IT3190",
+        "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+        "title": "Stanford CS229 Generative Learning Algorithms",
+        "http_status": 200,
+        "final_url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+        "raw_sha256": "7c3766e1332241816ce57cc419a72de07682b1ef67ccd17375a11a1248a824c5",
+        "bytes": 885289,
+        "status": "downloaded_and_indexed",
+        "pages": 14,
+        "seconds": 5.586178560999997
+      },
+      {
+        "id": "EXT-W2V",
+        "course": "IT4653",
+        "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+        "title": "Stanford CS224n Word Vectors I",
+        "http_status": 200,
+        "final_url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+        "raw_sha256": "7cf21c136cb01b6099b46749e4ee41962a2d10321bc897423513407bd23a001b",
+        "bytes": 362472,
+        "status": "downloaded_and_indexed",
+        "pages": 14,
+        "seconds": 0.5841628729999968
+      },
+      {
+        "id": "EXT-RUNTIME",
+        "course": "IT3323",
+        "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+        "title": "Stanford CS143 Run-time Environments",
+        "http_status": 200,
+        "final_url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+        "raw_sha256": "7d2fda141b12fc47da30e7b9be9138896185eb10fc9ac353a1533d7d66a58ad7",
+        "bytes": 216655,
+        "status": "downloaded_and_indexed",
+        "pages": 50,
+        "seconds": 0.5061064950000116
+      }
+    ]
+  },
+  "critic": {
+    "accepted": 21,
+    "false_accept_positive": [
+      "AB-05",
+      "AB-06",
+      "AB-13",
+      "AB-15",
+      "AB-23",
+      "HOT-02",
+      "HOT-05",
+      "HOT-08",
+      "HOT-03",
+      "HOT-06"
+    ],
+    "false_accept_hots": [
+      "HOT-02",
+      "HOT-05",
+      "HOT-08"
+    ],
+    "false_reject_quality": [
+      "AB-02",
+      "HOT-04",
+      "HOT-07"
+    ],
+    "revisions": 13
+  },
+  "pilot_primary_improvement_supported": false,
+  "full_system_improvement_proven": false,
+  "expert_verified": false,
+  "reviewer": "Codex source review; condition labels and model key hidden, not independent expert or guaranteed blinded",
+  "runtime_released": true,
+  "serving_changed": false,
+  "limitations": [
+    "Six reused pages, three source PDFs, small diagnostic sample; not an unseen-document benchmark.",
+    "Goals created after inspecting prior experiment failures and graph; frozen before this generation, not independent preregistration.",
+    "All four agents share one model; critic judgments are not independent evaluation labels.",
+    "Graph includes prior Codex source review; Bloom cards and broad knowledge-type tags are engineering choices.",
+    "Full system vs direct comparison changes knowledge/tools/prompts/call budget together; does not isolate graph-only effect.",
+    "Enriched vs multi uses the same allowable evidence pool, but dynamic retrieval/agent strategy may choose different passages.",
+    "Minimal MCQ contract has no generated explanation/citation fields; these are not measured.",
+    "Actual learner HOTS gains or actual creation cannot be established from MCQ generation alone."
+  ]
+}

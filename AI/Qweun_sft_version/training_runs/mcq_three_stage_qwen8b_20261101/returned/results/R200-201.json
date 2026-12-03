@@ -1,0 +1,199 @@
+{
+  "id": "R200-201",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"explanation\":\"Word vector còn được gọi là word embedding vì nó biểu diễn từ dưới dạng một vector dày (dense) và thường được sử dụng trong các mô hình xử lý ngôn ngữ tự nhiên.\",\"evidence\":[\"Word vectors còn được gọi là word embeddings hay word representations\"],\"distractors\":[\"Word matrix\",\"Word sequence\",\"Word format\"]}",
+      "seconds": 9.078296104999936,
+      "new_tokens": 82,
+      "input_tokens": 261,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\"}",
+      "seconds": 2.2005808009998873,
+      "new_tokens": 14,
+      "input_tokens": 218,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.\",\"evidence\":[\"Word vectors còn được gọi là word embeddings hay word representations\"],\"reason\":\"Nguồn cung cấp thông tin chính xác để trả lời câu hỏi.\"}",
+      "seconds": 7.070590850000372,
+      "new_tokens": 64,
+      "input_tokens": 310,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Word representations\",\"Word embeddings\",\"Word features\"]}",
+      "seconds": 1.9347540170001594,
+      "new_tokens": 15,
+      "input_tokens": 307,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng được xác nhận trong nguồn, các lựa chọn khác có thể là đồng nghĩa nhưng không phải là đáp án chính xác theo nội dung.\"}",
+      "seconds": 8.992960175000007,
+      "new_tokens": 74,
+      "input_tokens": 388,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Word vector còn được gọi bằng tên nào?\", \"answer\": \"Word embedding.\", \"distractors\": [\"Word matrix\", \"Word sequence\", \"Word format\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Word vector còn được gọi bằng tên nào?",
+    "options": [
+      {
+        "text": "Word format",
+        "correct": false
+      },
+      {
+        "text": "Word matrix",
+        "correct": false
+      },
+      {
+        "text": "Word sequence",
+        "correct": false
+      },
+      {
+        "text": "Word embedding.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Word vector còn được gọi là word embedding vì nó biểu diễn từ dưới dạng một vector dày (dense) và thường được sử dụng trong các mô hình xử lý ngôn ngữ tự nhiên.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "evidence": [
+      "Word vectors còn được gọi là word embeddings hay word representations"
+    ],
+    "reason": "Nguồn cung cấp thông tin chính xác để trả lời câu hỏi."
+  },
+  "backend_evidence": [
+    "Word vectors còn được gọi là word embeddings hay\n word representations"
+  ],
+  "candidate_raw": "{\"question\": \"Word vector còn được gọi bằng tên nào?\", \"answer\": \"Word embedding.\", \"distractors\": [\"Word representations\", \"Word embeddings\", \"Word features\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Word vector còn được gọi bằng tên nào?",
+    "options": [
+      {
+        "text": "Word features",
+        "correct": false
+      },
+      {
+        "text": "Word representations",
+        "correct": false
+      },
+      {
+        "text": "Word embeddings",
+        "correct": false
+      },
+      {
+        "text": "Word embedding.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng được xác nhận trong nguồn, các lựa chọn khác có thể là đồng nghĩa nhưng không phải là đáp án chính xác theo nội dung."
+  },
+  "accepted_raw": "{\"question\": \"Word vector còn được gọi bằng tên nào?\", \"answer\": \"Word embedding.\", \"distractors\": [\"Word representations\", \"Word embeddings\", \"Word features\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Word vector còn được gọi bằng tên nào?",
+    "options": [
+      {
+        "text": "Word features",
+        "correct": false
+      },
+      {
+        "text": "Word representations",
+        "correct": false
+      },
+      {
+        "text": "Word embeddings",
+        "correct": false
+      },
+      {
+        "text": "Word embedding.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Word vectors còn được gọi là word embeddings hay\n word representations"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

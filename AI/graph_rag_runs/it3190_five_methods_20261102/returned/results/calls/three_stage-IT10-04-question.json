@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-04-question",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Dựa duy nhất vào nguồn, sinh câu hỏi và tự xác định đáp án đúng theo mục tiêu. Chưa sinh distractor. Trả JSON {\"question\":\"...\",\"answer\":\"...\"}."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23"
+    }
+  ],
+  "raw": "{\"question\":\"Theo thời điểm quan sát dữ liệu, tiên nghiệm và hậu nghiệm được phân biệt như thế nào?\",\"answer\":\"Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến sau khi đã quan sát được dữ liệu.\"}",
+  "input_tokens": 298,
+  "new_tokens": 65,
+  "hit_token_cap": false,
+  "seconds": 8.040435991999857
+}

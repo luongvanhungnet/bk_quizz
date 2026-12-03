@@ -1,0 +1,158 @@
+{
+  "id": "R200-200",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"explanation\":\"Ngữ cảnh của một từ được xác định bởi các từ xuất hiện gần nó trong văn bản, cụ thể là trong một cửa sổ có kích thước cố định.\",\"evidence\":[\"Biểu diễn từ bằng ngữ cảnh của nó\\n• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\"],\"distractors\":[\"Từ xuất hiện ở cuối văn bản\",\"Từ xuất hiện ở đầu văn bản\",\"Từ xuất hiện trong cùng một câu nhưng không liên quan\"]}",
+      "seconds": 16.16579051699955,
+      "new_tokens": 141,
+      "input_tokens": 350,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\"}",
+      "seconds": 2.7935774829993534,
+      "new_tokens": 19,
+      "input_tokens": 307,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và có thể được trả lời dựa trên thông tin trong nguồn.\",\"evidence\":[\"• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\"],\"reason\":\"Nội dung nguồn trực tiếp xác định rằng ngữ cảnh của một từ được lấy từ các từ bên cạnh trong một cửa sổ có kích thước cố định.\"}",
+      "seconds": 12.944386466000651,
+      "new_tokens": 112,
+      "input_tokens": 404,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Từ xuất hiện trước nó trong văn bản\",\"Từ xuất hiện sau nó trong văn bản\",\"Từ xuất hiện trong cùng một câu\"]}",
+      "seconds": 4.149406913000348,
+      "new_tokens": 35,
+      "input_tokens": 440,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng được xác định rõ trong nguồn, các lựa chọn nhiễu có thể hợp lý nhưng không chính xác về nghĩa.\"}",
+      "seconds": 8.617814823000117,
+      "new_tokens": 69,
+      "input_tokens": 553,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\", \"answer\": \"Các từ bên cạnh trong một cửa sổ có kích thước cố định.\", \"distractors\": [\"Từ xuất hiện ở cuối văn bản\", \"Từ xuất hiện ở đầu văn bản\", \"Từ xuất hiện trong cùng một câu nhưng không liên quan\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và có thể được trả lời dựa trên thông tin trong nguồn.",
+    "evidence": [
+      "• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)"
+    ],
+    "reason": "Nội dung nguồn trực tiếp xác định rằng ngữ cảnh của một từ được lấy từ các từ bên cạnh trong một cửa sổ có kích thước cố định."
+  },
+  "backend_evidence": [
+    "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+  ],
+  "candidate_raw": "{\"question\": \"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\", \"answer\": \"Các từ bên cạnh trong một cửa sổ có kích thước cố định.\", \"distractors\": [\"Từ xuất hiện trước nó trong văn bản\", \"Từ xuất hiện sau nó trong văn bản\", \"Từ xuất hiện trong cùng một câu\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Trong slide, ngữ cảnh của một từ được lấy ở đâu?",
+    "options": [
+      {
+        "text": "Từ xuất hiện trước nó trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Từ xuất hiện sau nó trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Từ xuất hiện trong cùng một câu",
+        "correct": false
+      },
+      {
+        "text": "Các từ bên cạnh trong một cửa sổ có kích thước cố định.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và có thể được trả lời dựa trên thông tin trong nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng được xác định rõ trong nguồn, các lựa chọn nhiễu có thể hợp lý nhưng không chính xác về nghĩa."
+  },
+  "accepted_raw": "{\"question\": \"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\", \"answer\": \"Các từ bên cạnh trong một cửa sổ có kích thước cố định.\", \"distractors\": [\"Từ xuất hiện trước nó trong văn bản\", \"Từ xuất hiện sau nó trong văn bản\", \"Từ xuất hiện trong cùng một câu\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Trong slide, ngữ cảnh của một từ được lấy ở đâu?",
+    "options": [
+      {
+        "text": "Từ xuất hiện trước nó trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Từ xuất hiện sau nó trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Từ xuất hiện trong cùng một câu",
+        "correct": false
+      },
+      {
+        "text": "Các từ bên cạnh trong một cửa sổ có kích thước cố định.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và có thể được trả lời dựa trên thông tin trong nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

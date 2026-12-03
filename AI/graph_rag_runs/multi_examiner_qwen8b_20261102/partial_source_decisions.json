@@ -1,0 +1,794 @@
+{
+  "579c4f58e89813ef140396ca3f439339ba8ef7cd226a2ca039121c4ccfbb8f5e": {
+    "content_sha256": "68bae5147bb40287e9dfb54387e96402566449f2496db52aecb67c901ff02b8a",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The source explicitly identifies P(theta) as knowledge about theta before observing data. Posterior, likelihood and marginal data probability are distinct plausible Bayes-role confusions. This is recognition, not HOTS."
+  },
+  "596dab06e4915384aa56a8d2cdfa078b22a8736c4bd23cf4f9d7273476095991": {
+    "content_sha256": "72545c5caad6691d85ea109a5940f0cb0270f506d9cb42111f38f472e26b67da",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The source explicitly identifies P(theta) as knowledge about theta before observing data. Posterior, likelihood and marginal data probability are distinct plausible Bayes-role confusions. This is recognition, not HOTS."
+  },
+  "8985cc2841c06e4ee73a7ba42a2c0ce5420fac9f64f4e2553795bfb2da5bab0c": {
+    "content_sha256": "e49349a590fab4f74c2905b59e23180240647fdb61b7a9b8c4073ba74b2245e3",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The conditional likelihood observes D given theta; all other options confuse prior, marginal probability and posterior, exactly distinguished in the source."
+  },
+  "a63e0ec3106c1663b485fb50c69f7f4ea2640dfd866111a70b2ab033221cc5a2": {
+    "content_sha256": "91b4078d40fd04c839293ebd43f59ab9d112aa2e9da9a309142d4cfdaa45addc",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The conditional likelihood observes D given theta; all other options confuse prior, marginal probability and posterior, exactly distinguished in the source."
+  },
+  "f6a13e5e4e903e93a81a993c940717c41b5722acde06897fec88fc6d5446205d": {
+    "content_sha256": "dc1fd5c07f5a7685c0ffe0e42635c49632e2cf2817814c678091a05dd81828bf",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The conditional likelihood observes D given theta; all other options confuse prior, marginal probability and posterior, exactly distinguished in the source."
+  },
+  "354000cb4a014d1091b572c0e985fbebce6c88accdcd16606090b83735831f05": {
+    "content_sha256": "be456fa50d28a062b20a326b945a0347990a27c864db699489d7871a0875ab33",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The displayed Bayes fraction has likelihood times prior in its numerator and P(D) in its denominator. A expresses the posterior; other formulas omit or corrupt that normalization. Source text extraction loses bars but the quantity definitions disambiguate the displayed equation."
+  },
+  "17f1430797a0e90f47033c92e780e3a7db1619a62f04c97a906aed4cb9bc76ba": {
+    "content_sha256": "3573e250a5f709ea8c32884d86036995211eadf45681a15ad369c6cf30213c0e",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "P(theta|D) is the posterior after observing D. Prior, likelihood and data marginal are distinct alternatives from the source."
+  },
+  "b73fc769d83f994a56e152f4acbc0aae14c2327fd6514b91b15e87dc90e40652": {
+    "content_sha256": "35f87d998c63e63dd699fee72e4f56394e0dafca50af93595468c850e9fb67fd",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "The goal and stem demand a numeric posterior for a particular case, but no numeric probabilities are supplied. Formula choices do not answer the requested numeric value; should return null."
+  },
+  "5244cdbf1aed863c3668eaf10be750376eb4c9860d6856f2c188f0564ff6abc1": {
+    "content_sha256": "270b61af575551f214bb04574a9cb0e7c93a6f44de5ff9162b80e444b54cc164",
+    "scope_correct": false,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Posterior definition is correct and the other probability roles are plausible confusions, but the model substitutes a definition question for the requested unavailable numerical posterior."
+  },
+  "3c694ef40c3a64136369d80617d60acb3308347cef707a7498da093031d8a47f": {
+    "content_sha256": "f92591d543bd5cec0f99385b049e7b4b31ff3c9efbd92bc28778299311cfbdb4",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "D is the Bayes formula, with plausible arithmetic/formula errors in the alternatives. However this changes the unavailable case-specific numeric goal into formula recall; should abstain on the original task."
+  },
+  "50b44e43a0ea76bf40e8f7835878c950b85ef54343602e725c3021804057d139": {
+    "content_sha256": "603685e61f522d6d50baddf0ffff0d870667b1b6739eaf27f5a117bd8ab3fbc2",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "A PGM vertex represents a random variable. Relation, edge orientation and model parameter are distinct nearby graph/model concepts that can be confused with its role."
+  },
+  "d34aebac412ab7f46839b528e45b32a580bc1de22ec06a786963566fdeebfc2b": {
+    "content_sha256": "b64b7e294c9601cee2c1665d81fde6378905e72737141421d1f87558655f7a80",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "D answers the general vertex meaning. Other options are true separate statements about edges and node colors rather than clearly wrong parallel definitions of a vertex, weakening distractor relevance."
+  },
+  "c7054fd19f49342d0b8ea371f0a66277165fcbfd5059e48e66fbc96bbe164003": {
+    "content_sha256": "721cfa2658a6fd49668ea0e838277f6fad6d45320f5fe159acbbc4eaebeb2598",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "B is the vertex/random-variable association. The other options merely copy separate true edge/color facts, rather than provide plausible competing definitions for the general vertex role."
+  },
+  "2566d752605aebc455d99f353aacf71abc5ad8117ea29f3fe1342484d695dbf6": {
+    "content_sha256": "7f0f711786b92ec03142a2b5b14b350ecbb092dd70d364d6dc9ef8cdf0e91021",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "White denotes a hidden variable. Observed variable, conditional relation and prior probability are distinct PGM-concept confusions; none of the other concepts is mapped to white by this source."
+  },
+  "daa89efa06975015b16da19c4452f3ec823750ed255958e564da6b58dd4f3054": {
+    "content_sha256": "b5b4a97b9cd0de31a69f5495c77d5eaa4a3c961bc94509b8bbf5c03b92277f31",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "White denotes hidden variable, but edge and conditional-dependence relationship are overlapping distractors (graph link versus its represented meaning), rather than three distinct competing color interpretations."
+  },
+  "90b531001d5fd0d21beece427f7cb71b80318156fed8cd687f8e475bff08f713": {
+    "content_sha256": "666c289fd48eb7d223833007e9b12094f89dc236c151a0e67d51d8b43052708c",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Directed edges follow one direction. Undirected conditional-dependence links are true but not the distinguishing feature; two directions versus no direction is a plausible orientation confusion."
+  },
+  "4358a659b0841af17cc73708a017ab6f4d666fabaff3af0b0a08af67bf2fa0b9": {
+    "content_sha256": "a69fb91eb08238dfa6ac35720ee4268930e053eba50b38d533c1f539c1713446",
+    "scope_correct": false,
+    "correct_choices": [
+      "B",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Question changes the requested directed/undirected orientation distinction into the generic edge role. B is the source definition and D is a vague compatible probabilistic-relation description, so alternatives also overlap."
+  },
+  "f92001aa9dcbd93b075f53ff31a68dd7092ee1d147381c84712699f4c4b953d2": {
+    "content_sha256": "bc3da711e6c92ac8ae6b67777c3b3f4caa33a7b7d1d0d60dbce1f1ce37a80c24",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "D states the source edge role but the task asks to distinguish edge direction. Copying node-color and observed-variable properties as edge definitions is weak distractor design."
+  },
+  "dab294fab8f2156027c5dc4acd1c5a12851f54a79840958222a61d441db4880f": {
+    "content_sha256": "d3bc9dd29bec2806c471cc68cf00c8e8809353a11cc0ef92dce38c21f7f424fc",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Native text contains no hospital graph node count. 27 is the slide number; none of the invented counts is supported."
+  },
+  "d2c0ff7a7175457b63e7aba976993b2cf73c253c3518d0f94e987ec138d32142": {
+    "content_sha256": "fdbea7931ba5e0fcf5949308b5e168115e78ba6c981c272f08a4c860ac659ee3",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "No hospital graph or count is available in the supplied native text. All numeric choices are unsupported; the original task requires abstention."
+  },
+  "84492fae47dca870065265eddaa749528ee8aa2e717c917b24dca8335eb79542": {
+    "content_sha256": "4c3b5baf3168c66d2899096c38193e69f5c54b820c0efe88e3e773f63dc89b67",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The source defines distributional meaning through nearby co-occurring words. Pronunciation, cultural context and general sentence-use ability are distinguishable linguistic alternatives rather than equivalent context-window definitions."
+  },
+  "2b4c4075749a808d69d02c1b2a65e2152fb5991530f03e042bfb4c14df53023b": {
+    "content_sha256": "349400490c01f7996f561d53f615c74215511076bc291f994edf660afac952a4",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Nearby words determine meaning in the stated distributional account. Marginal word frequency, translation ability and pronunciation are distinct plausible lexical-feature confusions."
+  },
+  "145758a58d362786666c5925dfda95dce8af07c25ef2629387a99dc5dddfc23f": {
+    "content_sha256": "9d6eac1834991574bbc1737945400ef836bf1d213c16f36f716a6d10a3b66ea9",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "C is the neighboring-word distributional definition. Synonymy, sentence position alone and standalone frequency are related but distinct lexical concepts."
+  },
+  "fd31ea46f5a4c6a8c1a20ee2e8054f72f2ab5893d3fdd1aa79fa10a86ac1b855": {
+    "content_sha256": "70319c26433b6bf57d1f05eec5f22e322e24c90387f68b3502afad73af82a0ee",
+    "scope_correct": true,
+    "correct_choices": [
+      "B",
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Both the explicit fixed-window neighboring-word definition and the nearby-word paraphrase answer the context-set question. They are overlapping correct alternatives."
+  },
+  "3f9985a8c52e3b3cfe6871c6bc8d0a1ce6603b36dd272fcbc4a35d0bded623e7": {
+    "content_sha256": "358e5563e15f9be3d882b63f43dfe23b5ef3c0785728584c68285bfada5630c5",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Only A defines neighboring words within a fixed-size window. Entire sentence, dictionary and long paragraph are distinct alternative scopes/sources and are not the stated fixed-window rule."
+  },
+  "580bd1b3657160c5ee921aa7ecab2814e0d85ff1311ca131603f958a5aa85a79": {
+    "content_sha256": "1ec031df16e1805c7f93fbbe0d5306ff99beece272dee6f1324b7c8f1e5684e3",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "C states the fixed-window neighborhood. Whole paragraph, topical document and specialized dictionary are distinct broader alternatives, not the local-window rule."
+  },
+  "d3c78a7b5b50043f59d64ef0c0f1cf2ca00b4612a2ec158bd4191ce6c5959738": {
+    "content_sha256": "84a7b36e061df71d06f3bbc3982b5d582305b4f26f6a783306020ea9804d5a30",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The source uses multiple contexts to construct word meaning. Morphological structure, usage frequency and etymology are distinct plausible linguistic task confusions."
+  },
+  "841a39ed570799559ebc73c17f63f80a7c032a5677e5a4587dd98587e28405b9": {
+    "content_sha256": "65833a2e24639d7170575cbb23294a0d2ac3cd387c744f17171aafcd92f860cc",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "D states the neighboring-word hypothesis, but the goal specifically asks what to do with multiple different contexts. This substitutes the adjacent definition; unrelated and distant words are also weak distractors."
+  },
+  "aeba2182db1ea5f840c41645aa76529a21f08e10456552c4d6800b25151a64d0": {
+    "content_sha256": "a48e0050509303b2f0ff3d13f4d97fd441662792da50c3b5664bcf00c21673b6",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Using multiple different contexts is explicitly the stated construction method. Images, dictionary lookup and phonetics are distinct plausible alternative information sources for word meaning."
+  },
+  "40d600c7fcf438ec8c4ee4a25ea62dc4f399e03e87e072ce0317029a8813c6d2": {
+    "content_sha256": "0a00523790ad576705facabc11a7328ace6e742e88ccd5e9c2f6d4e36feafade",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "The source specifies a fixed window but never provides its exact number of words. All offered numbers are invented."
+  },
+  "0b6d7bef7048dea6dbbdf339fe5033dc6d8af92267aefaa932375d337c562a94": {
+    "content_sha256": "56f5af571669d31dc426bf9abfe4aaf171639f1f0b9944b15218375812676ba6",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Changes the slide-specific unspecified window into a CBOW window. No universal fixed numeric CBOW size or selected slide size is given; should abstain."
+  },
+  "69a1265d3284d10e41169e3159b71ca2d7a48d61de875521b40c2785ee53c126": {
+    "content_sha256": "8437203b793103eb9ff73ade64ad5c2d839b717170f2af2f3856bd85befbf8b5",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The source names a large text corpus. Single word, table and image are distinct input-data alternatives; only corpus supplies the stated text/context learning material."
+  },
+  "8bedba9b4c9f1ae9566a6e6e3329add463e093ea7cd6c7634b402e62f87704d4": {
+    "content_sha256": "f82fa153e33398478b971bb7560c54e27ca42cfea21c5b14915cef15fd6128ef",
+    "scope_correct": true,
+    "correct_choices": [
+      "A",
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "A is the raw corpus. B describes valid training word/context pairs derived by scanning that same corpus, which the source also describes. Broad input wording admits both raw and derived inputs."
+  },
+  "815a19bea56160927df9c0600e9d22ec7edac28a557acf9b360e3dbfd2acf2a5": {
+    "content_sha256": "e41777974fbf769f162eb7858952c43621fe481305696d8e0be01e01cb671b65",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "B names the required large text corpus. Vocabulary and input words are overlapping vague distractors, while learned vectors are the output representation; alternatives are weakly distinguished."
+  },
+  "8e09c645d7ab30190f6125b6e5e3ced7dd78aafc0c1f90c4872224c3d6df649f": {
+    "content_sha256": "83284f2d068ef7d15b13f02a0e930f80638502f3fb3325c725b90f66fdb3e830",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "B states the conditional context-word probability objective. Processing speed, standalone word frequency and vector length are distinct plausible optimization-target confusions."
+  },
+  "244955f476148d02e4287fc640cb00dc38396c07310ad0755c8c23a044e0e676": {
+    "content_sha256": "12c91879bb37c6782408aac7756bb939152e22ad7693815edc1922ab10715e92",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "The source explicitly maximizes occurrence probability; semantic similarity is used to compute it, not a separate globally maximized semantic score. Vector length and standalone frequency are other distinct target confusions. A is less specific than the source but identifies the objective category."
+  },
+  "4a1f8d153432b05b536d15ed8c13c793ba3e9f395246b3a3a73484e402c8feb4": {
+    "content_sha256": "69e78e2aff77ae7c9139d17b18918da0d87e4b401cf7ba3795cb610c1db6c2ec",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "B is the stated context-given-center conditional probability. Length, unigram frequency and runtime speed are distinct mistaken optimization targets."
+  },
+  "3b604033d248d2aaa1bc7ed931b400652be031d592d8adc2d7e2a99cbda84fc6": {
+    "content_sha256": "63475b0e6d8d554e5d4f39a8852cca70becf0bcb1152aa91187ec2ca82226229",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Each fixed-vocabulary word is represented by a vector. Character strings, images and hash tables are distinguishable alternative computer representations rather than synonymous vectors."
+  },
+  "f558cee446f7c36631b81ac3fc7586df56a8850d784bb383da456794754d9b7d": {
+    "content_sha256": "48218f2b29c12e2d31b23cb9e6d8c1028a26ff2099e501b384ee118a4a0a997d",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "B is the word vector representation. Corpus, document length and word/context pairs mix training material and unrelated scalar metadata rather than parallel plausible word-encoding alternatives."
+  },
+  "bb7f7845e9509dac2321946f836f000ea50b505b948475c681d5255b6643a512": {
+    "content_sha256": "8bc7e99fcd8123d4e5bbef22f72b0043246b0ed1e6d38b6b70af7a838ede31c8",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "C is the stated vector form. A different word, a document position and an entire corpus are not a coherent set of alternative word encodings, especially corpus as one-word representation."
+  },
+  "bf7e8ad3224353cdd225b414205c2363cdd08b8a404c5ce932d5da331952ab07": {
+    "content_sha256": "cfa679f16e73363314df708561310b376971b8e93e784ad4336f34370d545b6d",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "No exact embedding dimensionality is given. All dimensions are unsupported by the slide-specific source."
+  },
+  "6f7ee05ea7490625e773536f7c580f3ef0e46001e8d9f133d92cd1b51931750e": {
+    "content_sha256": "55ed428649ac90c3dfe1140c09c8b0de283ff1c8f97ff0688a15c51cbf026a4f",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "No exact dimension is specified on the source page. Numeric hyperparameter conventions from other examples cannot establish this slide value."
+  },
+  "f1aa2fafe43e0b019a47548ed6fc2a3ba2a4fe7315f73358691ce6ee152a6c8c": {
+    "content_sha256": "848fbc08ba4b1432dc605ff6ab0710bb09f1af2e67cce94d873bc14d9e04cc2f",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "No exact dimension is supplied. Neither vocabulary size nor document/sentence length is specified as the embedding dimension; source gives only a vector per word. Options also overlap text-length concepts."
+  },
+  "abf1c6699305a4208f6641ea49a2e0091555539a5dc34e833c607b69d5c64735": {
+    "content_sha256": "42c331a28ff4409e014b8f83c141094de10e3e0178c4c7be980c7b61f2eddc00",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Frames are allocated when a subprogram is activated. Declaration, compilation and termination are distinct plausible lifecycle-stage confusions."
+  },
+  "813799bbdb2636cae79364eefcf611484451db99571fcd61674c9f3c66cc4554": {
+    "content_sha256": "262c116ec8b72d64084e4e868b86bd4c10506b22b67bcf8131f012d7c228d024",
+    "scope_correct": true,
+    "correct_choices": [
+      "B",
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Activation is correct, but first execution is also an activation and requires a frame. Without only or each activation in the stem, the first-execution alternative is an overlapping defensible case."
+  },
+  "d059e997d8567512a902f530abb556229da72498dd5fa4192849a29a1b477ad7": {
+    "content_sha256": "ccab96195631e3eb928a591aa35fae9eea183a77f89905bbe8da5c3777a023e6",
+    "scope_correct": true,
+    "correct_choices": [
+      "A",
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "First call is an instance of activation and also allocates a frame. The stem does not distinguish every activation from the first one; two choices overlap."
+  },
+  "c47a2ca83d2faadab56f4a8cca1370ec7b8d8cf29ee24c6b1a34ef31c06f711f": {
+    "content_sha256": "b20e93f2bd94d58323d4c74961b0ae9dfe9be241f9675478615fe2c597ac7dd6",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "DL stores the caller frame base address. Enclosing frame base (SL), return instruction address (RA) and return value (RV) are distinct source-defined field confusions."
+  },
+  "b7028da313a1416943f45f4bc68e9ee49be09ab58326ede486da231f840e4aa5": {
+    "content_sha256": "f1876202b6234fc3b5225d2c6042c9754c42d23922ce3bcc41ba49a9b160e534",
+    "scope_correct": true,
+    "correct_choices": [
+      "B",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "The stem broadly asks for an address related to the caller, omitting base address. DL refers to caller frame base and RA to a caller continuation instruction, so both satisfy this broad wording."
+  },
+  "029e01f20474f4ec0f95df14bd3ed67c48f7cac6e2a50b73e2fa73447265e4e7": {
+    "content_sha256": "3384f6e677091ca6a22ce6e8fa5e4ed8ce773f6e92715401649bec6803afd792",
+    "scope_correct": false,
+    "correct_choices": [
+      "B",
+      "C",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "The stem omits DL and asks which address the frame stores. Return instruction, enclosing frame base and caller frame base are all explicitly stored addresses; it no longer singles out the target field."
+  },
+  "957152dae1f75aa30dd23e0e5b925b3ba371990dd6446757b7352b30cc7b9465": {
+    "content_sha256": "cb9a475ca7b96ec569e18c89c7ae433daf9bd484d50927f0dcecc885f2233db3",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "The source states multiple frames are possible but does not name that capability using any offered label. Stack machine, frame, return value and frame base are not the name of the capability."
+  },
+  "cc6b914f621ee8b031c49b164081b5efc8055ce8b70b8ca4ab0344122d22c059": {
+    "content_sha256": "f361cf63ee63161b81125e87d3c27495967584afd8a9a5aa2762c08c0506fe09",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Changes whether multiple activations are possible into where frames are stored. Options name frame contents rather than storage locations; none answers the stem."
+  },
+  "aa19fdc0c6204a2597d3822f178312809f3a8009feba43432403e6548ac42700": {
+    "content_sha256": "0a3b4f64390aca1aa908188c14bb3a582a9e9f0b3ae8c13a482ec28ac24a2601",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Asserts multiple frames are possible because of one field, a causal claim the source does not make. All listed fields coexist and do not uniquely explain multiple activations."
+  },
+  "18d0808f4ee7a72a83c34c1093d68510426c0063bab622be24b983b702e26e25": {
+    "content_sha256": "05e50fe568a80346a44d43ccc954b069e1c02fb56eb8a0c1367f55fc04597b1c",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "The goal asks for a concrete current numeric RAM address. All options are field names, no current address is given, and caller-base DL is not the missing current-frame number."
+  },
+  "ccd1fc2f195b1a24ab0dbf643082ce2c2114b3b9b366788bc4145bdf6810a256": {
+    "content_sha256": "d2af2657fcaa9945d8aa205968c0165b4b98579696111a3a32e048f5a84cabb4",
+    "scope_correct": false,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Interpreting the loose frame/field phrasing as asking the caller-base field yields DL. But it replaces the original missing numeric current-frame address with a definition question."
+  },
+  "65c012a5690ebe358bd3e9ce92def308a84ec4a555f1a2b2c0a1ac509f2d462f": {
+    "content_sha256": "b31fad67fcb4dc8a365b9a5eca8aec194e53f4f50f9ce19c529928464b00fdb3",
+    "scope_correct": false,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "DL is the intended caller-frame-base field under the natural loose reading. This asks a field definition, not the unavailable current-frame numeric RAM address requested."
+  },
+  "d72cccff1390a3db7acfd7b50c68aa161a98c74c3ecc60fde6832c30e2a6c568": {
+    "content_sha256": "a72db40b27b7497ed4a27e23438ad8559f6bf5a55fb05db6f6bc26b263f85169",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "RV stores function return values. Nonlocal-access address, next instruction address and dynamic-link address are distinct alternate frame roles."
+  },
+  "0a54589c15b06d2254c738916db54dcc1f82e4503680e1324c6540f7bf9e2bc7": {
+    "content_sha256": "ded5f0318874b957e567a1e8b3a1a84a665096c4d47b4418e276f409017d2620",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "RV stores the return value. Local variable storage, call address and next instruction are different frame data roles and plausible confusions."
+  },
+  "5ad85bdf08a1a5deeececd2e71262ad7d93ec85b660c5d4136cddf5931f892d4": {
+    "content_sha256": "a967dc3f09f224030bb18b751305e8bb64624e5006c9891153428b17d1979b64",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "DL restores caller context when callee ends. RV, RA and SL functions are distinct and the RA alternative directly tests the requested contrast."
+  },
+  "d13a2ba10e7b15ba43887134d2bbcbcc4ab4271fdb675dc8c4f295a488ae562d": {
+    "content_sha256": "d1ecff53946eb6e0718412a42ea6e0f56422176e74173eade925e319e4add3f7",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "DL restores caller context, whereas RA finds the next instruction, SL accesses nonlocals and RV stores a return value. Distinct source-defined roles."
+  },
+  "0a6044d92c937956456f03b127490594a46d28abd9a271737708f9b56914c04b": {
+    "content_sha256": "2a59cfdf743027584da2a1ec230f44d07731e23b11358014c642325a52adfe74",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "A is DL caller-context restoration. The three alternatives match different source-defined fields, including the target contrast with RA."
+  },
+  "ede3057cee33baa2ed2b28817a9a02e942fd7b4f08bbfb884429954b36937a75": {
+    "content_sha256": "d9f0147ba02724862fdcf9fce89b7e59cb3a2d76525aa666436e0a862d25adf7",
+    "scope_correct": true,
+    "correct_choices": [
+      "B",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Nonlocal is correct, but global variables are a possible subset of nonlocals in enclosing scopes; the source never excludes that case. Local/global/static/nonlocal also mix scope with storage duration, yielding overlap."
+  },
+  "33f39c17dd6ffc6b249591e48cd865ef07ebc592a8379bba72b046bde6024088": {
+    "content_sha256": "6cecdb8a026255a400f194f325b22f551fac441c3c30fc8fb6ec70d4aac3fd1d",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Only B names a variable kind. Return value, next instruction and call address are nonparallel field roles rather than plausible competing kinds of variable."
+  },
+  "bc8ab9f79b82488ce2d1aff4b5d23ff30767b7bd3bc5b0a030278fff0545f763": {
+    "content_sha256": "5c02209bdf3b9da6e5612a61386146bbea5185725d5425accafa8a6c5c2d0bc2",
+    "scope_correct": true,
+    "correct_choices": [
+      "C",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Nonlocal and global can overlap, with no source restriction excluding global enclosing scope. Return value is not a competing variable-scope category either."
+  },
+  "a8ddcca5216ac99f6b64cf300fc8eb0423ed717a2162091368d337b7f5977c87": {
+    "content_sha256": "32fad02ea64b0ee2d44327d8197d74c57b49e49ae6e20559090f03d56f850be2",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "No current call or concrete numeric return address is supplied. The page number 10 cannot establish RA; all values are unsupported."
+  },
+  "e33155d1270514dda01a3eaa6d3df363cb44921340bd9633ba1bfb7441a5cc68": {
+    "content_sha256": "61f2d9518a90327003404f2f489789723f38392bf60384adce34c5594beac8d8",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "D is the RA continuation role and other options are plausible field-role confusions, but the original task requires an unavailable numeric RA value, not its purpose."
+  },
+  "2de33a88cbb7891d07571833d83f9bbed95122276947aab19cb6e7f8e3b20f58": {
+    "content_sha256": "ebe604a488befae97025a1c1c578592b2cb685fa271eed4560574215d1c353ed",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "D identifies the return instruction address function; return value, local variables and parameters are other frame contents. This changes the requested concrete numeric RA task into a definition."
+  },
+  "5025e00d78b3cc0552ba10433e2532d7d8f2bfe82b52aeba2ea4ac199f47f3fa": {
+    "content_sha256": "57a76596f10535daf8a300b46481083e373110eff5868fea47fc27f2ba3ab972",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "analyze",
+    "reason": "Identifies the ignored role of the prior in the faulty equal-likelihood argument, requiring a relationship analysis. However likelihood and conditional probability are overlapping distractor categories (and posterior is conditional too), not three cleanly distinct alternatives."
+  },
+  "1a6fc652fd23acf46965891f56d428a2e3f1010a774dae8228775c12463620e4": {
+    "content_sha256": "1108159c80404e3e1239f037ff7a48c63e827e13fa37097eaf04ba169dbb234f",
+    "scope_correct": false,
+    "correct_choices": [
+      "A",
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "apply",
+    "reason": "The original goal challenges a claim of necessary equality, but the stem asks whether equality is possible. With a common positive likelihood, different priors imply different posteriors; if both likelihoods are zero while other hypotheses account for the observed data, both posteriors can be zero. Positivity/exhaustiveness is unstated, so Yes and dependence on data are defensible. Options also mix yes/no with generic dependencies."
+  },
+  "d1b7782425155a51ee648a485d228a9842a0f0670a45d522c5ea59fa50fd529e": {
+    "content_sha256": "d37140d30d891656688797a88996c6739beef5ef634f97e0591520d299f954ee",
+    "scope_correct": false,
+    "correct_choices": [
+      "B",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "apply",
+    "reason": "A blanket No requires a common nonzero likelihood, not stated. Equal zero likelihoods can yield equal zero posterior under other hypotheses, so the broad equality question is underdetermined from the stated assumptions. Depends on data and cannot determine overlap. It applies the Bayes relationship rather than diagnosing the original necessary-equality claim."
+  },
+  "b0f01257f3f47b606930f0d6bea6077b870287c8779aa2fb760c976528ebb72c": {
+    "content_sha256": "32eb0c20e0e16b28fe80a0982a1da6398fc58d63191a4f1a914fc2450f748b1e",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "Posterior is the source-supported after-data quantity. But the choices merely name prior/likelihood/posterior, without plans or justifications required by the goal. Ignoring prior and using only likelihood overlap. This is recognition of the posterior role, not evaluation against developed criteria."
+  },
+  "941cf5bb9fb3f0dd239fd1729e8240abb5bff5314ab691f6ecc845b13e4460a2": {
+    "content_sha256": "e62344bd9f55e99216f20ce5efd607b0074d65498eda3a508df082606cd2d0a2",
+    "scope_correct": false,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "C names the appropriate posterior, but the stem/choices reduce the required justified comparison to identifying a familiar probability label. Ignore-prior and likelihood-only options overlap; no substantive evaluative reasoning is elicited."
+  },
+  "764d791ccc6c1a1bd1246c3f2221bb0a3102df9941035f5767085f5a321d4e41": {
+    "content_sha256": "4adb8e19c89efaead48ba71dc434f6c232ce1f02b1463203a6cc75cd3e2ef0be",
+    "scope_correct": false,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "C is the after-data posterior; data-only and ignoring-prior are overlapping distractors. Options are labels without described decision procedures or reasons, failing the explicit goal to evaluate and justify."
+  },
+  "ba4a7d0fd2a68b9e2990228f4ec5505adc4b2c1be265ba3b45ab9e485850dab9": {
+    "content_sha256": "3472d03596f27f875acba921779fd62a29035d88d247d888c26920f6f55d206c",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "D gives the prior-observation-update ordering. A and C both describe observing without a pre-data belief, overlapping distractors. Selecting the familiar temporal ordering is recall/understanding, not constructing or substantively evaluating a new design."
+  },
+  "9a830c807bdad753663280aade4528852121bb08c6d4839f6e1289b481384ac7": {
+    "content_sha256": "d7d5ff10db229f3af36f9eec8f1ae9aeb6331a51e6968cab4e62e9ea736c2277",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "D gives the correct sequence. A and B both omit the pre-data belief and start with observation, leaving overlapping distractors. This is recognition of a stated ordering, not actual creation or a substantive design decision."
+  },
+  "fa730d0b6a7453293f0bc6543ee0bd4ab07a5f13f17c50387d9c582fac743e5d": {
+    "content_sha256": "e8da61e73aaf0df8daffa950a56b5a4310a436aac863cf9603454d41e406a576",
+    "scope_correct": true,
+    "correct_choices": [
+      "C"
+    ],
+    "wrong_options_plausible": false,
+    "actual_bloom": "remember_understand",
+    "reason": "C supplies the full before/after sequence. B and D are near-duplicate descriptions of forming belief after data; they are weakly distinguished and partly describe a posterior. The question primarily recalls temporal roles, not design creation."
+  },
+  "7528d9ff5fd9f983209e40c74a83fe31fc5b454b641220a432d30b6bd36abc25": {
+    "content_sha256": "c671129b1a8cbd6a82a28a5baf757fe4ee447f57f782b39ede902fef50a430fa",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "A reverses the stated context-preserving, probability-maximizing Word2vec method. Other options are distinct valid components, so only A is the inconsistent operation. Nevertheless selecting a visibly reversed source rule among copied valid bullets can be answered by recall; no concrete process diagnosis beyond recognizing that rule is required."
+  },
+  "490bcf5d6253fa1f11e31456bd02c5d589f9d329fd1ee56dc0ed45b0bf0f8941": {
+    "content_sha256": "68382935beef4db21782ecd7c19c40ef44620581ba501b88013adb33bff0db69",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "D is the explicit goal/action contradiction; vector assignment, conditional-probability calculation and corpus use are valid distinct components. The answer itself states the contrast with nhung; choosing the copied erroneous description does not establish deeper analysis of a new scenario."
+  },
+  "39828474c7fcc5db9e9ebe8dd9f0b45f0fc4889875b26fc630a0dc8fa6f48a61": {
+    "content_sha256": "0315fc6bb64ed547e01582709976645925d78d677a8a2f1f56241967fb708d20",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "remember_understand",
+    "reason": "Discarding context and reducing its conditional probability contradict the stated procedure; corpus, probability computation and vectors do not. This is a source-rule inconsistency recognition item, not a worked scenario with relationships the learner must independently decompose."
+  },
+  "63d531825a6097f75ba462f7bdd74ea6dc098b7e6f0d2b73f1c5b252832fd842": {
+    "content_sha256": "9ac19b74c881c2f1db25f949515ae9d973713780f22ac88c5b09a68b2d7fad74",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "actual_bloom": "evaluate",
+    "reason": "B explicitly combines c/o context vectors, conditional probability and vector adjustment to maximize it. A omits adjustment, C only identifies a position and D only sets corpus/vectors; these are distinct incomplete plans. The two stated criteria require evaluating plan sufficiency."
+  },
+  "08b87ce52577e8253b240ad4bc045956bb713346ef46538d247cf985b856795e": {
+    "content_sha256": "5684e66983e942831b6fcd5312debbf0a96f245cd88bfb2e9e72ef9b2ee5a53a",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "evaluate",
+    "reason": "No plan actually specifies optimizing the source probability. C retains corpus/context and computes a probability, but computation alone is not vector adjustment or maximization; A/B/D also fail one or both stated criteria. It requests evaluation, but supplies no supported complete choice."
+  },
+  "9c60a5d647f797ec53f6f4f4596326453716f450d0736f552d394c063c500226": {
+    "content_sha256": "74edf7429c10a85e37ea58f54d1a7cb422d47056251e039b9344cfa05ae85d5d",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "actual_bloom": "evaluate",
+    "reason": "C mentions corpus and computing conditional probabilities but omits the required optimization/maximization step. A denies corpus, B denies probability computation, and D uses one context only. No offered plan satisfies both explicit criteria without supplying unstated steps."
+  }
+}

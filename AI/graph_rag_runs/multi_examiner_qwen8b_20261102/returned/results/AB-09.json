@@ -1,0 +1,198 @@
+{
+  "id": "AB-09",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Cách phát âm của từ\",\"Khả năng sử dụng từ trong câu\",\"Ngữ cảnh văn hóa liên quan\"]}",
+      "input_tokens": 272,
+      "new_tokens": 63,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.004924922999976,
+      "prompt_sha256": "1d20e1a7d891997e8c1728b53627d35cf089a6eb04d9305e4ad141507e843e60"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Cách phát âm của từ\",\"Khả năng dịch nghĩa của từ\",\"Tần suất xuất hiện của từ\"]}",
+      "input_tokens": 1340,
+      "new_tokens": 61,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.389401394999936,
+      "prompt_sha256": "4f2fd7e2c36ddfffa980b150c90102d24301142b243145b8cbe43b18b2c2a289"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"từ vựng\",\"mạng lưới từ\",\"từ đồng nghĩa\",\"từ trái nghĩa\",\"từ liên tưởng\"],\"operation\":\"phân tích ngữ nghĩa\"}",
+      "input_tokens": 145,
+      "new_tokens": 38,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.299279487000035,
+      "prompt_sha256": "d4ab726bdd91c61712da855a60666cd0fe205df3a6d524014ab100ec16d1904d"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C03-R01\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1269,
+      "new_tokens": 39,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 5.747647739000058,
+      "prompt_sha256": "ec9d0f44083f67094c711fa8c5b35d2c7ab1bb989918a5dea7b3973728b28120"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"tần suất xuất hiện của từ\",\"khả năng đồng nghĩa với từ khác\",\"vị trí từ trong câu\"]}",
+      "input_tokens": 1409,
+      "new_tokens": 62,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.417611315000045,
+      "prompt_sha256": "b3eb5b087bbb623f730ede168fa10ec161ae16446b01cccfb64ee4824b5bb9f9"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án B đúng vì theo nguồn, ý nghĩa của một từ trong ngữ nghĩa phân tán được quyết định bởi các từ thường xuất hiện gần nó. Các đáp án khác không liên quan trực tiếp đến khái niệm này.\"}",
+      "input_tokens": 561,
+      "new_tokens": 81,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.993496843000003,
+      "prompt_sha256": "3fa67fa98336f285346054bb83c57fc2848e2144408b6a25f36b0980c5727a0e"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.8295150620062531
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P009-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+            "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41",
+            "retrieval_score": 0.28461160677936886
+          },
+          {
+            "id": "EXT-W2V-P009-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "tor (center word) we will represent with an x (since there is only one). And the output vectors as y(j). We deﬁne Vand Uthe same as in CBOW. Figure 2: This image demonstrates how Skip-Gram works and how we must learn the transfer matrices We breakdown the way this model works in these 6 steps: 1. We generate our one hot input vector x ∈R|V|of the center word. 2. We get our embedded word vector for the center word vc = Vx ∈ Rn 3. Generate a score vector z = Uvc. 4. Turn the score vector into probabilities, ˆy = softmax(z). Note that ˆyc−m, . . .",
+            "text_sha256": "6a2d6dbd587597d229e9908a955efc50e80207b9927972758d230c1379e24219",
+            "retrieval_score": 0.209907075478509
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán. word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P009-01950",
+          "EXT-W2V-P009-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "37bcb50ed072b637d4e174b36ec2e21b46bc4017c204ececb38229567f643b82"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6017216678143155
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.13539487771652273
+          },
+          {
+            "id": "EXT-W2V-P009-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+            "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41",
+            "retrieval_score": 0.1315868018961011
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "từ vựng mạng lưới từ từ đồng nghĩa từ trái nghĩa từ liên tưởng word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P011-00000",
+          "EXT-W2V-P009-01950"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "843dc7cb51c49212ceee6562f1025b30f2707432eed8ccba8df193ca7e8905b3"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Cách phát âm của từ\",\"Khả năng sử dụng từ trong câu\",\"Ngữ cảnh văn hóa liên quan\"]}",
+    "enriched_one_shot": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Cách phát âm của từ\",\"Khả năng dịch nghĩa của từ\",\"Tần suất xuất hiện của từ\"]}",
+    "multi_candidate": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"tần suất xuất hiện của từ\",\"khả năng đồng nghĩa với từ khác\",\"vị trí từ trong câu\"]}",
+    "multi_accepted": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"tần suất xuất hiện của từ\",\"khả năng đồng nghĩa với từ khác\",\"vị trí từ trong câu\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"tần suất xuất hiện của từ\",\"khả năng đồng nghĩa với từ khác\",\"vị trí từ trong câu\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án B đúng vì theo nguồn, ý nghĩa của một từ trong ngữ nghĩa phân tán được quyết định bởi các từ thường xuất hiện gần nó. Các đáp án khác không liên quan trực tiếp đến khái niệm này.\"}",
+  "model_calls": 6
+}

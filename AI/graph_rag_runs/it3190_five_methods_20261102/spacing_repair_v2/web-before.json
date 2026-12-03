@@ -1,0 +1,2612 @@
+{
+  "multi_examiner": [
+    {
+      "id": "9a36c8b6-3152-41e4-adb9-5b593b277ead",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, P(𝜃) được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-01 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\n\nGiải thích do model sinh: Theo nguồn, P(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃, thể hiện sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 0,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "596694c9-b026-4c7d-b415-0518a05b0b2f",
+          "text": "Xác suất điều kiện",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "324120e7-315c-4f0d-9710-fbfcf72adae1",
+          "text": "Xác suất hậu nghiệm",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "2df2598c-3899-4c1b-9153-0353932de298",
+          "text": "Xác suất tổng quát",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "59ae6fc1-80ba-49a7-b96a-8a29664e195b",
+          "text": "Xác suất tiên nghiệm",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "98f20c4f-e67a-4dfc-8b37-6b15e3eb0fda",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, P(D|θ) được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-02 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\n\nGiải thích do model sinh: P(D|θ) là likelihood, thể hiện xác suất để quan sát được dữ liệu D khi biết trước giá trị của tham số θ.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 1,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "beaebea4-50bf-424f-aece-120ea6db50b8",
+          "text": "xác suất tổng quát",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "d07a8a0c-e241-47b3-a907-cfb3daac6573",
+          "text": "xác suất hậu nghiệm",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "ffc51ae5-3644-4233-8642-2792d44487ee",
+          "text": "xác suất tiên nghiệm",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "3226480e-0b45-426e-bbe1-58eab11207fd",
+          "text": "likelihood",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "959e3fff-573e-4232-b93b-fffdf2b22fb4",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), đỉnh được sử dụng để biểu diễn điều gì?",
+      "explanation": "Mã mẫu: IT10-03 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM.\n\nGiải thích do model sinh: Theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên, có thể là biến quan sát được (màu xám) hoặc biến ẩn (màu trắng). Do đó, đáp án chính xác là 'một biến quan sát được hoặc biến ẩn' vì nó phản ánh đầy đủ nội dung trong nguồn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 2,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "4b86e16f-654e-4b9e-bd27-76b789f6ce7b",
+          "text": "một cạnh trong đồ thị",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "a17aa6f2-f71b-4b58-93e9-1ab76dcb9392",
+          "text": "một biến quan sát được hoặc biến ẩn",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "04316dcc-b125-4713-98f4-d06ad0242333",
+          "text": "một biến ngẫu nhiên",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "32bb5038-8cbe-4c2b-b297-eb4d5cd82610",
+          "text": "một mối quan hệ phụ thuộc có điều kiện",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "c9e24a59-ad75-4041-bd61-11b2b2cee3d1",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, khái niệm nào diễn tả xác suất của biến trước khi quan sát dữ liệu?",
+      "explanation": "Mã mẫu: IT10-04 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\n\nGiải thích do model sinh: Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất sau khi đã quan sát dữ liệu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 3,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "f375682e-c162-424c-9166-1f9d42386262",
+          "text": "Tiên nghiệm",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "2bcd1a68-5c4e-4311-87ce-b442801e02a3",
+          "text": "Xác suất điều kiện",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "e579429a-e86f-496d-8fa3-f17cf083db65",
+          "text": "Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "538d743e-56d5-420c-8c7d-cc8ac179e56a",
+          "text": "Hậu nghiệm",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "27186733-8253-4a2d-959b-dc4a017d233f",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất, cạnh được dùng để biểu thị điều gì?",
+      "explanation": "Mã mẫu: IT10-05 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả.\n\nGiải thích do model sinh: Cạnh trong mô hình đồ thị xác suất biểu thị mối quan hệ phụ thuộc có điều kiện giữa hai biến, không phải quan hệ nhân quả.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 4,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "354d4ad8-b34f-4b7f-9eaf-cba2ea5ae215",
+          "text": "Xác suất tiên nghiệm của các tham số mô hình",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "84251df1-2444-4838-a86f-693031825652",
+          "text": "Mối quan hệ nhân quả giữa các biến",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "5932d888-b585-430e-81b1-dfba3f8141e1",
+          "text": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "10489699-c0df-4ecf-8bfe-d0fa9b35d6ad",
+          "text": "Chiều của biến quan sát được và biến ẩn",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "99b65d3f-ee42-4c6d-b016-4bd318cddf0a",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Sự khác biệt giữa mô hình biến ẩn và mô hình Bayes được thể hiện qua yếu tố nào trong nguồn?",
+      "explanation": "Mã mẫu: IT10-06 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\n\nGiải thích do model sinh: Mô hình Bayes tập trung vào việc xác định xác suất tiên nghiệm cho các tham số của mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn, không nhất thiết liên quan đến xác suất tiên nghiệm.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 5,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "de156193-0ee8-4a7d-a06c-13b0b27e1730",
+          "text": "Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "e9a09886-7eee-4ff3-bf78-cf84c04a4724",
+          "text": "Mô hình biến ẩn không có xác suất tiên nghiệm, trong khi mô hình Bayes không có biến ẩn.",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "b78cd00c-f394-4aca-b375-36de404b0905",
+          "text": "Mô hình Bayes có ít biến ẩn hơn mô hình biến ẩn.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "c2848c86-468f-4d95-a0cf-46851a768759",
+          "text": "Mô hình Bayes không có biến ẩn, trong khi mô hình biến ẩn có xác suất tiên nghiệm trên các tham số.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "0a060cad-d157-4772-a60d-c0bf58b092bc",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Một công ty nhận được mẫu dữ liệu mới cho thấy 70% người dùng thích sản phẩm A. Dựa trên định lý Bayes, xác suất mà người dùng thích sản phẩm A sau khi quan sát dữ liệu này thuộc khái niệm nào?",
+      "explanation": "Mã mẫu: IT10-07 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\n\nGiải thích do model sinh: Probability là xác suất thực tế của một sự kiện (người dùng thích sản phẩm A) sau khi quan sát dữ liệu, không phải xác suất hậu nghiệm của tham số (𝜃) trong mô hình Bayes.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 6,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "6bd570ef-90f3-44e5-a194-005231ff292c",
+          "text": "Probability",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "cce25005-5830-431a-a99e-c72ca6ce9b13",
+          "text": "Prior",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "35c3de35-c712-4cf7-965d-946153c1bac9",
+          "text": "Likelihood",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "a7a67549-7db1-4f8c-9e86-973ed76cb617",
+          "text": "Posterior",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "ac9b8ff7-f84a-4630-ae56-7ceded45ee9a",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, thì mô hình đó được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-08 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn.\n\nGiải thích do model sinh: Theo nguồn, mô hình biến ẩn là một PGM có ít nhất một biến ẩn, và biến ẩn được biểu diễn bằng màu trắng. Do đó, khi có đỉnh màu trắng, mô hình đó được gọi là mô hình biến ẩn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 7,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "a231ca28-333e-4902-9796-cf6bbda54677",
+          "text": "Mô hình biến ẩn",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "fc21f65e-0c4d-4d91-a2b2-583d69993928",
+          "text": "Mô hình Bayes",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "a473edc0-f2af-4a63-ab43-531bb2e1b987",
+          "text": "Mô hình đồ thị có hướng",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "0c9a8811-c10b-4478-b20a-65b670efbb71",
+          "text": "Mô hình đồ thị vô hướng",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "11d04917-8ca7-4be2-8aa4-2f270a5bf7c4",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?",
+      "explanation": "Mã mẫu: IT10-09 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L4). Mục tiêu: Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung.\n\nGiải thích do model sinh: Đúng vì theo định nghĩa, cả hai thiết kế đều là PGM, và mỗi PGM phải có ít nhất một biến ngẫu nhiên (biến ẩn hoặc biến quan sát).\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 8,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L4",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "56d29211-4f75-4730-8040-831ac9280dd6",
+          "text": "Cả hai thiết kế đều có ít nhất một biến ngẫu nhiên.",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "1fa14e4a-52ce-48b1-ac47-b5231a0c90ac",
+          "text": "Chỉ có một thiết kế là PGM",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "0d673867-8834-41f2-ad6a-8a249a9b4b9e",
+          "text": "Cả hai thiết kế đều không có biến ẩn",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "4858d3e5-7de5-47ab-bbec-ba8a51ec2f1e",
+          "text": "Cả hai thiết kế đều không có prior tham số",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "0b6855f9-bbb6-4264-9bf8-d0a815c68fa9",
+      "quizId": "193844a5-c4eb-462d-8057-c8ba01094d95",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, đồng thời đáp ứng cả mô hình biến ẩn và mô hình Bayes, cần thực hiện điều gì?",
+      "explanation": "Mã mẫu: IT10-10 | Phương pháp: multi_examiner\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L5). Mục tiêu: Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn.\n\nGiải thích do model sinh: Đáp án đúng là 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình' vì theo nguồn, mô hình biến ẩn yêu cầu có ít nhất một biến ẩn (biểu diễn bằng màu trắng) và mô hình Bayes yêu cầu có prior trên các tham số mô hình. Việc thêm biến ẩn và xác định prior là điều kiện cần để đáp ứng cả hai yêu cầu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 9,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L5",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "231fa075-1506-4eac-8ec4-fb9913d9a057",
+          "text": "Chỉ cần thêm một biến ẩn mà không cần prior cho tham số",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "13a80693-95d2-4634-bf15-fe0bbf6c39e7",
+          "text": "Không cần thay đổi gì vì mô hình hiện tại đã đáp ứng cả hai điều kiện",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "d05905c0-4462-4d6b-b6ff-6e332cd87e76",
+          "text": "Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "62923f41-f9b8-4012-b236-91de30f2c405",
+          "text": "Chỉ cần xác định prior cho các tham số mà không cần thêm biến ẩn",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    }
+  ],
+  "graphmaker": [
+    {
+      "id": "e40dd75f-2225-4387-aed3-898786eb3bd6",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, đại lượng P(𝜃) được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-01 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\n\nGiải thích do model sinh: Theo nguồn, P(𝜃) được gọi là xác suất tiên nghiệm của biến 𝜃.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 0,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "a9a29dd7-6ca0-474b-a2ae-923552555cf0",
+          "text": "xác suất (likelihood)",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "ece3969e-c1bd-4504-b52c-b651b94476fc",
+          "text": "xác suất hậu nghiệm",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "c5458040-16ec-4768-8872-e8f4ac179298",
+          "text": "xác suất tổng quát",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "d6f1c0f8-e0f5-4aac-9124-40436883c88e",
+          "text": "xác suất tiên nghiệm",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "3ec9ec81-f70b-4130-abc7-af7f719e29cf",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, P(D|𝜃) được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-02 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\n\nGiải thích do model sinh: Theo nguồn, P(D|𝜃) được gọi là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 1,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "6d6aff53-5281-4df8-a4a3-7877aaec0476",
+          "text": "xác suất hậu nghiệm",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "1e81cdae-90fb-4ad7-b8bd-92fc489c9d23",
+          "text": "xác suất (likelihood)",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "0fcdd7ed-534b-4711-a02a-eb5a9e6a2ba6",
+          "text": "xác suất tiên nghiệm",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "29fe233e-75ec-45fd-bf44-368c9a38059c",
+          "text": "xác suất tổng quát",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "0cf8e552-e65b-42e9-9b68-98a1a5577dff",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), đại lượng nào được biểu diễn bởi một đỉnh?",
+      "explanation": "Mã mẫu: IT10-03 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM.\n\nGiải thích do model sinh: Theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho một biến ngẫu nhiên.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 2,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "cd802f89-7e17-4deb-bfe9-6dd1700d2e3f",
+          "text": "một biến ngẫu nhiên",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "bd54b0ca-5048-4ee9-bf9b-c8ed69e73592",
+          "text": "một biến quan sát được",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "7db124a4-6a19-4792-b9e0-1e3270a3540a",
+          "text": "một biến ẩn",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "0a7dc9a5-97cc-414f-9300-5c75b1cada96",
+          "text": "một cạnh",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "f23ccec3-b24b-4288-9272-f27c766d5f00",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến trước khi quan sát dữ liệu?",
+      "explanation": "Mã mẫu: IT10-04 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\n\nGiải thích do model sinh: P(𝜃) là xác suất tiên nghiệm của biến 𝜃, tức là xác suất của biến trước khi quan sát dữ liệu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 3,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "93fb0488-e2c6-4949-9f78-139a0e6ec462",
+          "text": "P(D|𝜃)",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "04741b0a-99ce-4a98-bc9c-6ee07be4b09d",
+          "text": "P(𝜃|D)",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "bf5945af-e9a3-4175-8ed3-eca87edd4863",
+          "text": "P(D)",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "b76ce3ad-ab7f-4e1c-8315-95a20937e24d",
+          "text": "P(𝜃)",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "3aca8430-3dae-4b6c-aba0-67da04acfabc",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), cạnh đại diện cho điều gì?",
+      "explanation": "Mã mẫu: IT10-05 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả.\n\nGiải thích do model sinh: Theo nguồn, mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không phải các đặc điểm về màu sắc của biến hoặc vai trò của đỉnh.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 4,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "b416eb03-b6bf-446d-ab4c-5cf8c4763bb4",
+          "text": "Biến ẩn được biểu diễn bằng màu trắng",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "46d0eb1f-5958-4d8d-be4a-0f33681bca53",
+          "text": "Biến quan sát được được biểu diễn bằng màu xám",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "14328690-3980-4f3e-a659-1eaf2e04351d",
+          "text": "Mỗi đỉnh đại diện cho một biến ngẫu nhiên",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "3badc413-8c3a-4645-9636-a7952bbb506e",
+          "text": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "6a8bc385-c6db-4009-af15-f677fc873815",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes?",
+      "explanation": "Mã mẫu: IT10-06 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\n\nGiải thích do model sinh: Đáp án đúng là 'Một PGM có xác suất tiên nghiệm trên các tham số mô hình.' vì theo nguồn, mô hình Bayes được định nghĩa như vậy. Các đáp án khác không phản ánh chính xác đặc điểm của mô hình Bayes theo thông tin trong nguồn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 5,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "ff1c7fb0-9761-4dd6-adcb-bff55551f607",
+          "text": "Một PGM có các biến được biểu diễn bằng màu xám.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "3cd1920a-e41f-4789-be4a-a1d90cf9d54e",
+          "text": "Một PGM có xác suất tiên nghiệm trên các tham số mô hình.",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "6d091510-81ff-4076-bc35-34077a0615b5",
+          "text": "Một PGM có các cạnh không có chiều.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "95dcb232-c159-4077-9057-5d25d5f9078f",
+          "text": "Một PGM có ít nhất 1 biến ẩn.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "42f367da-170d-4b9f-9387-203be0261198",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến 𝜃 sau khi quan sát được tập dữ liệu D?",
+      "explanation": "Mã mẫu: IT10-07 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\n\nGiải thích do model sinh: P(𝜃|D) là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D, theo định nghĩa trong định lý Bayes.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 6,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "06a51789-1a1d-4b95-b444-1a9c543c6fb8",
+          "text": "P(D|𝜃)",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "8b50e663-3bd6-48e6-a34c-a6016744d279",
+          "text": "P(𝜃|D)",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "d8d6d79a-8671-44d8-871d-9c6ab0cb02b8",
+          "text": "P(D)",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "2d953c48-b989-4604-8122-b4a851aec839",
+          "text": "P(𝜃)",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "201e0c6e-4e8e-4406-926c-77a12675c682",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), màu sắc nào được dùng để biểu diễn biến ẩn?",
+      "explanation": "Mã mẫu: IT10-08 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn.\n\nGiải thích do model sinh: Theo nguồn, màu trắng được dùng để biểu diễn biến ẩn trong mô hình đồ thị xác suất.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 7,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "daa6c8d2-7e0f-4323-ad9f-911e5ae26f1f",
+          "text": "Màu vàng",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "a3dd1e76-dec7-44b4-8fc8-0c1b449fa908",
+          "text": "Màu đỏ",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "34714788-a4a8-43f0-a199-9f26a2ecbe7f",
+          "text": "Màu trắng",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "a2dd2830-1451-443d-9c7a-857d4c873271",
+          "text": "Màu xanh",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "71597ef4-cd41-4886-a95a-1ddf567bdcd3",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), yếu tố nào được sử dụng để phân biệt giữa biến quan sát được và biến ẩn?",
+      "explanation": "Mã mẫu: IT10-09 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L4). Mục tiêu: Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung.\n\nGiải thích do model sinh: Theo nguồn, màu xám biểu diễn biến quan sát được và màu trắng biểu diễn biến ẩn, do đó yếu tố phân biệt là màu sắc biểu diễn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 8,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L4",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "52123b11-5bb2-4464-ab95-afa5c07e972c",
+          "text": "Số lượng tham số trong mô hình",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "87674db2-26d5-4ab4-9d63-2cef61393ddb",
+          "text": "Màu sắc biểu diễn",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "de9a5e16-fab2-47a6-9604-3a51f817ed9a",
+          "text": "Độ phức tạp của mô hình",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "61a5fcf7-74d1-4c20-948e-f4bf4db0473c",
+          "text": "Loại cạnh trong mô hình",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "542c8dd1-06e4-4203-89cb-910deaaae856",
+      "quizId": "e7fb576d-3ff6-44c5-9b36-6b40bc358d73",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án nào là phù hợp nhất?",
+      "explanation": "Mã mẫu: IT10-10 | Phương pháp: graphmaker\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L5). Mục tiêu: Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn.\n\nGiải thích do model sinh: Đáp án đúng là 'Thêm prior tham số và giữ lại biến ẩn' vì mô hình Bayes yêu cầu có prior tham số, trong khi mô hình biến ẩn cần giữ lại biến ẩn. Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 9,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L5",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "b3a10a9a-dc52-4f30-954f-27a2dba2dfd9",
+          "text": "Loại bỏ biến ẩn và thêm prior tham số",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "3192b3f8-8c90-4b52-9f9a-f4aff67ebc23",
+          "text": "Chuyển PGM thành mô hình vô hướng và thêm prior tham số",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "60877b15-90f8-4b85-9384-aaaa685281a4",
+          "text": "Thêm prior tham số và giữ lại biến ẩn",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "047b5fd7-6cd6-4296-a28d-78ad924ce30a",
+          "text": "Giữ nguyên PGM có hướng và không thêm prior tham số",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    }
+  ],
+  "three_stage": [
+    {
+      "id": "cb230f30-3a76-498c-baf9-6e8317912ece",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Xác suất tiên nghiệm P(theta) là gì?",
+      "explanation": "Mã mẫu: IT10-01 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\n\nGiải thích do model sinh: Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu KG-C01, IT3190, trang PDF 274. Trong tài liệu, xác suất tiên nghiệm P(theta) được định nghĩa là 'sự không chắc chắn của chúng ta về theta trước khi quan sát dữ liệu', phù hợp với câu trả lời được cung cấp. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như likelihood, xác suất quan sát dữ liệu không biết theta, và xác suất hậu nghiệm.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 0,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "b5717172-ce06-456d-9276-1cef30e441a7",
+          "text": "Xác suất tiên nghiệm P(theta) là xác suất hậu nghiệm của theta sau khi quan sát dữ liệu.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "36dcd302-8bf5-48da-b60c-a0871484a64b",
+          "text": "Xác suất tiên nghiệm P(theta) là sự không chắc chắn của chúng ta về biến theta trước khi quan sát dữ liệu.",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "eb5c4487-f834-44ff-b7ac-0b4db18390d2",
+          "text": "Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D khi biết theta.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "4513ef9c-ef96-4e19-bf2e-16b124a513f7",
+          "text": "Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D mà không biết theta.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "40f08376-1864-4c56-a212-c090fda366ca",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Ý nghĩa của P(D|theta) là gì?",
+      "explanation": "Mã mẫu: IT10-02 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\n\nGiải thích do model sinh: Câu hỏi và đáp án được hỗ trợ bởi định nghĩa trong tài liệu nguồn. P(D|theta) được xác định là xác suất (likelihood) để quan sát dữ liệu D khi biết trước giá trị của tham số theta. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như tiên nghiệm, hậu nghiệm và xác suất xuất hiện của theta trong D.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 1,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "1afa4faa-0f79-40f9-80aa-22d0b7619925",
+          "text": "P(D|theta) là xác suất tiên nghiệm của biến theta trước khi quan sát dữ liệu.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "67d0d478-8148-4e4d-946c-00005d5a7307",
+          "text": "P(D|theta) là xác suất hậu nghiệm của biến theta sau khi quan sát dữ liệu.",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "392c89f7-8e6b-40c9-9587-0af879b3a915",
+          "text": "P(D|theta) là xác suất để biến theta xuất hiện trong tập dữ liệu D.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "08c8d8f1-0eb3-4b78-ac26-b6f229ac028b",
+          "text": "P(D|theta) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta.",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "17283995-8afb-4e50-9f90-4fd63005a779",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho gì?",
+      "explanation": "Mã mẫu: IT10-03 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM.\n\nGiải thích do model sinh: Đáp án đúng là 'một biến ngẫu nhiên' vì theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên. Các đáp án sai không trùng nghĩa và không được nêu trong nội dung nguồn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 2,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "23965dff-d7b9-444c-a112-900f8044fc81",
+          "text": "một mối quan hệ phụ thuộc có điều kiện",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "0b9cccee-84e7-4ebf-a41f-dfff74c0fa9a",
+          "text": "một tham số mô hình",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "e1386356-7530-453a-a189-4fd1728e67cd",
+          "text": "một biến ngẫu nhiên",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "5b7810b7-64e7-4aa2-a17c-09effd5febbc",
+          "text": "một biến quan sát được",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "496d4c79-bc34-4c25-b818-26afede4148b",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Theo thời điểm quan sát dữ liệu, tiên nghiệm và hậu nghiệm được phân biệt như thế nào?",
+      "explanation": "Mã mẫu: IT10-04 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\n\nGiải thích do model sinh: Đáp án đúng phản ánh chính xác khái niệm tiên nghiệm (xác suất trước khi quan sát dữ liệu) và hậu nghiệm (xác suất sau khi quan sát dữ liệu) như được nêu trong nguồn. Các đáp án sai đều không đúng về thời điểm quan sát dữ liệu hoặc không phản ánh đúng bản chất của tiên nghiệm và hậu nghiệm.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 3,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "94ef066e-8e13-4755-82e9-7a5cea54f6e2",
+          "text": "Tiên nghiệm là xác suất của biến sau khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến trước khi quan sát dữ liệu.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "9682f017-be70-4bc7-9e16-913fb89db86b",
+          "text": "Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến sau khi đã quan sát được dữ liệu.",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "6108ed84-f8c1-4535-9772-d109c83e563f",
+          "text": "Tiên nghiệm là xác suất của biến dựa trên dữ liệu thực nghiệm, trong khi hậu nghiệm là xác suất của biến dựa trên lý thuyết.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "5549c649-c35d-45ac-a1e9-f6eb9b048b44",
+          "text": "Tiên nghiệm là xác suất của biến dựa trên thông tin bên ngoài, trong khi hậu nghiệm là xác suất của biến dựa trên thông tin nội bộ.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "c3caaf51-4809-4de1-97e2-58056620c59c",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất, cạnh có hướng và cạnh vô hướng có ý nghĩa gì?",
+      "explanation": "Mã mẫu: IT10-05 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả.\n\nGiải thích do model sinh: Đáp án đúng nêu rõ ý nghĩa của cạnh có hướng và cạnh vô hướng trong mô hình đồ thị xác suất mà không suy diễn quan hệ nhân quả. Các đáp án sai đều đưa ra các diễn giải không chính xác hoặc trùng nghĩa với nhau, không phản ánh đúng nội dung trong nguồn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 4,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "c5241970-1d59-491b-a034-2171449ac572",
+          "text": "Cạnh có hướng đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến và tuân theo một chiều. Cạnh vô hướng không có chiều trên các cạnh.",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "bd5979dd-df70-4c1b-9a06-9d1868262713",
+          "text": "Cạnh có hướng thể hiện sự phụ thuộc giữa các biến, còn cạnh vô hướng thể hiện sự độc lập giữa các biến.",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "0fabfd3b-ea40-49cf-bbfb-c5078093e483",
+          "text": "Cạnh có hướng biểu thị mối quan hệ nhân quả giữa các biến, còn cạnh vô hướng biểu thị mối quan hệ tương hỗ giữa các biến.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "97717307-9928-4c11-89a3-618e90d1e8c8",
+          "text": "Cạnh có hướng biểu thị sự tương quan giữa các biến, còn cạnh vô hướng biểu thị sự liên kết giữa các biến.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "dd21a137-20ae-4c6e-84c3-c4510ec887a7",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Khác biệt giữa mô hình biến ẩn và mô hình Bayes là gì theo nguồn?",
+      "explanation": "Mã mẫu: IT10-06 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\n\nGiải thích do model sinh: Đáp án đúng phản ánh chính xác định nghĩa trong nguồn: mô hình biến ẩn là PGM có ít nhất một biến ẩn, mô hình Bayes là PGM có xác suất tiên nghiệm trên các tham số mô hình. Các distractor sai đều thay đổi nội dung hoặc đảo ngược định nghĩa, không trùng nghĩa với thông tin trong nguồn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 5,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "2ad57d0c-9ee4-475f-aed9-eb73ec1f7088",
+          "text": "Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM không có xác suất tiên nghiệm trên các tham số mô hình.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "aa352dd8-9564-4ad2-b7d3-917683180029",
+          "text": "Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình.",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "5e42ee72-906a-4f33-8e44-35aa1beda44f",
+          "text": "Mô hình biến ẩn là một PGM không có biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các biến quan sát.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "c07efd92-cddb-4024-a591-8c4c0e51f231",
+          "text": "Mô hình biến ẩn là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình Bayes là một PGM có ít nhất 1 biến ẩn.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "ad8e7369-08ac-4405-98de-c2e1704f01d3",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.5 và xác suất quan sát D cho trước θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?",
+      "explanation": "Mã mẫu: IT10-07 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\n\nGiải thích do model sinh: Theo định lý Bayes, xác suất hậu nghiệm P(θ|D) được tính bằng [P(D|θ) * P(θ)] / P(D). Với P(θ) = 0.4, P(D|θ) = 0.8 và P(D) = 0.5, ta có P(θ|D) = (0.8 * 0.4) / 0.5 = 0.64. Các đáp án sai không phản ánh đúng công thức tính xác suất hậu nghiệm.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 6,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "10911091-f54c-4615-bbb3-7a3e427f0c86",
+          "text": "0.64",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "56d2c653-38f4-4bc6-b912-a9dc98a6630b",
+          "text": "0.5",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "e5db5083-26bf-4fa7-b1e4-43b115314be7",
+          "text": "0.8",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "97094fde-bb7b-42b5-83e4-25e7a3309fc6",
+          "text": "0.32",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "7a6a0997-f209-48df-a08a-2c155c293cb9",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, thì mô hình này được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-08 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn.\n\nGiải thích do model sinh: Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu. Trong PGM, đỉnh màu trắng biểu thị biến ẩn và đỉnh màu xám biểu thị biến quan sát. Mô hình biến ẩn là một PGM có ít nhất một biến ẩn, điều này phù hợp với tình huống trong câu hỏi.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 7,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "96fdfa35-c566-412c-b127-ee167c8fece3",
+          "text": "mô hình biến ẩn",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "614f1e22-9f73-425f-bfca-b610c462a56a",
+          "text": "mô hình Bayes",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "71727ec0-1006-47f2-9dc2-ad7b0f9ee6ea",
+          "text": "mô hình xác suất tiên nghiệm",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "a84042a6-76db-4d20-b40d-05b1dd134cf1",
+          "text": "mô hình đồ thị có hướng",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "0c3f2040-2651-4c83-8ddb-fa88c53a47d3",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong phân tích hai thiết kế PGM, thiết kế nào có biến ẩn nhưng không có prior tham số, và thiết kế nào có prior tham số nhưng tất cả biến được quan sát?",
+      "explanation": "Mã mẫu: IT10-09 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L4). Mục tiêu: Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung.\n\nGiải thích do model sinh: Câu hỏi yêu cầu phân tích hai thiết kế PGM dựa trên sự có mặt của biến ẩn và prior tham số. Đáp án xác định rằng thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes, và thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes. Điều này phù hợp với định nghĩa trong tài liệu nguồn: 'Mô hình Bayes: một PGM có xác suất tiên nghiệm trên các tham số mô hình'.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 8,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L4",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "ad4c0a61-4365-4e0a-aa09-07b63955b933",
+          "text": "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "5ae02fcd-57b1-4ef4-840a-ca26a0209cf0",
+          "text": "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn không phải mô hình Bayes.",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "93c3f643-9fa3-4fbe-baff-d976d2c15e12",
+          "text": "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "37cda716-b982-4c2c-9b76-f7ff214de6e6",
+          "text": "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "8f53c62c-6dec-41da-ab93-146ce141138c",
+      "quizId": "1b03008a-f681-4b9e-9c24-99d0379e4bb1",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, cần thực hiện điều gì để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes?",
+      "explanation": "Mã mẫu: IT10-10 | Phương pháp: three_stage\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L5). Mục tiêu: Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn.\n\nGiải thích do model sinh: Câu trả lời đúng yêu cầu thêm biến ẩn (để đáp ứng mô hình biến ẩn) và xác định prior tham số (để đáp ứng mô hình Bayes). Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện, hoặc thay đổi yếu tố không liên quan như hướng cạnh, prior cho biến quan sát, hoặc cấu trúc PGM.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 9,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L5",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "47d5dae3-6252-4e23-8134-95e3f02d4118",
+          "text": "Thay đổi hướng của các cạnh trong PGM và thêm prior cho các biến ẩn",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "070c87f0-b3f3-4afd-9fd6-9f3f1db74afa",
+          "text": "Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "96f3483c-4437-4616-9764-29f59879eea3",
+          "text": "Chuyển PGM thành mô hình vô hướng và thêm prior cho các biến quan sát",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "5aa76724-7465-48c7-9c5b-b846751ac9cd",
+          "text": "Thay đổi prior cho các biến quan sát và giữ nguyên cấu trúc PGM",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    }
+  ],
+  "self_refinement": [
+    {
+      "id": "e596ac74-bd75-462f-9e46-699575994e62",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Theo định lý Bayes, P(𝜃) biểu thị điều gì?",
+      "explanation": "Mã mẫu: IT10-01 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\n\nGiải thích do model sinh: P(𝜃) được định nghĩa là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 0,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "140d2cb7-a74f-4a23-bdb6-35854d394deb",
+          "text": "Xác suất likelihood của biến 𝜃",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "1f35cc68-a51b-407b-bead-12cb4ebd60e5",
+          "text": "Xác suất tiên nghiệm của biến 𝜃",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "77a0ca71-4ef7-4c19-9358-6013ca8afe14",
+          "text": "Xác suất hậu nghiệm của biến 𝜃",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "b645fb34-0675-4e9f-86d7-3c5ac073d341",
+          "text": "Xác suất tiên nghiệm của dữ liệu D",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "a4ac9168-30db-482d-acd6-c9f3f5461143",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, P(D|θ) được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-02 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\n\nGiải thích do model sinh: Trong định lý Bayes, P(D|θ) được gọi là xác suất likelihood, thể hiện xác suất để quan sát được tập dữ liệu D khi biết trước biến θ.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 1,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "fdef7ca4-d19a-45cd-b4cb-a3c35b1c3bfb",
+          "text": "xác suất tiên nghiệm",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "7b619220-48e8-4839-909b-71304c997309",
+          "text": "xác suất hậu nghiệm",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "169981fe-2359-45b9-a4a2-95194134f79e",
+          "text": "xác suất likelihood",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "ad40b751-5165-46e8-8a1f-1a474f57c99e",
+          "text": "xác suất tổng quát",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "6dd32d4c-a4e1-4d4b-ac4e-a1b2b9637957",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), đỉnh màu trắng biểu thị điều gì?",
+      "explanation": "Mã mẫu: IT10-03 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM.\n\nGiải thích do model sinh: Theo nguồn, màu trắng biểu diễn biến ẩn trong PGM.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 2,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "36cd1cdb-85fc-435d-8d46-bc8d481bf5d1",
+          "text": "xác suất tiên nghiệm",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "539f0427-3085-4402-a1cc-6b395600834c",
+          "text": "biến quan sát được",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "eb17b5d9-e06f-426c-9f82-4ab4f7b549ff",
+          "text": "biến ẩn",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "ef120963-a474-4191-be61-2ef2779ef868",
+          "text": "mối quan hệ phụ thuộc có điều kiện",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "17d92b8d-5f3c-4156-bd8b-90ea8740cc3b",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, yếu tố nào biểu thị sự không chắc chắn về biến 𝜃 trước khi quan sát dữ liệu?",
+      "explanation": "Mã mẫu: IT10-04 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\n\nGiải thích do model sinh: Theo định nghĩa trong định lý Bayes, 𝑃(𝜃) là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn về 𝜃 trước khi quan sát dữ liệu. Các lựa chọn còn lại lần lượt tương ứng với các khái niệm khác trong định lý Bayes.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 3,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "3d8bf96b-7c2d-4d6e-8e7f-4fc6b1fa49aa",
+          "text": "Xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D là 𝑃(𝜃|𝐷)",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "5ba1f5db-f334-4702-a691-d216f0d5eac0",
+          "text": "Xác suất chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃 là 𝑃(𝐷|𝜃)",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "a08cbf73-a04d-4f5f-b2d2-ec8174acd4fe",
+          "text": "Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D là 𝑃(𝐷)",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "1ab56a28-e25d-48e9-b1cd-3ee50240a185",
+          "text": "Xác suất tiên nghiệm của biến 𝜃 là 𝑃(𝜃)",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "910bd351-b4dc-46da-a4a0-e2c0176ee4db",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), cạnh biểu thị mối quan hệ nào sau đây?",
+      "explanation": "Mã mẫu: IT10-05 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả.\n\nGiải thích do model sinh: Theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không suy diễn quan hệ nhân quả. Các đáp án còn lại không chính xác vì không phản ánh đúng ý nghĩa của cạnh trong PGM.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 4,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "60d6b0da-8284-4492-bfc4-e6990ef927e6",
+          "text": "Mối quan hệ nhân quả giữa hai biến",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "52277430-ac92-4abb-b598-8c6776a5b3e5",
+          "text": "Mối quan hệ định hướng giữa hai biến",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "32a66c36-f373-42ad-aa5f-6ab98d872823",
+          "text": "Mối quan hệ không có hướng giữa hai biến",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "338bba5d-a6e6-4846-8b13-fc81fecf3825",
+          "text": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "2239adbd-4234-4c1d-8b61-80497d3b1868",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Theo nguồn, điều nào sau đây là đặc điểm khác biệt giữa mô hình Bayes và mô hình biến ẩn?",
+      "explanation": "Mã mẫu: IT10-06 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\n\nGiải thích do model sinh: Theo nguồn, mô hình Bayes được xác định là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 5,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "de813029-5fa2-45d5-ba63-a75c7bbbd741",
+          "text": "Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "136ed855-77f9-4388-88ac-65b5e024f698",
+          "text": "Mô hình Bayes là một PGM có chiều trên các cạnh",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "92cea9e4-83a7-4bf5-8ab1-c31c5c926855",
+          "text": "Mô hình Bayes có ít nhất 1 biến ẩn",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "a9d90eca-7671-4d1b-a8dd-c534bf7a154d",
+          "text": "Mô hình Bayes không có biến ẩn",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "a323fcbe-7762-445b-b20a-2efde54ab10b",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.6, và xác suất quan sát D khi biết θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?",
+      "explanation": "Mã mẫu: IT10-07 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\n\nGiải thích do model sinh: Áp dụng định lý Bayes: P(θ|D) = [P(D|θ) * P(θ)] / P(D). Trong trường hợp này, P(D) được tính bằng P(D|θ) * P(θ) = 0.8 * 0.4 = 0.32. Do đó, P(θ|D) = (0.8 * 0.4) / 0.32 = 0.533.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 6,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "6ab6e9fa-f430-4231-9d90-a309a8d6b4a7",
+          "text": "0.533",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "d62f77ec-e1c4-4d23-9c73-f7345440016e",
+          "text": "0.64",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "a2993547-07ce-4088-8df2-20409e813413",
+          "text": "0.75",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "8005a90c-afbc-4768-8427-38995ed65815",
+          "text": "0.32",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "d9b63b98-dbb4-49d7-ba76-2b58ee43ba7d",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, điều này cho thấy điều gì về mô hình?",
+      "explanation": "Mã mẫu: IT10-08 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn.\n\nGiải thích do model sinh: Đỉnh màu trắng biểu diễn biến ẩn, do đó mô hình có ít nhất một biến ẩn, tức là mô hình biến ẩn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 7,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "f7d827e2-3d36-4144-9cee-5ddeec4f584f",
+          "text": "Mô hình là một mô hình không có biến ẩn",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "6c4c7805-704d-4913-b2fd-3139e9818a2f",
+          "text": "Mô hình là một mô hình có hướng",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "b030e4c8-c90e-4b56-a871-ed4b73022d9d",
+          "text": "Mô hình là một mô hình Bayes",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "a0c051d2-40f8-4961-813e-7bb521492776",
+          "text": "Mô hình có ít nhất một biến ẩn",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "9d425130-b980-470b-bb04-69e6590b1846",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?",
+      "explanation": "Mã mẫu: IT10-09 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L4). Mục tiêu: Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung.\n\nGiải thích do model sinh: Đúng vì cả hai thiết kế đều là PGM, nên đều có các biến được biểu diễn dưới dạng đỉnh trong đồ thị, bất kể có phải là biến ẩn hay không.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 8,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L4",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "d71f4a40-77a3-4d91-b0ed-0dd983e569a4",
+          "text": "Cả hai thiết kế đều không có biến ẩn.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "ee86f9a8-0cd5-4ec6-9c5f-975b24cd3fcf",
+          "text": "Cả hai thiết kế đều có các biến được biểu diễn dưới dạng đỉnh trong đồ thị.",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "3dd2a9ff-e31e-47f6-8688-3db99b230144",
+          "text": "Cả hai thiết kế đều là mô hình Bayes.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "1ce88781-8b2e-41b4-b2c7-8da9cffe3816",
+          "text": "Cả hai thiết kế đều có prior tham số trên các biến ẩn.",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "5cc7c953-02ee-423c-9989-5d764e95f5d7",
+      "quizId": "f387de2b-9056-410b-b27c-1ecb5109596d",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, nhằm đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án sửa nào là đúng?",
+      "explanation": "Mã mẫu: IT10-10 | Phương pháp: self_refinement\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L5). Mục tiêu: Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn.\n\nGiải thích do model sinh: Để đáp ứng mô hình biến ẩn, cần thêm ít nhất một biến ẩn. Để đáp ứng mô hình Bayes, cần xác định prior cho các tham số mô hình. Các phương án còn lại không đáp ứng đủ cả hai điều kiện.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 9,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L5",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "13e88f26-a55b-4c2c-9827-9ee22c66efef",
+          "text": "Chuyển PGM thành mô hình vô hướng",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "1c841ce9-901e-4597-a6b0-f30046445829",
+          "text": "Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "e4824ab6-4bc0-418a-8631-5af5d0384040",
+          "text": "Loại bỏ tất cả các biến ẩn",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "4c511cf0-db46-4bf6-bc10-44c0abac2459",
+          "text": "Thay đổi hướng của các cạnh trong PGM",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    }
+  ],
+  "base": [
+    {
+      "id": "9ecc4768-804b-4c05-963f-ab906e515309",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Theo định lý Bayes, P(𝜃) là gì?",
+      "explanation": "Mã mẫu: IT10-01 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\n\nGiải thích do model sinh: P(𝜃) được định nghĩa là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 0,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "e6ef55ce-4e92-4970-8a69-a05d9cf41b69",
+          "text": "Xác suất tiên nghiệm của biến 𝜃",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "7bc850c0-c5c0-4351-90a6-a9dd96b5f345",
+          "text": "Xác suất hậu nghiệm của biến 𝜃",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "e1505548-423b-4c48-9cec-97bec579cf6e",
+          "text": "Xác suất likelihood của biến 𝜃",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "dd4cacaf-acb7-4b4a-aeb6-5bde18f0da0d",
+          "text": "Xác suất quan sát dữ liệu D",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "3a1c91cc-e6fa-4657-895b-4b45fa0bbbfa",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, P(D|θ) được gọi là gì?",
+      "explanation": "Mã mẫu: IT10-02 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\n\nGiải thích do model sinh: Trong định lý Bayes, P(D|θ) được gọi là xác suất likelihood, thể hiện xác suất để quan sát được tập dữ liệu D khi biết trước biến θ.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 1,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "ca3999f4-1611-4517-81a4-84f606d5689f",
+          "text": "xác suất tổng quát",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "cfaaed5a-e3cf-4ce4-837a-782efd4184a7",
+          "text": "xác suất tiên nghiệm",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "0ec4d16e-33ba-4cef-b80a-da1c2d065d97",
+          "text": "xác suất likelihood",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "fddae841-b4c2-4df7-88d6-56c93397fe55",
+          "text": "xác suất hậu nghiệm",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "f5fe3521-f128-42c8-a22e-43e275d56018",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), đỉnh màu trắng biểu thị điều gì?",
+      "explanation": "Mã mẫu: IT10-03 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Nhận biết (L1). Mục tiêu: Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM.\n\nGiải thích do model sinh: Theo nguồn, màu trắng biểu diễn biến ẩn trong PGM.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 2,
+      "difficulty": "EASY",
+      "cognitiveLevel": "L1",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "c6d660cd-441f-4757-9a3a-3488663a69e5",
+          "text": "biến quan sát được",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "1ed2706f-41c4-4ce7-ab7f-1fe9c4ba9e3a",
+          "text": "biến ẩn",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "bd5502e0-8a2a-4712-b22d-4ee201f44032",
+          "text": "mối quan hệ phụ thuộc có điều kiện",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "c9f24470-5457-477d-89b9-7c8583d738ab",
+          "text": "xác suất tiên nghiệm",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "f421865c-6eae-4767-b745-1de73bd03182",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong định lý Bayes, yếu tố nào biểu thị sự không chắc chắn về biến 𝜃 trước khi quan sát dữ liệu?",
+      "explanation": "Mã mẫu: IT10-04 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\n\nGiải thích do model sinh: Theo định nghĩa trong định lý Bayes, 𝑃(𝜃) là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn về 𝜃 trước khi quan sát dữ liệu.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 3,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "a5a3b7c4-87ed-4ca9-ab21-798128bfaa54",
+          "text": "𝑃(𝜃) là xác suất tiên nghiệm của biến 𝜃",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "3d90d36c-2b80-412d-bf9c-f3423925b103",
+          "text": "𝑃𝜃𝐷 là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "e68d3688-bbcb-45ce-8611-8dfe641908c3",
+          "text": "𝑃(𝐷|𝜃) là xác suất chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "e681ee0b-5b79-46d9-8224-5e3b59e5fc3e",
+          "text": "𝑃(𝐷) là xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "1376e779-9c3e-4ee1-b397-117cfb356824",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong mô hình đồ thị xác suất (PGM), cạnh có thể biểu thị mối quan hệ nào sau đây?",
+      "explanation": "Mã mẫu: IT10-05 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả.\n\nGiải thích do model sinh: Theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không suy diễn quan hệ nhân quả.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 4,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "0ece1cb9-fb3d-4289-b20c-1625b3d69d2c",
+          "text": "Mối quan hệ định hướng giữa hai biến",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "0339c21a-fdc4-465c-b325-674b183edc0a",
+          "text": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+          "correct": true,
+          "position": 1
+        },
+        {
+          "id": "db91409f-93f1-4fcf-b155-42f719dedc66",
+          "text": "Mối quan hệ tương quan giữa hai biến",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "7943619b-9a59-481e-9c64-94c8566a632d",
+          "text": "Mối quan hệ nhân quả giữa hai biến",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "21a6a050-ca19-4a2d-98de-59b0358c805d",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes so với mô hình biến ẩn?",
+      "explanation": "Mã mẫu: IT10-06 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Thông hiểu (L2). Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\n\nGiải thích do model sinh: Theo nguồn, mô hình Bayes được xác định là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 5,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L2",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "cc576973-06b1-4696-8306-dbd17d2844f0",
+          "text": "Mô hình Bayes có ít nhất 1 biến ẩn",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "b1107742-ff46-415d-9c81-7a8dd9abe7f9",
+          "text": "Mô hình Bayes là một PGM có chiều trên các cạnh",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "52c4565e-a6f3-4d49-abfd-606e760c1bf2",
+          "text": "Mô hình Bayes không có biến ẩn",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "36ae64e7-682f-4bc7-b051-e5e1890fc7cb",
+          "text": "Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "751b727e-6aed-4378-b094-7601ba7f0aee",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.6, và xác suất quan sát D khi biết θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?",
+      "explanation": "Mã mẫu: IT10-07 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\n\nGiải thích do model sinh: Áp dụng định lý Bayes: P(θ|D) = [P(D|θ) * P(θ)] / P(D) = (0.8 * 0.4) / 0.6 = 0.533\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 274. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "points": 1.0,
+      "position": 6,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "557cdc46-8ee7-4c91-b0b8-d1e76607e661",
+          "text": "0.533",
+          "correct": true,
+          "position": 0
+        },
+        {
+          "id": "d518de98-a66d-4d69-ac62-afafa3714431",
+          "text": "0.75",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "4f9b3e75-c694-4720-ac38-87b09e15c38a",
+          "text": "0.667",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "a1218562-971b-48b0-a682-019085c21ae5",
+          "text": "0.45",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "06007f45-2080-4a2a-87e2-d9f0207b1081",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, điều này cho thấy điều gì về mô hình?",
+      "explanation": "Mã mẫu: IT10-08 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng (L3). Mục tiêu: Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn.\n\nGiải thích do model sinh: Đỉnh màu trắng biểu diễn biến ẩn, do đó mô hình có ít nhất một biến ẩn, tức là mô hình biến ẩn.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 7,
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "L3",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "bcc1bec3-0f73-496a-a6cf-90f026c646b8",
+          "text": "Mô hình là một mô hình có hướng",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "cee23c22-8554-4b7d-bb60-ce7dc60e8136",
+          "text": "Mô hình là một mô hình Bayes",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "decd3950-6905-4b8f-b627-d0ff7306be6c",
+          "text": "Mô hình là một mô hình biến ẩn",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "076dd636-a7d3-4a30-bd05-5927cfc0b654",
+          "text": "Mô hình là một mô hình không có biến ẩn",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "851f9027-6f07-4044-b851-1337d9d534d6",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?",
+      "explanation": "Mã mẫu: IT10-09 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L4). Mục tiêu: Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung.\n\nGiải thích do model sinh: Đúng vì cả hai thiết kế đều sử dụng các cạnh để biểu diễn mối quan hệ phụ thuộc có điều kiện giữa các biến, bất kể có biến ẩn hay không.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 8,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L4",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "76576e76-bd4a-4b70-a33d-47fc60b4511d",
+          "text": "Cả hai thiết kế đều không có biến ẩn.",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "451ea550-dc4a-43c7-833d-ad8145deab9f",
+          "text": "Cả hai thiết kế đều là mô hình Bayes.",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "aa6084c3-6fe4-4a57-88e5-9f026de673c2",
+          "text": "Cả hai thiết kế đều có prior tham số trên các biến ẩn.",
+          "correct": false,
+          "position": 2
+        },
+        {
+          "id": "0d4e28c5-25c3-44ae-a315-22e18743ebd7",
+          "text": "Cả hai thiết kế đều có mối quan hệ phụ thuộc có điều kiện giữa các biến được biểu diễn bằng các cạnh trong đồ thị.",
+          "correct": true,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    },
+    {
+      "id": "8a95a153-2834-4fca-bfa7-7f977dc7a0ca",
+      "quizId": "0d28b1e9-dbcb-4d92-ac60-b6128fa3ffff",
+      "type": "SINGLE_CHOICE",
+      "prompt": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, nhằm đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án sửa nào là đúng?",
+      "explanation": "Mã mẫu: IT10-10 | Phương pháp: base\n\nTHỬ NGHIỆM: đáp án tô xanh là key MODEL, chưa được giáo viên xác nhận. Mức tư duy dưới đây là mức YÊU CẦU, chưa xác nhận model đạt.\n\nMức yêu cầu: Vận dụng cao (L5). Mục tiêu: Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn.\n\nGiải thích do model sinh: Để đáp ứng mô hình biến ẩn, cần thêm ít nhất một biến ẩn. Để đáp ứng mô hình Bayes, cần xác định prior cho các tham số mô hình. Các phương án còn lại không đáp ứng đủ cả hai điều kiện.\n\nKiểm tra tự động: JSON hợp lệ; 4 lựa chọn khác nhau theo văn bản chuẩn hóa; đúng một key. Không bảo đảm chỉ một lựa chọn đúng về nghĩa.\n\nNguồn: IT3190 — Nhập môn học máy và khai phá dữ liệu, trang PDF 278. SHA256 PDF: 32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e\n\nToàn văn trang nguồn để bạn kiểm tra:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "points": 1.0,
+      "position": 9,
+      "difficulty": "HARD",
+      "cognitiveLevel": "L5",
+      "complexityProfile": {
+        "conceptCount": 0,
+        "reasoningStepCount": 0,
+        "requiresNovelScenario": false,
+        "answerDirectlyPresent": false,
+        "requiresComparison": false,
+        "conceptsUsed": [],
+        "verified": false
+      },
+      "complexityScore": 0,
+      "options": [
+        {
+          "id": "0432b13d-a485-44d6-87cf-40eae190d48d",
+          "text": "Loại bỏ tất cả các biến ẩn",
+          "correct": false,
+          "position": 0
+        },
+        {
+          "id": "fa464b1a-9b67-4cac-a0ac-a4aa682ed1c5",
+          "text": "Chuyển PGM thành mô hình vô hướng",
+          "correct": false,
+          "position": 1
+        },
+        {
+          "id": "5edd70f7-aed8-496b-b52d-9c443065d76e",
+          "text": "Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình",
+          "correct": true,
+          "position": 2
+        },
+        {
+          "id": "01283f9c-b3c4-42ac-b852-830f1c97ae04",
+          "text": "Thay đổi hướng của các cạnh trong PGM",
+          "correct": false,
+          "position": 3
+        }
+      ],
+      "acceptedAnswers": [],
+      "citations": [],
+      "validationStatus": "VERIFIED",
+      "validationWarnings": [],
+      "version": 0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "IT10-07",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-07",
+    "source_id": "KG-C01",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi."
+  },
+  "raw": "{\n  \"question\": \"Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.5 và xác suất quan sát D cho trước θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?\",\n  \"answer\": \"0.64\",\n  \"distractors\": [\n    \"0.32\",\n    \"0.5\",\n    \"0.8\"\n  ],\n  \"explanation\": \"Theo định lý Bayes, xác suất hậu nghiệm P(θ|D) được tính bằng [P(D|θ) * P(θ)] / P(D). Với P(θ) = 0.4, P(D|θ) = 0.8 và P(D) = 0.5, ta có P(θ|D) = (0.8 * 0.4) / 0.5 = 0.64. Các đáp án sai không phản ánh đúng công thức tính xác suất hậu nghiệm.\"\n}",
+  "quiz": {
+    "question": "Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.5 và xác suất quan sát D cho trước θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?",
+    "answer": "0.64",
+    "distractors": [
+      "0.32",
+      "0.5",
+      "0.8"
+    ],
+    "explanation": "Theo định lý Bayes, xác suất hậu nghiệm P(θ|D) được tính bằng [P(D|θ) * P(θ)] / P(D). Với P(θ) = 0.4, P(D|θ) = 0.8 và P(D) = 0.5, ta có P(θ|D) = (0.8 * 0.4) / 0.5 = 0.64. Các đáp án sai không phản ánh đúng công thức tính xác suất hậu nghiệm."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

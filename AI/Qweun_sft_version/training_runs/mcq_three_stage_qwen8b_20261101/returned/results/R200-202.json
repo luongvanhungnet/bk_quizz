@@ -1,0 +1,158 @@
+{
+  "id": "R200-202",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"explanation\":\"Word2vec tinh chỉnh vector để cực đại hóa xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại, dựa trên ý tưởng sử dụng tương đồng của các véc-tơ biểu diễn từ trung tâm và từ ngữ cảnh.\",\"evidence\":[\"Word2vec\\n• ... \\n• Tinh chỉnh word véctơ để cực đại hóa xác suất này\"],\"distractors\":[\"Độ tương đồng giữa các từ trong văn bản\",\"Tần suất xuất hiện của từ trong tập từ vựng\",\"Tỷ lệ phân bố của từ trong văn bản\"]}",
+      "seconds": 18.00605143200005,
+      "new_tokens": 147,
+      "input_tokens": 381,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\"}",
+      "seconds": 2.645887077999987,
+      "new_tokens": 23,
+      "input_tokens": 338,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu học tập và không tiết lộ đáp án\",\"evidence\":[\"• Tinh chỉnh word véctơ để cực đại hóa xác suất này\"],\"reason\":\"Nguồn cung cấp thông tin rõ ràng về đại lượng được tối đa hóa là xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.\"}",
+      "seconds": 9.641763906000051,
+      "new_tokens": 87,
+      "input_tokens": 439,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Tần số xuất hiện của từ trong văn bản\",\"Độ dài của vector biểu diễn từ\",\"Tương đồng ngữ nghĩa giữa các từ\"]}",
+      "seconds": 4.275057257999947,
+      "new_tokens": 35,
+      "input_tokens": 440,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng với nội dung trong nguồn và các lựa chọn khác có thể là các yếu tố liên quan nhưng không phải mục tiêu tối ưu của Word2vec\"}",
+      "seconds": 8.387682457999972,
+      "new_tokens": 76,
+      "input_tokens": 556,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\", \"answer\": \"Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.\", \"distractors\": [\"Độ tương đồng giữa các từ trong văn bản\", \"Tần suất xuất hiện của từ trong tập từ vựng\", \"Tỷ lệ phân bố của từ trong văn bản\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu học tập và không tiết lộ đáp án",
+    "evidence": [
+      "• Tinh chỉnh word véctơ để cực đại hóa xác suất này"
+    ],
+    "reason": "Nguồn cung cấp thông tin rõ ràng về đại lượng được tối đa hóa là xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại."
+  },
+  "backend_evidence": [
+    "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+  ],
+  "candidate_raw": "{\"question\": \"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\", \"answer\": \"Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.\", \"distractors\": [\"Tần số xuất hiện của từ trong văn bản\", \"Độ dài của vector biểu diễn từ\", \"Tương đồng ngữ nghĩa giữa các từ\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?",
+    "options": [
+      {
+        "text": "Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.",
+        "correct": true
+      },
+      {
+        "text": "Tần số xuất hiện của từ trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Độ dài của vector biểu diễn từ",
+        "correct": false
+      },
+      {
+        "text": "Tương đồng ngữ nghĩa giữa các từ",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu học tập và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng với nội dung trong nguồn và các lựa chọn khác có thể là các yếu tố liên quan nhưng không phải mục tiêu tối ưu của Word2vec"
+  },
+  "accepted_raw": "{\"question\": \"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\", \"answer\": \"Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.\", \"distractors\": [\"Tần số xuất hiện của từ trong văn bản\", \"Độ dài của vector biểu diễn từ\", \"Tương đồng ngữ nghĩa giữa các từ\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?",
+    "options": [
+      {
+        "text": "Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.",
+        "correct": true
+      },
+      {
+        "text": "Tần số xuất hiện của từ trong văn bản",
+        "correct": false
+      },
+      {
+        "text": "Độ dài của vector biểu diễn từ",
+        "correct": false
+      },
+      {
+        "text": "Tương đồng ngữ nghĩa giữa các từ",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu học tập và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Tinh chỉnh word véctơ đểcực đại hóa xác suất này"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

@@ -1,0 +1,30 @@
+{
+  "base-raw": {
+    "semantic_pass": 9,
+    "correct_quizzes": 9,
+    "core_correct_quizzes": 10,
+    "correct_refusals": 0,
+    "total": 30
+  },
+  "base-guided": {
+    "semantic_pass": 9,
+    "correct_quizzes": 9,
+    "core_correct_quizzes": 10,
+    "correct_refusals": 0,
+    "total": 30
+  },
+  "sft-raw": {
+    "semantic_pass": 3,
+    "correct_quizzes": 3,
+    "core_correct_quizzes": 4,
+    "correct_refusals": 0,
+    "total": 30
+  },
+  "sft-guided": {
+    "semantic_pass": 3,
+    "correct_quizzes": 3,
+    "core_correct_quizzes": 4,
+    "correct_refusals": 0,
+    "total": 30
+  }
+}

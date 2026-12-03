@@ -62,6 +62,7 @@ class QuizLLMCommand:
     gemini_parts: tuple[QuizLLMPart, ...] = ()
     ollama_parts: tuple[QuizLLMPart, ...] = ()
     allowed_source_ids: frozenset[str] = frozenset()
+    source_texts: dict[str, str] = field(default_factory=dict)
     event_sink: Callable[[dict[str, Any]], Awaitable[None]] | None = None
 
 

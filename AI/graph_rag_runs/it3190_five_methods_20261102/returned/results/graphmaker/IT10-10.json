@@ -1,0 +1,24 @@
+{
+  "id": "IT10-10",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-10",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L5",
+    "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+  },
+  "raw": "{\n  \"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án nào là phù hợp nhất?\",\n  \"answer\": \"Thêm prior tham số và giữ lại biến ẩn\",\n  \"distractors\": [\n    \"Chuyển PGM thành mô hình vô hướng và thêm prior tham số\",\n    \"Loại bỏ biến ẩn và thêm prior tham số\",\n    \"Giữ nguyên PGM có hướng và không thêm prior tham số\"\n  ],\n  \"explanation\": \"Đáp án đúng là 'Thêm prior tham số và giữ lại biến ẩn' vì mô hình Bayes yêu cầu có prior tham số, trong khi mô hình biến ẩn cần giữ lại biến ẩn. Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện.\"\n}",
+  "quiz": {
+    "question": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án nào là phù hợp nhất?",
+    "answer": "Thêm prior tham số và giữ lại biến ẩn",
+    "distractors": [
+      "Chuyển PGM thành mô hình vô hướng và thêm prior tham số",
+      "Loại bỏ biến ẩn và thêm prior tham số",
+      "Giữ nguyên PGM có hướng và không thêm prior tham số"
+    ],
+    "explanation": "Đáp án đúng là 'Thêm prior tham số và giữ lại biến ẩn' vì mô hình Bayes yêu cầu có prior tham số, trong khi mô hình biến ẩn cần giữ lại biến ẩn. Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

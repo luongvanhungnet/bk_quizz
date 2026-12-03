@@ -1,0 +1,199 @@
+{
+  "id": "R200-192",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Mô hình LDA được gắn với đối tượng nào trong các mô hình sau?\",\"explanation\":\"Mô hình LDA (Latent Dirichlet Allocation) được thiết kế để phát hiện các chủ đề ẩn trong dữ liệu văn bản, do đó nó gắn với đối tượng là các chủ đề ẩn trong dữ liệu văn bản.\",\"evidence\":[\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\"],\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\",\"Mô hình sinh sâu (Deep generative models)\"]}",
+      "seconds": 16.061277376999897,
+      "new_tokens": 141,
+      "input_tokens": 349,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\"}",
+      "seconds": 2.2838846330005254,
+      "new_tokens": 18,
+      "input_tokens": 306,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.\",\"evidence\":[\"• Mô hình Latent Dirichlet Allocation\\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản\"],\"reason\":\"Nguồn liệt kê LDA là một mô hình và gắn với 'các chủ đề ẩn trong dữ liệu văn bản'.\"}",
+      "seconds": 10.578157573999306,
+      "new_tokens": 90,
+      "input_tokens": 402,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\",\"Mô hình Markov ẩn (HMM)\"]}",
+      "seconds": 6.95276119799928,
+      "new_tokens": 52,
+      "input_tokens": 413,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng được liệt kê trực tiếp trong nguồn và các lựa chọn nhiễu đều là các mô hình khác được liệt kê trong nguồn.\"}",
+      "seconds": 8.13648095499957,
+      "new_tokens": 71,
+      "input_tokens": 540,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Mô hình LDA được gắn với đối tượng nào trong các mô hình sau?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình sinh sâu (Deep generative models)\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Mô hình LDA được gắn với đối tượng nào trong các mô hình sau?",
+    "options": [
+      {
+        "text": "Mô hình sinh sâu (Deep generative models)",
+        "correct": false
+      },
+      {
+        "text": "Các chủ đề ẩn trong dữ liệu văn bản.",
+        "correct": true
+      },
+      {
+        "text": "Mô hình hỗn hợp Gaussian (GMM)",
+        "correct": false
+      },
+      {
+        "text": "Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Mô hình LDA (Latent Dirichlet Allocation) được thiết kế để phát hiện các chủ đề ẩn trong dữ liệu văn bản, do đó nó gắn với đối tượng là các chủ đề ẩn trong dữ liệu văn bản.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "evidence": [
+      "• Mô hình Latent Dirichlet Allocation\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+    ],
+    "reason": "Nguồn liệt kê LDA là một mô hình và gắn với 'các chủ đề ẩn trong dữ liệu văn bản'."
+  },
+  "backend_evidence": [
+    "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+  ],
+  "candidate_raw": "{\"question\": \"Mô hình LDA được slide gắn với đối tượng nào?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình Markov ẩn (HMM)\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Mô hình LDA được slide gắn với đối tượng nào?",
+    "options": [
+      {
+        "text": "Mô hình Markov ẩn (HMM)",
+        "correct": false
+      },
+      {
+        "text": "Các chủ đề ẩn trong dữ liệu văn bản.",
+        "correct": true
+      },
+      {
+        "text": "Mô hình hỗn hợp Gaussian (GMM)",
+        "correct": false
+      },
+      {
+        "text": "Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng được liệt kê trực tiếp trong nguồn và các lựa chọn nhiễu đều là các mô hình khác được liệt kê trong nguồn."
+  },
+  "accepted_raw": "{\"question\": \"Mô hình LDA được slide gắn với đối tượng nào?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình Markov ẩn (HMM)\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Mô hình LDA được slide gắn với đối tượng nào?",
+    "options": [
+      {
+        "text": "Mô hình Markov ẩn (HMM)",
+        "correct": false
+      },
+      {
+        "text": "Các chủ đề ẩn trong dữ liệu văn bản.",
+        "correct": true
+      },
+      {
+        "text": "Mô hình hỗn hợp Gaussian (GMM)",
+        "correct": false
+      },
+      {
+        "text": "Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

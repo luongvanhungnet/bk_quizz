@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-07-identificador",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Vai trò Identificador: xác định khái niệm, thao tác tư duy và tiêu chí câu hỏi theo nguồn và Bloom. JSON {\"concepts\":[...],\"operation\":\"...\",\"criteria\":[...]}. Không sinh câu hỏi."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\nMức: Vận dụng. Vận dụng: dùng điều kiện/khái niệm cho tình huống mới.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23"
+    }
+  ],
+  "raw": "{\n  \"concepts\": [\n    \"Prior (xác suất tiên nghiệm)\",\n    \"Likelihood (xác suất có điều kiện)\",\n    \"Posterior (xác suất hậu nghiệm)\",\n    \"Định lý Bayes\",\n    \"Phân tích dữ liệu theo cách tiếp cận Bayesian\"\n  ],\n  \"operation\": \"Vận dụng\",\n  \"criteria\": [\n    \"Xác định được prior, likelihood, posterior trong một tình huống mới\",\n    \"Áp dụng định lý Bayes vào tình huống cụ thể\",\n    \"Giải thích được vai trò của từng khái niệm trong bối cảnh vấn đề\",\n    \"Cung cấp được tình huống quan sát dữ liệu mới\"\n  ]\n}",
+  "input_tokens": 328,
+  "new_tokens": 152,
+  "hit_token_cap": false,
+  "seconds": 16.863749242999802
+}

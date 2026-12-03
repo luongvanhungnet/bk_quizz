@@ -1,0 +1,20 @@
+{
+  "input": "D:\\BKQuiz\\AI\\graph_rag_runs\\it3190_five_methods_20261102\\input\\sources.json",
+  "changes": [
+    {
+      "id": "KG-C01",
+      "pdf_page": 274,
+      "raw_sha256": "b90220d65a55d3d76001b0c0dd571f584b62194000d99c6910fbf7688cc45467",
+      "corrected_sha256": "4686c9fb15c0919b0902dbf0bec1eee88d5ede4f1b2dfd8d6476ee6552ad900c",
+      "whitespace_only": true
+    },
+    {
+      "id": "KG-C02",
+      "pdf_page": 278,
+      "raw_sha256": "e5f9c15e893c13a89423b9c386075145b8b21941699c99a16be0f23420d5b4d7",
+      "corrected_sha256": "776b71e85a035cc4cc1648200a20f07e1b3e4e08644a175f77d3d30112dcf15e",
+      "whitespace_only": true
+    }
+  ],
+  "note": "New source version for future inference. Previous generation prompts and results are unchanged."
+}

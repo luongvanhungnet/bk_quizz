@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "rounds": 2,
+  "limit": 30,
+  "input_manifest_sha256": "78190465b6583d8e320ac2c832d1d4699b95f12ce1afe8d8d68ed2b24341b0ad",
+  "runtime_sha256": "9659f4b5015eb0791019b93f1fa006f0bb8c63953c4daa1566622929c49cb119",
+  "enable_thinking": false,
+  "do_sample": false,
+  "batch": 1,
+  "max_input_tokens": 4096,
+  "critic_max_new_tokens": 384,
+  "quiz_max_new_tokens": 384,
+  "seed": 42,
+  "quantization": "NF4 double quant",
+  "compute_dtype": "float16",
+  "decoding": "unconstrained; strict backend validator; malformed revisions rejected",
+  "stop_policy": "two fixed rounds for paired diagnostic; self-verdict does not prove quality",
+  "reused_test": true,
+  "gold_exposed_to_model": false,
+  "serving_changed": false
+}

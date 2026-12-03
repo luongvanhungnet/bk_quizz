@@ -1,0 +1,11 @@
+{
+  "reviewer": "Codex native-text source audit before generating test outputs",
+  "expert_verified": false,
+  "human_verified": false,
+  "before_test_generations": true,
+  "source_pages_read": 16,
+  "positive_references_supported": 24,
+  "missing_specific_data_refusals_supported": 6,
+  "invalid_reference_ids_identified": [],
+  "notes": "Reviewed Bayes prior/likelihood/posterior, PGM, LDA, MLE/MAP, word representations, and stack-frame facts against actual supplied native text. Reference distractors can be easy; semantic review must judge generated alternatives independently."
+}

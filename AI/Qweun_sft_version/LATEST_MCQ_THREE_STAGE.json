@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "completed_date": "2026-11-02",
+  "run": "AI/Qweun_sft_version/training_runs/mcq_three_stage_qwen8b_20261101",
+  "report": "AI/Qweun_sft_version/training_runs/mcq_three_stage_qwen8b_20261101/REPORT.md",
+  "model": "Qwen/Qwen3-8B",
+  "answer_conditioned": true,
+  "seeded_cases": 24,
+  "host_gate_cases": 6,
+  "control_mcq_pass": 14,
+  "three_stage_mcq_pass": 11,
+  "three_stage_with_substantive_explanation": 0,
+  "reviewer": "Codex, not independent expert",
+  "serving_changed": false,
+  "evaluation_sha256": "57898cb041eab3b9c928a63afa1c9b0e1c2d541e18aedb5ef969c33f972f28f7",
+  "result_zip_sha256": "1b2c3274800e28befae637ab8170a46362b0fea354b508471b7be14e741e0306"
+}

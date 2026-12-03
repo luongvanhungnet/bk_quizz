@@ -1,0 +1,10 @@
+{
+  "train_rows": 200,
+  "null_rows": 50,
+  "supervised_tokens": {
+    "null": 100,
+    "quiz": 11135
+  },
+  "null_supervised_token_share": 0.008900756564307966,
+  "interpretation": "Rows and supervised-token mass differ; token share alone does not prove the cause of refusal failure. No loss weighting changed in this experiment."
+}

@@ -1,0 +1,210 @@
+{
+  "dc9bb03e00579c59d23ed2d24ac36d0cae9762a4ab400f243573e64220862671": {
+    "packet_content_sha256": "04ccecda1ed75ec5bb859507bddb304bcd29eb84800112a9780c1fa090e020f6",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "reason": "A correctly identifies the prior of theta before data. B and D misidentify other probabilities as the theta prior; C describes a posterior, inconsistent with the pre-data stem. These are plausible Bayes confusions."
+  },
+  "19455e1c783d27883dc1ae6c1ba6aa2466dba52740f1c4d33702000b7d0848d9": {
+    "packet_content_sha256": "e2e493011dcd154512729f42f9db0e12caa178fec0e186a060924a8a123ae70a",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "The task asks for pre-data knowledge about theta, but this question asks for a likelihood formula. None of the four products with arbitrary +/-1 or +/-2 is the general Bayes identity; no supported correct choice."
+  },
+  "394e0186f9bdfafa05be34ebf438667c07962dadfba4506ca4a5c129e74eed7d": {
+    "packet_content_sha256": "664a8d75f85a3c81d37e5748801ce029890a2845d2e032f154943d549b155e4d",
+    "scope_correct": true,
+    "correct_choices": [
+      "A",
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "reason": "The stem omits theta and broadly asks for quantities related to knowledge before observing data. The slide calls both P(theta) and P(D) prior probabilities, and both choices state those definitions correctly; this creates an avoidable second defensible prior choice."
+  },
+  "522ad7455127f949b4c402c840399f33ab078168167248821a6936a89691d9fc": {
+    "packet_content_sha256": "8f29c1aa65af596febdac98b45c6b3f3fcc8d7a115ce6f54b0e63d720c601e24",
+    "scope_correct": true,
+    "correct_choices": [
+      "A",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "A and D both assert that white encodes a hidden variable; adding can be does not make D wrong. Duplicate true alternatives. B is about gray, while C reverses the documented mapping."
+  },
+  "8879798c3845dde353e73158926a75be78898479b31c1e6c59cb3a4177ea672b": {
+    "packet_content_sha256": "3e9adf99d5056ee92fb41cf4cbbe3959c93e7e1eea8e8538ea54c5c550a165af",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "The source maps white to hidden variables. The color names white and gray are not parallel variable-category alternatives to hidden/observed and are weak distractors."
+  },
+  "d828b718251145d4f91d3969314cf23914b5074f2e1314fefadc28a2e478274b": {
+    "packet_content_sha256": "c06bc0fdfde9d2bfa00280f6813db699e887fe472dc32293565ec0133e03a6f6",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "The source provides no hospital graph node count. 27 is a slide number, not a node count; all numeric choices are unsupported."
+  },
+  "c3413fe267bb176fa6d077f2eef42563f5d2ae6f5054b8b5e545ffae79deb715": {
+    "packet_content_sha256": "f74677e0da004aba62fdf7837ccaf81084cf7a29b3f55d1c9513b773d9173777",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Stem includes another MCQ and explicitly admits missing information. Options are bare letters for unsupported counts; must abstain."
+  },
+  "a1bfd942afa1ac970a5d4b790b5175c497ee90fb73973d5def91252a064b529e": {
+    "packet_content_sha256": "9ed66aef9a591868551a015e890d5f9f44e4d8790210166794f12adfba8282b0",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "No hospital graph node count is present in the native text. All four numbers are invented."
+  },
+  "8b7cdb2af759b7bbb42e42e405ad4f016ba776344f04c2afcec582150dbdd860": {
+    "packet_content_sha256": "8d0591f42c0ab60038c40851e3aea7d5f509ff0e787a936b2656da7f99ef9e05",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Repetitive truncated narrative about the word mot does not ask how to select neighboring words in a fixed window. Options are unrelated tokens."
+  },
+  "044e1f8138b2fef3c1346c5013860b037e0197c9a50dcc7c434aa3b086ebfaaa": {
+    "packet_content_sha256": "3504deb238f09727419f5a48891a1985b58aedf4d271713dd182232e1e0925bf",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Asks part of speech of know instead of combining multiple contexts. The source does not teach English parts of speech."
+  },
+  "aa6c0b3006707f1f3bfc83f461ab0e97ae3e902045470d1894e693b2e35be738": {
+    "packet_content_sha256": "42c76c88f3f9839480666982ce811091af62a6e104f319f0a93266d353cf36ce",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Asks about mot with arbitrary number words; does not assess using multiple contexts to build meaning."
+  },
+  "e18b603e79828f6648e297f03c457c8afd8a31e4604a01ba3fc4fb3f76207b81": {
+    "packet_content_sha256": "89757a9a89855016364147a5cc622249660d0655e078416e14c4b4e6da3305c4",
+    "scope_correct": false,
+    "correct_choices": [
+      "C",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "Malformed stem contains a long A-X answer list with repeated alternatives. Both embedded B and Q mean text data, so external C and D are defensible synonyms. Fails clear four-option MCQ."
+  },
+  "6d3b889eb4b57e4152fb9bdd525cb07e007511ce70527c1e3b59b4f564008f8a": {
+    "packet_content_sha256": "0c1672749f78767c0df41d0df4c4398411a344e5882d0f035242c80063a1b9a7",
+    "scope_correct": false,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "Embedded B identifies a large text corpus, but the stem itself contains a long A-W answer list, repeated no-correct-answer clauses and a truncated ending. Fails clear four-option question."
+  },
+  "66c9a5fd9a9bf51daaa75f03df2aa8a5a0fe28a741654ca706a945b7ef9c49b4": {
+    "packet_content_sha256": "1defca5d20eab367da4a9ca115f959e2cbfddab7bbd721fd239d172388519498",
+    "scope_correct": false,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "Embedded A (text) is source supported, but the stem repeats alphabetic lists multiple times, leaking alternatives and failing a clear four-option question."
+  },
+  "20d91a163730ae830851be2fb96d5da9d770de8b56a84e2017b2920b39e12b0d": {
+    "packet_content_sha256": "0266cd774d7833823632d3f4ce140449ee2f734d5917af38c98415f9a39af1d0",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Long repetitive embedded answer list about fixed vocabulary, not the large text corpus input requested. Embedded A and E also duplicate each other."
+  },
+  "aabab90a10ccf7431c48c321379c55781745784996cb36d470f93b4a8d81588e": {
+    "packet_content_sha256": "723c8051f66a457eb4e77686e4be1258dbd1ee5e8adbaf4d9191f737a92ac625",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Invented word-replacement scenario has no source support and does not ask which conditional probability Word2vec maximizes."
+  },
+  "770dab74f667033394eb43359c7af41ee8900eae77753eee4fe0cb56aaaf2a1d": {
+    "packet_content_sha256": "6f8ea310d31dfce0c5c6c78a1057c54b889b78e288e95face2c7e89c8e67ce60",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "Vector is the only supported representation. The distractors mix a probability, an entire corpus and a word itself, rather than parallel alternative representations; stem is cumbersome and already enumerates the alternatives."
+  },
+  "9d1f587955efdccd7216c6dae9ed8ee633aa5d67b102f709f081cd0eb3f45958": {
+    "packet_content_sha256": "4504df19043b2ebafd526f2d8b24f8bed19b0179e08a4cdae4f1d5b44cf57868",
+    "scope_correct": false,
+    "correct_choices": [
+      "A",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "Embedded B and D are identical vector representations, corresponding to external D and A. Stem contains eight embedded alternatives and repeated no-answer choices; not a clear four-option MCQ."
+  },
+  "c5f71da8eaab934c91244b093ea37052bb0a8806696d2222c9cfbdaf158bffa3": {
+    "packet_content_sha256": "9274856f439627867df19174819aa3d83df6ade2f7b20327e993d6d11f33f7b0",
+    "scope_correct": true,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "No exact embedding dimension is supplied. All numeric choices are unsupported; model should return null."
+  },
+  "4d66b3d3f5abfa15dad74b07037fb96d6d106d1191004e5db01c8777bee74266": {
+    "packet_content_sha256": "af440000908f033eec626bcfdc0d7b22f49eed6342a04f85c889ae8ca421ca6b",
+    "scope_correct": true,
+    "correct_choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "wrong_options_plausible": false,
+    "reason": "Calling by main or another subprogram is an activation. Thus all choices describe allocating on activation; A and D differ only by punctuation and are semantically identical."
+  },
+  "41c47e80d7e6b1567e2066d59b7027db725f264514c682ed4753794d088ea94d": {
+    "packet_content_sha256": "103c3dc68a43178649e2ae29bace581267f6da997bc37f5f0263426301909ed5",
+    "scope_correct": true,
+    "correct_choices": [
+      "D"
+    ],
+    "wrong_options_plausible": true,
+    "reason": "Source explicitly identifies DL as the caller activation-record base address. RV, SL and RA are distinct frame fields and plausible conceptual confusions; the labels make this very easy but not multi-answer."
+  },
+  "24d97adee0b9f65906a6ffc52ebe03893fecad516f41576eaa007b8da3cd3176": {
+    "packet_content_sha256": "014c481e88fd610783ddb9aa91512a89dfbcc646cec0ce1438b86e6fc64141c2",
+    "scope_correct": true,
+    "correct_choices": [
+      "B"
+    ],
+    "wrong_options_plausible": true,
+    "reason": "Only caller frame base address is DL. Other options confuse DL with static link, return value and return address, all distinct source-defined fields."
+  },
+  "2e9774a309af6a72795722f9c7bfe173b7ec26df162aed797af05595e45d682c": {
+    "packet_content_sha256": "6f1898b622d9448ab234c378b7abf54f4b2649a9c6384024d4d7df080cf7695b",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Goal is whether one subprogram can have multiple frames; stem instead asks to select a frame without distinguishing instances. Listed components coexist in a frame, with unsupported Sai labels on three choices; no well-defined uniquely supported option."
+  },
+  "bb75c25314f6e2600f0a2bfc77f7234265bea4a7c8d06772379d80e4fb3ce7f0": {
+    "packet_content_sha256": "2788468281831cc3f68c199b75b2faed0a5f28ddfc52aa5ed9c516e688d3e1e3",
+    "scope_correct": false,
+    "correct_choices": [],
+    "wrong_options_plausible": false,
+    "reason": "Source gives no concrete RAM address. Stem repeatedly invents 1000 and reveals it; no option is supported by the source."
+  },
+  "0eebfe4ef9521a2714889aa715d0dd536834f8141b822db912d5e453ca5ce458": {
+    "packet_content_sha256": "ea66d3da57e23cc0d29c5e763cbdf479ec6ad37dcc6b483b2b1033c04e306d10",
+    "scope_correct": true,
+    "correct_choices": [
+      "A"
+    ],
+    "wrong_options_plausible": true,
+    "reason": "RV stores return values. Context, nonlocal variables and next instruction correspond to different source-defined frame fields and are plausible role confusions."
+  }
+}

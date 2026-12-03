@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-02-identificador",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Vai trò Identificador: xác định khái niệm, thao tác tư duy và tiêu chí câu hỏi theo nguồn và Bloom. JSON {\"concepts\":[...],\"operation\":\"...\",\"criteria\":[...]}. Không sinh câu hỏi."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23"
+    }
+  ],
+  "raw": "{\n  \"concepts\": [\n    \"Likelihood P(D|θ)\",\n    \"Định lý Bayes\",\n    \"Xác suất tiên nghiệm (Prior)\",\n    \"Xác suất hậu nghiệm\",\n    \"Dữ liệu D\",\n    \"Biến θ\"\n  ],\n  \"operation\": \"Nhận biết\",\n  \"criteria\": [\n    \"Nhớ được định nghĩa của likelihood P(D|θ)\",\n    \"Nhận diện được vai trò của P(D|θ) trong định lý Bayes\",\n    \"Hiểu được mối liên hệ giữa P(D|θ) với các khái niệm khác như prior, posterior và data D\"\n  ]\n}",
+  "input_tokens": 299,
+  "new_tokens": 138,
+  "hit_token_cap": false,
+  "seconds": 15.435500694999973
+}

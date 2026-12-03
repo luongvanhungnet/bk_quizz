@@ -1,0 +1,26 @@
+{
+  "protocol": "corrected-unicode-fresh-checkpoint-validation-v2",
+  "criteria": [
+    "scope_correct",
+    "answer_supported",
+    "single_correct",
+    "distractors_plausible"
+  ],
+  "ranking": [
+    "total_semantic_pass",
+    "quiz_pass",
+    "earlier_step",
+    "smaller_lr"
+  ],
+  "refusal": "must output null and source lack necessary information",
+  "test_used_for_selection": false,
+  "expert_verified": false,
+  "dataset_manifest_sha256": "ce66d0154215b6365b0347d1721257e99bd28ef1a8047bd9f9d33bb02c6145e0",
+  "evaluator_sha256": "1b19bbd44043e0678dc5156bc9b9d7d2aa95a7f1954e7d9ab3ab194c3b8ae13a",
+  "previous_validation_retired": true,
+  "correction_reason": "Default nested-parser Unicode configuration blocked valid \u0110 token paths before test",
+  "decode_runtime_sha256": "3b6e2011f9e7dcfbd45cf869b34ac6d299c0ad2b57c32e821f7505e9c61d2786",
+  "batch_size": 4,
+  "explicit_unicode_alphabet": true,
+  "checkpoint_fresh_reload": true
+}

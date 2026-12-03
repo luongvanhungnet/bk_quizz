@@ -1,0 +1,18 @@
+{
+  "status": "recovered_weights_awaiting_corrected_validation",
+  "candidates": {
+    "results/lr2e5/checkpoint-50/adapter_model.safetensors": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+    "results/lr2e5/checkpoint-25/adapter_model.safetensors": "a0fc23c97a55fbd195b7061bc19f55db60697ee41eb9d4bfd0088ba33608351d",
+    "results/lr5e5/checkpoint-50/adapter_model.safetensors": "c7a08930b6a63dc9ee1d9fef164db8d4c2313fea2aeff228fb80b3394d907a8e",
+    "results/lr5e5/checkpoint-25/adapter_model.safetensors": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1"
+  },
+  "validation_files": {
+    "results/config.json": "e1fed74eb520cc045466e988d9773c8403182ac77ae82676e8ce108fb413181b",
+    "results/environment.json": "99fcafcb7022bc9d97da5f9637611f81828ac667fd288563ec9532e15a4b8a70",
+    "results/lr2e5/training_complete.json": "cfeef29d131a3a1bd73e2a033093dd3139b2eefc0a10c5b4ef7d08e0d65795cf",
+    "results/lr2e5/trainer_state.json": "c43db1992404bbc0dd4ff9320115d53bcc8728a55abb6d4dbbfa84a4eccf2d52",
+    "results/lr5e5/training_complete.json": "b57123e835ae16a51692f29b46b7869e059a355210699dce9df5944d9d6abc90",
+    "results/lr5e5/trainer_state.json": "574bd314d12012487b6ffc559a7d033e75e80c14c5a871602cc544e66b97a286"
+  },
+  "test_executed": false
+}

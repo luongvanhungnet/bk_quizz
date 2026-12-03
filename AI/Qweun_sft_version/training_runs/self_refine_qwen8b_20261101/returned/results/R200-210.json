@@ -1,0 +1,99 @@
+{
+  "id": "R200-210",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 76,
+        "input_tokens": 230,
+        "seconds": 8.364321216999997,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\"]}",
+        "new_tokens": 43,
+        "input_tokens": 401,
+        "seconds": 4.654281142999935,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 76,
+        "input_tokens": 426,
+        "seconds": 8.676606301999982,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 76,
+        "input_tokens": 426,
+        "seconds": 8.676606301999982,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\"]}",
+        "new_tokens": 43,
+        "input_tokens": 401,
+        "seconds": 4.723201936999885,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 76,
+        "input_tokens": 426,
+        "seconds": 8.655948040000112,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 76,
+        "input_tokens": 426,
+        "seconds": 8.655948040000112,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

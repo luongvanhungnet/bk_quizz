@@ -1,0 +1,288 @@
+{
+  "id": "AB-05",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Trong mô hình đồ thị xác suất PGM, đỉnh đại diện cho điều gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một mối quan hệ phụ thuộc có điều kiện\",\"một chiều của cạnh\",\"một tham số mô hình\"]}",
+      "input_tokens": 295,
+      "new_tokens": 62,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.088853931000017,
+      "prompt_sha256": "876cf93694070622dab006ba29d6be9c5354ffef1b9d250d3c95014bdf5a0ca3"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên.\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Biến quan sát được được biểu diễn bằng màu xám\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\"]}",
+      "input_tokens": 1987,
+      "new_tokens": 84,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 12.081792089000032,
+      "prompt_sha256": "5130c95deae290678fc9b3b69b67dc434b906856478113578fb258f491301574"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"đỉnh trong mô hình đồ thị xác suất PGM\",\"đỉnh\",\"mô hình đồ thị xác suất\"],\"operation\":\"khái quát hóa\"}",
+      "input_tokens": 144,
+      "new_tokens": 35,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.8328298110000105,
+      "prompt_sha256": "b771ea227f2be6ae05582676a4ce73428f25a6f650bd2f426aa0a76bc42d6e90"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C02-R01\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1907,
+      "new_tokens": 39,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 6.984135044000027,
+      "prompt_sha256": "ddf6f4a0d4bd9a2c46676123960ee813aaa59226a78b282fc110dd2c6684c995"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Biến quan sát được được biểu diễn bằng màu xám\"]}",
+      "input_tokens": 2047,
+      "new_tokens": 84,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 12.141825767,
+      "prompt_sha256": "79a0a5020698467055b1fb083be6402436bd1b30a2c22640431b8e15fc6d2574"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án A đúng vì theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất PGM đại diện cho một biến ngẫu nhiên. Các đáp án B, C, D đều là thông tin đúng nhưng không trực tiếp trả lời câu hỏi về ý nghĩa của một đỉnh.\"}",
+      "input_tokens": 605,
+      "new_tokens": 91,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 10.227273415000013,
+      "prompt_sha256": "d1d3c3e56a957a856d4b5e54f90f2922b7919bde0ba5d767424b51ace2afc697"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.8207008492728664
+          },
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4673137482480697
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.385657649250247
+          },
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.38089348764792275
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.1227490495115256
+          },
+          {
+            "id": "EXT-BAYES-P002-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "2 can then use Bayes rule to derive the posterior distribution on y given x: p(y|x) = p(x|y)p(y) p(x) . Here, the denominator is given by p(x) = p(x|y = 1) p(y = 1) + p(x|y = 0)p(y = 0) (you should be able to verify that this is true from the sta ndard properties of probabilities), and thus can also be expresse d in terms of the quantities p(x|y) and p(y) that we’ve learned. Actually, if were calculating p(y|x) in order to make a prediction, then we don’t actually need to calculate the denominator, since arg max y p(y|x) = arg max y p(x|y)p(y) ",
+            "text_sha256": "13eb3eff8a7a9e18e75a3c57f80a0841ba1af875eec890d653ad4ab43a8b9c60",
+            "retrieval_score": 0.11681043753274623
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R01",
+          "KG-C02-R04",
+          "KG-C02-R03",
+          "KG-C02-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P002-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "79bd28feff0ee90885d148333ca069a27e2e2655e7bb15a9f4b0e1af35e1935e"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.8197266740329245
+          },
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5329557812123735
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4398297172022949
+          },
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.43439634941008337
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-00650",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": " that we’ll look at is Gaussian discrim- inant analysis (GDA). In this model, we’ll assume that p(x|y) is distributed according to a multivariate normal distribution. Let’s tal k brieﬂy about the properties of multivariate normal distributions before mo ving on to the GDA model itself. 1.1 The multivariate normal distribution The multivariate normal distribution in n-dimensions, also called the multi- variate Gaussian distribution, is parameterized by a mean vector µ ∈ Rn and a covariance matrix Σ ∈ Rn×n, where Σ ≥ 0 is symmetric and positive s",
+            "text_sha256": "636dd7d11591151075d0bbd9f1c07621d3e7856ce7601f1201fe698628dd90fa",
+            "retrieval_score": 0.11431824542776418
+          },
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.09250214705411505
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "đỉnh trong mô hình đồ thị xác suất PGM đỉnh mô hình đồ thị xác suất Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R01",
+          "KG-C02-R04",
+          "KG-C02-R03",
+          "KG-C02-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-00650",
+          "EXT-BAYES-P002-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "bf5c52b60a3b0991e4c625a06785d1e1135b2a60cfce57d71cc1959244955ba5"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Trong mô hình đồ thị xác suất PGM, đỉnh đại diện cho điều gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một mối quan hệ phụ thuộc có điều kiện\",\"một chiều của cạnh\",\"một tham số mô hình\"]}",
+    "enriched_one_shot": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên.\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Biến quan sát được được biểu diễn bằng màu xám\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\"]}",
+    "multi_candidate": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Biến quan sát được được biểu diễn bằng màu xám\"]}",
+    "multi_accepted": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Biến quan sát được được biểu diễn bằng màu xám\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Biến quan sát được được biểu diễn bằng màu xám\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án A đúng vì theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất PGM đại diện cho một biến ngẫu nhiên. Các đáp án B, C, D đều là thông tin đúng nhưng không trực tiếp trả lời câu hỏi về ý nghĩa của một đỉnh.\"}",
+  "model_calls": 6
+}

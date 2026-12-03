@@ -1,0 +1,14 @@
+{
+  "status": "completed_and_evaluated",
+  "model": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "run": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\self_refine_qwen8b_20261101",
+  "report": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\self_refine_qwen8b_20261101\\REPORT.md",
+  "notebook": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\self_refine_qwen8b_20261101\\self_refine_colab.ipynb",
+  "inputs": 30,
+  "rounds": 2,
+  "reused_test": true,
+  "semantic_improvement_demonstrated": false,
+  "serving_changed": false,
+  "expert_verified": false
+}

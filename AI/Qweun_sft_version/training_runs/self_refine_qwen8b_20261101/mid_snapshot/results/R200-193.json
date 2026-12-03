@@ -1,0 +1,105 @@
+{
+  "id": "R200-193",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 356,
+        "seconds": 5.392667906000042,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác theo tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\\nℎ∗= arg max ℎ∈𝑯𝑃𝐷ℎ)\\n• Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\\ncủa dữ liệu.\\n• Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\\nđã tạo ra dữ liệu.\\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\\ntri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\\nthành tri ​thức hậu nghiệm 𝑃ℎ𝐷\\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\\n𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\\n(Posterior ∝Likelihood * Prior)\"]}",
+        "new_tokens": 234,
+        "input_tokens": 504,
+        "seconds": 25.20171272399989,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác theo tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\nℎ∗= arg max ℎ∈𝑯𝑃𝐷ℎ)\n• Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\ncủa dữ liệu.\n• Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\nđã tạo ra dữ liệu.\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\ntri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\nthành tri ​thức hậu nghiệm 𝑃ℎ𝐷\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\n𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\n(Posterior ∝Likelihood * Prior)"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 732,
+        "seconds": 5.2332494600000246,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 732,
+        "seconds": 5.2332494600000246,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác theo tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\\nℎ∗= arg max ℎ∈𝑯𝑃𝐷ℎ)\\n• Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\\ncủa dữ liệu.\\n• Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\\nđã tạo ra dữ liệu.\\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\\ntri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\\nthành tri ​thức hậu nghiệm 𝑃ℎ𝐷\\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\\n𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\\n(Posterior ∝Likelihood * Prior)\"]}",
+        "new_tokens": 234,
+        "input_tokens": 504,
+        "seconds": 25.113367282000127,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác theo tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\nℎ∗= arg max ℎ∈𝑯𝑃𝐷ℎ)\n• Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\ncủa dữ liệu.\n• Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\nđã tạo ra dữ liệu.\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\ntri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\nthành tri ​thức hậu nghiệm 𝑃ℎ𝐷\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\n𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\n(Posterior ∝Likelihood * Prior)"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 732,
+        "seconds": 5.2868572289999065,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 732,
+        "seconds": 5.2868572289999065,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

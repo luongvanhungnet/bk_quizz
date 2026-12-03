@@ -1,0 +1,107 @@
+{
+  "id": "R200-201",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+        "new_tokens": 32,
+        "input_tokens": 192,
+        "seconds": 3.5515705640000306,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không đầy đủ: Tài liệu nêu rõ 'word vectors còn được gọi là word embeddings hay word representations', nhưng đáp án chỉ chọn một trong hai. Đáp án nên là 'word embeddings' hoặc 'word representations' hoặc cả hai.\",\"Ba đáp án nhiễu không hợp lý: 'word features', 'word tokens', 'word phrases' không phải là các tên gọi thay thế cho 'word vector' theo tài liệu.\"],\"evidence\":[\"Word vectors còn được gọi là word embeddings hay word representations\",\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự\"]}",
+        "new_tokens": 167,
+        "input_tokens": 317,
+        "seconds": 18.74924420000002,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không đầy đủ: Tài liệu nêu rõ 'word vectors còn được gọi là word embeddings hay word representations', nhưng đáp án chỉ chọn một trong hai. Đáp án nên là 'word embeddings' hoặc 'word representations' hoặc cả hai.",
+              "Ba đáp án nhiễu không hợp lý: 'word features', 'word tokens', 'word phrases' không phải là các tên gọi thay thế cho 'word vector' theo tài liệu."
+            ],
+            "evidence": [
+              "Word vectors còn được gọi là word embeddings hay word representations",
+              "Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+        "new_tokens": 32,
+        "input_tokens": 468,
+        "seconds": 3.7706536430000597,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+        "new_tokens": 32,
+        "input_tokens": 468,
+        "seconds": 3.7706536430000597,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không đầy đủ: Tài liệu nêu rõ 'word vectors còn được gọi là word embeddings hay word representations', nhưng đáp án chỉ chọn một trong hai. Đáp án nên là 'word embeddings' hoặc 'word representations' hoặc cả hai.\",\"Ba đáp án nhiễu không hợp lý: 'word features', 'word tokens', 'word phrases' không phải là các tên gọi thay thế cho 'word vector' theo tài liệu.\"],\"evidence\":[\"Word vectors còn được gọi là word embeddings hay word representations\",\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự\"]}",
+        "new_tokens": 167,
+        "input_tokens": 317,
+        "seconds": 18.24260730900005,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không đầy đủ: Tài liệu nêu rõ 'word vectors còn được gọi là word embeddings hay word representations', nhưng đáp án chỉ chọn một trong hai. Đáp án nên là 'word embeddings' hoặc 'word representations' hoặc cả hai.",
+              "Ba đáp án nhiễu không hợp lý: 'word features', 'word tokens', 'word phrases' không phải là các tên gọi thay thế cho 'word vector' theo tài liệu."
+            ],
+            "evidence": [
+              "Word vectors còn được gọi là word embeddings hay word representations",
+              "Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+        "new_tokens": 32,
+        "input_tokens": 468,
+        "seconds": 4.1812397569999575,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+        "new_tokens": 32,
+        "input_tokens": 468,
+        "seconds": 4.1812397569999575,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

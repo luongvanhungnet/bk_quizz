@@ -31,6 +31,8 @@ import tools.jackson.databind.ObjectMapper;
 
 @Component
 public class QuizGenerationHandler implements JobHandler {
+    @Autowired(required=false)
+    private com.genquiz.bk.research.SelectedModelGenerator selectedModelGenerator;
     private final QuizService quizzes;
     private final QuizGenerationCommitService commit;
     private final SourceDocumentRepository sources;
@@ -77,6 +79,9 @@ public class QuizGenerationHandler implements JobHandler {
     @Override
     public String handle(Job job) throws Exception {
         JsonNode payload = mapper.readTree(job.getPayload());
+        if (payload.hasNonNull("modelId") && selectedModelGenerator != null) {
+            return selectedModelGenerator.generate(job, payload);
+        }
         UUID quizId = UUID.fromString(payload.path("quizId").stringValue());
         QuizGenerationOperation operation = QuizGenerationOperation.valueOf(
                 payload.path("operation").stringValue("CREATE"));

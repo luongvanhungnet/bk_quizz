@@ -1,0 +1,146 @@
+THỬ NGHIỆM TEACHER-SFT SO VỚI QWEN BASE — 12/11/2026
+
+KẾT LUẬN THỰC ĐO
+Đã chạy và so sánh đủ 24 trường hợp cho mỗi model. Với cấu hình pilot này,
+teacher-SFT chưa cải thiện chất lượng sinh quiz: model chuyển sang trả null
+cho 19/20 yêu cầu đủ dữ kiện. Không đưa adapter này vào luồng sinh quiz phục vụ.
+Đây là kết luận về lượt thử hiện tại, không chứng minh phương pháp distillation
+nói chung không hiệu quả, cũng không phải thử nghiệm xác minh GPT-6.1 Sol.
+
+Tiêu chí                                             Base      Teacher-SFT
+Trường hợp đã chạy                                   24/24     24/24
+Quiz có đủ 4 trường và qua projection codec /20        9/20      0/20
+Quiz đạt đầy đủ qua rà soát sơ bộ Codex /20            1/20      0/20
+Quiz còn cảnh báo, không tính đạt                     1/20      0/20
+Từ chối đúng khi thiếu dữ kiện /4                     0/4       4/4
+Từ chối nhầm khi có đủ dữ kiện /20                    0/20      19/20
+Đầu ra hợp lệ nếu tính cả null /24                    11/24     23/24
+
+Không dùng hàng cuối để khẳng định SFT tốt hơn: null là JSON hợp lệ nhưng
+không hoàn thành yêu cầu sinh quiz đủ dữ kiện. SFT trả 23 null và một quiz
+thiếu đáp án nhiễu thứ ba, nên không có quiz dùng được theo giao thức đã khóa.
+Base sinh 9 quiz qua cấu trúc ở các yêu cầu đủ dữ kiện; nhiều câu chỉ hỏi mã
+nguồn S19/S25 thay vì mục tiêu bài học, có nhiều đáp án cùng đúng hoặc sai lý do.
+Câu đạt sơ bộ của base là nhận biết đầu vào phân cụm không có nhãn (L1).
+Một câu nhận biết ngoại lai được ghi WARNING vì nhiễu có thể đúng về nghĩa.
+
+PHỦ MỨC CÂU HỎI (mỗi mức 4 yêu cầu/model)
+Mức      Base qua codec    Base đạt nội dung    SFT qua codec    SFT đạt nội dung
+L1       2/4              1/4                  0/4             0/4
+L2       2/4              0/4                  0/4             0/4
+L3       0/4              0/4                  0/4             0/4
+L4       3/4              0/4                  0/4             0/4
+L5       2/4              0/4                  0/4             0/4
+100% yêu cầu đã được chạy không đồng nghĩa đạt 100% nội dung hoặc mức nhận thức.
+Các điểm nội dung do Codex đánh giá, chưa có chuyên gia độc lập.
+
+SỐ ĐO VÀ GIỚI HẠN
+Train 100,9312 giây, chọn checkpoint-24; validation loss 4,485820 -> 2,099297.
+Base sinh tổng 3.165 token trong 134,225 giây (tổng 6 batch);
+SFT sinh tổng 163 token trong 23,056 giây (tổng 6 batch).
+SFT nhanh hơn chủ yếu do trả null ngắn, không phải sinh quiz tốt nhanh hơn.
+Peak allocated khi sinh: base 3.105.929.216 byte, SFT 3.266.050.048 byte;
+không phải tổng VRAM của hệ thống hoặc peak toàn bộ quá trình train.
+Log train có 2 sự kiện grad_norm=nan trong giai đoạn FP16 đầu lượt train.
+Loss cuối hữu hạn không đủ để kết luận lượt train ổn định về số học. Chưa
+chứng minh được quan hệ nhân quả giữa hiện tượng này và việc model lạm dụng null.
+Không quy toàn bộ kết quả cho chất lượng nhãn, số mẫu hay sức mạnh giáo viên.
+
+Nếu tiếp tục, cần một thử nghiệm mới: kiểm tra ổn định mixed precision và
+gradient trước train, hiệu chỉnh trọng số quiz/null bằng validation sinh thực,
+và chọn checkpoint bằng tiêu chí hoàn thành quiz lẫn từ chối đúng. Giữ lượt
+này làm bằng chứng thất bại; khóa test mới nếu dùng các lỗi này để chỉnh dữ liệu.
+
+GIAO THỨC ĐÃ KHÓA TRƯỚC KHI XEM KẾT QUẢ
+Run ID: teacher-codex-sft-20261112-v1.
+Teacher: Codex trong phiên hiện tại, chưa xác minh model ID. Không tuyên bố
+đây là dữ liệu do API gpt-6.1-sol sinh. Người dùng đã chọn phương án này.
+Student: Qwen/Qwen3-1.7B, revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e.
+Đối chứng: cùng base không adapter; thử nghiệm: fresh LoRA, không nạp CPT.
+
+Dữ liệu mới do Codex soạn và đối chiếu các snapshot nguồn trong dự án:
+- 48 train: 40 quiz L1-L5 và 8 null, tài liệu IT4653.
+- 12 validation: 10 quiz L1-L5 và 2 null, tài liệu IT3323.
+- 24 test: 20 quiz (4/mức L1-L5) và 4 null, RAG L4-5-clustering.pdf.
+Không có cùng tài liệu giữa ba tập. Test là trường hợp mới trên tài liệu đã
+quan sát ở lượt trước, không phải benchmark chưa từng được xem.
+Nguồn giáo viên là văn bản đã có; không tạo nguồn giả để hợp thức hóa nhãn.
+Chưa có người hoặc chuyên gia độc lập duyệt dữ liệu/độ nhận thức.
+
+Target thí nghiệm: question, answer, distractors (3), explanation, hoặc null.
+Explanation là giải thích ngắn công khai có căn cứ, không phải chuỗi suy nghĩ ẩn.
+Codec tối giản BKQuiz chỉ có 3 trường; phép kiểm tra chuyển đổi loại riêng
+explanation rồi chạy validator gốc. Raw 4 trường không được gọi là native minimal.
+
+QLoRA NF4, FP16 compute, r=16, alpha=32, dropout=0.05, learning rate=2e-5,
+2 epoch, batch=1, gradient accumulation=4, seed=42, max_length=3072.
+Loss chuẩn hóa theo từng mẫu để mẫu null ngắn không mất trọng số vì độ dài.
+Chọn checkpoint có validation loss thấp nhất, không dùng test để chọn.
+Base sinh trước train và lưu nguyên vẹn; adapter tốt nhất được nạp lại vào
+fresh base có cùng lượng tử hóa để sinh SFT.
+Cùng input, greedy raw decoding, batch tối đa 4, max_new_tokens=700,
+max_time=150 giây/batch, repetition_penalty=1.05; không grammar, repair, retry.
+Thời gian là batch, không phải độ trễ độc lập mỗi câu.
+
+Chấm cấu trúc nghiêm ngặt, từ chối đúng/sai riêng; nội dung chấm theo căn cứ,
+đáp án duy nhất, nhiễu, câu đủ dữ kiện và phù hợp mức yêu cầu. Mẫu lỗi cấu trúc
+không được tính là câu đúng. Giữ raw để không che lỗi bằng sửa JSON.
+Không lấy loss thấp hơn hoặc nhiều JSON hợp lệ hơn làm bằng chứng chất lượng.
+Kết quả một seed và tập test nhỏ chỉ là pilot, không đủ kết luận tổng quát.
+
+ARTIFACT
+Mã: AI/qwen3_17b_versions/colab_research/teacher_pilot_*.py.
+Local riêng: tmp/teacher-codex-sft-20261112-v1/.
+Notebook: https://colab.research.google.com/drive/16aRtRx7MnFat4WuOhypwy9ON_0YToBvM
+ZIP input 27.485 byte, SHA256:
+35cf86fcc66c5882f667bc3a3ad85376552e3fac6edb61c8f1ab01b019686c7a
+Đây là input ban đầu. Khi train mới bắt đầu, kiểm tra Trainer 4.57.6 phát hiện
+custom loss cần model_accepts_loss_kwargs=False để phép chia gradient
+accumulation đúng một lần. Đã dừng lượt này và giữ log/attempt-loss-scaling;
+không dùng đầu ra SFT test để quyết định sửa. Base đủ 24 đầu ra được giữ nguyên.
+SHA256 base-frozen.json:
+d5ba749dea7b24685cf7a366404eac59ae0be61d4298a9c6b9ec97f765a43c5f
+Input tái lập đã sửa: teacher-pilot-final.zip, 27.688 byte, SHA256:
+fac91577db530e6c02930c1553b682dc8dc8646464cab50024f4c1a4e2c5012c
+Notebook local đã cập nhật input cuối; runner nạp lại fresh base, giữ đối chứng
+đã khóa và train lại từ đầu. Dữ liệu và hyperparameter không thay đổi.
+
+TRẠNG THÁI
+Huấn luyện, sinh đối chứng, lưu bằng chứng và cleanup đã hoàn tất.
+Train runtime 100,9312 giây; chọn checkpoint-24 bằng validation loss 2,099297.
+Chưa diễn giải các số loss này thành chất lượng quiz.
+Gói đầu ra 76.284.406 byte, SHA256:
+c4ca90af352043387607132b46d56cff5e665ee1763006a2c78917bda336fe38
+Gói gồm adapter được chọn, tokenizer, dữ liệu, raw outputs, mã, log setup/train
+và log lượt dừng sớm; bỏ optimizer/checkpoint trung gian để giảm kích thước.
+
+LƯU VÀ KIỂM CHỨNG CUỐI
+Gói ZIP đã lưu vào Drive:
+MyDrive/BKQuiz_Benchmarks/teacher-codex-sft-20261112-v1/
+teacher-codex-sft-20261112-v1-results.zip
+Đã đọc lại file trên Drive, so khớp 76.284.406 byte và SHA256 ở trên.
+Adapter được chọn nằm trong ZIP tại results/adapter/, SHA256 weights:
+f48e3703e326332cb2b4af910b6a5e9c0df13bc4c2bb0c33fc9b6041eb3beb1a
+Máy local đã có evidence/results/base.generations.json và sft.generations.json,
+mỗi file đủ 24 bản ghi và byte SHA256 khớp bản Colab. 11/13 file text xuất
+khớp byte; hai log có carriage return đã chuẩn hóa khi xuất text, bản log gốc
+vẫn nằm nguyên byte trong ZIP Drive đã kiểm tra hash.
+
+Trong tmp/teacher-codex-sft-20261112-v1/:
+- export-meta.json và local-verification.json: hash và kết quả kiểm tra bản lưu.
+- structural-assessment.json: kiểm tra raw nghiêm ngặt, không sửa JSON.
+- blind-review-packet.json, semantic-reviews.json, blind-key.json: từng nhận xét.
+- comparison-summary.json: tổng hợp và từng mức.
+- cleanup.json: bằng chứng kết thúc runtime.
+Mã model được che trong packet đọc và trộn thứ tự; Codex vẫn biết hành vi tổng
+thể của lượt chạy, nên đây không phải chấm mù độc lập. Không có người duyệt.
+
+Đã chạy runtime.unassign() sau khi xác minh ZIP Drive; UI Active sessions
+xác nhận No active sessions. Không cấp lại GPU để chấm phần nội dung offline.
+Hai lượt thủ công quan sát được: mở/giữ tab Edge và cấp quyền Drive.
+Edge Playwright MCP đã có sẵn, không cần cài công cụ bổ sung.
+Tải trực tiếp Colab qua Edge không hoàn tất; receiver localhost thử nghiệm
+đã dừng, gói chuẩn được lưu qua Drive, kết quả JSON lấy qua output notebook.
+4 unit test dữ liệu/codec và kiểm tra cú pháp runner/notebook đã đạt.
+Đây là báo cáo nghiên cứu; kết quả lượt mới chưa nhập vào giao diện so sánh
+BKQuiz hoặc triển khai làm model phục vụ. Không gán weights mới cho ID bản cũ.

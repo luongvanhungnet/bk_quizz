@@ -1,0 +1,18 @@
+{
+  "key": "self_refinement-IT10-01-critic1",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện ý nghĩa xác suất tiên nghiệm P(theta).\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ (thứ tự lựa chọn đã xáo, không cho key):\n{\"question\": \"Theo định lý Bayes, P(𝜃) là gì?\", \"choices\": [\"Xác suất quan sát dữ liệu D\", \"Xác suất hậu nghiệm của biến 𝜃\", \"Xác suất likelihood của biến 𝜃\", \"Xác suất tiên nghiệm của biến 𝜃\"], \"explanation\": \"P(𝜃) được định nghĩa là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'Xác suất tiên nghiệm của biến 𝜃' là đúng, nhưng không phải là lựa chọn duy nhất. Câu hỏi yêu cầu nhận biết định nghĩa, nên cần có một lựa chọn duy nhất đúng và các distractor sai nhưng hợp lý.\"\n  ],\n  \"suggestion\": \"Cần đảm bảo chỉ có một lựa chọn đúng và các lựa chọn sai phải hợp lý, không trùng nghĩa. Ví dụ: 'Xác suất quan sát dữ liệu D' là P(D), không phải P(𝜃). 'Xác suất hậu nghiệm của biến 𝜃' là P(𝜃|D), không phải P(𝜃). 'Xác suất likelihood của biến 𝜃' là P(D|𝜃), không phải P(𝜃).\"\n}\n```",
+  "input_tokens": 467,
+  "new_tokens": 180,
+  "hit_token_cap": false,
+  "seconds": 21.036047367000037
+}

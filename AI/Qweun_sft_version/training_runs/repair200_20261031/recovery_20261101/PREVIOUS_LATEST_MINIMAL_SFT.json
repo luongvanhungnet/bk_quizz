@@ -1,0 +1,23 @@
+{
+  "status": "trained_and_evaluated",
+  "dataset": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\minimal_quiz_100_20261031",
+  "splits": {
+    "train": 50,
+    "validation": 20,
+    "test": 30
+  },
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "cpt_weights_loaded": false,
+  "best_step": 26,
+  "total_steps": 39,
+  "inference_contract": "minimal-v1: question/answer/three distractors or null",
+  "dataset_sha256": "f731ff0a9a035a28ac8096e5b506a4e064ad1cba0516512367f72eb2c97eb993",
+  "result_sha256": "1244354d5df499fd814859b923035ea07df84728a7d854092545572497585c1b",
+  "adapter_sha256": "3a7bd5b4a5b9fafc530df09e44ead1acf0c6305f4d6cb417f4294d60c3334157",
+  "semantic_improvement_demonstrated": false,
+  "expert_verified": false,
+  "serving_changed": false,
+  "run": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\minimal100_base_sft_20261031",
+  "report": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\minimal100_base_sft_20261031\\REPORT.md"
+}

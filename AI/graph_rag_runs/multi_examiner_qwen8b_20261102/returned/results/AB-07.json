@@ -1,0 +1,306 @@
+{
+  "id": "AB-07",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Điểm khác biệt chính giữa đồ thị có hướng và đồ thị vô hướng là gì?\",\"answer\":\"Mỗi cạnh trong đồ thị có hướng tuân theo một chiều\",\"distractors\":[\"Mỗi cạnh trong đồ thị vô hướng có hai chiều\",\"Mỗi cạnh trong đồ thị có hướng không có chiều\",\"Mỗi cạnh trong đồ thị vô hướng đại diện cho mối quan hệ phụ thuộc có điều kiện\"]}",
+      "input_tokens": 295,
+      "new_tokens": 90,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.225517377000074,
+      "prompt_sha256": "a00740252e8e8d431e4403bd3d3ceb985fca2633a678948cb5e6a4d4c971d990"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất đại diện cho điều gì?\",\"answer\":\"Mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mối quan hệ độc lập giữa hai biến\",\"Mối quan hệ xác suất giữa hai biến\",\"Mối quan hệ định hướng giữa hai biến\"]}",
+      "input_tokens": 1986,
+      "new_tokens": 73,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.008037251999895,
+      "prompt_sha256": "d3f5b243af9ec766908dde4b652910369271d284e678a78624c311007cf04334"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"đồ thị có hướng\",\"đồ thị vô hướng\",\"cạnh có hướng\",\"cạnh vô hướng\"],\"operation\":\"phân biệt\"}",
+      "input_tokens": 145,
+      "new_tokens": 32,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.54165981999995,
+      "prompt_sha256": "cf951628bb73eb180c1d1b4668c78696f8e78d0bf16564b4a7451622d84612fb"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C02-R02\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"tình huống đặt vấn đề về sự khác biệt giữa các loại cạnh trong mô hình đồ thị xác suất\"}",
+      "input_tokens": 1933,
+      "new_tokens": 51,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.321167923999951,
+      "prompt_sha256": "8e0f7e321555c70cb50befd913e8a17f313e5be449beeba662735f9809bd2300"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất được mô tả như thế nào?\",\"answer\":\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mỗi cạnh đại diện cho màu sắc của biến\",\"Mỗi cạnh đại diện cho xác suất tiên nghiệm của biến\",\"Mỗi cạnh đại diện cho biến quan sát được\"]}",
+      "input_tokens": 2085,
+      "new_tokens": 82,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 12.168356761999917,
+      "prompt_sha256": "37bf3b0ee7d76125a0c7ab0bbc6eb2ae1c8ad4d4d5f4d1ce2031e1f47c7e616c"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lựa chọn C đúng vì theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. Các lựa chọn A, B, D không chính xác theo nội dung nguồn.\"}",
+      "input_tokens": 604,
+      "new_tokens": 79,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.931344255999988,
+      "prompt_sha256": "d420b5c3d0f442a71b341066492565b09c2c78611e55a495ba106420074f63c5"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất được mô tả như thế nào?\",\"answer\":\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mỗi cạnh đại diện cho màu sắc của biến\",\"Mỗi cạnh đại diện cho xác suất tiên nghiệm của biến\",\"Mỗi cạnh đại diện cho biến quan sát được\"]}",
+      "input_tokens": 2324,
+      "new_tokens": 82,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 12.816198622999991,
+      "prompt_sha256": "bb91d8edaaa887ee1737a88fbf15ed467d9babf739ae9e9c8054d8654245356f"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lựa chọn C đúng vì theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. Các lựa chọn A, B, D không chính xác theo nội dung nguồn.\"}",
+      "input_tokens": 604,
+      "new_tokens": 79,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.998042843999997,
+      "prompt_sha256": "d420b5c3d0f442a71b341066492565b09c2c78611e55a495ba106420074f63c5"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5235333151919349
+          },
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.17109617517083636
+          },
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.16815815381244578
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.14119967358004173
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.12437728531184862
+          },
+          {
+            "id": "EXT-BAYES-P012-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 12,
+            "text": "12 This is because each of the terms “ ∏ n j=1 p(xj|y)” includes a term p(x35000|y) = 0 that is multiplied into it. Hence, our algorithm obtains 0 /0, and doesn’t know how to make a prediction. Stating the problem more broadly, it is statistically a bad i dea to estimate the probability of some event to be zero just because you have n’t seen it be- fore in your ﬁnite training set. Take the problem of estimati ng the mean of a multinomial random variable z taking values in {1, . . . , k }. We can param- eterize our multinomial with φj = p(z = j)",
+            "text_sha256": "5f8f04d52b33aef54f3d25a1b7b60760328616f365bbb9032e38ba526b1aee41",
+            "retrieval_score": 0.08335744386202042
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Phân biệt đồ thị có hướng và vô hướng theo chiều của cạnh. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R02",
+          "KG-C02-R04",
+          "KG-C02-R01",
+          "KG-C02-R03"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P012-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "24fdd2815e86ef791408362f9ee55fd489bf7241a74a1c3b917a4e4ebab676f0"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5235333151919349
+          },
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.17109617517083636
+          },
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.16815815381244578
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.14119967358004173
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.09250214705411505
+          },
+          {
+            "id": "EXT-BAYES-P012-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 12,
+            "text": "12 This is because each of the terms “ ∏ n j=1 p(xj|y)” includes a term p(x35000|y) = 0 that is multiplied into it. Hence, our algorithm obtains 0 /0, and doesn’t know how to make a prediction. Stating the problem more broadly, it is statistically a bad i dea to estimate the probability of some event to be zero just because you have n’t seen it be- fore in your ﬁnite training set. Take the problem of estimati ng the mean of a multinomial random variable z taking values in {1, . . . , k }. We can param- eterize our multinomial with φj = p(z = j)",
+            "text_sha256": "5f8f04d52b33aef54f3d25a1b7b60760328616f365bbb9032e38ba526b1aee41",
+            "retrieval_score": 0.06199478072581152
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "đồ thị có hướng đồ thị vô hướng cạnh có hướng cạnh vô hướng Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R02",
+          "KG-C02-R04",
+          "KG-C02-R01",
+          "KG-C02-R03"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P012-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "f7838235013e233df4011602058d01e33161c80dad321c0b583bacdc9e9ca307"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Điểm khác biệt chính giữa đồ thị có hướng và đồ thị vô hướng là gì?\",\"answer\":\"Mỗi cạnh trong đồ thị có hướng tuân theo một chiều\",\"distractors\":[\"Mỗi cạnh trong đồ thị vô hướng có hai chiều\",\"Mỗi cạnh trong đồ thị có hướng không có chiều\",\"Mỗi cạnh trong đồ thị vô hướng đại diện cho mối quan hệ phụ thuộc có điều kiện\"]}",
+    "enriched_one_shot": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất đại diện cho điều gì?\",\"answer\":\"Mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mối quan hệ độc lập giữa hai biến\",\"Mối quan hệ xác suất giữa hai biến\",\"Mối quan hệ định hướng giữa hai biến\"]}",
+    "multi_candidate": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất được mô tả như thế nào?\",\"answer\":\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mỗi cạnh đại diện cho màu sắc của biến\",\"Mỗi cạnh đại diện cho xác suất tiên nghiệm của biến\",\"Mỗi cạnh đại diện cho biến quan sát được\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất được mô tả như thế nào?\",\"answer\":\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mỗi cạnh đại diện cho màu sắc của biến\",\"Mỗi cạnh đại diện cho xác suất tiên nghiệm của biến\",\"Mỗi cạnh đại diện cho biến quan sát được\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lựa chọn C đúng vì theo nguồn, mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. Các lựa chọn A, B, D không chính xác theo nội dung nguồn.\"}",
+  "model_calls": 8
+}

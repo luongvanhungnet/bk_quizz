@@ -1,0 +1,25 @@
+{
+  "chunks": 6,
+  "native_characters": 3448,
+  "raw_relations": 24,
+  "evidence_valid": 23,
+  "source_supported": 21,
+  "exported_relations": 19,
+  "nodes": 31,
+  "model_calls": 6,
+  "generate_seconds": 250.5654918340001,
+  "generated_tokens": 2442,
+  "hit_token_cap": 0,
+  "semantic_duplicates_removed": 1,
+  "relational_context_characters": 2821,
+  "course_relations": {
+    "IT3190": 8,
+    "IT4653": 3,
+    "IT3323": 8
+  },
+  "reviewer": "Codex source review, not independent expert",
+  "model": "Qwen/Qwen3-8B",
+  "library_version": "0.2.1",
+  "serving_changed": false,
+  "rag_quality_improvement_measured": false
+}

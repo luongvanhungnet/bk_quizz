@@ -35,8 +35,9 @@ class QuestionServiceExcelImportTest {
                 BigDecimal.ONE, null, CognitiveLevel.L1, null, null,
                 List.of(new QuizDtos.OptionRequest("A", true), new QuizDtos.OptionRequest("B", false),
                         new QuizDtos.OptionRequest("C", false), new QuizDtos.OptionRequest("D", false)), List.of());
-        var second = new QuizDtos.QuestionRequest(QuestionType.FILL_BLANK, "Câu 2", null,
-                BigDecimal.ONE, null, CognitiveLevel.L2, null, null, List.of(), List.of("đáp án"));
+        var second = new QuizDtos.QuestionRequest(QuestionType.SINGLE_CHOICE, "Câu 2", null,
+                BigDecimal.ONE, null, CognitiveLevel.L2, null, null, List.of(new QuizDtos.OptionRequest("A", true), new QuizDtos.OptionRequest("B", false),
+                        new QuizDtos.OptionRequest("C", false), new QuizDtos.OptionRequest("D", false)), List.of());
 
         var result = service.importQuestions(actorId, quizId, List.of(
                 new QuestionExcelWorkbook.ParsedQuestion(2, first),
@@ -63,9 +64,10 @@ class QuestionServiceExcelImportTest {
         when(quizzes.getOwned(actorId, quizId)).thenReturn(quiz);
         when(questions.findByQuizIdOrderByPosition(quizId)).thenReturn(List.of(existing));
         QuestionService service = new QuestionService(questions, options, acceptedAnswers, quizzes);
-        var duplicate = new QuizDtos.QuestionRequest(QuestionType.FILL_BLANK,
+        var duplicate = new QuizDtos.QuestionRequest(QuestionType.SINGLE_CHOICE,
                 "  CÂU HỎI  ĐÃ CÓ  ", null, BigDecimal.ONE, null, CognitiveLevel.L2,
-                null, null, List.of(), List.of("đáp án"));
+                null, null, List.of(new QuizDtos.OptionRequest("A", true), new QuizDtos.OptionRequest("B", false),
+                        new QuizDtos.OptionRequest("C", false), new QuizDtos.OptionRequest("D", false)), List.of());
 
         ApiException error = assertThrows(ApiException.class, () -> service.importQuestions(
                 actorId, quizId, List.of(new QuestionExcelWorkbook.ParsedQuestion(4, duplicate))));

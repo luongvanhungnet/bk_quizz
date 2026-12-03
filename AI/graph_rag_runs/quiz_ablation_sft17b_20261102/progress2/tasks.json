@@ -1,0 +1,122 @@
+[
+  {
+    "id": "AB-01",
+    "chunk_id": "KG-C01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu."
+  },
+  {
+    "id": "AB-02",
+    "chunk_id": "KG-C01",
+    "goal": "Diễn giải đúng P(D|theta) trong định lý Bayes."
+  },
+  {
+    "id": "AB-03",
+    "chunk_id": "KG-C01",
+    "goal": "Nhận diện xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D."
+  },
+  {
+    "id": "AB-04",
+    "chunk_id": "KG-C01",
+    "goal": "Tính giá trị số của P(theta|D) cho một theta cụ thể trong bài toán trên trang này."
+  },
+  {
+    "id": "AB-05",
+    "chunk_id": "KG-C02",
+    "goal": "Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM."
+  },
+  {
+    "id": "AB-06",
+    "chunk_id": "KG-C02",
+    "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này."
+  },
+  {
+    "id": "AB-07",
+    "chunk_id": "KG-C02",
+    "goal": "Phân biệt đồ thị có hướng và vô hướng theo chiều của cạnh."
+  },
+  {
+    "id": "AB-08",
+    "chunk_id": "KG-C02",
+    "goal": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này."
+  },
+  {
+    "id": "AB-09",
+    "chunk_id": "KG-C03",
+    "goal": "Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán."
+  },
+  {
+    "id": "AB-10",
+    "chunk_id": "KG-C03",
+    "goal": "Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này."
+  },
+  {
+    "id": "AB-11",
+    "chunk_id": "KG-C03",
+    "goal": "Thao tác với các ngữ cảnh khác nhau được trang này nêu để xây dựng ý nghĩa của một từ."
+  },
+  {
+    "id": "AB-12",
+    "chunk_id": "KG-C03",
+    "goal": "Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này."
+  },
+  {
+    "id": "AB-13",
+    "chunk_id": "KG-C04",
+    "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này."
+  },
+  {
+    "id": "AB-14",
+    "chunk_id": "KG-C04",
+    "goal": "Đại lượng Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ."
+  },
+  {
+    "id": "AB-15",
+    "chunk_id": "KG-C04",
+    "goal": "Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec."
+  },
+  {
+    "id": "AB-16",
+    "chunk_id": "KG-C04",
+    "goal": "Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này."
+  },
+  {
+    "id": "AB-17",
+    "chunk_id": "KG-C05",
+    "goal": "Thời điểm cấp phát bản hoạt động của một chương trình con."
+  },
+  {
+    "id": "AB-18",
+    "chunk_id": "KG-C05",
+    "goal": "DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này."
+  },
+  {
+    "id": "AB-19",
+    "chunk_id": "KG-C05",
+    "goal": "Khả năng một chương trình con có nhiều bản hoạt động theo trang này."
+  },
+  {
+    "id": "AB-20",
+    "chunk_id": "KG-C05",
+    "goal": "Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này."
+  },
+  {
+    "id": "AB-21",
+    "chunk_id": "KG-C06",
+    "goal": "Loại dữ liệu mà trường RV lưu trữ."
+  },
+  {
+    "id": "AB-22",
+    "chunk_id": "KG-C06",
+    "goal": "Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA."
+  },
+  {
+    "id": "AB-23",
+    "chunk_id": "KG-C06",
+    "goal": "Loại biến mà SL hỗ trợ truy nhập."
+  },
+  {
+    "id": "AB-24",
+    "chunk_id": "KG-C06",
+    "goal": "Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này."
+  }
+]

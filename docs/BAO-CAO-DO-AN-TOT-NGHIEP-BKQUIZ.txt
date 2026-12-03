@@ -1,0 +1,415 @@
+                         BÁO CÁO ĐỒ ÁN TỐT NGHIỆP
+
+                                  BKQUIZ
+             HỆ THỐNG TẠO, QUẢN LÝ VÀ LUYỆN TẬP TRẮC NGHIỆM
+                 TỪ TÀI LIỆU HỌC TẬP CÓ HỖ TRỢ TRÍ TUỆ NHÂN TẠO
+
+Đơn vị đào tạo   [Điền tên trường, khoa hoặc viện]
+Sinh viên        [Điền họ tên và mã số sinh viên]
+Giảng viên hướng dẫn  [Điền họ tên giảng viên]
+Ngày lập báo cáo      25/11/2026
+
+TÓM TẮT
+
+BKQuiz là ứng dụng web hỗ trợ chuyển học liệu thành bài trắc nghiệm (quiz) tiếng Việt.
+Người dùng có thể tải tài liệu vào một chủ đề, tự soạn hoặc nhập câu hỏi từ Excel, yêu
+cầu AI sinh câu hỏi có căn cứ, chỉnh sửa đề và luyện tập trên web. Giáo viên quản lý
+lớp, chia sẻ học liệu, giao bài và theo dõi kết quả. Hệ thống lưu lịch sử lượt làm và
+cung cấp công cụ thống kê, quản trị tài khoản và theo dõi tác vụ xử lý.
+
+Phần mềm gồm frontend React/TypeScript, backend Spring Boot/PostgreSQL và dịch vụ
+FastAPI xử lý tài liệu, truy xuất và gọi mô hình. Luồng sinh tăng cường bằng truy xuất
+(RAG) chọn đoạn nguồn trước khi yêu cầu mô hình tạo câu hỏi. Kết quả đi qua kiểm tra cấu
+trúc, mức nhận thức và trích dẫn trước khi được lưu hoặc chuyển sang bước rà soát.
+
+Đồ án đồng thời khảo sát cách cải thiện mô hình Qwen3-1.7B thông qua tiếp tục tiền huấn
+luyện, tinh chỉnh có giám sát và học từ phản hồi của mô hình giáo viên. Trong phép thử
+distillation ngày 25/11/2026, biến thể có kết quả cao nhất tạo được 3/100 câu đạt cả sáu
+tiêu chí nội dung và yêu cầu tiếng Việt. Số liệu cho thấy cần đo khả năng tạo câu dùng
+được và từ chối đúng bên cạnh tỷ lệ hợp lệ về cú pháp. Báo cáo trình bày các phép thử
+trong phạm vi dữ liệu và môi trường đã ghi nhận. [4–6]
+
+Từ khóa  Trắc nghiệm, học liệu, RAG, Qwen3-1.7B, truy xuất lai, lớp học trực tuyến.
+
+MỤC LỤC
+
+Chương 1. Bài toán, yêu cầu và nghiệp vụ hệ thống ........................ Trang 2
+Chương 2. Kiến trúc, dữ liệu và bảo mật .................................. Trang 3
+Chương 3. Xử lý tài liệu, truy xuất và sinh câu hỏi ....................... Trang 4
+Chương 4. Thiết kế nghiên cứu mô hình và tích hợp ......................... Trang 5
+Chương 5. Kết quả thực nghiệm AI ........................................ Trang 6
+Chương 6. Kiểm thử, triển khai và vận hành ............................... Trang 7
+Kết luận, hướng phát triển và tài liệu tham khảo ......................... Trang 8
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 1/8
+
+CHƯƠNG 1. BÀI TOÁN, YÊU CẦU VÀ NGHIỆP VỤ HỆ THỐNG
+
+1.1. Bối cảnh và mục tiêu
+
+Khi học liệu nằm rải rác trong slide, đề cương và tài liệu tham khảo, người học mất thời
+gian đối chiếu nội dung để tự kiểm tra kiến thức. Giáo viên phải soạn phương án nhiễu,
+giải thích đáp án và cập nhật đề khi bài giảng thay đổi. Đề tài đặt mục tiêu tổ chức các
+thao tác này trong một quy trình có thể truy vết từ tài liệu, câu hỏi đến lượt làm và
+điểm số. AI hỗ trợ bước soạn nháp. Người phụ trách đề có thể xem nguồn, sửa câu hỏi và
+quyết định thời điểm phát hành. [1]
+
+1.2. Tác nhân và quyền nghiệp vụ
+
+Người học quản lý chủ đề cá nhân, tìm kiếm nội dung công khai, đánh dấu chủ đề hoặc bài
+kiểm tra, tham gia lớp bằng mã, làm bài và xem kết quả theo chính sách của đề. Giáo viên
+có thể mở lớp, quản lý thành viên và mã tham gia, chia sẻ chủ đề, giao quiz, đặt thời
+hạn và xem số liệu bài nộp. Lớp có kênh trao đổi, hỗ trợ đính kèm tệp. Nhân sự quản trị
+dùng quyền được cấp để xem thông tin tài khoản, điều hành nội dung, giám sát tác vụ hoặc
+đọc thống kê. [1, 3]
+
+1.3. Các luồng chức năng
+
+(1) Biên soạn. Người dùng tạo chủ đề, tải học liệu và theo dõi trạng thái xử lý. Họ có
+    thể tạo đề trống, thêm câu thủ công, nhập bảng XLSX theo mẫu, hoặc chọn nguồn đã sẵn
+    sàng để yêu cầu AI tạo câu. Khâu soạn và nhập hiện yêu cầu bốn lựa chọn khác nhau
+    với đúng một đáp án. Trình biên tập hỗ trợ cập nhật nội dung, phương án, lời giải và
+    thứ tự. Câu có cảnh báo được đưa vào luồng rà soát. [1, 2]
+
+(2) Giao và làm bài. Giáo viên phát hành đề, gắn đề vào lớp rồi theo dõi lượt nộp. Khi
+    bắt đầu, hệ thống chụp lại nội dung câu hỏi để chấm nhất quán dù đề gốc được sửa sau
+    đó. Backend tính điểm khi nộp. Chế độ luyện tập hỗ trợ phản hồi theo câu. Với bài
+    giao trong lớp, giáo viên có thể công bố đáp án ngay, sau hạn nộp hoặc ẩn đáp án.
+    Người học có thể xem giải thích và hỏi trợ giảng AI ở màn hình kết quả khi có quyền
+    xem. [1]
+
+(3) Phân tích. Giáo viên có thể xem tổng quan quiz, danh sách người tham gia và thống kê
+    theo câu. Người dùng có thể đánh giá và lưu quiz công khai. Bảng quản trị theo dõi
+    người dùng, nội dung, tệp và số liệu vận hành theo quyền truy cập. Các trang so sánh
+    AI và lịch sử sinh quiz cung cấp dữ liệu để kiểm tra lại kết quả của mô hình. [1, 3]
+
+1.4. Yêu cầu phi chức năng
+
+Giao diện và phản hồi lỗi hướng đến người dùng tiếng Việt. Tệp cá nhân và kết quả phải
+được giới hạn theo chủ sở hữu hoặc quyền thành viên lớp. Tác vụ lập chỉ mục và sinh đề
+cần có tiến độ và khả năng thử lại để chịu được lỗi tạm thời. Kết quả do AI tạo cần lưu
+đủ nguồn hoặc thông tin kiểm tra để người soạn đánh giá câu hỏi trước khi sử dụng. [1,
+2]
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 2/8
+
+CHƯƠNG 2. KIẾN TRÚC, DỮ LIỆU VÀ BẢO MẬT
+
+2.1. Phân rã thành phần
+
+    Trình duyệt React/TypeScript → Spring Boot REST → PostgreSQL nghiệp vụ
+                                         │
+                         Worker Spring ← Hàng đợi tác vụ
+                              │
+                              └─→ FastAPI/RAG → Metadata, chỉ mục, mô hình
+
+Frontend dùng React 18, Vite và TypeScript để xây dựng bảng điều khiển, không gian chủ
+đề, lớp học, trình làm bài và giao diện quản trị. Spring Boot 4.1 trên Java 17 điều phối
+API, xác thực, quyền truy cập, giao bài, chấm điểm và lưu dữ liệu nghiệp vụ. Dịch vụ
+FastAPI trên Python xử lý truy xuất, lập chỉ mục và gọi mô hình. Backend xác định người
+dùng từ phiên đã xác thực rồi chuyển ngữ cảnh sang RAG qua API nội bộ. Luồng chọn mô
+hình nghiên cứu trên web còn có nhánh suy luận local. [1, 2]
+
+2.2. Tổ chức dữ liệu và tác vụ
+
+PostgreSQL lưu tài khoản, chủ đề, nguồn, quiz, câu hỏi, phương án, lượt làm, lớp, thành
+viên, bài giao, thông báo và lịch sử tác vụ. Chủ đề liên kết với tài liệu và quiz. Bài
+giao tham chiếu lớp và quiz. Lượt làm lưu bản chụp câu hỏi và trạng thái nộp. Các
+migration Flyway trong kho hiện đến V32, gồm cả RBAC, thống kê quản trị, so sánh mô hình
+và kho đầu ra. Alembic quản lý lược đồ riêng của RAG. [1, 2]
+
+Tệp và dữ liệu nghiệp vụ có vòng đời riêng. Backend lưu metadata, mã kiểm SHA-256 và
+tham chiếu tới tệp trong vùng lưu trữ riêng. Cấu hình local dùng hệ tệp. Các môi trường
+khác có thể dùng dịch vụ tương thích S3. Tác vụ lập chỉ mục và sinh quiz chạy bất đồng
+bộ. Worker cập nhật bước xử lý để web đọc tiến độ. Việc thử lại và lưu bản chụp chỉ mục
+giúp khôi phục tác vụ sau lỗi tạm thời. [1, 2, 8]
+
+2.3. Xác thực, phân quyền và kiểm soát truy cập
+
+Spring Security dùng access token JWT có thời hạn ngắn và refresh token xoay vòng.
+Refresh token được lưu dưới dạng băm trong cơ sở dữ liệu và gửi qua cookie HttpOnly. Hệ
+thống băm mật khẩu bằng BCrypt. Xác minh email là điều kiện cho các thao tác như gọi AI
+và phát hành đề. Kiểm tra chủ sở hữu hoặc thành viên lớp được thực hiện ở backend trước
+khi mở dữ liệu riêng hoặc cấp liên kết tải tệp có thời hạn. [1, 3]
+
+Phân quyền quản trị RBAC tách khỏi loại tài khoản STUDENT/TEACHER. Backend đọc quyền
+hiện hành từ cơ sở dữ liệu. OWNER khởi tạo qua quy trình bootstrap một lần trên tài
+khoản đã tồn tại. SUPPORT, ANALYST, MODERATOR và ADMIN có tập quyền theo nhiệm vụ. Nhật
+ký kiểm toán ghi nhận hành động quản trị. Hạn mức yêu cầu, hạn mức chi phí và điểm uy
+tín giúp kiểm soát tải và lạm dụng. [3]
+
+Dashboard quản trị tổng hợp sự kiện sản phẩm theo ngày để theo dõi sử dụng, lỗi AI và
+hạn mức. API thống kê kiểm tra quyền riêng trước khi trả dữ liệu. [3]
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 3/8
+
+CHƯƠNG 3. XỬ LÝ TÀI LIỆU, TRUY XUẤT VÀ SINH CÂU HỎI
+
+3.1. Tiếp nhận và lập chỉ mục
+
+RAG tiếp nhận PDF, DOCX, PPTX, TXT và Markdown. Dịch vụ kiểm tra kiểu tệp, dung lượng và
+mã băm. Văn bản hợp lệ được trích xuất rồi chia thành đoạn (chunk) có thông tin nguồn.
+Lập chỉ mục tạo embedding đa ngôn ngữ để tìm kiếm theo ngữ nghĩa và chuẩn bị dữ liệu cho
+tìm kiếm từ khóa. Dịch vụ hỗ trợ FAISS/SQLite trong phát triển và Qdrant/PostgreSQL theo
+cấu hình triển khai. Khi lập chỉ mục lại, bản chụp hiện hành tiếp tục phục vụ nếu lượt
+xử lý mới thất bại. [2]
+
+Với PDF có lớp văn bản, PyMuPDF đọc cấu trúc trang. Vùng công thức khó nhận dạng có thể
+được gửi riêng cho Gemini Vision theo cấu hình. LaTeX qua kiểm tra mới được dùng trong
+văn bản truy xuất. Trình hiển thị web hỗ trợ ký pháp toán trong câu hỏi. Nếu trích công
+thức chỉ hoàn tất một phần, tài liệu có thể sẵn sàng với trạng thái toán PARTIAL. PDF
+quét thuần ảnh cần OCR, hiện nằm ngoài khả năng parser. [2]
+
+3.2. Truy xuất lai và kiểm tra căn cứ
+
+Hệ thống có thể viết lại truy vấn dựa trên hội thoại. Nó kết hợp tìm kiếm vector với
+BM25 để lấy cả đoạn gần nghĩa và đoạn chứa đúng từ khóa. Reciprocal Rank Fusion gộp thứ
+hạng từ hai danh sách. Cross-Encoder cục bộ có thể xếp hạng lại các ứng viên. Trước khi
+gọi mô hình, hệ thống bỏ trùng, tăng độ đa dạng và giới hạn tổng ngữ cảnh. Luồng hỏi đáp
+trả trạng thái thiếu thông tin nếu không có ngữ cảnh đáp ứng. [2]
+
+Với mỗi danh sách chứa đoạn d, RRF cộng 1 / (k + hạng của d) vào điểm của đoạn. Tham số
+k điều chỉnh mức ưu tiên cho vị trí đầu. Nhờ gộp theo thứ hạng, hai nguồn tìm kiếm có
+thể dùng thang điểm khác nhau. [2]
+
+3.3. Từ kế hoạch đề đến câu hỏi lưu được
+
+Với tác vụ đi qua bộ sinh RAG, backend chọn nguồn đã lập chỉ mục và lập kế hoạch theo số
+lượng và mức nhận thức. BKQuiz dùng L1 nhận biết, L2 hiểu, L3 áp dụng, L4 phân tích và
+L5 thử thách. Tùy chọn phối trộn phân bổ các mức trong một đề. Kế hoạch có thể chia theo
+lô. RAG hỗ trợ chuỗi nhà cung cấp Gemini qua API key, Gemini qua OAuth ADC và Qwen qua
+Ollama khi đã cấu hình. Chuỗi này áp dụng cho sinh quiz. Hỏi đáp có cấu hình nhà cung
+cấp riêng. [1, 2]
+
+Bộ kiểm tra xác thực JSON theo lược đồ, đối chiếu số câu và yêu cầu của từng vị trí. Với
+trích dẫn, dịch vụ ưu tiên so khớp nguyên văn, sau đó thử chuẩn hóa và đối chiếu từ vựng
+hoặc ngữ nghĩa. Khi chấp nhận kết quả gần đúng, hệ thống trả đoạn nguyên văn duy nhất
+lấy từ nguồn. Checkpoint giữ phần đã xử lý để có thể thử lại vị trí còn thiếu. Backend
+lưu câu cùng thông tin thẩm định hoặc cảnh báo. Để xác định đáp án đúng và duy nhất,
+người duyệt cần xét cả nội dung câu và đoạn trích. [1, 2]
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 4/8
+
+CHƯƠNG 4. THIẾT KẾ NGHIÊN CỨU MÔ HÌNH VÀ TÍCH HỢP
+
+4.1. Các hướng thử nghiệm với Qwen3-1.7B
+
+Tiếp tục tiền huấn luyện (CPT) cho mô hình đọc ngữ liệu chuyên ngành, từ bản thử IT3170
+đến tập 27 học phần. Ở lượt 27 học phần, perplexity chẩn đoán giảm từ 5,6781 xuống
+4,5147 trên phép đo dự đoán token. Tinh chỉnh có giám sát (SFT) học từ cặp yêu cầu và
+câu trả lời mẫu. Các lượt thử dùng đầu ra đầy đủ (native), dạng rút gọn (compact,
+minimal) và dữ liệu sửa lỗi (Repair200). LoRA lưu phần tham số cập nhật thành adapter.
+Các bộ chuyển đổi khôi phục cấu trúc cần cho ứng dụng. [4, 5]
+
+Trong pilot teacher-SFT ngày 12/11/2026, bản tinh chỉnh từ chối đúng cả 4 ca thiếu dữ
+kiện, đồng thời từ chối nhầm 19/20 ca đủ dữ kiện. Kết quả là cơ sở để theo dõi cả hai
+loại từ chối khi chọn checkpoint cho các lượt thử sau. [9]
+
+4.2. Thí nghiệm truyền tri thức từ DeepSeek
+
+Đợt 25/11/2026 dùng tài liệu Python v3.13.5, tách nguồn theo mô-đun giữa các tập. Các bộ
+train chính có 240 yêu cầu, gồm 40 ca cho mỗi mức L1–L5 và 40 ca thiếu dữ kiện.
+Validation có 50 ca đủ dữ kiện và 10 ca thiếu. Tập test có 100 ca đủ và 20 ca thiếu từ
+14 tài liệu. DeepSeek chỉ nhận mẫu train. Mô hình học là Qwen3-1.7B trên cùng phiên bản
+nền, được chạy trên Tesla T4 với lượng tử hóa NF4. [6]
+
+V0 là mô hình nền. V1 học câu trả lời, V2 bổ sung diễn giải, V3 lọc mẫu trước khi học và
+V4 dùng phản hồi giáo viên để sửa dữ liệu SFT. V5 tối ưu ưu tiên trực tiếp (DPO) trên
+cặp đầu ra ưu tiên và đầu ra bị loại. V5-control tinh chỉnh tiếp bằng SFT để đối chiếu.
+V6 học qua ba vòng sửa lỗi và phát lại mẫu cũ, chọn vòng 3 trên validation. V7 thử học
+tăng cường GRPO với tám nhóm sinh và giữ ở quy mô pilot. [6]
+
+Đánh giá nội dung xét sáu tiêu chí gồm đúng đáp án, duy nhất đáp án, bám nguồn, đề tự đủ
+dữ kiện, đạt mức yêu cầu và phương án nhiễu hợp lý. Tiếng Việt được kiểm riêng. Mẫu số
+của tỷ lệ từ chối nhầm là số yêu cầu đủ dữ kiện. Mẫu số của tỷ lệ từ chối đúng là số ca
+thiếu. Báo cáo đối chiếu ghép cặp theo tài liệu và ghi chú các lô người chấm biết nguồn
+gốc phiên bản. [6]
+
+4.3. Tích hợp suy luận và khả năng đối chiếu
+
+Job sinh quiz có mã mô hình được chuyển sang bộ sinh theo danh mục. Với yêu cầu tạo mới
+hoặc sinh bổ sung hiện tại, backend điền mã base nếu người dùng để trống. Nhánh này sinh
+câu một đáp án từ các đoạn nguồn của chủ sở hữu và có lựa chọn Ollama hoặc gói
+Distillation chạy local bằng llama.cpp với GGUF. Mức khả dụng phụ thuộc tệp và tiến
+trình suy luận. Đầu ra thô cùng trạng thái được lưu theo chủ sở hữu. Trang so sánh AI
+hiển thị lượt nghiên cứu, đầu ra và số đo. [1, 5, 6]
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 5/8
+
+CHƯƠNG 5. KẾT QUẢ THỰC NGHIỆM AI
+
+5.1. Truy xuất và so sánh phiên bản Qwen
+
+Phép thử truy xuất trên CPU Windows dùng 50 đoạn và 10 truy vấn chứa mã kỹ thuật. Hit
+Rate@1 và MRR của tìm kiếm vector lần lượt là 0 và 0. Tìm kiếm lai có xếp hạng lại đạt 1
+và 1. P95 tăng từ 1,8 lên 297,84 ms. Bộ mẫu chủ đích làm nổi bật lợi ích của khớp từ
+khóa, với baseline embedding gần như không tốn CPU. Kết quả phản ánh phép thử nhỏ này.
+[2]
+
+Ngày 12/11/2026, chín phiên bản Qwen3-1.7B chạy trên cùng bản chụp tài liệu phân cụm,
+mỗi bản một ca ở mỗi mức L1–L5. Có 34/45 đầu ra qua bộ kiểm tra định dạng. Rà soát sơ bộ
+ghi nhận 5 đạt, 2 cảnh báo, 27 bị loại và 11 không thể chấm. Với một ca cho mỗi ô, ma
+trận giúp nhận diện lỗi như nhiều lựa chọn đúng, thiếu dữ kiện và lệch mức. Cỡ mẫu còn
+hạn chế cho việc xếp hạng. [5]
+
+5.2. Truyền tri thức V0–V7, tập test ngày 25/11/2026
+
+    Mô hình        Qua 6 tiêu chí   Kèm tiếng Việt   Từ chối nhầm   Từ chối đúng
+                          /100            /100             /100              /20
+    V0                      1               0                44               14
+    V1                      1               0                19                8
+    V2                      0               0                29               10
+    V3                      1               0                19                8
+    V4                      0               0                23                8
+    V5                      2               1                 3                4
+    V5-control              2               1                27                8
+    V6                      3               3                 4                4
+    V7 (pilot)              1               0                24                8
+
+Có 1.080 bản ghi, ứng với chín nhánh trên cùng 120 yêu cầu. V0 qua lược đồ 63/120 lần và
+V6 qua 58/120 lần. V6 đạt 3/100 câu qua sáu tiêu chí và bằng tiếng Việt. So với V1,
+chênh lệch qua sáu tiêu chí là +2 điểm phần trăm, khoảng tin cậy bootstrap 95% từ −2,0
+đến +8,1 điểm. V6 giảm số ca từ chối nhầm và giảm cả số ca từ chối đúng, từ 8/20 xuống
+4/20. V5 và đối chứng SFT cùng đạt 2/100 theo sáu tiêu chí. [6]
+
+5.3. Các nhánh thăm dò
+
+Trong phép thử Graph RAG, văn bản và đồ thị riêng đạt 1/18 câu mỗi nhánh. Tổ hợp văn bản
+và đồ thị tự động đạt 3/18. Thử nghiệm IT3190 với năm phương pháp xuất đủ 50 câu ứng
+viên trên hai trang nguồn, giúp đối chiếu số lần gọi và thời gian sinh. Với ba dạng
+K-means có quy tắc cố định, bộ giải bằng phân số cho 30/30 câu có đáp án và nhiễu hợp
+lệ, so với 2/30 của Qwen trong cùng 30 bài số. Phép đo này giới hạn ở lõi số học của ba
+dạng đã thử. [7]
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 6/8
+
+CHƯƠNG 6. KIỂM THỬ, TRIỂN KHAI VÀ VẬN HÀNH
+
+6.1. Kiểm thử phần mềm
+
+Backend có kiểm thử đơn vị, API và tích hợp cơ sở dữ liệu để kiểm tra phân quyền, trạng
+thái tác vụ, nhập Excel, sinh đề, lưu bản chụp và chấm điểm. Frontend dùng TypeScript,
+ESLint và Vitest để kiểm tra hợp đồng dữ liệu, thao tác giao diện và trạng thái khi API
+báo lỗi. RAG có kiểm thử parser, truy xuất, xác thực trích dẫn, lược đồ, cơ chế nhà cung
+cấp và việc cô lập tài liệu giữa tài khoản. CI quy định kiểm tra Maven, npm, pytest,
+Ruff và mypy theo từng thành phần. [1, 2, 8]
+
+Hồ sơ PostgreSQL local ngày 29/10/2026 ghi nhận nâng thành công schema từ V12 lên V28 và
+xác thực đăng nhập với bảy tài khoản đại diện. Trong 182 kiểm thử backend của đợt đó,
+158 thực thi đạt và 24 bị bỏ qua do thiếu Docker. Phép đo cục bộ trên /api/auth/me đạt
+180/180 yêu cầu, trung vị 10,07 ms và P95 19,37 ms. Readiness trả UP, còn health tổng
+thể báo DOWN khi Redis dừng. Các số liệu áp dụng cho cấu hình và phạm vi của đợt đo. [8]
+
+Trong lượt kiểm tra ngày 25/11/2026, frontend qua kiểm tra TypeScript và đạt 105/105 bài
+kiểm thử Vitest trên 39 tệp. Nhóm RAG đạt 33/33 bài, bao gồm lược đồ câu hỏi, hợp đồng
+một đáp án, trích dẫn, định dạng compact và bộ mẫu có bộ giải. Đây là các kết quả kiểm
+thử tự động cục bộ trên mã nguồn tại thời điểm lập báo cáo.
+
+6.2. Triển khai và quan sát vận hành
+
+Tài liệu dự án mô tả ba cách chạy gồm khởi động từng dịch vụ, Docker Compose và triển
+khai lên Google Cloud Run. Khi chạy từng dịch vụ, frontend dùng cổng 5173, Spring API
+8080 và RAG API 8090 theo hướng dẫn. Cần chuẩn bị PostgreSQL, Redis và kho chỉ mục theo
+cấu hình, rồi chạy Flyway và Alembic trước khi kiểm tra readiness. Spring worker xử lý
+email tài khoản qua Resend và các job nghiệp vụ. RAG worker dùng Celery trong cấu hình
+local được hướng dẫn. [8]
+
+Cấu hình cloud có phương án Neon PostgreSQL, R2, Qdrant, Pub/Sub, Cloud Tasks, Cloud
+Scheduler, Upstash Redis và Ably. Nhắn tin lớp có thể dùng STOMP trong cấu hình local.
+Quy trình release quy định kiểm tra chất lượng, chạy migration, smoke test và quay lại
+revision trước đó nếu các kiểm tra sau triển khai thất bại. Actuator, health endpoint,
+log có mã theo dõi và số liệu hàng đợi hỗ trợ khoanh vùng sự cố. [2, 3, 8]
+
+Kịch bản trình diễn đồ án đi từ tải một nguồn văn bản, đợi lập chỉ mục, tạo và duyệt đề,
+giao cho lớp, nộp bài bằng tài khoản học viên, rồi đối chiếu lượt làm và thống kê theo
+câu. Trên cùng kịch bản có thể minh họa quyền tài liệu, chính sách hiển thị đáp án và
+dấu vết của một lượt sinh AI.
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 7/8
+
+KẾT LUẬN, HƯỚNG PHÁT TRIỂN VÀ TÀI LIỆU THAM KHẢO
+
+Kết luận
+
+BKQuiz hiện thực một quy trình từ học liệu đến bài làm, bao gồm tổ chức nguồn theo chủ
+đề, soạn hoặc sinh câu hỏi, quản lý đề, vận hành lớp và theo dõi kết quả. Việc giữ trích
+dẫn, trạng thái xử lý và đầu ra mô hình giúp người dùng lần lại căn cứ của một câu hỏi.
+Phân quyền backend, lưu trữ riêng và hàng đợi tách các tác vụ tương tác khỏi xử lý tài
+liệu và sinh đề. [1–3]
+
+Các phép thử giúp xác định giới hạn ở hai khâu. Tìm kiếm lai lấy được đoạn chứa mã kỹ
+thuật trong bộ mẫu kiểm tra, với chi phí xếp hạng lại đo được trên CPU. Ở khâu sinh câu,
+tỷ lệ qua cấu trúc cao hơn số câu qua rà soát nội dung, và tăng độ phủ có thể làm giảm
+khả năng từ chối khi thiếu nguồn. Phương pháp dựa trên bộ giải cho kết quả cao ở các
+dạng bài có quy tắc xác định. Các kết luận về chất lượng sư phạm và độ ổn định dài hạn
+cần dữ liệu đánh giá rộng hơn. [2, 5–8]
+
+Hướng phát triển
+
+Ưu tiên xây dựng tập đánh giá tiếng Việt có nhiều học phần và nguồn tách theo tài liệu,
+công bố riêng tỷ lệ câu dùng được, từ chối đúng, từ chối nhầm, độ trễ và chi phí. Bổ
+sung chấm bởi giảng viên cho cấp độ nhận thức, tính duy nhất của đáp án và chất lượng
+nhiễu. Với bài tính toán, mở rộng dần thư viện mẫu có bộ giải cho từng dạng đã được kiểm
+chứng. Về vận hành, cần chạy kiểm thử xuyên suốt với hạ tầng thật, đo tải dài hơn, thử
+khôi phục dữ liệu và khảo sát chất lượng OCR trước khi hỗ trợ rộng PDF quét.
+
+Tài liệu tham khảo trong kho BKQuiz
+
+[1] README.md, frontend/src/app/routes.tsx, backend/pom.xml và mã nghiệp vụ
+    tại backend/src/main/java/com/genquiz/bk/.
+[2] rag-service/README.md, rag-service/README-TESTING.md,
+    rag-service/docs/retrieval-benchmark.md.
+[3] docs/architecture/admin-security-architecture.md,
+    docs/architecture/admin-dashboard-and-analytics.md,
+    docs/architecture/anti-abuse-and-reputation.md.
+[4] BAO-CAO-TIEN-TRINH-AI.txt,
+    docs/reference/reports/BAO-CAO-TRAIN-CAC-PHIEN-BAN-QWEN3.txt.
+[5] docs/reference/reports/BAO-CAO-RAG-9-PHIEN-BAN-20261112.txt,
+    docs/guides/ai/SO-SANH-AI-TREN-WEB.txt.
+[6] tmp/deepseek-qwen17b-v0-v7-20261125/bao-cao-ket-qua.md (hồ sơ local),
+    AI/qwen3_17b_versions/distillation-runtime/manifest.json.
+[7] AI/graph_rag_runs/quiz_ablation_sft17b_20261102/REPORT.md,
+    AI/graph_rag_runs/it3190_five_methods_20261102/REPORT.md,
+    docs/guides/ai/SINH-QUIZ-MAU-KIEM-CHUNG-LOCAL.txt.
+[8] docs/tutorials/11-cach-chay-du-an.md, .github/workflows/,
+    docs/reference/reports/backend-local-postgres-validation-2026-10-29.md.
+[9] docs/reference/reports/THU-NGHIEM-TEACHER-SFT-VS-BASE-20261112.txt.
+
+
+────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Trang 8/8

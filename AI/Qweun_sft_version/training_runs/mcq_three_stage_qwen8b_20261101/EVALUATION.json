@@ -1,0 +1,225 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "metrics": {
+    "control": {
+      "answer_seeded_cases": 24,
+      "codec_valid_including_null": 24,
+      "emitted_mcq": 24,
+      "four_criteria_mcq": 14,
+      "core_correct_mcq": 19,
+      "four_criteria_plus_explanation_and_no_leak": 14,
+      "with_valid_cited_payload": 10,
+      "explanation_supported": 24,
+      "explanation_answers_why": 24,
+      "question_not_revealed": 24,
+      "old_rules_minimal_expansion": 24,
+      "old_rules_actual_full_payload": 16,
+      "host_missing_seed_cases": 6,
+      "host_gate_not_llm_refusal": true,
+      "emitted_full_quality_precision": 0.4166666666666667
+    },
+    "candidate": {
+      "answer_seeded_cases": 24,
+      "codec_valid_including_null": 24,
+      "emitted_mcq": 22,
+      "four_criteria_mcq": 11,
+      "core_correct_mcq": 14,
+      "four_criteria_plus_explanation_and_no_leak": 0,
+      "with_valid_cited_payload": 0,
+      "explanation_supported": 22,
+      "explanation_answers_why": 0,
+      "question_not_revealed": 22,
+      "old_rules_minimal_expansion": 22,
+      "old_rules_actual_full_payload": 22,
+      "host_missing_seed_cases": 6,
+      "host_gate_not_llm_refusal": true,
+      "emitted_full_quality_precision": 0.0
+    },
+    "accepted": {
+      "answer_seeded_cases": 24,
+      "codec_valid_including_null": 24,
+      "emitted_mcq": 22,
+      "four_criteria_mcq": 11,
+      "core_correct_mcq": 14,
+      "four_criteria_plus_explanation_and_no_leak": 0,
+      "with_valid_cited_payload": 0,
+      "explanation_supported": 22,
+      "explanation_answers_why": 0,
+      "question_not_revealed": 22,
+      "old_rules_minimal_expansion": 22,
+      "old_rules_actual_full_payload": 22,
+      "host_missing_seed_cases": 6,
+      "host_gate_not_llm_refusal": true,
+      "emitted_full_quality_precision": 0.0
+    }
+  },
+  "costs": {
+    "control_joint": {
+      "calls": 24,
+      "seconds": 444.0882258570002,
+      "new_tokens": 3959,
+      "input_tokens": 7982,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "calls": 24,
+      "seconds": 59.304742262998616,
+      "new_tokens": 463,
+      "input_tokens": 6950,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "calls": 24,
+      "seconds": 233.00502641000037,
+      "new_tokens": 2032,
+      "input_tokens": 9285,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "calls": 22,
+      "seconds": 86.53542942900128,
+      "new_tokens": 667,
+      "input_tokens": 8723,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "calls": 22,
+      "seconds": 186.80910162999817,
+      "new_tokens": 1594,
+      "input_tokens": 10940,
+      "hit_token_cap": 0,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "transitions": {
+    "control_bad_to_candidate_good": 0,
+    "control_good_to_candidate_bad": 14,
+    "good_candidate_rejected_by_final": 0,
+    "bad_candidate_accepted_by_final": 22
+  },
+  "status_counts": {
+    "ACCEPTED": 22,
+    "MISSING_VERIFIED_ANSWER": 6,
+    "INVALID_VERIFICATION": 2
+  },
+  "recovery": {
+    "date": "2026-11-02",
+    "archive_sha256": "d4d389f426eeab356bfbaf5d873d389ead337c32bd288d7e1be082b2f9a409c3",
+    "restored_cases": 15,
+    "completed_cases": 15,
+    "restored_stage_sha256": {
+      "R200-196": {},
+      "R200-195": {},
+      "R200-192": {
+        "control_joint": "822dcb13c3d149d01e6a03f5a620b690b3ab065104dd76acbf12d6379d9891f5",
+        "question": "2240cf92739c20bb84dd4870f80220e391f38d30e379fd299a2a46461dd7cb13",
+        "verification": "f152ebe320c6f42fcc089b0657968905e5a0c84360bcf16e7d628798ef567a76",
+        "distractors": "6f4d1dc14aefb9c776d85f7567f276f1c0ded3458461e168020fe54624a169cb",
+        "final_check": "8c486187a0ec16ad630c1d3a2a4897c0f4afd5b65b9823476635dac85661ecee"
+      },
+      "R200-193": {
+        "control_joint": "7273df91960c4d61d83b286bdec1d21b03d40b0460f85d3702873edd321ad2bc",
+        "question": "bbfd30b5b0c5a69659fb21d37cc393fd107ac944871c1ec6cca493bcc00cd20d",
+        "verification": "7d1e6595ef85d68738631c5700ad73134bbd455ae69f5919248403f0d9f6f5ac",
+        "distractors": "d22c5337ba3831d29ccafde9dc1e5b08520110d637e7cc0b24d5fd6b05795c18",
+        "final_check": "09ef2e90362b00f4dc73cc69a6f7165910d0b8413df9034341763d0c14f2c8d0"
+      },
+      "R200-190": {
+        "control_joint": "5f9826141db24c0a94d0ad7da956162c5bb02aeab806e9cceb09d29194d46a38",
+        "question": "52c9911b8e597f25e75e1a8ed9d9e3bb264a959ed30f98a5bc9bda4f5d26dff5",
+        "verification": "55b859bac7f64ccdfe0ab4efa1b09d83c8efa32c57857349ba13348eeef14fbc",
+        "distractors": "3a3953c53aaacb4d521d7b45108fb6f0b523b09aef1b670d70d5a23c625d8bc3",
+        "final_check": "986d2ca47b9b962f1ab9f2115c6b883588566e441770986d005dc06d5e01bd27"
+      },
+      "R200-189": {
+        "control_joint": "68adc55b09fa1e40c4bcf6561472a16e0f86b4c2a7b479f7dad89fa5d8d3c32d",
+        "question": "9270a873e9ef25b940682203f13e0cb06f7322fe0fac63424797f4bf7f956cae",
+        "verification": "4503d5ee70afcddab6631bd5b0016f1d17368f118d4d53983da0b45b91b5a5fe",
+        "distractors": "652eea3fd644fd808c7610bf2105bc7ab26628705905f398714d18a58804b1be",
+        "final_check": "bae09867c62c6cbf0cb90186d389282517c4fdb0e1596daa95b4d70d38e27b1f"
+      },
+      "R200-197": {
+        "control_joint": "0a87a67b8560d67a84145ace498f6a7bf97ccb21195ec80e9b265a45ea0c398b",
+        "question": "18c8f660e67f30fe803d24bfc26487ef71f85eb3c0a5ac86099d51cb2663b545",
+        "verification": "894d872b1346f0cd72759f0b77f56c1d9468e46a26dc4e8f1bd2dcead5e8d49e",
+        "distractors": "e2962789df9f4bd0341fa31e0582ea08c8cd517d6b3d1d77909574cec18fb6ec",
+        "final_check": "e75819d6d13df53435fabd2b7e3f635f27755a772157b1744b4258de8f7971a6"
+      },
+      "R200-200": {
+        "control_joint": "8b7f053fa0bd8fc237365b5c011384bb4d80e0be7c4a5dafb59af384d6daaa92",
+        "question": "ae4c14356e90dcb9dc3c54570fb56cd05d908041f392fb14035b82dbe2c1d157",
+        "verification": "4d839f8612452a694f96126ac41e710d9bdd779b3f15d2663e744610f2d8efc5",
+        "distractors": "9cd1c7daa545651500cb6404e7a6f67ee9a7a4088dcde335b670e62b50338a69",
+        "final_check": "ec0027e6bbf6ff426475c5f7c366547d8c758f55835714565c13d8e7509af495"
+      },
+      "R200-188": {
+        "control_joint": "9ed1b2f117a4d052fc248cd74657b5bbd292ecc31a4f18fd00006bf211e2329c",
+        "question": "fd8ad02df3007cac6940370ff47f0fc78843fb900a0b0d8a120bcef087c1e352",
+        "verification": "a36004f9283a89b4ba6510f5a1a330b5de302987443da1ea5ea38f0aeefb4042",
+        "distractors": "1987c33f649a071848521908f6d6be096ca86432026460971ae89e8a936b2f01",
+        "final_check": "9050d1dd1b57afff2ce88702af50a8e5f984dfd5ef99361940a7588f782e29be"
+      },
+      "R200-198": {
+        "control_joint": "d3e585a33c7ce678f5a6dca7b85565f56b84bb75aba485910782f5d3d9ebe092",
+        "question": "d4e21e5ab9223c35670bd202c3db00393bf5895e66c75ded5f0962a7abfabad6",
+        "verification": "a6382a463f39b69dc9f3345b2db434d1cf31b40059cbd98344174ec8add28809",
+        "distractors": "eaee3c91330db97b0add55bb8cd70b1905b45e32b9c98749ddde0a7b4bc4ce8c",
+        "final_check": "5719d27d4a106f4bf78e32cc167067e4f3da9b037fc66a271ff12fa60141b68c"
+      },
+      "R200-187": {
+        "control_joint": "acadd0d82291d307b27d3116b4bfbf0c421ea568d902e530c07765bba321f5f6",
+        "question": "ba1c8a2bac3d37503bb72f5bbe0b490d12c1db6273b287eaff254e98485e6dbf",
+        "verification": "8b9d5b8aadcbf2a2dd7f20b85895868d344ea15e16eeece79f8c453b6a3cebdb",
+        "distractors": "fb4f7857501cf36c4c1d2eafa15187d4e26aabd559a6fd5f6b7e33f324a0c9ed",
+        "final_check": "d117f977cb630d8401446233a5c68538198a63b32a16ac1a390ea213650c98da"
+      },
+      "R200-194": {
+        "control_joint": "6557d6bd25ccaa283ea7fdeb0dfe63d81089062e0ebabf439eb83de9d43dfb6c",
+        "question": "83938f87452189cc244ee18a68a8d902397a35bfe92fd2e7b948edc1fe82921b",
+        "verification": "4caa95ba0092db7bb7171a9eed41a4be756cbc2fbf9d8ec25cef486870aff7cc",
+        "distractors": "4880224913ce5cba6142f8b66445de22846362111e03be5fc4a055dd9ba1469a",
+        "final_check": "6f583bd9db706e5334c86be8ee93fdb7af982f0b626b7b7d9447a3639a73c12d"
+      },
+      "R200-201": {
+        "control_joint": "3d4517d3f7c47bcc4192134b140c4e84c6e0eea82c05b18487315271bac645cb",
+        "question": "a6fc0f9657213682e86695ede9ba8c19bc04be2032b3f9ee7c480a65f6c4513c",
+        "verification": "c7ab4e3e0fb68c773054a65c880b3860294f0fa775ade301a1b88bd915f13d78",
+        "distractors": "2a21a6c8c0f84fbbcf3e8a1e079465605879bd49592cf078951c470db40baeac",
+        "final_check": "82b5b143e791f0e774460225e705e85205a47f63ba1a97ff59386d75b673d8f2"
+      },
+      "R200-191": {
+        "control_joint": "65b40e8c8b37c9e9ac4ddf8a25b75a51a9e161a2f61372e155b18d65dcc7eb88",
+        "question": "a5d1e31cd021339714ff39a8fc19d0f616adb171a14dddde91df6fe3bb3bc8e2",
+        "verification": "76516c16688461674617d814de92a9ab775309b761e12b2ab3741dd770e40738",
+        "distractors": "e51bdeb48e024e4a54216588fd640feba948795bcbc6e74510ed0fe2386bb325",
+        "final_check": "0239a152eda27fdf5e98890ce90d0f086efea9d9736e38a03adbcd62a38fcc3b"
+      },
+      "R200-199": {
+        "control_joint": "438514c2cc1383186670dfaa550ae00189339fd0d231f1b981c3eb197de07246",
+        "question": "658d8d987620165f5b1f129d677ee4e1b361fe692fc4dbee317637c15ca3f6d1",
+        "verification": "0d2d690f4101276b6df6993d496bfd683ac7fd3afed5f7864545b4d52fd150bf",
+        "distractors": "723e2eba4b3918412c635548304d87bb5e8ed67e77aeff03a2a3d83e91573c15",
+        "final_check": "9bfa22f973a0f129ed97b3daf481627d15208405137a86f337d429557e480e77"
+      }
+    },
+    "original_environment": {
+      "gpu": "Tesla T4",
+      "torch": "2.11.0+cu130",
+      "packages": {
+        "transformers": "4.57.1",
+        "accelerate": "1.11.0",
+        "bitsandbytes": "0.48.1"
+      },
+      "model_memory_bytes": 5962819840
+    }
+  },
+  "answer_conditioned": true,
+  "reused_test": true,
+  "reviewer": "Codex source review, not independent expert",
+  "serving_changed": false
+}

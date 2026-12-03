@@ -1,0 +1,105 @@
+{
+  "id": "R200-214",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+        "new_tokens": 34,
+        "input_tokens": 174,
+        "seconds": 4.319073886000297,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Lấy địa chỉ của giá trị trả về của hàm\\nGiá trị trả về luôn nằm ở offset 0 trên frame\\nChỉ cần tính độ sâu giống như với biến hay tham số hình thức\"]}",
+        "new_tokens": 83,
+        "input_tokens": 301,
+        "seconds": 9.075180486000136,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Lấy địa chỉ của giá trị trả về của hàm\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay tham số hình thức"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"-8\",\"8\",\"16\"]}",
+        "new_tokens": 36,
+        "input_tokens": 370,
+        "seconds": 4.504561512000237,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"-8\",\"8\",\"16\"]}",
+        "new_tokens": 36,
+        "input_tokens": 370,
+        "seconds": 4.504561512000237,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Lấy địa chỉ của giá trị trả về của hàm\\nGiá trị trả về luôn nằm ở offset 0 trên frame\\nChỉ cần tính độ sâu giống như với biến hay tham số hình thức\"]}",
+        "new_tokens": 83,
+        "input_tokens": 303,
+        "seconds": 9.124146958999972,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Lấy địa chỉ của giá trị trả về của hàm\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay tham số hình thức"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"-8\",\"8\",\"16\"]}",
+        "new_tokens": 36,
+        "input_tokens": 372,
+        "seconds": 4.316923435999797,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"-8\",\"8\",\"16\"]}",
+        "new_tokens": 36,
+        "input_tokens": 372,
+        "seconds": 4.316923435999797,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

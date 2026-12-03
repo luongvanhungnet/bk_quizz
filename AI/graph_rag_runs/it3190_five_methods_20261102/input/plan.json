@@ -1,0 +1,28 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "methods": [
+    "base",
+    "self_refinement",
+    "three_stage",
+    "graphmaker",
+    "multi_examiner"
+  ],
+  "questions_per_method": 10,
+  "source_pdf_pages": [
+    274,
+    278
+  ],
+  "level_counts": {
+    "Nhận biết": 3,
+    "Thông hiểu": 3,
+    "Vận dụng": 2,
+    "Vận dụng cao": 2
+  },
+  "self_refinement_rounds": 2,
+  "multi_examiner_revision_rounds": 1,
+  "quiz_token_cap": 640,
+  "source_policy": "Only IT3190 selected native pages; no external domain facts or answer seeds",
+  "structural_repair": "At most one schema-only retry for every final method output; failures preserved, no fabricated questions",
+  "multi_examiner_scope": "Adaptation: four sequential roles using one Qwen3-8B, source-page search, GraphMaker KG and Bloom cards; no external search or original author implementation"
+}

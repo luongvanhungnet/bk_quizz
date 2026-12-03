@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "smoke_exact": 8,
+  "smoke_total": 8,
+  "train": 200,
+  "validation": 20,
+  "test": 30,
+  "test_executed": true,
+  "serving_changed": false,
+  "code_tests_passed": 28,
+  "dataset": "AI/Qweun_sft_version/datasets/minimal_repair200_v2_20261031",
+  "cloud_root": "/content/bkquiz_repair200_20261031",
+  "current_learning_rate": 5e-05,
+  "first_learning_rate_completed": true,
+  "first_validation_losses": [
+    1.3141010999679565,
+    1.163192868232727
+  ],
+  "both_learning_rates_completed": true,
+  "second_validation_losses": [
+    1.0431793928146362,
+    0.877738356590271
+  ],
+  "initial_validation_bundle_sha256": "5b3c63d5cd33559d532804fc8e245d514fb63b5202febc92e89f61a248454097",
+  "cloud_weights_lost": false,
+  "local_dataset_and_reports_retained": true,
+  "recovery_checkpoint_backup": true,
+  "all_four_checkpoint_backups_verified_local": true,
+  "all_four_adapters_match_original": true,
+  "test_complete": true,
+  "test_used_for_selection": false,
+  "selected_checkpoint": "results/lr5e5/checkpoint-25",
+  "selection_sha256": "f95bbe6330b466be1887827e983b66750681775b2b267985d64471e1ca061c0a"
+}

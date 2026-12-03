@@ -1,0 +1,86 @@
+{
+  "metrics": {
+    "base": {
+      "outputs": 10,
+      "valid_mcq": 10,
+      "schema_retries": 1,
+      "calls": 11,
+      "seconds": 174.1,
+      "token_caps": [],
+      "requested_levels": {
+        "Nhận biết": 3,
+        "Thông hiểu": 3,
+        "Vận dụng": 2,
+        "Vận dụng cao": 2
+      }
+    },
+    "self_refinement": {
+      "outputs": 10,
+      "valid_mcq": 10,
+      "schema_retries": 0,
+      "calls": 50,
+      "seconds": 1011.5,
+      "token_caps": [
+        "self_refinement-IT10-07-critic2"
+      ],
+      "requested_levels": {
+        "Nhận biết": 3,
+        "Thông hiểu": 3,
+        "Vận dụng": 2,
+        "Vận dụng cao": 2
+      }
+    },
+    "three_stage": {
+      "outputs": 10,
+      "valid_mcq": 10,
+      "schema_retries": 0,
+      "calls": 40,
+      "seconds": 808.7,
+      "token_caps": [],
+      "requested_levels": {
+        "Nhận biết": 3,
+        "Thông hiểu": 3,
+        "Vận dụng": 2,
+        "Vận dụng cao": 2
+      }
+    },
+    "graphmaker": {
+      "outputs": 10,
+      "valid_mcq": 10,
+      "schema_retries": 0,
+      "calls": 12,
+      "seconds": 255.3,
+      "token_caps": [],
+      "requested_levels": {
+        "Nhận biết": 3,
+        "Thông hiểu": 3,
+        "Vận dụng": 2,
+        "Vận dụng cao": 2
+      }
+    },
+    "multi_examiner": {
+      "outputs": 10,
+      "valid_mcq": 10,
+      "schema_retries": 0,
+      "calls": 60,
+      "seconds": 1478.9,
+      "token_caps": [
+        "multi_examiner-IT10-01-explorador",
+        "multi_examiner-IT10-06-explorador"
+      ],
+      "requested_levels": {
+        "Nhận biết": 3,
+        "Thông hiểu": 3,
+        "Vận dụng": 2,
+        "Vận dụng cao": 2
+      }
+    }
+  },
+  "total_mcq": 50,
+  "graph_relations": 8,
+  "quote_aligned_relations": 8,
+  "base_self_initial_identical": 10,
+  "source_pdf_sha256": "32f08352df182318e66995110e7ea0952216eb77f7634676bdab939e91f1434e",
+  "semantic_quality": "Not certified; requested cognitive levels are not achieved-level judgments; model key may be wrong",
+  "multi_examiner": "Four-role source-only adaptation, not original paper implementation"
+}

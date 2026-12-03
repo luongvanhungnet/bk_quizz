@@ -1,0 +1,199 @@
+{
+  "id": "R200-209",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"explanation\":\"RV là viết tắt của return value, được sử dụng để lưu trữ giá trị trả về của hàm khi hàm được thực thi. Điều này giúp hàm có thể truyền kết quả lại cho chương trình gọi.\",\"evidence\":[\"Máy ngăn xếp\\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\"],\"distractors\":[\"Địa chỉ của lệnh tiếp theo (RA)\",\"Liên kết động (DL)\",\"Biến phi cục bộ (SL)\"]}",
+      "seconds": 12.971146425999905,
+      "new_tokens": 118,
+      "input_tokens": 300,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"RV dùng để lưu trữ gì?\"}",
+      "seconds": 1.5981771419999404,
+      "new_tokens": 12,
+      "input_tokens": 257,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.\",\"evidence\":[\"Máy ngăn xếp\\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\"],\"reason\":\"Nguồn trực tiếp xác nhận rằng RV dùng để lưu trữ giá trị trả về của hàm.\"}",
+      "seconds": 9.086118754999916,
+      "new_tokens": 80,
+      "input_tokens": 347,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Địa chỉ truy cập đến chương trình gọi (caller)\",\"Biến phi cục bộ của hàm\",\"Địa chỉ của lệnh tiếp theo trong chương trình gọi (caller)\"]}",
+      "seconds": 4.860080565000089,
+      "new_tokens": 44,
+      "input_tokens": 357,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Câu hỏi và đáp án được hỗ trợ trực tiếp bởi nguồn, các lựa chọn nhiễu có ý nghĩa tương đồng nhưng không chính xác.\"}",
+      "seconds": 8.357064432000016,
+      "new_tokens": 71,
+      "input_tokens": 473,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"RV dùng để lưu trữ gì?\", \"answer\": \"Giá trị trả về của hàm.\", \"distractors\": [\"Địa chỉ của lệnh tiếp theo (RA)\", \"Liên kết động (DL)\", \"Biến phi cục bộ (SL)\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "RV dùng để lưu trữ gì?",
+    "options": [
+      {
+        "text": "Liên kết động (DL)",
+        "correct": false
+      },
+      {
+        "text": "Địa chỉ của lệnh tiếp theo (RA)",
+        "correct": false
+      },
+      {
+        "text": "Biến phi cục bộ (SL)",
+        "correct": false
+      },
+      {
+        "text": "Giá trị trả về của hàm.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "RV là viết tắt của return value, được sử dụng để lưu trữ giá trị trả về của hàm khi hàm được thực thi. Điều này giúp hàm có thể truyền kết quả lại cho chương trình gọi.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "evidence": [
+      "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+    ],
+    "reason": "Nguồn trực tiếp xác nhận rằng RV dùng để lưu trữ giá trị trả về của hàm."
+  },
+  "backend_evidence": [
+    "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+  ],
+  "candidate_raw": "{\"question\": \"RV dùng để lưu trữ gì?\", \"answer\": \"Giá trị trả về của hàm.\", \"distractors\": [\"Địa chỉ truy cập đến chương trình gọi (caller)\", \"Biến phi cục bộ của hàm\", \"Địa chỉ của lệnh tiếp theo trong chương trình gọi (caller)\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "RV dùng để lưu trữ gì?",
+    "options": [
+      {
+        "text": "Biến phi cục bộ của hàm",
+        "correct": false
+      },
+      {
+        "text": "Địa chỉ truy cập đến chương trình gọi (caller)",
+        "correct": false
+      },
+      {
+        "text": "Địa chỉ của lệnh tiếp theo trong chương trình gọi (caller)",
+        "correct": false
+      },
+      {
+        "text": "Giá trị trả về của hàm.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Câu hỏi và đáp án được hỗ trợ trực tiếp bởi nguồn, các lựa chọn nhiễu có ý nghĩa tương đồng nhưng không chính xác."
+  },
+  "accepted_raw": "{\"question\": \"RV dùng để lưu trữ gì?\", \"answer\": \"Giá trị trả về của hàm.\", \"distractors\": [\"Địa chỉ truy cập đến chương trình gọi (caller)\", \"Biến phi cục bộ của hàm\", \"Địa chỉ của lệnh tiếp theo trong chương trình gọi (caller)\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "RV dùng để lưu trữ gì?",
+    "options": [
+      {
+        "text": "Biến phi cục bộ của hàm",
+        "correct": false
+      },
+      {
+        "text": "Địa chỉ truy cập đến chương trình gọi (caller)",
+        "correct": false
+      },
+      {
+        "text": "Địa chỉ của lệnh tiếp theo trong chương trình gọi (caller)",
+        "correct": false
+      },
+      {
+        "text": "Giá trị trả về của hàm.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

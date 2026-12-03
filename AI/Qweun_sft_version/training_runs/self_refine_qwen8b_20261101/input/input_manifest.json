@@ -1,0 +1,14 @@
+{
+  "files": {
+    "cases.json": "3dcc61a5b418aa3fbeaf55d2cc790e67fc8e6a505d33f9cc57012865c07a943f",
+    "colab_bootstrap.py": "9ecf8b719158942a2e1fc41980587b8150f00d704e1795938db30f99abaa06a1",
+    "minimal_codec.py": "f8399b278a58b784b34e187451308f20a5778b93e3b8ee2edbb8b82fb5f9662b",
+    "self_refine.py": "9659f4b5015eb0791019b93f1fa006f0bb8c63953c4daa1566622929c49cb119"
+  },
+  "dataset_manifest_sha256": "ce66d0154215b6365b0347d1721257e99bd28ef1a8047bd9f9d33bb02c6145e0",
+  "source_dataset": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\minimal_repair200_v2_20261031",
+  "reused_test": true,
+  "gold_labels_packaged": false,
+  "rounds": 2,
+  "serving_changed": false
+}

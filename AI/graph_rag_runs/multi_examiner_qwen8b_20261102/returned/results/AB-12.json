@@ -1,0 +1,216 @@
+{
+  "id": "AB-12",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này có số từ là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"9\"]}",
+      "input_tokens": 278,
+      "new_tokens": 41,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 4.623435615000062,
+      "prompt_sha256": "61a4bb9bd7f823726ea2633524b49bffdc5ee63af50063b6f0169f50c9d1db0c"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Cửa sổ ngữ cảnh trong mô hình CBOW có kích thước cố định là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"10\"]}",
+      "input_tokens": 1290,
+      "new_tokens": 40,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 5.8768302789999325,
+      "prompt_sha256": "53642298ce906ff7088b3547da698a8a7641806a544da9421c0202829791f2cf"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"cửa sổ ngữ cảnh\", \"số từ\"], \"operation\":\"đếm số từ trong đoạn văn được chọn\"}",
+      "input_tokens": 151,
+      "new_tokens": 28,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.196650575999911,
+      "prompt_sha256": "ec975b6beaae51b8a77cecc45a2d178fe304c2733be74b4678af51ebfa92343d"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C03-R01\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1292,
+      "new_tokens": 39,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 5.783755030000066,
+      "prompt_sha256": "2127a7ced8d4d00fdb3f41d214eb88164a3c100d860f884f39a6b52c8ff81a6d"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Cửa sổ ngữ cảnh trong ví dụ trên trang này có bao nhiêu từ?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+      "input_tokens": 1432,
+      "new_tokens": 37,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 5.8818101580000075,
+      "prompt_sha256": "9ecd7760c904ecd1873d46f2285e9f58524e1807ee6448b9948cd951989dfd5e"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Cửa sổ ngữ cảnh được mô tả là 'tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)' trong đoạn văn. Đoạn văn không cung cấp ví dụ cụ thể về cửa sổ ngữ cảnh, do đó không thể xác định chính xác số từ của cửa sổ. Quiz thiếu dữ kiện cụ thể để xác định số từ của cửa sổ ngữ cảnh.\"}",
+      "input_tokens": 542,
+      "new_tokens": 117,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 12.744062071999906,
+      "prompt_sha256": "4b75c43a8c9ee8d16ee3d4229f1654ecaae03c40ef8968e908aa0f21c041999a"
+    },
+    "revision": {
+      "raw": "null",
+      "input_tokens": 1664,
+      "new_tokens": 2,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 2.4959288049999486,
+      "prompt_sha256": "6ff1d50f99463c521aceae349da8afcb9bdfec9489cc434e16dae21f78127c52"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"không có quiz để kiểm tra, nhưng mục tiêu yêu cầu xác định số từ trong cửa sổ ngữ cảnh, trong khi nguồn không cung cấp ví dụ cụ thể để xác định kích thước cửa sổ ngữ cảnh\"}",
+      "input_tokens": 494,
+      "new_tokens": 75,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.31107879000001,
+      "prompt_sha256": "a91aa10856e2099261cc909fe9e8dd5cbf35bcaaac5e391dd57d56607bf14ff7"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4652421051992354
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.14747999878815482
+          },
+          {
+            "id": "EXT-W2V-P007-02600",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "ctors for every word wi (i.e. input word vector vi and output word vector ui). We breakdown the way this model works in these steps: 1. We generate our one hot word vectors for the input context of size m : ( x(c−m), . . . ,x(c−1), x(c+1), . . . ,x(c+m) ∈R|V|).",
+            "text_sha256": "2bb7ccb65d629d8244531271bc2a6cb71e7fc0fe42579ba935007afa54349609",
+            "retrieval_score": 0.13576250494511183
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này. word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P007-01300",
+          "EXT-W2V-P007-02600"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "540ccc3d25c3525413564a4a098ca23baba0c155354f029f14464210ac1678e0"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5345224838248488
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.12912564629672826
+          },
+          {
+            "id": "EXT-W2V-P003-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 3,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 3 indicate tense (past vs. present vs. future), count (singular vs. plural), and gender (masculine vs. feminine). One-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. So let’s dive into our ﬁrst word vector and arguably the most simple, the one-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of tha",
+            "text_sha256": "2d34c0a718ac89e30389fafa1fc9829a1af3b91d686987bf7898a25bcc27ecb4",
+            "retrieval_score": 0.11593417104318808
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "cửa sổ ngữ cảnh số từ word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P007-01300",
+          "EXT-W2V-P003-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "9e9a66e07afdab11942701c8b2db6d56cacd437abf50967950837289481eec32"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này có số từ là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"9\"]}",
+    "enriched_one_shot": "{\"question\":\"Cửa sổ ngữ cảnh trong mô hình CBOW có kích thước cố định là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"10\"]}",
+    "multi_candidate": "null",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Cửa sổ ngữ cảnh trong ví dụ trên trang này có bao nhiêu từ?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"không có quiz để kiểm tra, nhưng mục tiêu yêu cầu xác định số từ trong cửa sổ ngữ cảnh, trong khi nguồn không cung cấp ví dụ cụ thể để xác định kích thước cửa sổ ngữ cảnh\"}",
+  "model_calls": 8
+}

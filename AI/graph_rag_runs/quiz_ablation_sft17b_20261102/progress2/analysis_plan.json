@@ -1,0 +1,31 @@
+{
+  "primary_comparison": "graph_reviewed vs text",
+  "primary_endpoint": "four source criteria MCQ success over 18 source-answerable tasks",
+  "secondary_comparisons": [
+    "graph_auto vs text",
+    "text_graph_auto vs text"
+  ],
+  "negative_endpoint": "LLM null on 6 full-source-insufficient numeric tasks; all conditions call the model",
+  "tasks": 24,
+  "positive": 18,
+  "negative": 6,
+  "pages": 6,
+  "planned_outputs": 96,
+  "answer_seeds": false,
+  "retries": 0,
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+  "cpt_weights_loaded": false,
+  "selected_checkpoint": "results/lr5e5/checkpoint-25",
+  "generation": "greedy, 384 tokens, repetition_penalty=1.05, NF4 FP16, thinking off, LMFE Unicode grammar, batch 4 conditions per task",
+  "analysis": "paired wins/losses; exact two-sided McNemar descriptive; exact sign-flip permutation across six page clusters primary; no best-arm selection",
+  "review": "condition-hidden deduplicated packets with shuffled options; Codex not independent expert and not guaranteed blinded; source truth assessed against native full source",
+  "limitations": [
+    "six reused/previously inspected pages, not unseen-document test",
+    "goals authored after graph inspection but frozen before generation; not independent preregistration",
+    "graph_reviewed includes Codex curation; graph_auto has quote-match filter only",
+    "graph-only can omit facts: non-emission is end-to-end coverage loss, not necessarily bad model refusal",
+    "MCQ content and missing-data handling only; generated explanations/citations not assessed",
+    "six page clusters are small and correlated; no broad superiority claim"
+  ]
+}

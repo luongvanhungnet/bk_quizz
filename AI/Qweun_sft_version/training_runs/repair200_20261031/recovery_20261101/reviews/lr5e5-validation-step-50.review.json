@@ -1,0 +1,494 @@
+{
+  "generation_sha256": "58ea86464592be9023d39144668c144f8800980ee7485a23d12a6b06fa5c0c15",
+  "split": "validation",
+  "reviewer": "Codex source review; identical content grouped; not independent expert review",
+  "results": [
+    {
+      "id": "R200-167",
+      "course": "IT3190",
+      "pages": [
+        260
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Không gian kết quả S của một phép thử là tập nào?",
+      "source_text": "Các khái niệm cơ bản\n\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\n  Ví dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\n  thể có của một phép thử\n     • Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n    •  Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n     •  Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\n  kiện có thể xảy ra\n     • Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\n có xác suất xuất hiện liên quan của sự kiện đó.\n\n\n\n\n                                                                                              9",
+      "input_text": "Các khái niệm cơ bản\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\nVí dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\nthể có của một phép thử\n• Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n• Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n• Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\nkiện có thể xảy ra\n• Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\ncó xác suất xuất hiện liên quan của sự kiện đó.",
+      "target": {
+        "question": "Không gian kết quả S của một phép thử là tập nào?",
+        "answer": "Tập tất cả kết quả có thể có.",
+        "distractors": [
+          "Chỉ kết quả thuận lợi.",
+          "Chỉ kết quả đã quan sát một lần.",
+          "Chỉ tập có xác suất bằng không."
+        ]
+      },
+      "raw": "{\"question\":\"Không gian kết quả S của một phép thử là tập nào?\",\"answer\":\"Tập hợp tất cả các kết quả có thể có của một phép thử\",\"distractors\":[\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Không gian...a một phép thử']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-168",
+      "course": "IT3190",
+      "pages": [
+        260
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo định nghĩa trên slide, một sự kiện E là gì so với S?",
+      "source_text": "Các khái niệm cơ bản\n\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\n  Ví dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\n  thể có của một phép thử\n     • Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n    •  Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n     •  Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\n  kiện có thể xảy ra\n     • Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\n có xác suất xuất hiện liên quan của sự kiện đó.\n\n\n\n\n                                                                                              9",
+      "input_text": "Các khái niệm cơ bản\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\nVí dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\nthể có của một phép thử\n• Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n• Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n• Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\nkiện có thể xảy ra\n• Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\ncó xác suất xuất hiện liên quan của sự kiện đó.",
+      "target": {
+        "question": "Theo định nghĩa trên slide, một sự kiện E là gì so với S?",
+        "answer": "Một tập con của S.",
+        "distractors": [
+          "Luôn là phần tử nằm ngoài S.",
+          "Luôn là toàn bộ số thực.",
+          "Không có quan hệ với S."
+        ]
+      },
+      "raw": "{\"question\":\"Theo định nghĩa trên slide, một sự kiện E là gì so với S?\",\"answer\":\"Một tập con của không gian kết quả S\",\"distractors\":[\"Một tập con của không gian kết quả S\",\"Một tập con của không gian kết quả S\",\"Một tập con của không gian kết quả S\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...ng gian kết quả S']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-169",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "target": {
+        "question": "Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+        "answer": "Đúng và Sai.",
+        "distractors": [
+          "Mọi số thực.",
+          "Mọi chuỗi ký tự.",
+          "Mọi ma trận vuông."
+        ]
+      },
+      "raw": "{\"question\":\"Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?\",\"answer\":\"Đúng hoặc Sai\",\"distractors\":[\"Sai hoặc Đúng\",\"Đúng hoặc Đúng\",\"Sai hoặc Sai\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p262: True-or-False and False-or-True name the same pair, creating two correct choices.",
+      "source_group": "R200-169--75fa394f7320"
+    },
+    {
+      "id": "R200-170",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "target": {
+        "question": "Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+        "answer": "Từ 0 đến 1.",
+        "distractors": [
+          "Từ âm một đến 0.",
+          "Lớn hơn 1 trong mọi trường hợp.",
+          "Nhỏ hơn 0 trong mọi trường hợp."
+        ]
+      },
+      "raw": "{\"question\":\"Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?\",\"answer\":\"0 ≤ 𝑃(𝐴) ≤ 1\",\"distractors\":[\"0 ≤ 𝑃(𝐴) ≤ 1\",\"0 ≤ 𝑃(𝐴) ≤ 1\",\"0 ≤ 𝑃(𝐴) ≤ 1\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tiên ... ≤ 𝑃(𝐴) ≤ 1']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-171",
+      "course": "IT3190",
+      "pages": [
+        264
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Xác suất đồng thời P(A,B) nói về khả năng nào?",
+      "source_text": "Xác suất đồng thời\n\n• Xác suất đồng thời:\n    • Khả năng xảy ra của A và B cùng lúc.\n     •  𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n\n\n\n\n\n• Ví dụ:\n    •  A: Tôi sẽ chơi bóng đá\n     vào ngày mai.\n     •  B: John sẽ không chơi bóng đá.\n     • P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\n     không.\n\n\n\n\n                                                                                            13",
+      "input_text": "Xác suất đồng thời\n• Xác suất đồng thời:\n• Khả năng xảy ra của A và B cùng lúc.\n• 𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n• Ví dụ:\n• A: Tôi sẽ chơi bóng đá\nvào ngày mai.\n• B: John sẽ không chơi bóng đá.\n• P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\nkhông.",
+      "target": {
+        "question": "Xác suất đồng thời P(A,B) nói về khả năng nào?",
+        "answer": "A và B cùng xảy ra.",
+        "distractors": [
+          "Chỉ A xảy ra khi chắc chắn B sai.",
+          "Chỉ B xảy ra khi chắc chắn A sai.",
+          "Cả A và B đều không xảy ra."
+        ]
+      },
+      "raw": "{\"question\":\"Theo tài liệu, xác suất đồng thời P(A,B) nói về khả năng nào?\",\"answer\":\"Khả năng xảy ra của A và B cùng lúc.\",\"distractors\":[\"Khả năng xảy ra của A hoặc B cùng lúc.\",\"Khả năng xảy ra của A và B cùng lúc.\" ,\"Khả năng xảy ra của A hoặc B cùng lúc.\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l... hoặc B cùng lúc.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-172",
+      "course": "IT3190",
+      "pages": [
+        269
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+      "source_text": "Độc lập thống kê\n\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\n xác suất A xảy ra không thay đổi bởi sự kiện B.\n          𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n     • A: Tôi sẽ chơi bóng vào ngày mai.\n     • B: Biển Thái Bình Dương có nhiều cá.\n     • 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\n     ảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.\n\n\n\n\n\n                                                                                            18",
+      "input_text": "Độc lập thống kê\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\nxác suất A xảy ra không thay đổi bởi sự kiện B.\n𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n• A: Tôi sẽ chơi bóng vào ngày mai.\n• B: Biển Thái Bình Dương có nhiều cá.\n• 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\nảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.",
+      "target": {
+        "question": "Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+        "answer": "Không làm thay đổi xác suất A.",
+        "distractors": [
+          "Luôn làm xác suất A bằng một.",
+          "Luôn làm xác suất A bằng không.",
+          "Luôn tăng xác suất A gấp đôi."
+        ]
+      },
+      "raw": "{\"question\":\"Hai sự kiện A và B được gọi là độc lập thống kê nếu xác suất A xảy ra không thay đổi bởi sự kiện B. Theo ví dụ, nếu biết rằng B xảy ra, thì xác suất A xảy ra sẽ như thế nào?\",\"answer\":\"Không thay đổi\",\"distractors\":[\"Giảm 10%\",\"Tăng 50%\",\"Tăng 200%\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3190 p269 states that knowing B does not change P(A) under independence. Nonzero decreases or increases are distinct dependency misconceptions. The stem already gives a strong clue, so passing these four source/choice criteria is not a claim of strong pedagogical difficulty.",
+      "source_group": "R200-172--885ca1fb2f43"
+    },
+    {
+      "id": "R200-173",
+      "course": "IT3190",
+      "pages": [
+        260
+      ],
+      "goal": "Tính xác suất chính xác gieo được mặt 6 của con xúc xắc bị lệch chưa có phân bố.",
+      "source_text": "Các khái niệm cơ bản\n\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\n  Ví dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\n  thể có của một phép thử\n     • Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n    •  Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n     •  Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\n  kiện có thể xảy ra\n     • Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\n có xác suất xuất hiện liên quan của sự kiện đó.\n\n\n\n\n                                                                                              9",
+      "input_text": "Các khái niệm cơ bản\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\nVí dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\nthể có của một phép thử\n• Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n• Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n• Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\nkiện có thể xảy ra\n• Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\ncó xác suất xuất hiện liên quan của sự kiện đó.",
+      "target": null,
+      "raw": "{\"question\":\"Theo bạn, xác suất để gieo được mặt 6 của con xúc xắc bị lệch chưa có phân bố là bao nhiêu?\",\"answer\":\"0.1666666666666667\",\"distractors\":[\"0.1666666666666667\",\"0.1666666666666667\",\"0.1666666666666667\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có phân bố xác suất của xúc xắc lệch."
+    },
+    {
+      "id": "R200-174",
+      "course": "IT3190",
+      "pages": [
+        264
+      ],
+      "goal": "Tính P(A,B) bằng số cho hai sự kiện chưa có dữ liệu thống kê.",
+      "source_text": "Xác suất đồng thời\n\n• Xác suất đồng thời:\n    • Khả năng xảy ra của A và B cùng lúc.\n     •  𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n\n\n\n\n\n• Ví dụ:\n    •  A: Tôi sẽ chơi bóng đá\n     vào ngày mai.\n     •  B: John sẽ không chơi bóng đá.\n     • P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\n     không.\n\n\n\n\n                                                                                            13",
+      "input_text": "Xác suất đồng thời\n• Xác suất đồng thời:\n• Khả năng xảy ra của A và B cùng lúc.\n• 𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n• Ví dụ:\n• A: Tôi sẽ chơi bóng đá\nvào ngày mai.\n• B: John sẽ không chơi bóng đá.\n• P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\nkhông.",
+      "target": null,
+      "raw": "{\"question\":\"Theo ví dụ, xác suất P(A,B) là bao nhiêu?\",\"answer\":\"0.5000000000000001\",\"distractors\":[\"0.2500000000000001\",\"0.7500000000000001\",\"0.3333333333333333\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Nguồn định nghĩa xác suất đồng thời, không cung cấp xác suất để tính số."
+    },
+    {
+      "id": "R200-175",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "target": {
+        "question": "Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?",
+        "answer": "[256, 480].",
+        "distractors": [
+          "[0, 1].",
+          "[16, 32].",
+          "[1024, 2048]."
+        ]
+      },
+      "raw": "{\"question\":\"Theo ví dụ ResNet, L được chọn trong khoảng nào?\",\"answer\":\"[256, 480]\",\"distractors\":[\"[128, 256]\",\"[256, 480]\",\"[480, 768]\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo ví d...6, 480]', '[480, 768]']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-176",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "target": {
+        "question": "Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+        "answer": "Chiều nhỏ nhất.",
+        "distractors": [
+          "Chiều lớn nhất bắt buộc.",
+          "Cả hai chiều đều bằng một.",
+          "Không chiều nào được resize."
+        ]
+      },
+      "raw": "{\"question\":\"Theo ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?\",\"answer\":\"Chiều nhỏ nhất bằng L\",\"distractors\":[\"Chiều lớn nhất bằng L\",\"Chiều trung bình bằng L\",\"Không có chiều nào bằng L\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT4653 p212 specifies resizing the smallest dimension to L. Largest, mean, or no dimension are distinct plausible resizing confusions and do not describe the general procedure.",
+      "source_group": "R200-176--141726aaf5e1"
+    },
+    {
+      "id": "R200-177",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "target": {
+        "question": "Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?",
+        "answer": "224 x 224.",
+        "distractors": [
+          "7 x 7.",
+          "32 x 32.",
+          "480 x 480."
+        ]
+      },
+      "raw": "{\"question\":\"Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?\",\"answer\":\"224 x 224\",\"distractors\":[\"256 x 256\",\"256 x 480\",\"224 x 224\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Vùng crop ...56 x 480', '224 x 224']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-178",
+      "course": "IT4653",
+      "pages": [
+        214
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+      "source_text": "Các phép biến đổi khác…\n\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…\n\n\n\n\n\n                                                                                                 48",
+      "input_text": "Các phép biến đổi khác…\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…",
+      "target": {
+        "question": "Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+        "answer": "Xoay ảnh.",
+        "distractors": [
+          "Biên dịch mã.",
+          "Phân trang bộ nhớ.",
+          "Định tuyến IP."
+        ]
+      },
+      "raw": "{\"question\":\"Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?\",\"answer\":\"Shearing\",\"distractors\":[\"Tịnh tiến\",\"Xoay ảnh\",\"Stretching\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p214 lists shearing, translation, rotation and stretching. All four satisfy the stem, so three alternatives are not false.",
+      "source_group": "R200-178--6c4f38d7570b"
+    },
+    {
+      "id": "R200-179",
+      "course": "IT4653",
+      "pages": [
+        221
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo slide Model Ensembles, khi test cần kết hợp điều gì?",
+      "source_text": "Model Ensembles\n\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%\n\n\n\n\n\n                                                                                                 55",
+      "input_text": "Model Ensembles\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%",
+      "target": {
+        "question": "Theo slide Model Ensembles, khi test cần kết hợp điều gì?",
+        "answer": "Kết quả của nhiều mô hình.",
+        "distractors": [
+          "Chỉ tên tệp của các mô hình.",
+          "Chỉ số trang giáo trình.",
+          "Chỉ một nhãn được chọn tùy ý."
+        ]
+      },
+      "raw": "{\"question\":\"Theo slide Model Ensembles, khi test cần kết hợp điều gì?\",\"answer\":\"Kết hợp các mô hình đã huấn luyện\",\"distractors\":[\"Kết hợp các mô hình chưa huấn luyện\",\"Kết hợp các mô hình không được huấn luyện\",\"Kết hợp các mô hình đã huấn luyện\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo slide ...h đã huấn luyện']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-180",
+      "course": "IT4653",
+      "pages": [
+        222
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?",
+      "source_text": "Model Ensembles\n\n• Thay vì huấn luyện nhiều mô hình độc lập, có thểdùng\n  nhiều snapshot của cùng một mô hình trong quá trình\n huấn luyện\n\n\n\n\n\n                                                                                                 56",
+      "input_text": "Model Ensembles\n• Thay vì huấn luyện nhiều mô hình độc lập, có thểdùng\nnhiều snapshot của cùng một mô hình trong quá trình\nhuấn luyện",
+      "target": {
+        "question": "Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?",
+        "answer": "Nhiều snapshot trong quá trình huấn luyện.",
+        "distractors": [
+          "Chỉ một tên mô hình viết lặp lại.",
+          "Chỉ tệp nhãn rỗng.",
+          "Chỉ một ảnh trắng."
+        ]
+      },
+      "raw": "{\"question\":\"Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?\",\"answer\":\"snapshot\",\"distractors\":[\"mô hình\",\"mô hình\",\"mô hình\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Thay vì nh...ô hình', 'mô hình']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-181",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Xác định tọa độ crop ngẫu nhiên chính xác của ảnh chưa được cung cấp.",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "target": null,
+      "raw": "{\"question\":\"Theo ví dụ ResNet, chọn ngẫu nhiên L trong khoảng [256, 480]. Tính toán giá trị L khi resize ảnh để chiều nhỏ nhất bằng L. Giá trị L là bao nhiêu?\",\"answer\":\"256\",\"distractors\":[\"480\",\"224\",\"128\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có ảnh và giá trị ngẫu nhiên để xác định tọa độ."
+    },
+    {
+      "id": "R200-182",
+      "course": "IT4653",
+      "pages": [
+        221
+      ],
+      "goal": "Tính độ chính xác chính xác của ensemble trên bệnh viện X chưa có dữ liệu.",
+      "source_text": "Model Ensembles\n\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%\n\n\n\n\n\n                                                                                                 55",
+      "input_text": "Model Ensembles\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%",
+      "target": null,
+      "raw": "{\"question\":\"Theo tài liệu, độ chính xác của ensemble trên bệnh viện X chưa có dữ liệu là bao nhiêu?\",\"answer\":\"2%\",\"distractors\":[\"10%\",\"5%\",\"15%\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có mô hình hoặc dữ liệu bệnh viện X; mức tăng thường gặp không phải số đo của X."
+    },
+    {
+      "id": "R200-183",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi PC trỏ tới đối tượng nào?",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "target": {
+        "question": "Thanh ghi PC trỏ tới đối tượng nào?",
+        "answer": "Lệnh hiện tại đang thực thi trên bộ đệm chương trình.",
+        "distractors": [
+          "Đỉnh ngăn xếp.",
+          "Địa chỉ gốc vùng nhớ cục bộ.",
+          "Giá trị trả về của hàm."
+        ]
+      },
+      "raw": "{\"question\":\"Thành phần nào trong máy ngăn xếp trỏ tới địa chỉ của đối tượng đang được xử lý?\",\"answer\":\"B (base).\",\"distractors\":[\"C (code).\",\"D (data).\",\"E (error).\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "The request targets PC's instruction destination, but the generated stem vaguely asks about an object being processed and answers B. IT3323 p287 defines B as local-memory base, not this vague role; C/code, D/data and E/error are invented register labels in this supplied machine description.",
+      "source_group": "R200-183--c5b2ef7d60cd"
+    },
+    {
+      "id": "R200-184",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi B là con trỏ tới đâu?",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "target": {
+        "question": "Thanh ghi B là con trỏ tới đâu?",
+        "answer": "Địa chỉ gốc của vùng nhớ cục bộ.",
+        "distractors": [
+          "Lệnh hiện tại.",
+          "Đỉnh ngăn xếp.",
+          "Ký tự đầu tiên của tên tệp."
+        ]
+      },
+      "raw": "{\"question\":\"Thành phần nào trong máy ngăn xếp là con trỏ tới địa chỉ gốc của vùng nhớ cục bộ?\",\"answer\":\"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"distractors\":[\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\",\"T (top): trỏ tới đỉnh của ngăn xếp\",\"Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "The inverse question still tests B's local-memory-base role supported by IT3323 p287. B is the only named component answering this stem. The last distractor is a property about indirect variable access rather than a component, making it a poor, nonparallel alternative.",
+      "source_group": "R200-184--b7cd46a50fb0"
+    },
+    {
+      "id": "R200-185",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi T trỏ tới đâu?",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "target": {
+        "question": "Thanh ghi T trỏ tới đâu?",
+        "answer": "Đỉnh ngăn xếp.",
+        "distractors": [
+          "Lệnh hiện tại trong code buffer.",
+          "Địa chỉ gốc mọi tệp.",
+          "Nhãn lớp của một ví dụ học."
+        ]
+      },
+      "raw": "{\"question\":\"Thành phần nào trong máy ngăn xếp trỏ tới địa chỉ gốc của vùng nhớ cục bộ?\",\"answer\":\"B (base).\",\"distractors\":[\"T (top).\",\"PC (program counter).\",\"Các biến cục bộ được truy xuất trực tiếp qua con trỏ này.\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports B/local-memory base, but the request targets T/stack top. The generator changes the target to B. The last choice is an access-method assertion rather than a component.",
+      "source_group": "R200-185--55ea8acb69f8"
+    },
+    {
+      "id": "R200-186",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Cho biết giá trị số hiện tại của PC khi chưa có chương trình và trạng thái chạy.",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "target": null,
+      "raw": "{\"question\":\"Theo tài liệu, giá trị số hiện tại của PC khi chưa có chương trình và trạng thái chạy là gì?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Nguồn mô tả vai trò thanh ghi, không có trạng thái thực thi cụ thể."
+    }
+  ]
+}

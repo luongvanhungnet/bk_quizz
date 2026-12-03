@@ -1,0 +1,199 @@
+{
+  "id": "R200-213",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"explanation\":\"Biến cục bộ được lấy từ frame hiện tại vì khi lấy địa chỉ/giá trị của một biến, cần tính đến phạm vi của biến và biến cục bộ được xác định trong frame hiện tại.\",\"evidence\":[\"Lấy địa chỉ/giá trị biến\\nKhi lấy địa chỉ/giá trị một biến cần tính\\nđến phạm vi của biến\\nBiến cục bộ được lấy từ frame hiện tại\"],\"distractors\":[\"StaticLink của phạm vi hiện tại\",\"Frame của hàm cha\",\"Frame của biến toàn cục\"]}",
+      "seconds": 15.093742968000015,
+      "new_tokens": 137,
+      "input_tokens": 291,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\"}",
+      "seconds": 2.0317598660001295,
+      "new_tokens": 17,
+      "input_tokens": 248,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án.\",\"evidence\":[\"Biến cục bộ được lấy từ frame hiện tại\"],\"reason\":\"Nội dung nguồn trực tiếp xác nhận đáp án.\"}",
+      "seconds": 6.356337462000056,
+      "new_tokens": 59,
+      "input_tokens": 343,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"StaticLink của phạm vi hiện tại\",\"Frame của phạm vi chứa biến\",\"Frame của biến cha\"]}",
+      "seconds": 6.0462391119999666,
+      "new_tokens": 26,
+      "input_tokens": 337,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng và được hỗ trợ bởi nguồn, các lựa chọn nhiễu hợp lý và không tiết lộ đáp án.\"}",
+      "seconds": 7.286585418999948,
+      "new_tokens": 67,
+      "input_tokens": 430,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Biến cục bộ được lấy từ đâu theo slide?\", \"answer\": \"Frame hiện tại.\", \"distractors\": [\"StaticLink của phạm vi hiện tại\", \"Frame của hàm cha\", \"Frame của biến toàn cục\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Biến cục bộ được lấy từ đâu theo slide?",
+    "options": [
+      {
+        "text": "Frame của hàm cha",
+        "correct": false
+      },
+      {
+        "text": "Frame hiện tại.",
+        "correct": true
+      },
+      {
+        "text": "Frame của biến toàn cục",
+        "correct": false
+      },
+      {
+        "text": "StaticLink của phạm vi hiện tại",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Biến cục bộ được lấy từ frame hiện tại vì khi lấy địa chỉ/giá trị của một biến, cần tính đến phạm vi của biến và biến cục bộ được xác định trong frame hiện tại.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ/giá trịbiến\n\n\nKhi lấy địa chỉ/giá trị một biến cần tính\n  đến phạm vi của biến\n  Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ/giá trịbiến\n\n\nKhi lấy địa chỉ/giá trị một biến cần tính\n  đến phạm vi của biến\n  Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ/giá trịbiến\n\n\nKhi lấy địa chỉ/giá trị một biến cần tính\n  đến phạm vi của biến\n  Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án.",
+    "evidence": [
+      "Biến cục bộ được lấy từ frame hiện tại"
+    ],
+    "reason": "Nội dung nguồn trực tiếp xác nhận đáp án."
+  },
+  "backend_evidence": [
+    "Biến cục bộ được lấy từ frame hiện tại"
+  ],
+  "candidate_raw": "{\"question\": \"Biến cục bộ được lấy từ đâu theo slide?\", \"answer\": \"Frame hiện tại.\", \"distractors\": [\"StaticLink của phạm vi hiện tại\", \"Frame của phạm vi chứa biến\", \"Frame của biến cha\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Biến cục bộ được lấy từ đâu theo slide?",
+    "options": [
+      {
+        "text": "Frame của phạm vi chứa biến",
+        "correct": false
+      },
+      {
+        "text": "Frame hiện tại.",
+        "correct": true
+      },
+      {
+        "text": "Frame của biến cha",
+        "correct": false
+      },
+      {
+        "text": "StaticLink của phạm vi hiện tại",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng và được hỗ trợ bởi nguồn, các lựa chọn nhiễu hợp lý và không tiết lộ đáp án."
+  },
+  "accepted_raw": "{\"question\": \"Biến cục bộ được lấy từ đâu theo slide?\", \"answer\": \"Frame hiện tại.\", \"distractors\": [\"StaticLink của phạm vi hiện tại\", \"Frame của phạm vi chứa biến\", \"Frame của biến cha\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Biến cục bộ được lấy từ đâu theo slide?",
+    "options": [
+      {
+        "text": "Frame của phạm vi chứa biến",
+        "correct": false
+      },
+      {
+        "text": "Frame hiện tại.",
+        "correct": true
+      },
+      {
+        "text": "Frame của biến cha",
+        "correct": false
+      },
+      {
+        "text": "StaticLink của phạm vi hiện tại",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Biến cục bộ được lấy từ frame hiện tại"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

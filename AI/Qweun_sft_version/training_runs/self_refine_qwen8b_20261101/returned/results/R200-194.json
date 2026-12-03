@@ -1,0 +1,107 @@
+{
+  "id": "R200-194",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 347,
+        "seconds": 6.429888973000061,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• MAP tìm một điểm, không phải phân phối →ước lượng điểm\",\"• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu nghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*.\"]}",
+        "new_tokens": 85,
+        "input_tokens": 500,
+        "seconds": 9.804956798000148,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• MAP tìm một điểm, không phải phân phối →ước lượng điểm",
+              "• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu nghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 568,
+        "seconds": 6.096596660000159,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 568,
+        "seconds": 6.096596660000159,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• MAP tìm một điểm, không phải phân phối →ước lượng điểm\",\"• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu nghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*.\"]}",
+        "new_tokens": 85,
+        "input_tokens": 500,
+        "seconds": 9.701441554999974,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• MAP tìm một điểm, không phải phân phối →ước lượng điểm",
+              "• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu nghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 568,
+        "seconds": 6.211548598000036,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 568,
+        "seconds": 6.211548598000036,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

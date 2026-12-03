@@ -1,0 +1,306 @@
+{
+  "id": "HOT-01",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Trong tình huống hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, người ta kết luận hậu nghiệm bắt buộc bằng nhau. Lỗi trong lập luận này là do không hiểu rõ vai trò của đại lượng nào?\",\"answer\":\"tiên nghiệm\",\"distractors\":[\"likelihood\",\"hậu nghiệm\",\"xác suất điều kiện\"]}",
+      "input_tokens": 357,
+      "new_tokens": 77,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.501284422000026,
+      "prompt_sha256": "c8bf47d77ab0fe6e91354813a28e813c93114cbc8f831d7f9bc9dde337353ad1"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có thể bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Phụ thuộc vào prior\"]}",
+      "input_tokens": 2102,
+      "new_tokens": 64,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.079701967999881,
+      "prompt_sha256": "969eab996ef63f4cf94a6d6b8b00479c0cdb0885123d8156ea3ca4ec12baa4db"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"likelihood\",\"tiên nghiệm\",\"hậu nghiệm\",\"phân tích\",\"đánh đồng\"],\"operation\":\"so sánh và nhận diện sai lầm trong lập luận\"}",
+      "input_tokens": 195,
+      "new_tokens": 37,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.096029367000028,
+      "prompt_sha256": "a07d15bbe3b55aa139323610f02d3c11f48a903738286fde5e5185e20dd31d97"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C01-R01\",\"KG-C01-R03\",\"KG-C01-R02\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"tạo câu hỏi yêu cầu người học phân tích sự khác biệt giữa tiên nghiệm, likelihood và hậu nghiệm trong tình huống giả định, không chỉ dừng lại ở việc nhận diện các đại lượng\"}",
+      "input_tokens": 2084,
+      "new_tokens": 84,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 12.301127812999994,
+      "prompt_sha256": "9fc7d33cc7b05dd00aa486057e08d7d17bf0398fe6577da050235e1f2fd94075"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Không thể xác định\"]}",
+      "input_tokens": 2271,
+      "new_tokens": 62,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.53338741000016,
+      "prompt_sha256": "dc65890180f4b9c8ce752901dc9ea2b92481971d1d33175a51a6bf06336f4e7a"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Không đủ dữ kiện để xác định hậu nghiệm vì không biết P(D) và P(D|𝜃) cụ thể. Câu hỏi cần yêu cầu phân tích mối quan hệ giữa tiên nghiệm và hậu nghiệm, không chỉ hỏi tên một đại lượng.\"}",
+      "input_tokens": 668,
+      "new_tokens": 85,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.78183138999998,
+      "prompt_sha256": "8477d25b039d126ea458bf1a97700a244c0dadda53808433fec803968fc66bd9"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Không thể xác định\"]}",
+      "input_tokens": 2496,
+      "new_tokens": 62,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.125157878999971,
+      "prompt_sha256": "7c8891bd6f8a9860d2a3b050a5755dc318ee9f73d7d90e52ffc205bcab01e2b4"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Không đủ dữ kiện để xác định hậu nghiệm vì không biết P(D) và P(D|𝜃) cụ thể. Câu hỏi cần yêu cầu phân tích mối quan hệ giữa tiên nghiệm và hậu nghiệm, không chỉ hỏi tên một đại lượng.\"}",
+      "input_tokens": 668,
+      "new_tokens": 85,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.58965649400011,
+      "prompt_sha256": "8477d25b039d126ea458bf1a97700a244c0dadda53808433fec803968fc66bd9"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3713185849322438
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3154981981535816
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2945767786759366
+          },
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2830214430444161
+          }
+        ],
+        "bloom_search": {
+          "id": "analyze",
+          "operation": "Phân rã một tình huống, chỉ ra quan hệ hoặc mâu thuẫn giữa các thành phần. Phải cần phân tích quan hệ; chỉ nhớ thuật ngữ, thế số hay thêm động từ phân tích không đạt.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P012-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 12,
+            "text": "12 This is because each of the terms “ ∏ n j=1 p(xj|y)” includes a term p(x35000|y) = 0 that is multiplied into it. Hence, our algorithm obtains 0 /0, and doesn’t know how to make a prediction. Stating the problem more broadly, it is statistically a bad i dea to estimate the probability of some event to be zero just because you have n’t seen it be- fore in your ﬁnite training set. Take the problem of estimati ng the mean of a multinomial random variable z taking values in {1, . . . , k }. We can param- eterize our multinomial with φj = p(z = j)",
+            "text_sha256": "5f8f04d52b33aef54f3d25a1b7b60760328616f365bbb9032e38ba526b1aee41",
+            "retrieval_score": 0.09418053929870657
+          },
+          {
+            "id": "EXT-BAYES-P005-00650",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 5,
+            "text": "vectors µ0 and µ1, this model is usually applied using only one covariance matrix Σ.) The log-likelihood of t he data is given by ℓ(φ, µ0, µ1, Σ) = log m∏ i=1 p(x(i), y(i); φ, µ0, µ1, Σ) = log m∏ i=1 p(x(i)|y(i); µ0, µ1, Σ) p(y(i); φ).",
+            "text_sha256": "7a732629160a161031ba0b9da225b5ee883172d1fb349c91affc6e8b345acd93",
+            "retrieval_score": 0.08560175547066354
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Phân tích lỗi khi đánh đồng tiên nghiệm, likelihood và hậu nghiệm. Tình huống giả định: hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau; một người kết luận hậu nghiệm bắt buộc bằng nhau. Tạo câu buộc người học phân tích lập luận đó, không chỉ hỏi tên một đại lượng. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R01",
+          "KG-C01-R04",
+          "KG-C01-R02",
+          "KG-C01-R03"
+        ],
+        "bloom_id": "analyze",
+        "domain_ids": [
+          "EXT-BAYES-P012-00000",
+          "EXT-BAYES-P005-00650"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "a8b615e20597218c9a18c6ae0a8d4935ff0b2174b5be9a7793440bf260398786"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2588162683748065
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2056953050840614
+          },
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2011680415553199
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.18043869745347335
+          }
+        ],
+        "bloom_search": {
+          "id": "analyze",
+          "operation": "Phân rã một tình huống, chỉ ra quan hệ hoặc mâu thuẫn giữa các thành phần. Phải cần phân tích quan hệ; chỉ nhớ thuật ngữ, thế số hay thêm động từ phân tích không đạt.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.11516541380733177
+          },
+          {
+            "id": "EXT-BAYES-P012-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 12,
+            "text": "12 This is because each of the terms “ ∏ n j=1 p(xj|y)” includes a term p(x35000|y) = 0 that is multiplied into it. Hence, our algorithm obtains 0 /0, and doesn’t know how to make a prediction. Stating the problem more broadly, it is statistically a bad i dea to estimate the probability of some event to be zero just because you have n’t seen it be- fore in your ﬁnite training set. Take the problem of estimati ng the mean of a multinomial random variable z taking values in {1, . . . , k }. We can param- eterize our multinomial with φj = p(z = j)",
+            "text_sha256": "5f8f04d52b33aef54f3d25a1b7b60760328616f365bbb9032e38ba526b1aee41",
+            "retrieval_score": 0.10270117350030106
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "likelihood tiên nghiệm hậu nghiệm phân tích đánh đồng Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R01",
+          "KG-C01-R04",
+          "KG-C01-R03",
+          "KG-C01-R02"
+        ],
+        "bloom_id": "analyze",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P012-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "2d4cbc6ce76f023d4a26574aad2b651a390a56e525b3d7ef61acbc20381c4297"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Trong tình huống hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, người ta kết luận hậu nghiệm bắt buộc bằng nhau. Lỗi trong lập luận này là do không hiểu rõ vai trò của đại lượng nào?\",\"answer\":\"tiên nghiệm\",\"distractors\":[\"likelihood\",\"hậu nghiệm\",\"xác suất điều kiện\"]}",
+    "enriched_one_shot": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có thể bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Phụ thuộc vào prior\"]}",
+    "multi_candidate": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Không thể xác định\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Không thể xác định\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Không đủ dữ kiện để xác định hậu nghiệm vì không biết P(D) và P(D|𝜃) cụ thể. Câu hỏi cần yêu cầu phân tích mối quan hệ giữa tiên nghiệm và hậu nghiệm, không chỉ hỏi tên một đại lượng.\"}",
+  "model_calls": 8
+}

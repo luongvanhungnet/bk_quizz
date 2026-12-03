@@ -1,0 +1,5 @@
+{
+  "initial": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'Xác suất tiên nghiệm' là đúng, nhưng không phải là lựa chọn duy nhất đúng. Câu hỏi yêu cầu nhận biết định nghĩa, nên cần đảm bảo chỉ có một lựa chọn đúng và các distractor phải sai nhưng hợp lý.\"\n  ],\n  \"suggestion\": \"Câu hỏi cần được điều chỉnh để đảm bảo chỉ có một lựa chọn đúng. Ví dụ, có thể thay 'Xác suất tổng quát' bằng 'Xác suất điều kiện' hoặc 'Xác suất hậu nghiệm' để tạo ra các distractor hợp lý và không trùng nghĩa.\"\n}\n```",
+  "final": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'Xác suất tiên nghiệm' là đúng, nhưng không phải là lựa chọn duy nhất đúng. Câu hỏi yêu cầu nhận biết định nghĩa, nên cần đảm bảo chỉ có một lựa chọn đúng và các distractor phải sai nhưng hợp lý.\"\n  ],\n  \"suggestion\": \"Câu hỏi cần được điều chỉnh để đảm bảo chỉ có một lựa chọn đúng. Ví dụ, có thể thay 'Xác suất tổng quát' bằng 'Xác suất điều kiện' hoặc 'Xác suất hậu nghiệm' để tạo ra các distractor hợp lý và không trùng nghĩa.\"\n}\n```",
+  "host_filter": false
+}

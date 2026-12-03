@@ -1,0 +1,47 @@
+[
+  {
+    "id": "base",
+    "label": "Qwen3 1.7B base",
+    "contract": "grounded JSON"
+  },
+  {
+    "id": "cpt_it3170",
+    "label": "Base + CPT IT3170",
+    "contract": "grounded JSON"
+  },
+  {
+    "id": "cpt27",
+    "label": "Base + CPT 27 courses",
+    "contract": "grounded JSON"
+  },
+  {
+    "id": "sft_native",
+    "label": "Base + SFT native, no CPT",
+    "contract": "grounded JSON"
+  },
+  {
+    "id": "cpt27_sft_native",
+    "label": "Base + CPT27 + SFT native",
+    "contract": "grounded JSON; complete adapter, do not stack CPT again"
+  },
+  {
+    "id": "sft_theory_v2",
+    "label": "Base + theory SFT v2",
+    "contract": "theory-v2 runtime/contract"
+  },
+  {
+    "id": "sft_compact50",
+    "label": "Base + compact SFT pilot",
+    "contract": "compact codec; not raw grounded JSON"
+  },
+  {
+    "id": "sft_minimal100",
+    "label": "Base + minimal100 SFT",
+    "contract": "minimal-v1: question/answer/distractors or null"
+  },
+  {
+    "id": "sft_repair200",
+    "label": "Base + repair200 selected checkpoint-25",
+    "contract": "minimal-v1: question/answer/distractors or null"
+  }
+]

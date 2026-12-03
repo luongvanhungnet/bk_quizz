@@ -1,0 +1,105 @@
+{
+  "id": "R200-200",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+        "new_tokens": 58,
+        "input_tokens": 264,
+        "seconds": 6.075762144999999,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Biểu diễn từ bằng ngữ cảnh của nó\\n• Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\\n“You shall know a word by the company it keeps”\\n(J. R. Firth 1957: 11)\\n• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\\n• Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó\"]}",
+        "new_tokens": 150,
+        "input_tokens": 420,
+        "seconds": 16.81914708799991,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Biểu diễn từ bằng ngữ cảnh của nó\n• Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\n“You shall know a word by the company it keeps”\n(J. R. Firth 1957: 11)\n• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\n• Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+        "new_tokens": 58,
+        "input_tokens": 558,
+        "seconds": 6.597344317000079,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+        "new_tokens": 58,
+        "input_tokens": 558,
+        "seconds": 6.597344317000079,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Biểu diễn từ bằng ngữ cảnh của nó\\n• Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\\n“You shall know a word by the company it keeps”\\n(J. R. Firth 1957: 11)\\n• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\\n• Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó\"]}",
+        "new_tokens": 150,
+        "input_tokens": 420,
+        "seconds": 16.36968874099989,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Biểu diễn từ bằng ngữ cảnh của nó\n• Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\n“You shall know a word by the company it keeps”\n(J. R. Firth 1957: 11)\n• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\n• Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+        "new_tokens": 58,
+        "input_tokens": 558,
+        "seconds": 6.953728639000019,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+        "new_tokens": 58,
+        "input_tokens": 558,
+        "seconds": 6.953728639000019,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

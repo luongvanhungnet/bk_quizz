@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-05-final-check",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nMCQ:\n{\"question\": \"Trong mô hình đồ thị xác suất, cạnh có hướng và cạnh vô hướng có ý nghĩa gì?\", \"choices\": [\"Cạnh có hướng thể hiện sự phụ thuộc giữa các biến, còn cạnh vô hướng thể hiện sự độc lập giữa các biến.\", \"Cạnh có hướng biểu thị mối quan hệ nhân quả giữa các biến, còn cạnh vô hướng biểu thị mối quan hệ tương hỗ giữa các biến.\", \"Cạnh có hướng biểu thị sự tương quan giữa các biến, còn cạnh vô hướng biểu thị sự liên kết giữa các biến.\", \"Cạnh có hướng đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến và tuân theo một chiều. Cạnh vô hướng không có chiều trên các cạnh.\"], \"explanation\": \"Đáp án đúng nêu rõ ý nghĩa của cạnh có hướng và cạnh vô hướng trong mô hình đồ thị xác suất mà không suy diễn quan hệ nhân quả. Các đáp án sai đều đưa ra các diễn giải không chính xác hoặc trùng nghĩa với nhau, không phản ánh đúng nội dung trong nguồn.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 4 trùng nghĩa với nội dung trong nguồn, nhưng không phải là đáp án đúng theo mục tiêu bài kiểm tra. Mục tiêu là phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng, không suy diễn quan hệ nhân quả. Đáp án 4 vẫn còn mang ý nghĩa về 'chiều' của cạnh, nhưng không rõ ràng phân biệt giữa 'phụ thuộc có điều kiện' và 'không có chiều'.\",\n    \"Đáp án 2 suy diễn quan hệ nhân quả, điều này không được phép theo yêu cầu của mục tiêu.\"\n  ],\n  \"suggestion\": \"Đáp án đúng cần nêu rõ: Cạnh có hướng biểu thị mối quan hệ phụ thuộc có điều kiện giữa hai biến, còn cạnh vô hướng không có chiều. Đáp án phải tránh suy diễn quan hệ nhân quả và phải phân biệt rõ ràng giữa hai loại cạnh dựa trên nội dung trong nguồn.\"\n}\n```",
+  "input_tokens": 570,
+  "new_tokens": 219,
+  "hit_token_cap": false,
+  "seconds": 25.022263870999723
+}

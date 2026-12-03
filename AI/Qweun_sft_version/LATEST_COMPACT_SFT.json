@@ -1,0 +1,26 @@
+{
+  "workspace": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\compact_quiz_seed50_v3_20261030",
+  "export": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\compact_quiz_seed50_v3_20261030\\exports\\codex_reviewed_v2",
+  "samples": 50,
+  "splits": {
+    "train": 40,
+    "test": 5,
+    "validation": 5
+  },
+  "review_origin": "Codex source-based author review",
+  "human_verified": false,
+  "expert_verified": false,
+  "quantified_cognitive_plan_coverage": false,
+  "tokenizer_preflight_pass": true,
+  "max_tokens": 711,
+  "training_started": false,
+  "student_improvement_measured": false,
+  "stage_200": {
+    "work_orders": 150,
+    "new_examples_generated": 0
+  },
+  "stage_1000": {
+    "work_orders_from_seed50": 950,
+    "new_examples_generated": 0
+  }
+}

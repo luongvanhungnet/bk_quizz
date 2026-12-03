@@ -1,0 +1,5 @@
+{
+  "initial": "{\"pass\":false,\"issues\":[\"xác suất tổng quát\" không được đề cập trong nguồn và không hợp lý như distractor\",\"xác suất tiên nghiệm\" là P(𝜃), không phải P(D|𝜃)\"],\"suggestion\":\"Đáp án đúng là 'likelihood'. Các distractor cần phản ánh các khái niệm liên quan nhưng sai, ví dụ: 'xác suất tiên nghiệm' (đúng cho P(𝜃)), 'xác suất hậu nghiệm' (đúng cho P(𝜃|D)), và 'xác suất tổng quát' (không chính xác và không hợp lý).\"}",
+  "final": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'likelihood' là đúng, nhưng không phải là lựa chọn duy nhất đúng. Câu hỏi yêu cầu nhận biết định nghĩa, nên cần đảm bảo chỉ có một đáp án đúng.\"\n  ],\n  \"suggestion\": \"Câu hỏi cần được điều chỉnh để đảm bảo chỉ có một đáp án đúng. Ví dụ, có thể loại bỏ 'xác suất tổng quát' và giữ lại 'likelihood' như đáp án đúng duy nhất.\"\n}\n```",
+  "host_filter": false
+}

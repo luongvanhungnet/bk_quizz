@@ -1,0 +1,8 @@
+{
+  "stage": "after generation began, before condition mapping unmask",
+  "date": "2026-11-02",
+  "reason": "Two pages per PDF may remain correlated; add three-document sensitivity sign-flip while preserving planned six-page primary analysis.",
+  "primary_analysis_unchanged": true,
+  "minimum_two_sided_document_p": 0.25,
+  "independent_expert_review": false
+}

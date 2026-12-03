@@ -1,0 +1,39 @@
+{
+  "status": "completed_memorization_diagnostic_only",
+  "train": {
+    "train_runtime": 155.0982,
+    "train_samples_per_second": 0.619,
+    "train_steps_per_second": 0.619,
+    "total_flos": 226833732993024.0,
+    "train_loss": 0.2815448439866562,
+    "epoch": 12.0
+  },
+  "initial_validation": {
+    "initial_validation_loss": 2.464601516723633,
+    "initial_validation_model_preparation_time": 0.0051,
+    "initial_validation_runtime": 5.2296,
+    "initial_validation_samples_per_second": 1.53,
+    "initial_validation_steps_per_second": 1.53
+  },
+  "validation": {
+    "validation_loss": 0.000115113245556131,
+    "validation_model_preparation_time": 0.0051,
+    "validation_runtime": 4.5016,
+    "validation_samples_per_second": 1.777,
+    "validation_steps_per_second": 1.777,
+    "epoch": 12.0
+  },
+  "test": {
+    "test_loss": 0.000115113245556131,
+    "test_model_preparation_time": 0.0051,
+    "test_runtime": 4.5124,
+    "test_samples_per_second": 1.773,
+    "test_steps_per_second": 1.773,
+    "epoch": 12.0
+  },
+  "global_step": 96,
+  "best_checkpoint": null,
+  "semantic_improvement_measured": false,
+  "training_variant": "smoke8_same_examples_not_heldout",
+  "test_used_for_selection": false
+}

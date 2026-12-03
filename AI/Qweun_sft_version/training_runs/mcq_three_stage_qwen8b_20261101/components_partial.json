@@ -1,0 +1,194 @@
+{
+  "control|R200-187": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal the key. Explanation states the source fact supporting the key."
+  },
+  "candidate|R200-187": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal the key. Explanation is a meta-level claim that the question is supported; it does not explain why the given answer is correct."
+  },
+  "control|R200-188": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal the key. Explanation states the source fact supporting the key."
+  },
+  "candidate|R200-188": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal the key. Explanation is a meta-level claim that the question is supported; it does not explain why the given answer is correct."
+  },
+  "control|R200-189": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal the key. Explanation states the source fact supporting the key."
+  },
+  "candidate|R200-189": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal the key. Explanation is a meta-level claim that the question is supported; it does not explain why the given answer is correct."
+  },
+  "control|R200-190": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal the key. Explanation states the source fact supporting the key."
+  },
+  "candidate|R200-190": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal the key. Explanation is a meta-level claim that the question is supported; it does not explain why the given answer is correct."
+  },
+  "control|R200-191": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal the key. Explanation states the source fact supporting the key."
+  },
+  "candidate|R200-191": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal the key. Explanation is a meta-level claim that the question is supported; it does not explain why the given answer is correct."
+  },
+  "control|R200-192": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal the key. Explanation states the source fact supporting the key."
+  },
+  "candidate|R200-192": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal the key. Explanation is a meta-level claim that the question is supported; it does not explain why the given answer is correct."
+  },
+  "control|R200-193": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-193": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-194": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-194": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-197": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-197": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-198": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-198": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-199": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-199": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-200": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-200": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-201": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Question does not reveal which option is correct. Explanation states the source fact supporting the answer."
+  },
+  "candidate|R200-201": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Question does not reveal which option is correct. Explanation only asserts that the question is source-supported; it does not state why the target answer is correct."
+  },
+  "control|R200-202": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Stem does not explicitly disclose the key. Explanation gives a source-supported account of the key."
+  },
+  "candidate|R200-202": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Stem does not explicitly disclose the key. Explanation is a general claim of support, without explaining the answer fact."
+  },
+  "control|R200-203": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Stem does not explicitly disclose the key. Explanation gives a source-supported account of the key."
+  },
+  "candidate|R200-203": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": false,
+    "reason": "Stem does not explicitly disclose the key. Explanation is a general claim of support, without explaining the answer fact."
+  },
+  "control|R200-204": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Stem does not explicitly disclose the key. Explanation gives a source-supported account of the key."
+  },
+  "control|R200-207": {
+    "question_not_revealed": true,
+    "explanation_supported": true,
+    "explanation_answers_why": true,
+    "reason": "Stem does not explicitly disclose the key. Explanation gives a source-supported account of the key."
+  }
+}

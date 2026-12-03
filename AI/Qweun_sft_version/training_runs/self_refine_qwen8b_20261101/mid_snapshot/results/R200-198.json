@@ -1,0 +1,99 @@
+{
+  "id": "R200-198",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 240,
+        "seconds": 5.585116751999976,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"• Nhưng hai từ này biểu diễn trực giao, độtương đồng bằng 0!\"]}",
+        "new_tokens": 33,
+        "input_tokens": 387,
+        "seconds": 3.7541419859999223,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "• Nhưng hai từ này biểu diễn trực giao, độtương đồng bằng 0!"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 401,
+        "seconds": 5.492916405999949,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 401,
+        "seconds": 5.492916405999949,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"• Nhưng hai từ này biểu diễn trực giao, độtương đồng bằng 0!\"]}",
+        "new_tokens": 33,
+        "input_tokens": 387,
+        "seconds": 3.863611543999923,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "• Nhưng hai từ này biểu diễn trực giao, độtương đồng bằng 0!"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 401,
+        "seconds": 5.1237467230000675,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 401,
+        "seconds": 5.1237467230000675,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

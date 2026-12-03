@@ -1,0 +1,72 @@
+[
+  {
+    "id": "IT10-01",
+    "source_id": "KG-C01",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện ý nghĩa xác suất tiên nghiệm P(theta)."
+  },
+  {
+    "id": "IT10-02",
+    "source_id": "KG-C01",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện ý nghĩa likelihood P(D|theta)."
+  },
+  {
+    "id": "IT10-03",
+    "source_id": "KG-C02",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+  },
+  {
+    "id": "IT10-04",
+    "source_id": "KG-C01",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+  },
+  {
+    "id": "IT10-05",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả."
+  },
+  {
+    "id": "IT10-06",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn."
+  },
+  {
+    "id": "IT10-07",
+    "source_id": "KG-C01",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi."
+  },
+  {
+    "id": "IT10-08",
+    "source_id": "KG-C02",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn."
+  },
+  {
+    "id": "IT10-09",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L4",
+    "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+  },
+  {
+    "id": "IT10-10",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L5",
+    "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+  }
+]

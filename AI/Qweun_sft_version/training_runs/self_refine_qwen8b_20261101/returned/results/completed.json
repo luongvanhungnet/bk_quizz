@@ -1,0 +1,13 @@
+{
+  "status": "generated_awaiting_independent_source_review",
+  "total": 30,
+  "rounds": 2,
+  "config_sha256": "80052e2e3af50b5010417aef6fbc902100b3a0018971d0a7cadf5f9494ebea44",
+  "stages": {
+    "round-0.json": "90d5ee640c456a0a463a55be0964b592449b81061cba4a34a4ee86941bdf6ce1",
+    "round-1.json": "46b18755a4ff133ea6e8db9db6981205c422a3fd31dc452e833cb1d0cc9f457b",
+    "round-2.json": "df3bbb4f658fbf1830d351b6d7ed59f657704f3149b1c9f398166d546cc16765"
+  },
+  "self_verdict_is_not_evaluation": true,
+  "serving_changed": false
+}

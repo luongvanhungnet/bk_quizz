@@ -1,0 +1,24 @@
+{
+  "id": "IT10-10",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-10",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L5",
+    "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+  },
+  "raw": "{\n  \"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, đồng thời đáp ứng cả mô hình biến ẩn và mô hình Bayes, cần thực hiện điều gì?\",\n  \"answer\": \"Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình\",\n  \"distractors\": [\n    \"Chỉ cần thêm một biến ẩn mà không cần prior cho tham số\",\n    \"Chỉ cần xác định prior cho các tham số mà không cần thêm biến ẩn\",\n    \"Không cần thay đổi gì vì mô hình hiện tại đã đáp ứng cả hai điều kiện\"\n  ],\n  \"explanation\": \"Đáp án đúng là 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình' vì theo nguồn, mô hình biến ẩn yêu cầu có ít nhất một biến ẩn (biểu diễn bằng màu trắng) và mô hình Bayes yêu cầu có prior trên các tham số mô hình. Việc thêm biến ẩn và xác định prior là điều kiện cần để đáp ứng cả hai yêu cầu.\"\n}",
+  "quiz": {
+    "question": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, đồng thời đáp ứng cả mô hình biến ẩn và mô hình Bayes, cần thực hiện điều gì?",
+    "answer": "Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình",
+    "distractors": [
+      "Chỉ cần thêm một biến ẩn mà không cần prior cho tham số",
+      "Chỉ cần xác định prior cho các tham số mà không cần thêm biến ẩn",
+      "Không cần thay đổi gì vì mô hình hiện tại đã đáp ứng cả hai điều kiện"
+    ],
+    "explanation": "Đáp án đúng là 'Thêm ít nhất một biến ẩn và xác định prior cho các tham số mô hình' vì theo nguồn, mô hình biến ẩn yêu cầu có ít nhất một biến ẩn (biểu diễn bằng màu trắng) và mô hình Bayes yêu cầu có prior trên các tham số mô hình. Việc thêm biến ẩn và xác định prior là điều kiện cần để đáp ứng cả hai yêu cầu."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

@@ -1,0 +1,105 @@
+{
+  "id": "R200-191",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 289,
+        "seconds": 5.7002608880000025,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Câu trả lời không có căn cứ trực tiếp từ tài liệu\",\"Đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Mỗi đỉnh đại diện cho một biến ngẫu nhiên, màu xám biểu diễn biến quan sát được, màu trắng biểu diễn biến ẩn\"]}",
+        "new_tokens": 67,
+        "input_tokens": 432,
+        "seconds": 7.999851314999887,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Câu trả lời không có căn cứ trực tiếp từ tài liệu",
+              "Đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Mỗi đỉnh đại diện cho một biến ngẫu nhiên, màu xám biểu diễn biến quan sát được, màu trắng biểu diễn biến ẩn"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 483,
+        "seconds": 5.461385644999837,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 483,
+        "seconds": 5.461385644999837,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Câu trả lời không có căn cứ trực tiếp từ tài liệu\",\"Đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Mỗi đỉnh đại diện cho một biến ngẫu nhiên, màu xám biểu diễn biến quan sát được, màu trắng biểu diễn biến ẩn\"]}",
+        "new_tokens": 67,
+        "input_tokens": 432,
+        "seconds": 7.741492668999854,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Câu trả lời không có căn cứ trực tiếp từ tài liệu",
+              "Đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Mỗi đỉnh đại diện cho một biến ngẫu nhiên, màu xám biểu diễn biến quan sát được, màu trắng biểu diễn biến ẩn"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 483,
+        "seconds": 5.392209940000157,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 483,
+        "seconds": 5.392209940000157,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

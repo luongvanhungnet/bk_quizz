@@ -1,0 +1,99 @@
+{
+  "id": "R200-197",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 156,
+        "seconds": 5.719932163000067,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"• Độdài vector bằng sốtừtrong từđiển\"]}",
+        "new_tokens": 29,
+        "input_tokens": 300,
+        "seconds": 3.3137178609999864,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "• Độdài vector bằng sốtừtrong từđiển"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 311,
+        "seconds": 6.188312465000081,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 311,
+        "seconds": 6.188312465000081,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"• Độdài vector bằng sốtừtrong từđiển\"]}",
+        "new_tokens": 29,
+        "input_tokens": 300,
+        "seconds": 3.2649441480000405,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "• Độdài vector bằng sốtừtrong từđiển"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 311,
+        "seconds": 5.461969457999885,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 311,
+        "seconds": 5.461969457999885,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

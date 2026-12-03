@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from typing import Protocol, Sequence
 
 import pymupdf
+from app.services.pdf_text_spacing import spaced_line
 
 MATH_FONT = re.compile(r"math|symbol|cambria|stix|cmr|cmsy", re.IGNORECASE)
 MATH_SIGNAL = re.compile(r"[=∫∑√∞≈≤≥]|\\(?:int|sum|frac)|[_^]|\bZ\b")
@@ -47,13 +48,15 @@ class PdfMathExtractor:
         self._vision = vision
 
     def extract(self, page: pymupdf.Page, page_number: int, document_id: str | None = None) -> PdfPageMathResult:
-        layout = page.get_text("dict", sort=True)
+        layout = page.get_text("rawdict", sort=True)
         lines: list[dict[str, object]] = []
         for block in layout.get("blocks", []):
             if block.get("type") != 0:
                 continue
             for line in block.get("lines", []):
                 spans = line.get("spans", [])
+                for span in spans:
+                    span["text"] = "".join(char["c"] for char in span.get("chars", []))
                 text = "".join(str(span.get("text", "")) for span in spans).strip()
                 if not text:
                     continue
@@ -61,8 +64,9 @@ class PdfMathExtractor:
                 styled = any(MATH_FONT.search(str(span.get("font", ""))) for span in spans)
                 is_math = styled or bool(MATH_SIGNAL.search(text))
                 local_latex = reconstruct_math_spans(spans) if is_math and "Z" not in text else None
-                lines.append({"text": text, "bbox": bbox, "is_math": is_math, "local": local_latex})
-        raw_text = "\n".join(str(item["text"]) for item in lines).strip()
+                readable = spaced_line(spans, line.get("dir", (1, 0))).strip()
+                lines.append({"text": readable, "raw": text, "bbox": bbox, "is_math": is_math, "local": local_latex})
+        raw_text = "\n".join(str(item["raw"]) for item in lines).strip()
         candidates = [item for item in lines if item["is_math"] and item["local"] is None]
         local_formula_count = sum(bool(item["local"]) for item in lines)
         if not candidates:

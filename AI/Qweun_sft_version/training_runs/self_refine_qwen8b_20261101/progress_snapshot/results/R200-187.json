@@ -1,0 +1,99 @@
+{
+  "id": "R200-187",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}}",
+        "new_tokens": 68,
+        "input_tokens": 296,
+        "seconds": 9.05855274999999,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": false
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"• Sự không chắc chắn của chúng ta về𝜃 trước khi quan sát dữ liệu.\"]}",
+        "new_tokens": 32,
+        "input_tokens": 465,
+        "seconds": 3.5814945229999466,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "• Sự không chắc chắn của chúng ta về𝜃 trước khi quan sát dữ liệu."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}",
+        "new_tokens": 68,
+        "input_tokens": 479,
+        "seconds": 8.053992395000023,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}",
+        "new_tokens": 68,
+        "input_tokens": 479,
+        "seconds": 8.053992395000023,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"• Sự không chắc chắn của chúng ta về𝜃 trước khi quan sát dữ liệu.\"]}",
+        "new_tokens": 32,
+        "input_tokens": 464,
+        "seconds": 3.644067932000098,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "• Sự không chắc chắn của chúng ta về𝜃 trước khi quan sát dữ liệu."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}",
+        "new_tokens": 68,
+        "input_tokens": 478,
+        "seconds": 8.056878067999833,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}",
+        "new_tokens": 68,
+        "input_tokens": 478,
+        "seconds": 8.056878067999833,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

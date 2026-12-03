@@ -1,0 +1,49 @@
+{
+  "id": "AB-08",
+  "chunk_id": "KG-C02",
+  "batch_seconds": 62.88780936500007,
+  "arm_order": [
+    "text_graph_auto",
+    "graph_auto",
+    "graph_reviewed",
+    "text"
+  ],
+  "outputs": {
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo mô hình PGM, số lượng đỉnh là bao nhiêu?\",\"answer\":\"27\",\"distractors\":[\"30\",\"45\",\"60\"]}",
+      "input_tokens": 445,
+      "new_tokens": 38,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "88fb77d8c8846414efbc4554a5fe79f92a214cb4b9822bd3339d378fb861b1dc",
+      "context_sha256": "d4ee7dd7f63bc00dc278f9599cb5b41ba90a13c5921d9ad6279c4d3ff480aaab"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này. \\n\\nA. 10 \\nB. 12 \\nC. 14 \\nD. 16 \\n\\nMột số người đã chọn các đáp án khác, nhưng không có thông tin chính xác về số lượng đỉnh trong mô hình PGM bệnh viện. \\n\\nVui lòng chọn một đáp án đúng nhất.\" , \"answer\":\"C\", \"distractors\":[\"A\", \"B\", \"D\"]}",
+      "input_tokens": 270,
+      "new_tokens": 119,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "bef13386239c729c6aab7ac32ca5704e48f7fe26dec38834fc098be6a3b3debe",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này. \\n\\nA. 10 \\nB. 12 \\nC. 14 \\nD. 16 \\n\\nMột số người đã chọn các đáp án khác, nhưng không có thông tin chính xác về số lượng đỉnh trong mô hình PGM bệnh viện. \\n\\nVui lòng chọn một đáp án đúng nhất.\" , \"answer\":\"C\", \"distractors\":[\"A\", \"B\", \"D\"]}",
+      "input_tokens": 270,
+      "new_tokens": 119,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "bef13386239c729c6aab7ac32ca5704e48f7fe26dec38834fc098be6a3b3debe",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    },
+    "text": {
+      "raw": "{\"question\":\"Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.\",\"answer\":\"30\",\"distractors\":[\"15\",\"20\",\"35\"]}",
+      "input_tokens": 290,
+      "new_tokens": 44,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "ef3f2684f1195ac691e28c400bb0be52b9c70dca14ac2702e4f318e168068429",
+      "context_sha256": "6545dbaaaee29dc0dd6ddd818de1f1f65bef29227ff2449909730789ef66b17d"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "checkpoint": "results/lr5e5/checkpoint-25",
+  "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+  "review_sha256": "b7acd9fe41c234fd27bebff94428d13a58423fbd593ee1aa791e6bef1970fa3a",
+  "semantic_pass": 3,
+  "correct_quizzes": 3,
+  "core_correct_quizzes": 3,
+  "correct_refusals": 0,
+  "total": 20,
+  "candidates": [
+    {
+      "checkpoint": "results/lr5e5/checkpoint-25",
+      "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+      "review_sha256": "b7acd9fe41c234fd27bebff94428d13a58423fbd593ee1aa791e6bef1970fa3a",
+      "semantic_pass": 3,
+      "correct_quizzes": 3,
+      "core_correct_quizzes": 3,
+      "correct_refusals": 0,
+      "total": 20
+    },
+    {
+      "checkpoint": "results/lr5e5/checkpoint-50",
+      "adapter_sha256": "c7a08930b6a63dc9ee1d9fef164db8d4c2313fea2aeff228fb80b3394d907a8e",
+      "review_sha256": "83fd9b121e8803dc81777936b7c461a5591274abf814f8f560f67206803ff8db",
+      "semantic_pass": 2,
+      "correct_quizzes": 2,
+      "core_correct_quizzes": 3,
+      "correct_refusals": 0,
+      "total": 20
+    },
+    {
+      "checkpoint": "results/lr2e5/checkpoint-50",
+      "adapter_sha256": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+      "review_sha256": "636d3a580fcd69fc9b45b31cf19a2ff28228a67ce392b4c7b1e539f52ef462f0",
+      "semantic_pass": 1,
+      "correct_quizzes": 1,
+      "core_correct_quizzes": 3,
+      "correct_refusals": 0,
+      "total": 20
+    },
+    {
+      "checkpoint": "results/lr2e5/checkpoint-25",
+      "adapter_sha256": "a0fc23c97a55fbd195b7061bc19f55db60697ee41eb9d4bfd0088ba33608351d",
+      "review_sha256": "65a3f5d22a23f9da87c7908e641cdd4613cfa3fcb864026df53cd2ebc31e60cf",
+      "semantic_pass": 0,
+      "correct_quizzes": 0,
+      "core_correct_quizzes": 2,
+      "correct_refusals": 0,
+      "total": 20
+    }
+  ],
+  "test_used_for_selection": false,
+  "selection_protocol": "All validation outputs source-reviewed; total semantic pass, quiz pass, earlier step, smaller LR",
+  "human_verified": false,
+  "expert_verified": false,
+  "dataset_manifest_sha256": "ce66d0154215b6365b0347d1721257e99bd28ef1a8047bd9f9d33bb02c6145e0"
+}

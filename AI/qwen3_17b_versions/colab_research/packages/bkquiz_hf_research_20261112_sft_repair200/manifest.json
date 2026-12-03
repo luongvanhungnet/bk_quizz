@@ -1,0 +1,21 @@
+{
+  "base_model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "included_variants": [
+    "base",
+    "sft_repair200"
+  ],
+  "files": {
+    "adapters/sft_repair200/adapter_config.json": "d6d90c7881e80d8ce06a173ec1bbdff3886aedf76132f52eeb03fa5c9a2f7c2f",
+    "adapters/sft_repair200/adapter_model.safetensors": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+    "colab_bootstrap.py": "9ecf8b719158942a2e1fc41980587b8150f00d704e1795938db30f99abaa06a1",
+    "minimal_quiz.py": "f8399b278a58b784b34e187451308f20a5778b93e3b8ee2edbb8b82fb5f9662b",
+    "registry-snapshot.json": "7624cb46dee85ca65bc0a9f3443a80de613efa4b9951d0d21c559af4fa2c938e",
+    "requests/adapter-probe.json": "51b8939ee4da77407f2e2b2b09d7b0793cc0045d1b47ed09366f1f755c53433a",
+    "requirements-colab.txt": "03f908239e342c0468fc7e2216054365ca86d611f2fd81b6f0ad32f163be3170",
+    "research_worker.py": "74bf645c789ba0e1ec82496038f4c9c3235b9cd32254d9e1081a5a6eb23fb8dd",
+    "setup_environment.py": "b98c1c4479fb57f58819e8171bfe188a8e499c7c09a8302cf0f54c30a9f75554"
+  },
+  "scope": "single-request research deployment probe; not a quality benchmark",
+  "training": false
+}

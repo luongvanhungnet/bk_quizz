@@ -1,0 +1,107 @@
+{
+  "id": "R200-204",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+        "new_tokens": 48,
+        "input_tokens": 252,
+        "seconds": 5.782076467000024,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Đáp án không nhất thiết đúng về nghĩa\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Lớp input: mã hóa one-hot của\\n• từtrung tâm.\\n• Hàng thứk của ma trận WVxN\\nlà véctơ trung tâm biểu diễn từ\\nthứk.\\n• Cột thứk của ma trận W’NxV là\\nvéctơ ngữcảnh của từ thứk\\ntrong V. Chú ý mỗi từ được\\nbiểu diễn bới 2 véctơ, cả hai\\nđều khởi tạo ngẫu nhiên.\"]}",
+        "new_tokens": 150,
+        "input_tokens": 394,
+        "seconds": 15.96822976899989,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Đáp án không nhất thiết đúng về nghĩa",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Lớp input: mã hóa one-hot của\n• từtrung tâm.\n• Hàng thứk của ma trận WVxN\nlà véctơ trung tâm biểu diễn từ\nthứk.\n• Cột thứk của ma trận W’NxV là\nvéctơ ngữcảnh của từ thứk\ntrong V. Chú ý mỗi từ được\nbiểu diễn bới 2 véctơ, cả hai\nđều khởi tạo ngẫu nhiên."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+        "new_tokens": 48,
+        "input_tokens": 535,
+        "seconds": 5.3446068620000915,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+        "new_tokens": 48,
+        "input_tokens": 535,
+        "seconds": 5.3446068620000915,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Đáp án không nhất thiết đúng về nghĩa\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Lớp input: mã hóa one-hot của\\n• từtrung tâm.\\n• Hàng thứk của ma trận WVxN\\nlà véctơ trung tâm biểu diễn từ\\nthứk.\\n• Cột thứk của ma trận W’NxV là\\nvéctơ ngữcảnh của từ thứk\\ntrong V. Chú ý mỗi từ được\\nbiểu diễn bới 2 véctơ, cả hai\\nđều khởi tạo ngẫu nhiên.\"]}",
+        "new_tokens": 150,
+        "input_tokens": 394,
+        "seconds": 16.719427904999975,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Đáp án không nhất thiết đúng về nghĩa",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Lớp input: mã hóa one-hot của\n• từtrung tâm.\n• Hàng thứk của ma trận WVxN\nlà véctơ trung tâm biểu diễn từ\nthứk.\n• Cột thứk của ma trận W’NxV là\nvéctơ ngữcảnh của từ thứk\ntrong V. Chú ý mỗi từ được\nbiểu diễn bới 2 véctơ, cả hai\nđều khởi tạo ngẫu nhiên."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+        "new_tokens": 48,
+        "input_tokens": 535,
+        "seconds": 5.441355328999862,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+        "new_tokens": 48,
+        "input_tokens": 535,
+        "seconds": 5.441355328999862,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

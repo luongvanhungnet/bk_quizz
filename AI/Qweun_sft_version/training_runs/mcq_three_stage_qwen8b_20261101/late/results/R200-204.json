@@ -1,0 +1,37 @@
+{
+  "id": "R200-204",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"explanation\":\"Lớp input của skip-gram mã hóa one-hot cho từ trung tâm vì nó là từ được tập trung vào trong quá trình học, và được biểu diễn dưới dạng one-hot vector để làm đầu vào cho mô hình.\",\"evidence\":[\"Word2vec: The skip-gram model\\n• Lớp input: mã hóa one-hot của\\n• Hàng thứk của ma trận WVxN\\nlà véctơ trung tâm biểu diễn từ\\nthứk.\"],\"distractors\":[\"Từ xung quanh\",\"Từ trong từ điển\",\"Từ ngữ cảnh\"]}",
+      "seconds": 15.695477442000083,
+      "new_tokens": 147,
+      "input_tokens": 325,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\"}",
+      "seconds": 2.5724793019999197,
+      "new_tokens": 22,
+      "input_tokens": 282,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.\",\"evidence\":[\"• Lớp input: mã hóa one-hot của\\n\\từtrung tâm.\"],\"reason\":\"Nguồn trực tiếp xác nhận lớp input của skip-gram mã hóa one-hot cho từ trung tâm.\"}",
+      "seconds": 8.973367912999947,
+      "new_tokens": 78,
+      "input_tokens": 382,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\", \"answer\": \"Từ trung tâm.\", \"distractors\": [\"Từ xung quanh\", \"Từ trong từ điển\", \"Từ ngữ cảnh\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "status": "INVALID_VERIFICATION",
+  "detail": "Evidence not found in original source",
+  "model_calls": 3,
+  "candidate_raw": "null",
+  "accepted_raw": "null"
+}

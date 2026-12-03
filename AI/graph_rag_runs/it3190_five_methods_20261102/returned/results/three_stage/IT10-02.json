@@ -1,0 +1,24 @@
+{
+  "id": "IT10-02",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-02",
+    "source_id": "KG-C01",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện ý nghĩa likelihood P(D|theta)."
+  },
+  "raw": "{\n  \"question\": \"Ý nghĩa của P(D|theta) là gì?\",\n  \"answer\": \"P(D|theta) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta.\",\n  \"distractors\": [\n    \"P(D|theta) là xác suất tiên nghiệm của biến theta trước khi quan sát dữ liệu.\",\n    \"P(D|theta) là xác suất hậu nghiệm của biến theta sau khi quan sát dữ liệu.\",\n    \"P(D|theta) là xác suất để biến theta xuất hiện trong tập dữ liệu D.\"\n  ],\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi định nghĩa trong tài liệu nguồn. P(D|theta) được xác định là xác suất (likelihood) để quan sát dữ liệu D khi biết trước giá trị của tham số theta. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như tiên nghiệm, hậu nghiệm và xác suất xuất hiện của theta trong D.\"\n}",
+  "quiz": {
+    "question": "Ý nghĩa của P(D|theta) là gì?",
+    "answer": "P(D|theta) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta.",
+    "distractors": [
+      "P(D|theta) là xác suất tiên nghiệm của biến theta trước khi quan sát dữ liệu.",
+      "P(D|theta) là xác suất hậu nghiệm của biến theta sau khi quan sát dữ liệu.",
+      "P(D|theta) là xác suất để biến theta xuất hiện trong tập dữ liệu D."
+    ],
+    "explanation": "Câu hỏi và đáp án được hỗ trợ bởi định nghĩa trong tài liệu nguồn. P(D|theta) được xác định là xác suất (likelihood) để quan sát dữ liệu D khi biết trước giá trị của tham số theta. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như tiên nghiệm, hậu nghiệm và xác suất xuất hiện của theta trong D."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

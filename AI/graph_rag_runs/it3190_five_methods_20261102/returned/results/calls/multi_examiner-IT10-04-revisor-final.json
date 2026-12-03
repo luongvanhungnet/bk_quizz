@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-04-revisor-final",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ:\n{\"question\": \"Trong định lý Bayes, khái niệm nào diễn tả xác suất của biến trước khi quan sát dữ liệu?\", \"choices\": [\"Xác suất điều kiện\", \"Hậu nghiệm\", \"Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\", \"Tiên nghiệm\"], \"explanation\": \"Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất sau khi đã quan sát dữ liệu.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'Tiên nghiệm' là đúng, nhưng không rõ ràng và không đầy đủ. Câu hỏi yêu cầu 'khái niệm nào diễn tả xác suất của biến trước khi quan sát dữ liệu', và 'Tiên nghiệm' là khái niệm đó, nhưng cần phải được diễn đạt rõ ràng hơn.\",\n    \"Đáp án 'Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D' là sai, vì đây là định nghĩa của P(D), không phải P(𝜃).\",\n    \"Đáp án 'Xác suất điều kiện' không chính xác, vì đây là thuật ngữ chung và không cụ thể cho P(𝜃).\",\n    \"Đáp án 'Hậu nghiệm' là sai, vì đây là xác suất sau khi quan sát dữ liệu.\"\n  ],\n  \"suggestion\": \"Đáp án đúng là 'Tiên nghiệm', nhưng cần được diễn đạt rõ ràng hơn. Ví dụ: 'Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu'. Các đáp án khác cần được điều chỉnh để tránh nhầm lẫn và đảm bảo tính chính xác.\"\n}\n```",
+  "input_tokens": 454,
+  "new_tokens": 256,
+  "hit_token_cap": false,
+  "seconds": 28.338616645000002
+}

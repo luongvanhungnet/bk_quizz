@@ -1,0 +1,39 @@
+{
+  "id": "R200-207",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình chính được thực thi\",\"Khi hàm được khai báo\",\"Khi chương trình kết thúc\"]}",
+        "new_tokens": 55,
+        "input_tokens": 284,
+        "seconds": 6.680472900000041,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    }
+  ],
+  "pending_critique_1": {
+    "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntốc/chương trình chính) khi chúng được kích hoạt\"]}",
+    "new_tokens": 89,
+    "input_tokens": 433,
+    "seconds": 10.085368193999784,
+    "hit_token_cap": false,
+    "peak_gpu_bytes": 7321383936,
+    "checks": {
+      "schema_valid": true,
+      "quotes_exact": false,
+      "value": {
+        "verdict": "REVISE",
+        "errors": [
+          "Đáp án không có căn cứ trực tiếp từ tài liệu",
+          "Ba đáp án nhiễu không hợp lý"
+        ],
+        "evidence": [
+          "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntốc/chương trình chính) khi chúng được kích hoạt"
+        ]
+      }
+    }
+  }
+}

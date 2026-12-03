@@ -1,0 +1,8 @@
+{
+  "chunks": 6,
+  "relations": 24,
+  "evidence_valid": 23,
+  "semantic_review": "pending",
+  "config_sha256": "cd07f67b6bc9102d76567a783999b1a18eb6d18df2034df405c70d6e16343530",
+  "relations_sha256": "c63169c51923b59a61af796476c3ebb4d105b9610be72d459377948bad07b1e3"
+}

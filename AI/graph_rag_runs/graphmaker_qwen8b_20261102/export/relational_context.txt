@@ -1,0 +1,19 @@
+[KG-C01-R01; IT3190; PDF p274] 𝑃(𝜃) — Là một đại lượng được mô tả trực tiếp trong định lý Bayes. → xác suất tiên nghiệm
+[KG-C01-R02; IT3190; PDF p274] 𝑃(𝐷) — Là một đại lượng được mô tả trực tiếp trong định lý Bayes. → xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D
+[KG-C01-R03; IT3190; PDF p274] 𝑃(𝐷|𝜃) — Là một đại lượng được mô tả trực tiếp trong định lý Bayes. → xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃
+[KG-C01-R04; IT3190; PDF p274] 𝑃(𝜃|𝐷) — Là một đại lượng được mô tả trực tiếp trong định lý Bayes. → xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D
+[KG-C02-R01; IT3190; PDF p278] Mô hình đồ thị xác suất (PGM) — Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. → đỉnh
+[KG-C02-R02; IT3190; PDF p278] Mô hình đồ thị xác suất (PGM) — Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. → cạnh
+[KG-C02-R03; IT3190; PDF p278] Mô hình đồ thị xác suất (PGM) — Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. → biến quan sát được
+[KG-C02-R04; IT3190; PDF p278] Mô hình đồ thị xác suất (PGM) — Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. → biến ẩn
+[KG-C03-R01; IT4653; PDF p480] Ngữ nghĩa phân tán — Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. → Từ
+[KG-C04-R02; IT4653; PDF p483] Word2vec — Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. → tập lớn nhiều văn bản
+[KG-C04-R04; IT4653; PDF p483] Word2vec — Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. → véctơ biểu diễn
+[KG-C05-R01; IT3323; PDF p288] Bản hoạt động — Bản hoạt động chứa giá trị trả về của hàm. → Giá trị trả về của hàm
+[KG-C05-R02; IT3323; PDF p288] Bản hoạt động — Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. → Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới
+[KG-C05-R03; IT3323; PDF p288] Bản hoạt động — Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. → Địa chỉ lệnh quay về khi kết thúc chương trình con
+[KG-C05-R04; IT3323; PDF p288] Bản hoạt động — Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. → Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài
+[KG-C06-R01; IT3323; PDF p290] RV — RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm → Giá trị trả về
+[KG-C06-R02; IT3323; PDF p290] DL — DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi → Ngữ cảnh
+[KG-C06-R03; IT3323; PDF p290] RA — RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc → Lệnh tiếp theo
+[KG-C06-R04; IT3323; PDF p290] SL — SL là đại lượng sử dụng để truy nhập các biến phi cục bộ → Biến phi cục bộ

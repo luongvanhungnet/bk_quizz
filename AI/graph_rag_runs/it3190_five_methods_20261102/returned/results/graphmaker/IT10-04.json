@@ -1,0 +1,24 @@
+{
+  "id": "IT10-04",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-04",
+    "source_id": "KG-C01",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+  },
+  "raw": "{\"question\":\"Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến trước khi quan sát dữ liệu?\",\"answer\":\"P(𝜃)\",\"distractors\":[\"P(D|𝜃)\",\"P(D)\",\"P(𝜃|D)\"],\"explanation\":\"P(𝜃) là xác suất tiên nghiệm của biến 𝜃, tức là xác suất của biến trước khi quan sát dữ liệu.\"}",
+  "quiz": {
+    "question": "Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến trước khi quan sát dữ liệu?",
+    "answer": "P(𝜃)",
+    "distractors": [
+      "P(D|𝜃)",
+      "P(D)",
+      "P(𝜃|D)"
+    ],
+    "explanation": "P(𝜃) là xác suất tiên nghiệm của biến 𝜃, tức là xác suất của biến trước khi quan sát dữ liệu."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

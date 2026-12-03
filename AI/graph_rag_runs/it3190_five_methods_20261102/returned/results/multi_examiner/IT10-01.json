@@ -1,0 +1,24 @@
+{
+  "id": "IT10-01",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-01",
+    "source_id": "KG-C01",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện ý nghĩa xác suất tiên nghiệm P(theta)."
+  },
+  "raw": "{\n  \"question\": \"Trong định lý Bayes, P(𝜃) được gọi là gì?\",\n  \"answer\": \"Xác suất tiên nghiệm\",\n  \"distractors\": [\"Xác suất hậu nghiệm\", \"Xác suất điều kiện\", \"Xác suất tổng quát\"],\n  \"explanation\": \"Theo nguồn, P(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃, thể hiện sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu.\"\n}",
+  "quiz": {
+    "question": "Trong định lý Bayes, P(𝜃) được gọi là gì?",
+    "answer": "Xác suất tiên nghiệm",
+    "distractors": [
+      "Xác suất hậu nghiệm",
+      "Xác suất điều kiện",
+      "Xác suất tổng quát"
+    ],
+    "explanation": "Theo nguồn, P(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃, thể hiện sự không chắc chắn của chúng ta về 𝜃 trước khi quan sát dữ liệu."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

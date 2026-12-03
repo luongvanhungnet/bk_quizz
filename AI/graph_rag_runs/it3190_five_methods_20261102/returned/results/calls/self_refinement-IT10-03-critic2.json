@@ -1,0 +1,18 @@
+{
+  "key": "self_refinement-IT10-03-critic2",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM.\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nMCQ (thứ tự lựa chọn đã xáo, không cho key):\n{\"question\": \"Trong mô hình đồ thị xác suất (PGM), đỉnh màu trắng biểu thị điều gì?\", \"choices\": [\"xác suất tiên nghiệm\", \"biến quan sát được\", \"mối quan hệ phụ thuộc có điều kiện\", \"biến ẩn\"], \"explanation\": \"Theo nguồn, màu trắng biểu diễn biến ẩn trong PGM.\"}"
+    }
+  ],
+  "raw": "{\"pass\":false,\"issues\":[\"Đáp án 'biến ẩn' không chính xác. Theo nguồn, 'màu trắng biểu diễn biến ẩn' là đúng, nhưng đáp án 'biến ẩn' không phải là lựa chọn đúng trong các lựa chọn được đưa ra. Đáp án đúng phải là 'biến ẩn', nhưng nó không được liệt kê trong các lựa chọn. Do đó, câu hỏi không có đáp án đúng trong các lựa chọn được cung cấp.\"],\"suggestion\":\"Cần kiểm tra lại các lựa chọn trong câu hỏi để đảm bảo rằng có một lựa chọn đúng dựa trên nội dung nguồn.\"}",
+  "input_tokens": 429,
+  "new_tokens": 135,
+  "hit_token_cap": false,
+  "seconds": 15.409797690999994
+}

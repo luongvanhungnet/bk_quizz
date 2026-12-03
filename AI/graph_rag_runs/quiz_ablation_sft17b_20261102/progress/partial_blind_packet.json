@@ -1,0 +1,67 @@
+[
+  {
+    "signature": "dc9bb03e00579c59d23ed2d24ac36d0cae9762a4ab400f243573e64220862671",
+    "task_id": "AB-01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu.",
+    "options": {
+      "A": "P(θ) là xác suất tiên nghiệm của biến θ",
+      "B": "P(D|θ) là xác suất tiên nghiệm của biến θ",
+      "C": "P(θ|D) là xác suất hậu nghiệm của biến θ",
+      "D": "P(D) là xác suất tiên nghiệm của biến θ"
+    }
+  },
+  {
+    "signature": "19455e1c783d27883dc1ae6c1ba6aa2466dba52740f1c4d33702000b7d0848d9",
+    "task_id": "AB-01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Theo định lý Bayes, xác định công thức tính P(D|θ) theo các đại lượng đã cho.",
+    "options": {
+      "A": "P(D|θ) = P(θ) * P(D|θ) * P(D)",
+      "B": "P(D|θ) = P(θ) * P(D|θ) * P(D) - 2",
+      "C": "P(D|θ) = P(θ) * P(D|θ) * P(D) - 1",
+      "D": "P(D|θ) = P(θ) * P(D|θ) * P(D) + 1"
+    }
+  },
+  {
+    "signature": "394e0186f9bdfafa05be34ebf438667c07962dadfba4506ca4a5c129e74eed7d",
+    "task_id": "AB-01",
+    "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+    "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+    "question": "Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu?",
+    "options": {
+      "A": "P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+      "B": "P(D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+      "C": "P(θ|D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của θ khi đã quan sát được tập dữ liệu D",
+      "D": "P(D|θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến θ"
+    }
+  },
+  {
+    "signature": "522ad7455127f949b4c402c840399f33ab078168167248821a6936a89691d9fc",
+    "task_id": "AB-06",
+    "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này.",
+    "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+    "question": "Theo mô hình PGM, màu trắng biểu thị điều gì?",
+    "options": {
+      "A": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+      "B": "Có thể là biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+      "C": "Có thể là biến quan sát được được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+      "D": "Có thể là biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất."
+    }
+  },
+  {
+    "signature": "8879798c3845dde353e73158926a75be78898479b31c1e6c59cb3a4177ea672b",
+    "task_id": "AB-06",
+    "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này.",
+    "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+    "question": "Theo mô hình PGM, màu trắng biểu diễn gì?",
+    "options": {
+      "A": "Biến ẩn",
+      "B": "Biến quan sát được",
+      "C": "Màu trắng",
+      "D": "Màu xám"
+    }
+  }
+]

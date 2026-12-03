@@ -1,0 +1,13 @@
+{
+  "tasks": 33,
+  "outputs": 132,
+  "status": "generated_awaiting_source_review",
+  "config_sha256": "3694b0dc82fd602eb44c011d8ed4c093f4fe182546bc48ef3a206ed7d616c4de",
+  "variant_sha256": {
+    "direct_source": "ff7aa4cf9ec27c4b68152e3d59ef6cdef62a7b365cf5078b8a1bcc3c5efad930",
+    "enriched_one_shot": "47b54668a147ded52da49ca219acc2aa75546c55b0dd67273ffe201975ec35c8",
+    "multi_candidate": "5b05f07514285eb35b00a03342a0be6bc05bc40553058638e8c6d3243f8a3b9a",
+    "multi_accepted": "6d9b3dc91c32ac92bb48f4891e9b0ff7b548e02938d187da0463dee5db5136da"
+  },
+  "model_calls": 224
+}

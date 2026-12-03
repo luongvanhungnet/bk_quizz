@@ -10,8 +10,8 @@ describe("QuestionImportModal", () => {
 
     expect(screen.getByRole("heading", { name: "Import câu hỏi từ Excel" })).toBeInTheDocument();
     expect(screen.getByText("SINGLE_CHOICE")).toBeInTheDocument();
-    expect(screen.getByText("MULTIPLE_SELECT")).toBeInTheDocument();
-    expect(screen.getByText("FILL_BLANK")).toBeInTheDocument();
+    expect(screen.queryByText("MULTIPLE_SELECT")).not.toBeInTheDocument();
+    expect(screen.queryByText("FILL_BLANK")).not.toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Tải file Excel mẫu" })).toBeInTheDocument();
   });
 

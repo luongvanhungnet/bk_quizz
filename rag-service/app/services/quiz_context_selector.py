@@ -8,6 +8,7 @@ from app.core.exceptions import ServiceError
 from app.models.document import DocumentChunk
 from app.services.context_builder import BuiltContext, ContextBuilder
 from app.services.hybrid_retrieval import CorpusView, HybridCandidate, tokenize
+from app.services.quiz_context_quality import has_quiz_content
 
 
 @dataclass(frozen=True)
@@ -49,6 +50,7 @@ class QuizContextSelector:
                 "Tài liệu đã sẵn sàng nhưng chỉ mục không chứa đoạn nội dung. "
                 "Vui lòng lập chỉ mục lại tài liệu.",
             )
+        chunks = [chunk for chunk in chunks if has_quiz_content(chunk.text, chunk.heading)]
         useful_chars = len(" ".join(self._normalize(chunk.text) for chunk in chunks))
         if useful_chars < self._min_useful_chars:
             raise ServiceError(

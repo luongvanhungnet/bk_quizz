@@ -1,0 +1,199 @@
+{
+  "id": "R200-214",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"explanation\":\"Theo slide, giá trị trả về luôn nằm ở offset 0 trên frame.\",\"evidence\":[\"Lấy địa chỉ của giá trị trả về của hàm\\nGiá trị trả về luôn nằm ở offset 0 trên frame\\nChỉ cần tính độ sâu giống như với biến hay tham số hình thức\"],\"distractors\":[\"1\",\"-1\",\"2\"]}",
+      "seconds": 11.918491596999957,
+      "new_tokens": 104,
+      "input_tokens": 242,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\"}",
+      "seconds": 2.7504834559999836,
+      "new_tokens": 20,
+      "input_tokens": 199,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và đáp án được xác minh.\",\"evidence\":[\"Lấy địa chỉ của giá trị trả về của hàm\\nGiá trị trả về luôn nằm ở offset 0 trên frame\"],\"reason\":\"Nội dung nguồn khẳng định giá trị trả về nằm ở offset 0, phù hợp với đáp án đã xác minh.\"}",
+      "seconds": 10.206994628000075,
+      "new_tokens": 94,
+      "input_tokens": 297,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"1\", \"2\", \"3\"]}",
+      "seconds": 2.1676273870000387,
+      "new_tokens": 14,
+      "input_tokens": 313,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án 0 được xác nhận trong nội dung nguồn, các lựa chọn khác là nhiễu hợp lý\"}",
+      "seconds": 7.186876094999889,
+      "new_tokens": 64,
+      "input_tokens": 390,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Giá trị trả về nằm ở offset nào trên frame theo slide?\", \"answer\": \"0.\", \"distractors\": [\"1\", \"-1\", \"2\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Giá trị trả về nằm ở offset nào trên frame theo slide?",
+    "options": [
+      {
+        "text": "0.",
+        "correct": true
+      },
+      {
+        "text": "2",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "-1",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Theo slide, giá trị trả về luôn nằm ở offset 0 trên frame.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay\n  tham số hình thức"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay\n  tham số hình thức"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay\n  tham số hình thức"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và đáp án được xác minh.",
+    "evidence": [
+      "Lấy địa chỉ của giá trị trả về của hàm\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+    ],
+    "reason": "Nội dung nguồn khẳng định giá trị trả về nằm ở offset 0, phù hợp với đáp án đã xác minh."
+  },
+  "backend_evidence": [
+    "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+  ],
+  "candidate_raw": "{\"question\": \"Giá trị trả về nằm ở offset nào trên frame theo slide?\", \"answer\": \"0.\", \"distractors\": [\"1\", \"2\", \"3\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Giá trị trả về nằm ở offset nào trên frame theo slide?",
+    "options": [
+      {
+        "text": "0.",
+        "correct": true
+      },
+      {
+        "text": "3",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và đáp án được xác minh.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án 0 được xác nhận trong nội dung nguồn, các lựa chọn khác là nhiễu hợp lý"
+  },
+  "accepted_raw": "{\"question\": \"Giá trị trả về nằm ở offset nào trên frame theo slide?\", \"answer\": \"0.\", \"distractors\": [\"1\", \"2\", \"3\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Giá trị trả về nằm ở offset nào trên frame theo slide?",
+    "options": [
+      {
+        "text": "0.",
+        "correct": true
+      },
+      {
+        "text": "3",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và đáp án được xác minh.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

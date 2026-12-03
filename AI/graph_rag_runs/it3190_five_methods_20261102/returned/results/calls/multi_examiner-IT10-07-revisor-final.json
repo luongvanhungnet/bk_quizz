@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-07-revisor-final",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\nMức: Vận dụng. Vận dụng: dùng điều kiện/khái niệm cho tình huống mới.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ:\n{\"question\": \"Một công ty nhận được mẫu dữ liệu mới cho thấy 70% người dùng thích sản phẩm A. Dựa trên định lý Bayes, xác suất mà người dùng thích sản phẩm A sau khi quan sát dữ liệu này thuộc khái niệm nào?\", \"choices\": [\"Likelihood\", \"Prior\", \"Posterior\", \"Probability\"], \"explanation\": \"Probability là xác suất thực tế của một sự kiện (người dùng thích sản phẩm A) sau khi quan sát dữ liệu, không phải xác suất hậu nghiệm của tham số (𝜃) trong mô hình Bayes.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'Posterior' là đúng, nhưng giải thích không phân biệt rõ giữa 'probability' và 'posterior'.\",\n    \"Đáp án 'Probability' không phải là một khái niệm trong định lý Bayes như được mô tả trong nguồn, nên không nên là lựa chọn.\",\n    \"Câu hỏi không cung cấp đủ thông tin về '𝜃' (tham số mô hình) để xác định 'posterior' như một khái niệm trong ngữ cảnh Bayes.\"\n  ],\n  \"suggestion\": \"Câu hỏi cần được sửa lại để rõ ràng hơn về vai trò của '𝜃' (tham số mô hình) và việc xác định 'posterior' trong ngữ cảnh Bayes. Ví dụ: 'Dựa trên định lý Bayes, xác suất mà người dùng thích sản phẩm A sau khi quan sát dữ liệu này thuộc khái niệm nào trong các khái niệm: Prior, Likelihood, Posterior, Probability?' và giải thích rõ hơn về từng khái niệm.\"\n}\n```",
+  "input_tokens": 497,
+  "new_tokens": 231,
+  "hit_token_cap": false,
+  "seconds": 25.861092685999665
+}

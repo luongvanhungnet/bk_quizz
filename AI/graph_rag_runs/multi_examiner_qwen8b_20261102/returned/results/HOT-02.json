@@ -1,0 +1,288 @@
+{
+  "id": "HOT-02",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng đúng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ nhìn likelihood\"]}",
+      "input_tokens": 2116,
+      "new_tokens": 74,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.072533612999905,
+      "prompt_sha256": "e53002d13d759ee61028b7c488f0ff07ace67f2db6b87291d379795b1d52b790"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Theo định lý Bayes, kế hoạch nào sau đây là phù hợp nhất với tiêu chí sử dụng đúng thông tin Bayes khi chọn giả thuyết sau khi đã quan sát dữ liệu?\",\"answer\":\"Một kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Một kế hoạch chỉ nhìn tiên nghiệm\",\"Một kế hoạch bỏ qua tiên nghiệm\",\"Một kế hoạch chỉ nhìn likelihood\"]}",
+      "input_tokens": 364,
+      "new_tokens": 84,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.186567686999979,
+      "prompt_sha256": "14770c59d26e4c22ac8fe00a3866b291629253f5071f05fcde60dd597bd52335"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"hậu nghiệm\",\"tiên nghiệm\",\"giả thuyết\",\"dữ liệu\",\"Bayes\"],\"operation\":\"so sánh và đánh giá dựa trên tiêu chí\"}",
+      "input_tokens": 202,
+      "new_tokens": 37,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.06570316300008,
+      "prompt_sha256": "1137dd74ea7cbfa33cf47bee82c8914f30cde88d008c5e456e7259133788c201"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C01-R01\",\"KG-C01-R04\",\"KG-C01-R02\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"so sánh và đánh giá dựa trên tiêu chí sử dụng thông tin Bayes, tập trung vào vai trò của tiên nghiệm và hậu nghiệm trong việc chọn giả thuyết\"}",
+      "input_tokens": 2072,
+      "new_tokens": 80,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 11.578544804000103,
+      "prompt_sha256": "83054b79f30d64751600bb816c24d0f7991bfb39bd74b3aba9be75741e447709"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ dựa vào dữ liệu\"]}",
+      "input_tokens": 2255,
+      "new_tokens": 76,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.825914424000075,
+      "prompt_sha256": "372dc61dc264609cf758ffb8c410d26342a6c10b5ff882b65520665881cb1c96"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Câu hỏi yêu cầu đánh giá kế hoạch chọn giả thuyết theo tiêu chí sử dụng thông tin Bayes. Dựa trên định nghĩa trong nguồn, P(𝜃|D) là xác suất hậu nghiệm, thể hiện thông tin Bayes sau khi quan sát dữ liệu. Do đó, kế hoạch dùng hậu nghiệm (B) là phù hợp nhất. Các lựa chọn khác không đáp ứng tiêu chí sử dụng thông tin Bayes như yêu cầu.\"}",
+      "input_tokens": 685,
+      "new_tokens": 125,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 14.164106272000026,
+      "prompt_sha256": "bec88ae206645e11845eb847261aa1845dc843cc7ab10cb2e8e88db658566e16"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4899711675609119
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3985692081619909
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.37834826796113086
+          },
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3042080917663694
+          }
+        ],
+        "bloom_search": {
+          "id": "evaluate",
+          "operation": "So sánh lựa chọn theo tiêu chí được nêu rõ và chọn lập luận/kế hoạch phù hợp. Cần đánh giá ít nhất hai yếu tố hoặc nhận xét một lập luận; không chỉ chọn định nghĩa đúng.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.1261062336336234
+          },
+          {
+            "id": "EXT-BAYES-P011-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 11,
+            "text": "11 Thus, for a house with living area 890 square feet, we would se t the value of the corresponding feature xj to 3. We can then apply the Naive Bayes algorithm, and model p(xj|y) with a multinomial distribution, as described previously. When the original, continuous-valued attribu tes are not well- modeled by a multivariate normal distribution, discretizi ng the features and using Naive Bayes (instead of GDA) will often result in a better classiﬁer. 2.1 Laplace smoothing The Naive Bayes algorithm as we have described it will work fai rly well ",
+            "text_sha256": "3616b32b6ad24a41489a226b497a90c4d2080dd3c97cddd5472f565f4bc28b0e",
+            "retrieval_score": 0.11342496948829148
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Đánh giá cách chọn giả thuyết sau khi đã quan sát dữ liệu, theo tiêu chí sử dụng đúng thông tin Bayes. Một kế hoạch chỉ nhìn tiên nghiệm, một kế hoạch bỏ qua tiên nghiệm và một kế hoạch dùng hậu nghiệm. Câu hỏi phải buộc lựa chọn và biện minh theo tiêu chí, không chỉ hỏi định nghĩa hậu nghiệm. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R04",
+          "KG-C01-R01",
+          "KG-C01-R02",
+          "KG-C01-R03"
+        ],
+        "bloom_id": "evaluate",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P011-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "8ae7638557242c5917b0676aeb681e0a7a6facdf91ad0999c16bf8f1c8ef06ab"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.34586278108253987
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.33174090426499214
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.32640646695436953
+          },
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.23093397729959947
+          }
+        ],
+        "bloom_search": {
+          "id": "evaluate",
+          "operation": "So sánh lựa chọn theo tiêu chí được nêu rõ và chọn lập luận/kế hoạch phù hợp. Cần đánh giá ít nhất hai yếu tố hoặc nhận xét một lập luận; không chỉ chọn định nghĩa đúng.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.1261062336336234
+          },
+          {
+            "id": "EXT-BAYES-P011-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 11,
+            "text": "11 Thus, for a house with living area 890 square feet, we would se t the value of the corresponding feature xj to 3. We can then apply the Naive Bayes algorithm, and model p(xj|y) with a multinomial distribution, as described previously. When the original, continuous-valued attribu tes are not well- modeled by a multivariate normal distribution, discretizi ng the features and using Naive Bayes (instead of GDA) will often result in a better classiﬁer. 2.1 Laplace smoothing The Naive Bayes algorithm as we have described it will work fai rly well ",
+            "text_sha256": "3616b32b6ad24a41489a226b497a90c4d2080dd3c97cddd5472f565f4bc28b0e",
+            "retrieval_score": 0.11342496948829148
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "hậu nghiệm tiên nghiệm giả thuyết dữ liệu Bayes Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R04",
+          "KG-C01-R01",
+          "KG-C01-R02",
+          "KG-C01-R03"
+        ],
+        "bloom_id": "evaluate",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P011-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "5b5f8b89503470a03510cfeb8b8d8862ce4e990c0696c8e537e5ba361eb6dd6a"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Theo định lý Bayes, kế hoạch nào sau đây là phù hợp nhất với tiêu chí sử dụng đúng thông tin Bayes khi chọn giả thuyết sau khi đã quan sát dữ liệu?\",\"answer\":\"Một kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Một kế hoạch chỉ nhìn tiên nghiệm\",\"Một kế hoạch bỏ qua tiên nghiệm\",\"Một kế hoạch chỉ nhìn likelihood\"]}",
+    "enriched_one_shot": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng đúng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ nhìn likelihood\"]}",
+    "multi_candidate": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ dựa vào dữ liệu\"]}",
+    "multi_accepted": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ dựa vào dữ liệu\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ dựa vào dữ liệu\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Câu hỏi yêu cầu đánh giá kế hoạch chọn giả thuyết theo tiêu chí sử dụng thông tin Bayes. Dựa trên định nghĩa trong nguồn, P(𝜃|D) là xác suất hậu nghiệm, thể hiện thông tin Bayes sau khi quan sát dữ liệu. Do đó, kế hoạch dùng hậu nghiệm (B) là phù hợp nhất. Các lựa chọn khác không đáp ứng tiêu chí sử dụng thông tin Bayes như yêu cầu.\"}",
+  "model_calls": 6
+}

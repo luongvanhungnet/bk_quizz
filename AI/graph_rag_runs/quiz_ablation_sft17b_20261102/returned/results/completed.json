@@ -1,0 +1,12 @@
+{
+  "tasks": 24,
+  "outputs": 96,
+  "config_sha256": "404c64b2fc38deff001df7807f5a3ddacbac645ced2640c98e2c39d300fa4332",
+  "variant_sha256": {
+    "text": "7b75f2c287a8de5f635dfbad33570aa21e95b098cf650eb31ae0d7e5cbf896a8",
+    "graph_auto": "323799734cca4cbb08c571362ab348cfebcdc544bc49db8807208a074bafd30c",
+    "graph_reviewed": "7938fb5d193e114dc4ea83ad596cac57eaa53b1711b4a60c2cfc8d6c95133699",
+    "text_graph_auto": "e34079488ec0389c6561fab84511e3555cc5b7658ffc9c11fe1aab4b06b186a9"
+  },
+  "status": "generated_awaiting_source_review"
+}

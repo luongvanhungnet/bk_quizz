@@ -1,0 +1,16 @@
+{
+  "methods": {
+    "base": 10,
+    "self_refinement": 10,
+    "three_stage": 10,
+    "graphmaker": 10,
+    "multi_examiner": 10
+  },
+  "calls": 173,
+  "seconds": 3728.554898932999,
+  "token_caps": [
+    "multi_examiner-IT10-06-explorador",
+    "multi_examiner-IT10-01-explorador",
+    "self_refinement-IT10-07-critic2"
+  ]
+}

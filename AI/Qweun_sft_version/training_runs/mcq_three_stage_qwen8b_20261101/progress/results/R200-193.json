@@ -1,0 +1,65 @@
+{
+  "id": "R200-193",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"explanation\":\"MLE tìm giả thuyết nhằm tối đa hóa khả năng xảy ra của dữ liệu vì mục tiêu của MLE là xác định giả thuyết nào làm cho dữ liệu quan sát có khả năng xảy ra cao nhất.\",\"evidence\":[\"Một số cách suy diễn\\n• Gọi D là dữ liệu và h là giả thuyết\\n• Giả thuyết: tham số chưa biết, biến ẩn,…\\n• Cực đại hóa khả năng (Maximum Likelihood Estimation - MLE)\\nℎ∗= arg max ℎ∈𝑯𝑃𝐷ℎ)\\n• Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra của dữ liệu.\"],\"distractors\":[\"Khả năng xảy ra của giả thuyết\",\"Tần suất xuất hiện của dữ liệu\",\"Độ chính xác của mô hình\"]}",
+      "seconds": 22.165644247999808,
+      "new_tokens": 193,
+      "input_tokens": 437,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\"}",
+      "seconds": 2.2578222299998743,
+      "new_tokens": 17,
+      "input_tokens": 394,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\", \"answer\": \"Khả năng xảy ra của dữ liệu.\", \"distractors\": [\"Khả năng xảy ra của giả thuyết\", \"Tần suất xuất hiện của dữ liệu\", \"Độ chính xác của mô hình\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?",
+    "options": [
+      {
+        "text": "Tần suất xuất hiện của dữ liệu",
+        "correct": false
+      },
+      {
+        "text": "Khả năng xảy ra của giả thuyết",
+        "correct": false
+      },
+      {
+        "text": "Khả năng xảy ra của dữ liệu.",
+        "correct": true
+      },
+      {
+        "text": "Độ chính xác của mô hình",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "MLE tìm giả thuyết nhằm tối đa hóa khả năng xảy ra của dữ liệu vì mục tiêu của MLE là xác định giả thuyết nào làm cho dữ liệu quan sát có khả năng xảy ra cao nhất.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một sốcách suy diễn\n\n• Gọi D là dữ liệu và h là giả thuyết\n     • Giả thuyết: tham sốchưa biết, biến ẩn,…\n\n• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\n\n               ℎ∗= arg max                    ℎ∈𝑯𝑃𝐷ℎ)\n     • Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\n     của dữ liệu."
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một sốcách suy diễn\n\n• Gọi D là dữ liệu và h là giả thuyết\n     • Giả thuyết: tham sốchưa biết, biến ẩn,…\n\n• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\n\n               ℎ∗= arg max                    ℎ∈𝑯𝑃𝐷ℎ)\n     • Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\n     của dữ liệu."
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một sốcách suy diễn\n\n• Gọi D là dữ liệu và h là giả thuyết\n     • Giả thuyết: tham sốchưa biết, biến ẩn,…\n\n• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\n\n               ℎ∗= arg max                    ℎ∈𝑯𝑃𝐷ℎ)\n     • Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\n     của dữ liệu."
+      }
+    ]
+  },
+  "control_evidence_valid": true
+}

@@ -1,0 +1,15 @@
+{
+  "library": "knowledge-graph-maker==0.2.1",
+  "wheel_source": "https://pypi.org/project/knowledge-graph-maker/0.2.1/",
+  "graphmaker_file_sha256": "bb74f566c604d9c30b2285a52d8935f5767c93903670c4489daac7474c7144c2",
+  "upstream": "https://github.com/rahulnyk/knowledge_graph_maker",
+  "inspected_upstream_commit": "135cae0385a333617b4c51eda9d36b4a6201adc7",
+  "source_samples_sha256": "a5a2b33fc825824a8a5cbd21f4c13fc1aef9b2c9b2dbf52f57c65b5b4b25de9e",
+  "scope": "six selected PDF page snapshots, two per course; not the whole slide corpus",
+  "files": {
+    "chunks.json": "c1c039fb31dbc9166200b4c3b082bd86d4be5ea49c1e86793730dc779fd03ad4",
+    "colab_bootstrap.py": "9ecf8b719158942a2e1fc41980587b8150f00d704e1795938db30f99abaa06a1",
+    "graphmaker_colab.py": "933afbe91e2518e0ab007061ed9482d812967aebc45917a911f5107a9ef2936e",
+    "knowledge_graph_maker-0.2.1-py3-none-any.whl": "ea1a4a02a16752628c30af7642b6cc95c2b4b839b1754005ec7ba965d96328a4"
+  }
+}

@@ -95,6 +95,26 @@ def test_quiz_provider_defaults_use_stable_batch_sizes() -> None:
 
 
 @pytest.mark.asyncio
+@pytest.mark.parametrize("fallback_enabled", [True, False])
+@pytest.mark.parametrize("has_api_service", [True, False])
+async def test_ollama_only_skips_both_gemini_branches(
+    settings: Settings, fallback_enabled: bool, has_api_service: bool,
+) -> None:
+    configured = settings.model_copy(update={
+        "quiz_gemini_enabled": False,
+        "gemini_oauth_enabled": True,
+        "ollama_enabled": True,
+        "llm_fallback_enabled": fallback_enabled,
+    })
+    providers = build_quiz_providers(configured, object() if has_api_service else None)
+    try:
+        assert [provider.name for provider in providers] == ["ollama"]
+    finally:
+        for provider in providers:
+            await provider.close()
+
+
+@pytest.mark.asyncio
 async def test_quiz_provider_order_prefers_api_key_before_oauth(
     settings: Settings,
 ) -> None:

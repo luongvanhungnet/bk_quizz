@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EXT-BAYES-P001-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 1,
+    "text": "CS229 Lecture notes Andrew Ng Part IV Generative Learning algorithms So far, we’ve mainly been talking about learning algorithms that model p(y|x; θ), the conditional distribution of y given x. For instance, logistic regression modeled p(y|x; θ) as hθ(x) = g(θT x) where g is the sigmoid func- tion. In these notes, we’ll talk about a diﬀerent type of lear ning algorithm. Consider a classiﬁcation problem in which we want to learn to distinguish between elephants ( y = 1) and dogs ( y = 0), based on some features of an animal. Given a training set, an algorithm like logistic r egression or the perceptron algorithm (basically) tries to ﬁnd a straigh t line—that is, a decision boundary—that separates the elephants and dogs. T hen, to classify a new animal as either an elephant or a dog, it chec",
+    "text_sha256": "ad31573baca121babb7003650b73160d5c8aad752ddbab1525178f2e353fdfdc"
+  },
+  {
+    "id": "EXT-BAYES-P001-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 1,
+    "text": "igh t line—that is, a decision boundary—that separates the elephants and dogs. T hen, to classify a new animal as either an elephant or a dog, it checks on which s ide of the decision boundary it falls, and makes its prediction accord ingly. Here’s a diﬀerent approach. First, looking at elephants, we c an build a model of what elephants look like. Then, looking at dogs, we c an build a separate model of what dogs look like. Finally, to classify a new animal, we can match the new animal against the elephant model, and matc h it against the dog model, to see whether the new animal looks more like th e elephants or more like the dogs we had seen in the training set. Algorithms that try to learn p(y|x) directly (such as logistic regression), or algorithms that try to learn mappings directly fr",
+    "text_sha256": "7f08664eaf9028f6b577524f7e3d33850e2f1e8081b8080638781830a51ca54c"
+  },
+  {
+    "id": "EXT-BAYES-P001-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 1,
+    "text": " in the training set. Algorithms that try to learn p(y|x) directly (such as logistic regression), or algorithms that try to learn mappings directly from the sp ace of inputs X to the labels {0, 1}, (such as the perceptron algorithm) are called discrim- inative learning algorithms. Here, we’ll talk about algorithms that instead try to model p(x|y) (and p(y)). These algorithms are called generative learning algorithms. For instance, if y indicates whether an example is a dog (0) or an elephant (1), then p(x|y = 0) models the distribution of dogs’ features, and p(x|y = 1) models the distribution of elephants’ features. After modeling p(y) (called the class priors ) and p(x|y), our algorithm 1",
+    "text_sha256": "e558f45eef4e4977aabb04e485c1deb19804dea19625d59f3e7dc3afad1c36ce"
+  },
+  {
+    "id": "EXT-BAYES-P001-01950",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 1,
+    "text": "d the class priors ) and p(x|y), our algorithm 1",
+    "text_sha256": "ba7d6664d74a35fc35c4b02d158ac8cebf7520ec321ced1eff63ec82c2d3fc60"
+  },
+  {
+    "id": "EXT-BAYES-P002-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 2,
+    "text": "2 can then use Bayes rule to derive the posterior distribution on y given x: p(y|x) = p(x|y)p(y) p(x) . Here, the denominator is given by p(x) = p(x|y = 1) p(y = 1) + p(x|y = 0)p(y = 0) (you should be able to verify that this is true from the sta ndard properties of probabilities), and thus can also be expresse d in terms of the quantities p(x|y) and p(y) that we’ve learned. Actually, if were calculating p(y|x) in order to make a prediction, then we don’t actually need to calculate the denominator, since arg max y p(y|x) = arg max y p(x|y)p(y) p(x) = arg max y p(x|y)p(y). 1 Gaussian discriminant analysis The ﬁrst generative learning algorithm that we’ll look at is Gaussian discrim- inant analysis (GDA). In this model, we’ll assume that p(x|y) is distributed according to a multivariate norm",
+    "text_sha256": "13eb3eff8a7a9e18e75a3c57f80a0841ba1af875eec890d653ad4ab43a8b9c60"
+  },
+  {
+    "id": "EXT-BAYES-P002-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 2,
+    "text": " that we’ll look at is Gaussian discrim- inant analysis (GDA). In this model, we’ll assume that p(x|y) is distributed according to a multivariate normal distribution. Let’s tal k brieﬂy about the properties of multivariate normal distributions before mo ving on to the GDA model itself. 1.1 The multivariate normal distribution The multivariate normal distribution in n-dimensions, also called the multi- variate Gaussian distribution, is parameterized by a mean vector µ ∈ Rn and a covariance matrix Σ ∈ Rn×n, where Σ ≥ 0 is symmetric and positive semi-deﬁnite. Also written “ N (µ, Σ)”, its density is given by: p(x; µ, Σ) = 1 (2π)n/ 2|Σ |1/ 2 exp ( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), t",
+    "text_sha256": "636dd7d11591151075d0bbd9f1c07621d3e7856ce7601f1201fe698628dd90fa"
+  },
+  {
+    "id": "EXT-BAYES-P002-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 2,
+    "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+    "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21"
+  },
+  {
+    "id": "EXT-BAYES-P003-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 3,
+    "text": "3 real-valued random variable. The covariance can also be deﬁ ned as Cov( Z) = E[ZZ T ] − (E[Z])(E[Z])T . (You should be able to prove to yourself that these two deﬁnitions are equivalent.) If X ∼ N (µ, Σ), then Cov(X) = Σ . Here are some examples of what the density of a Gaussian distri bution looks like: −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 The left-most ﬁgure shows a Gaussian with mean zero (that is, the 2x1 zero-vector) and covariance matrix Σ = I (the 2x2 identity matrix). A Gaus- sian with zero mean and identity covariance is also called th e standard nor- mal distribution . The middle ﬁgure shows the density of a Gaussian with zero mean and Σ = 0 .6I;",
+    "text_sha256": "5689b59f67867ddd4aecc8ade46158b5452ab6b4119043e9beebacd425ced093"
+  },
+  {
+    "id": "EXT-BAYES-P003-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 3,
+    "text": "dentity covariance is also called th e standard nor- mal distribution . The middle ﬁgure shows the density of a Gaussian with zero mean and Σ = 0 .6I; and in the rightmost ﬁgure shows one with , Σ = 2 I. We see that as Σ becomes larger, the Gaussian becomes more “sp read-out,” and as it becomes smaller, the distribution becomes more “co mpressed.” Let’s look at some more examples. −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 The ﬁgures above show Gaussians with mean 0, and with covaria nce matrices respectively Σ = [ 1 0 0 1 ] ; Σ = [ 1 0.5 0.5 1 ] ; Σ = [ 1 0.8 0.8 1 ] . The leftmost ﬁgure shows the familiar standard normal distr ibution, and we see that as we incr",
+    "text_sha256": "4c0e23dade576d61a35e1de3c880b89c658de1bd804dff011e3b3ec17f413339"
+  },
+  {
+    "id": "EXT-BAYES-P003-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 3,
+    "text": " 0 0 1 ] ; Σ = [ 1 0.5 0.5 1 ] ; Σ = [ 1 0.8 0.8 1 ] . The leftmost ﬁgure shows the familiar standard normal distr ibution, and we see that as we increase the oﬀ-diagonal entry in Σ, the densit y becomes more “compressed” towards the 45 ◦ line (given by x1 = x2). We can see this more clearly when we look at the contours of the same three densiti es:",
+    "text_sha256": "ac9ea323f5047159a51cf85e374cb0f6ba7679f03f74f1cebc44b07e8dd1dd19"
+  },
+  {
+    "id": "EXT-BAYES-P004-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 4,
+    "text": "4 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 Here’s one last set of examples generated by varying Σ: −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 The plots above used, respectively, Σ = [ 1 -0.5 -0.5 1 ] ; Σ = [ 1 -0.8 -0.8 1 ] ; Σ = [ 3 0.8 0.8 1 ] . From the leftmost and middle ﬁgures, we see that by decreasin g the oﬀ- diagonal elements of the covariance matrix, the density now becomes “com- pressed” again, but in the opposite direction. Lastly, as we vary the pa- rameters, more generally the contours will form ellipses (t he rightmost ﬁgure showing an example). As our last set of examples, ﬁxing Σ = I, by varying µ, we can also move the mean of the density around. −3 −2 −",
+    "text_sha256": "abd9c8157338e3511772eb97115e523f61b94e6eeb72832fe25a731439fc5dc2"
+  },
+  {
+    "id": "EXT-BAYES-P004-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 4,
+    "text": " rightmost ﬁgure showing an example). As our last set of examples, ﬁxing Σ = I, by varying µ, we can also move the mean of the density around. −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 −3 −2 −1 0 1 2 3 −3 −2 −1 0 1 2 3 0.05 0.1 0.15 0.2 0.25 The ﬁgures above were generated using Σ = I, and respectively µ = [ 1 0 ] ; µ = [ -0.5 0 ] ; µ = [ -1 -1.5 ] .",
+    "text_sha256": "cd3966502b118a1586e03523cbe105da6f5183cf7b06db4e9f8361d7e397b4a3"
+  },
+  {
+    "id": "EXT-BAYES-P005-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 5,
+    "text": "5 1.2 The Gaussian Discriminant Analysis model When we have a classiﬁcation problem in which the input featu res x are continuous-valued random variables, we can then use the Gau ssian Discrim- inant Analysis (GDA) model, which models p(x|y) using a multivariate nor- mal distribution. The model is: y ∼ Bernoulli(φ) x|y = 0 ∼ N (µ0, Σ) x|y = 1 ∼ N (µ1, Σ) Writing out the distributions, this is: p(y) = φy(1 − φ)1−y p(x|y = 0) = 1 (2π)n/ 2|Σ |1/ 2 exp ( −1 2(x − µ0)T Σ −1(x − µ0) ) p(x|y = 1) = 1 (2π)n/ 2|Σ |1/ 2 exp ( −1 2(x − µ1)T Σ −1(x − µ1) ) Here, the parameters of our model are φ, Σ, µ0 and µ1. (Note that while there’re two diﬀerent mean vectors µ0 and µ1, this model is usually applied using only one covariance matrix Σ.) The log-likelihood of t he data is given by ℓ(φ, µ0, µ1, Σ) = lo",
+    "text_sha256": "c65fad97edae5b6d2d99153a694d7c4d957fbfdf17ece88248fdfb93c691a1ac"
+  },
+  {
+    "id": "EXT-BAYES-P005-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 5,
+    "text": "vectors µ0 and µ1, this model is usually applied using only one covariance matrix Σ.) The log-likelihood of t he data is given by ℓ(φ, µ0, µ1, Σ) = log m∏ i=1 p(x(i), y(i); φ, µ0, µ1, Σ) = log m∏ i=1 p(x(i)|y(i); µ0, µ1, Σ) p(y(i); φ).",
+    "text_sha256": "7a732629160a161031ba0b9da225b5ee883172d1fb349c91affc6e8b345acd93"
+  },
+  {
+    "id": "EXT-BAYES-P006-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 6,
+    "text": "6 By maximizing ℓ with respect to the parameters, we ﬁnd the maximum like- lihood estimate of the parameters (see problem set 1) to be: φ = 1 m m∑ i=1 1{y(i) = 1 } µ0 = ∑ m i=1 1{y(i) = 0 }x(i) ∑ m i=1 1{y(i) = 0 } µ1 = ∑ m i=1 1{y(i) = 1 }x(i) ∑ m i=1 1{y(i) = 1 } Σ = 1 m m∑ i=1 (x(i) − µy(i) )(x(i) − µy(i) )T . Pictorially, what the algorithm is doing can be seen in as fol lows: −2 −1 0 1 2 3 4 5 6 7 −7 −6 −5 −4 −3 −2 −1 0 1 Shown in the ﬁgure are the training set, as well as the contour s of the two Gaussian distributions that have been ﬁt to the data in ea ch of the two classes. Note that the two Gaussians have contours that ar e the same shape and orientation, since they share a covariance matrix Σ, but they have diﬀerent means µ0 and µ1. Also shown in the ﬁgure is the straight line g",
+    "text_sha256": "5b6c2f845017308a4a02456c73837232ccbe5d386e47029f64c186d1585c63fa"
+  },
+  {
+    "id": "EXT-BAYES-P006-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 6,
+    "text": " shape and orientation, since they share a covariance matrix Σ, but they have diﬀerent means µ0 and µ1. Also shown in the ﬁgure is the straight line giving the decision boundary at which p(y = 1 |x) = 0 .5. On one side of the boundary, we’ll predict y = 1 to be the most likely outcome, and on the other side, we’ll predict y = 0. 1.3 Discussion: GDA and logistic regression The GDA model has an interesting relationship to logistic re gression. If we view the quantity p(y = 1 |x; φ, µ0, µ1, Σ) as a function of x, we’ll ﬁnd that it",
+    "text_sha256": "6de0421897a0bdc884b3179103c301789cded725275a89a797ae41e2c5e5425a"
+  },
+  {
+    "id": "EXT-BAYES-P007-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 7,
+    "text": "7 can be expressed in the form p(y = 1 |x; φ, Σ , µ0, µ1) = 1 1 + exp( −θT x), where θ is some appropriate function of φ, Σ , µ0, µ1.1 This is exactly the form that logistic regression—a discriminative algorithm—use d to model p(y = 1|x). When would we prefer one model over another? GDA and logistic regres- sion will, in general, give diﬀerent decision boundaries wh en trained on the same dataset. Which is better? We just argued that if p(x|y) is multivariate gaussian (with shared Σ), then p(y|x) necessarily follows a logistic function. The converse, ho wever, is not true; i.e., p(y|x) being a logistic function does not imply p(x|y) is multivariate gaussian. This shows that GDA makes stronger modeling as- sumptions about the data than does logistic regression. It t urns out that when these",
+    "text_sha256": "40d9699a503b20fc438730f3d8a145f022a678678820a2ae71667e8e343afad5"
+  },
+  {
+    "id": "EXT-BAYES-P007-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 7,
+    "text": "ariate gaussian. This shows that GDA makes stronger modeling as- sumptions about the data than does logistic regression. It t urns out that when these modeling assumptions are correct, then GDA will ﬁ nd better ﬁts to the data, and is a better model. Speciﬁcally, when p(x|y) is indeed gaus- sian (with shared Σ), then GDA is asymptotically eﬃcient . Informally, this means that in the limit of very large training sets (larg e m), there is no algorithm that is strictly better than GDA (in terms of, say, how accurately they estimate p(y|x)). In particular, it can be shown that in this setting, GDA will be a better algorithm than logistic regression; and more generally, even for small training set sizes, we would generally expect GDA to better. In contrast, by making signiﬁcantly weaker assumpt",
+    "text_sha256": "a6457da20f44d744c9440e8fde5e4c845738ef11a9a913eadb520301075ecd90"
+  },
+  {
+    "id": "EXT-BAYES-P007-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 7,
+    "text": "on; and more generally, even for small training set sizes, we would generally expect GDA to better. In contrast, by making signiﬁcantly weaker assumptions, lo gistic regres- sion is also more robust and less sensitive to incorrect modeling assumptions. There are many diﬀerent sets of assumptions that would lead t o p(y|x) taking the form of a logistic function. For example, if x|y = 0 ∼ Poisson(λ0), and x|y = 1 ∼ Poisson(λ1), then p(y|x) will be logistic. Logistic regression will also work well on Poisson data like this. But if we were to use G DA on such data—and ﬁt Gaussian distributions to such non-Gaussian da ta—then the results will be less predictable, and GDA may (or may not) do w ell. To summarize: GDA makes stronger modeling assumptions, and is more data eﬃcient (i.e., requires le",
+    "text_sha256": "d015466afd8912abcf10db54e2b0a8b9c97014aad3b4503a67d009e514ece2cb"
+  },
+  {
+    "id": "EXT-BAYES-P007-01950",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 7,
+    "text": "ess predictable, and GDA may (or may not) do w ell. To summarize: GDA makes stronger modeling assumptions, and is more data eﬃcient (i.e., requires less training data to learn “we ll”) when the mod- eling assumptions are correct or at least approximately cor rect. Logistic regression makes weaker assumptions, and is signiﬁcantly m ore robust to deviations from modeling assumptions. Speciﬁcally, when t he data is in- deed non-Gaussian, then in the limit of large datasets, logi stic regression will 1This uses the convention of redeﬁning the x(i)’s on the right-hand-side to be ( n + 1)- dimensional vectors by adding the extra coordinate x(i) 0 = 1; see problem set 1.",
+    "text_sha256": "b2935ba705028c38688d0e51699625e7990c95099de6546acbe88746a15d8492"
+  },
+  {
+    "id": "EXT-BAYES-P008-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 8,
+    "text": "8 almost always do better than GDA. For this reason, in practice logistic re- gression is used more often than GDA. (Some related considera tions about discriminative vs. generative models also apply for the Naiv e Bayes algorith- m that we discuss next, but the Naive Bayes algorithm is still c onsidered a very good, and is certainly also a very popular, classiﬁcati on algorithm.) 2 Naive Bayes In GDA, the feature vectors x were continuous, real-valued vectors. Let’s now talk about a diﬀerent learning algorithm in which the xj’s are discrete- valued. For our motivating example, consider building an email spam ﬁlter using machine learning. Here, we wish to classify messages accordi ng to whether they are unsolicited commercial (spam) email, or non-spam e mail. After learning to do this, we ",
+    "text_sha256": "e03ec2a51b0a3e657e155b2da40c396127f26855f1746f071e25150e1d8b868f"
+  },
+  {
+    "id": "EXT-BAYES-P008-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 8,
+    "text": "e, we wish to classify messages accordi ng to whether they are unsolicited commercial (spam) email, or non-spam e mail. After learning to do this, we can then have our mail reader automati cally ﬁlter out the spam messages and perhaps place them in a separate mai l folder. Classifying emails is one example of a broader set of problem s called text classiﬁcation . Let’s say we have a training set (a set of emails labeled as spa m or non- spam). We’ll begin our construction of our spam ﬁlter by spec ifying the features xj used to represent an email. We will represent an email via a feature vector whose length i s equal to the number of words in the dictionary. Speciﬁcally, if an ema il contains the j-th word of the dictionary, then we will set xj = 1; otherwise, we let xj = 0. For instance, ",
+    "text_sha256": "ed3dd321d9cc8142862062ed8ecd81f75f060e32ff5812c0bdd81fbb3689a1f1"
+  },
+  {
+    "id": "EXT-BAYES-P008-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 8,
+    "text": " the dictionary. Speciﬁcally, if an ema il contains the j-th word of the dictionary, then we will set xj = 1; otherwise, we let xj = 0. For instance, the vector x =            1 0 0 . . . 1 . . . 0            a aardvark aardwolf . . . buy . . . zygmurgy is used to represent an email that contains the words “a” and “ buy,” but not “aardvark,” “aardwolf” or “zygmurgy.” 2 The set of words encoded into the 2Actually, rather than looking through an English dictionar y for the list of all English words, in practice it is more common to look through our train ing set and encode in our feature vector only the words that occur at least once there. Apart from reducing the",
+    "text_sha256": "6891aa609fb409e590b35aa8e903ee195984f361a1228041bedb0631ee6f2df3"
+  },
+  {
+    "id": "EXT-BAYES-P008-01950",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 8,
+    "text": " least once there. Apart from reducing the",
+    "text_sha256": "308c1f896d42ccc35fc7ec3b27b2615a1b8fb5267dfcbfc741132dc03493194d"
+  },
+  {
+    "id": "EXT-BAYES-P009-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 9,
+    "text": "9 feature vector is called the vocabulary, so the dimension of x is equal to the size of the vocabulary. Having chosen our feature vector, we now want to build a genera tive model. So, we have to model p(x|y). But if we have, say, a vocabulary of 50000 words, then x ∈ { 0, 1}50000 (x is a 50000-dimensional vector of 0’s and 1’s), and if we were to model x explicitly with a multinomial distribution over the 2 50000 possible outcomes, then we’d end up with a (2 50000 −1)-dimensional parameter vector. This is clearly too many parameters. To model p(x|y), we will therefore make a very strong assumption. We will assume that the xi’s are conditionally independent given y. This assumption is called the Naive Bayes (NB) assumption , and the resulting algorithm is called the Naive Bayes classiﬁer .",
+    "text_sha256": "217e371fbf89b5c094c8a6c91a7bae16248f14568ab8af867fa59f109f6f44d3"
+  },
+  {
+    "id": "EXT-BAYES-P009-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 9,
+    "text": "lly independent given y. This assumption is called the Naive Bayes (NB) assumption , and the resulting algorithm is called the Naive Bayes classiﬁer . For instance, if y = 1 means spam email; “buy” is word 2087 and “price” is word 39831; then we are assum ing that if I tell you y = 1 (that a particular piece of email is spam), then knowledge of x2087 (knowledge of whether “buy” appears in the message) will hav e no eﬀect on your beliefs about the value of x39831 (whether “price” appears). More formally, this can be written p(x2087|y) = p(x2087|y, x39831). (Note that this is not the same as saying that x2087 and x39831 are independent, which would have been written “ p(x2087) = p(x2087|x39831)”; rather, we are only assuming that x2087 and x39831 are conditionally independent given y.) We no",
+    "text_sha256": "8dbbfea8851bf72ab1d23c2133deeb28e6b2c782abb26a0d9b08d6623949a080"
+  },
+  {
+    "id": "EXT-BAYES-P009-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 9,
+    "text": "ould have been written “ p(x2087) = p(x2087|x39831)”; rather, we are only assuming that x2087 and x39831 are conditionally independent given y.) We now have: p(x1, . . . , x 50000|y) = p(x1|y)p(x2|y, x1)p(x3|y, x1, x2) · · · p(x50000|y, x1, . . . , x 49999) = p(x1|y)p(x2|y)p(x3|y) · · · p(x50000|y) = n∏ j=1 p(xj|y) The ﬁrst equality simply follows from the usual properties o f probabilities, and the second equality used the NB assumption. We note that ev en though the Naive Bayes assumption is an extremely strong assumption s, the resulting algorithm works well on many problems. number of words modeled and hence reducing our computationa l and space requirements, this also has the advantage of allowing us to model/include a s a feature many words that may appear in your email (such as “cs2",
+    "text_sha256": "30e113a5af0da1d7b73bd507a7b4bf61a4099c7780f435d21a3b018757ac1f3e"
+  },
+  {
+    "id": "EXT-BAYES-P009-01950",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 9,
+    "text": "d space requirements, this also has the advantage of allowing us to model/include a s a feature many words that may appear in your email (such as “cs229”) but that you wo n’t ﬁnd in a dictionary. Sometimes (as in the homework), we also exclude the very high frequency words (which will be words like “the,” “of,” “and”; these high frequency, “content free” words are called stop words) since they occur in so many documents and do little to indica te whether an email is spam or non-spam.",
+    "text_sha256": "b53e52e9e221fac7b2b85c51657b26b60feec4a1ea4f74d38d3d5c7f94784633"
+  },
+  {
+    "id": "EXT-BAYES-P010-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 10,
+    "text": "10 Our model is parameterized by φj|y=1 = p(xj = 1 |y = 1), φj|y=0 = p(xj = 1|y = 0), and φy = p(y = 1). As usual, given a training set {(x(i), y(i)); i = 1, . . . , m }, we can write down the joint likelihood of the data: L(φy, φj|y=0, φj|y=1) = m∏ i=1 p(x(i), y(i)). Maximizing this with respect to φy, φj|y=0 and φj|y=1 gives the maximum likelihood estimates: φj|y=1 = ∑ m i=1 1{x(i) j = 1 ∧ y(i) = 1 } ∑ m i=1 1{y(i) = 1 } φj|y=0 = ∑ m i=1 1{x(i) j = 1 ∧ y(i) = 0 } ∑ m i=1 1{y(i) = 0 } φy = ∑ m i=1 1{y(i) = 1 } m In the equations above, the “ ∧” symbol means “and.” The parameters have a very natural interpretation. For instance, φj|y=1 is just the fraction of the spam ( y = 1) emails in which word j does appear. Having ﬁt all these parameters, to make a prediction on a new ex ample with fe",
+    "text_sha256": "306c2e6a05276a308d83baafd7481871114db15a4d25093cde7743d926e5917f"
+  },
+  {
+    "id": "EXT-BAYES-P010-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 10,
+    "text": "t the fraction of the spam ( y = 1) emails in which word j does appear. Having ﬁt all these parameters, to make a prediction on a new ex ample with features x, we then simply calculate p(y = 1 |x) = p(x|y = 1) p(y = 1) p(x) = ( ∏ n j=1 p(xj|y = 1) ) p(y = 1) ( ∏ n j=1 p(xj|y = 1) ) p(y = 1) + ( ∏ n j=1 p(xj|y = 0) ) p(y = 0) , and pick whichever class has the higher posterior probabili ty. Lastly, we note that while we have developed the Naive Bayes al gorithm mainly for the case of problems where the features xj are binary-valued, the generalization to where xj can take values in {1, 2, . . . , k j} is straightforward. Here, we would simply model p(xj|y) as multinomial rather than as Bernoulli. Indeed, even if some original input attribute (say, the livi ng area of a house, as in our earl",
+    "text_sha256": "0c37999d3542f59694d2d773b117621b5dea6c8457ccffc2558b83545bfc551c"
+  },
+  {
+    "id": "EXT-BAYES-P010-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 10,
+    "text": "model p(xj|y) as multinomial rather than as Bernoulli. Indeed, even if some original input attribute (say, the livi ng area of a house, as in our earlier example) were continuous valued, it is quit e common to discretize it—that is, turn it into a small set of discrete values—and ap ply Naive Bayes. For instance, if we use some feature xj to represent living area, we might discretize the continuous values as follows: Living area (sq. feet) < 400 400-800 800-1200 1200-1600 >1600 xi 1 2 3 4 5",
+    "text_sha256": "549449e54ae4db27a72bdd76d50bdae1db2c3f3ea0dbc984d1a6906d1e1e56df"
+  },
+  {
+    "id": "EXT-BAYES-P011-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 11,
+    "text": "11 Thus, for a house with living area 890 square feet, we would se t the value of the corresponding feature xj to 3. We can then apply the Naive Bayes algorithm, and model p(xj|y) with a multinomial distribution, as described previously. When the original, continuous-valued attribu tes are not well- modeled by a multivariate normal distribution, discretizi ng the features and using Naive Bayes (instead of GDA) will often result in a better classiﬁer. 2.1 Laplace smoothing The Naive Bayes algorithm as we have described it will work fai rly well for many problems, but there is a simple change that makes it w ork much better, especially for text classiﬁcation. Let’s brieﬂy di scuss a problem with the algorithm in its current form, and then talk about how we c an ﬁx it. Consider spam/email cla",
+    "text_sha256": "3616b32b6ad24a41489a226b497a90c4d2080dd3c97cddd5472f565f4bc28b0e"
+  },
+  {
+    "id": "EXT-BAYES-P011-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 11,
+    "text": " classiﬁcation. Let’s brieﬂy di scuss a problem with the algorithm in its current form, and then talk about how we c an ﬁx it. Consider spam/email classiﬁcation, and let’s suppose that , after complet- ing CS229 and having done excellent work on the project, you d ecide around June 2003 to submit the work you did to the NIPS conference for p ublication. (NIPS is one of the top machine learning conferences, and the d eadline for submitting a paper is typically in late June or early July.) B ecause you end up discussing the conference in your emails, you also start g etting messages with the word “nips” in it. But this is your ﬁrst NIPS paper, and until this time, you had not previously seen any emails containing the w ord “nips”; in particular “nips” did not ever appear in your training set",
+    "text_sha256": "e5a396dff81dc7335860a93a2ecb6e423d62331d30463cb980c37ed83d47ce03"
+  },
+  {
+    "id": "EXT-BAYES-P011-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 11,
+    "text": "and until this time, you had not previously seen any emails containing the w ord “nips”; in particular “nips” did not ever appear in your training set of spam/non- spam emails. Assuming that “nips” was the 35000th word in the d ictionary, your Naive Bayes spam ﬁlter therefore had picked its maximum l ikelihood estimates of the parameters φ35000|y to be φ35000|y=1 = ∑ m i=1 1{x(i) 35000 = 1 ∧ y(i) = 1 } ∑ m i=1 1{y(i) = 1 } = 0 φ35000|y=0 = ∑ m i=1 1{x(i) 35000 = 1 ∧ y(i) = 0 } ∑ m i=1 1{y(i) = 0 } = 0 I.e., because it has never seen “nips” before in either spam o r non-spam training examples, it thinks the probability of seeing it in either type of email is zero. Hence, when trying to decide if one of these messages c ontaining “nips” is spam, it calculates the class posterior probabili ti",
+    "text_sha256": "6556168aadf9fec2a7e24e51de0c561ac10e45bb8de039db696369f8d4efc2dc"
+  },
+  {
+    "id": "EXT-BAYES-P011-01950",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 11,
+    "text": "ype of email is zero. Hence, when trying to decide if one of these messages c ontaining “nips” is spam, it calculates the class posterior probabili ties, and obtains p(y = 1 |x) = ∏ n j=1 p(xj|y = 1) p(y = 1) ∏ n j=1 p(xj|y = 1) p(y = 1) + ∏ n j=1 p(xj|y = 0) p(y = 0) = 0 0.",
+    "text_sha256": "09aabefce3e8498b10c52c9190ac2bbabb249c13c88cc3b328f468e29ef2719a"
+  },
+  {
+    "id": "EXT-BAYES-P012-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 12,
+    "text": "12 This is because each of the terms “ ∏ n j=1 p(xj|y)” includes a term p(x35000|y) = 0 that is multiplied into it. Hence, our algorithm obtains 0 /0, and doesn’t know how to make a prediction. Stating the problem more broadly, it is statistically a bad i dea to estimate the probability of some event to be zero just because you have n’t seen it be- fore in your ﬁnite training set. Take the problem of estimati ng the mean of a multinomial random variable z taking values in {1, . . . , k }. We can param- eterize our multinomial with φj = p(z = j). Given a set of m independent observations {z(1), . . . , z (m)}, the maximum likelihood estimates are given by φj = ∑ m i=1 1{z(i) = j} m . As we saw previously, if we were to use these maximum likelihoo d estimates, then some of the φj’s might end",
+    "text_sha256": "5f8f04d52b33aef54f3d25a1b7b60760328616f365bbb9032e38ba526b1aee41"
+  },
+  {
+    "id": "EXT-BAYES-P012-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 12,
+    "text": "are given by φj = ∑ m i=1 1{z(i) = j} m . As we saw previously, if we were to use these maximum likelihoo d estimates, then some of the φj’s might end up as zero, which was a problem. To avoid this, we can use Laplace smoothing , which replaces the above estimate with φj = ∑ m i=1 1{z(i) = j} + 1 m + k . Here, we’ve added 1 to the numerator, and k to the denominator. Note that∑ k j=1 φj = 1 still holds (check this yourself!), which is a desirable p roperty since the φj’s are estimates for probabilities that we know must sum to 1. Also, φj ̸= 0 for all values of j, solving our problem of probabilities being estimated as zero. Under certain (arguably quite strong) con ditions, it can be shown that the Laplace smoothing actually gives the optim al estimator of the φj’s. Returning to our Naive",
+    "text_sha256": "ff873e296390807d7cd043b25b8f2814feca2f058cf5629a5af58f2e942e35ad"
+  },
+  {
+    "id": "EXT-BAYES-P012-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 12,
+    "text": "guably quite strong) con ditions, it can be shown that the Laplace smoothing actually gives the optim al estimator of the φj’s. Returning to our Naive Bayes classiﬁer, with Laplace smoothi ng, we therefore obtain the following estimates of the parameters : φj|y=1 = ∑ m i=1 1{x(i) j = 1 ∧ y(i) = 1 } + 1 ∑ m i=1 1{y(i) = 1 } + 2 φj|y=0 = ∑ m i=1 1{x(i) j = 1 ∧ y(i) = 0 } + 1 ∑ m i=1 1{y(i) = 0 } + 2 (In practice, it usually doesn’t matter much whether we appl y Laplace s- moothing to φy or not, since we will typically have a fair fraction each of spam and non-spam messages, so φy will be a reasonable estimate of p(y = 1) and will be quite far from 0 anyway.)",
+    "text_sha256": "ad66f2666e04fcffed265f670c2b787eede9b514c92302582e0764455c97d841"
+  },
+  {
+    "id": "EXT-BAYES-P013-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 13,
+    "text": "13 2.2 Event models for text classiﬁcation To close oﬀ our discussion of generative learning algorithm s, let’s talk about one more model that is speciﬁcally for text classiﬁcation. W hile Naive Bayes as we’ve presented it will work well for many classiﬁcation p roblems, for text classiﬁcation, there is a related model that does even bette r. In the speciﬁc context of text classiﬁcation, Naive Bayes as p resented uses the what’s called the multi-variate Bernoulli event model . In this model, we assumed that the way an email is generated is that ﬁrst it is randomly determined (according to the class priors p(y)) whether a spammer or non- spammer will send you your next message. Then, the person sen ding the email runs through the dictionary, deciding whether to incl ude each word j in that ",
+    "text_sha256": "b7ebb37b456cb9db2e1db2e8dd75693f9f9884357a3e6d3ad5a3b0422e246625"
+  },
+  {
+    "id": "EXT-BAYES-P013-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 13,
+    "text": "er will send you your next message. Then, the person sen ding the email runs through the dictionary, deciding whether to incl ude each word j in that email independently and according to the probabilit ies p(xj = 1 |y) = φj|y. Thus, the probability of a message was given by p(y) ∏ n j=1 p(xj|y). Here’s a diﬀerent model, called the multinomial event model . To de- scribe this model, we will use a diﬀerent notation and set of f eatures for representing emails. We let xj denote the identity of the j-th word in the email. Thus, xj is now an integer taking values in {1, . . . , |V |}, where |V | is the size of our vocabulary (dictionary). An email of n words is now represent- ed by a vector ( x1, x2, . . . , x n) of length n; note that n can vary for diﬀerent documents. For instance, if an emai",
+    "text_sha256": "e7689986853ee31d62bc28a4788610cbb2a29358f2f29faf7e4da619f10dfbf1"
+  },
+  {
+    "id": "EXT-BAYES-P013-01300",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 13,
+    "text": " of n words is now represent- ed by a vector ( x1, x2, . . . , x n) of length n; note that n can vary for diﬀerent documents. For instance, if an email starts with “A NIPS . . . ,” then x1 = 1 (“a” is the ﬁrst word in the dictionary), and x2 = 35000 (if “nips” is the 35000th word in the dictionary). In the multinomial event model, we assume that the way an emai l is gen- erated is via a random process in which spam/non-spam is ﬁrst determined (according to p(y)) as before. Then, the sender of the email writes the e- mail by ﬁrst generating x1 from some multinomial distribution over words (p(x1|y)). Next, the second word x2 is chosen independently of x1 but from the same multinomial distribution, and similarly for x3, x4, and so on, until all n words of the email have been generated. Thus, ",
+    "text_sha256": "cc26b1a5d515e17441967e21f01c83675fbac1d8de6a1dfdc8206712bbdfd7ee"
+  },
+  {
+    "id": "EXT-BAYES-P013-01950",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 13,
+    "text": "ntly of x1 but from the same multinomial distribution, and similarly for x3, x4, and so on, until all n words of the email have been generated. Thus, the overall pro babili- ty of a message is given by p(y) ∏ n j=1 p(xj|y). Note that this formula looks like the one we had earlier for the probability of a message un der the multi- variate Bernoulli event model, but that the terms in the form ula now mean very diﬀerent things. In particular xj|y is now a multinomial, rather than a Bernoulli distribution. The parameters for our new model are φy = p(y) as before, φk|y=1 = p(xj = k|y = 1) (for any j) and φk|y=0 = p(xj = k|y = 0). Note that we have assumed that p(xj|y) is the same for all values of j (i.e., that the distribution according to which a word is generated does not depend on its p osi",
+    "text_sha256": "ecbe5a235533016feeb95b7ab91076b563adf94d95ded166d795d2efaf3940a9"
+  },
+  {
+    "id": "EXT-BAYES-P013-02600",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 13,
+    "text": " assumed that p(xj|y) is the same for all values of j (i.e., that the distribution according to which a word is generated does not depend on its p osition j within the email).",
+    "text_sha256": "596f89961c14ba476e6c787bb6a79b1a5ea6325acc7ce88a8fec53a8fd22cecb"
+  },
+  {
+    "id": "EXT-BAYES-P014-00000",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 14,
+    "text": "14 If we are given a training set {(x(i), y(i)); i = 1 , . . . , m } where x(i) = (x(i) 1 , x(i) 2 , . . . , x (i) ni ) (here, ni is the number of words in the i-training example), the likelihood of the data is given by L(φy, φk|y=0, φk|y=1) = m∏ i=1 p(x(i), y(i)) = m∏ i=1 ( ni∏ j=1 p(x(i) j |y; φk|y=0, φk|y=1) ) p(y(i); φy). Maximizing this yields the maximum likelihood estimates of the parameters: φk|y=1 = ∑ m i=1 ∑ ni j=1 1{x(i) j = k ∧ y(i) = 1 } ∑ m i=1 1{y(i) = 1 }ni φk|y=0 = ∑ m i=1 ∑ ni j=1 1{x(i) j = k ∧ y(i) = 0 } ∑ m i=1 1{y(i) = 0 }ni φy = ∑ m i=1 1{y(i) = 1 } m . If we were to apply Laplace smoothing (which needed in practi ce for good performance) when estimating φk|y=0 and φk|y=1, we add 1 to the numerators and |V | to the denominators, and obtain: φk|y=1 = ∑ m i=1 ∑ ni j=1 ",
+    "text_sha256": "881195ac34ab4806dcf10b32a44a546bd9eec6d555ca63e9c07fa8a391c51e21"
+  },
+  {
+    "id": "EXT-BAYES-P014-00650",
+    "course": "IT3190",
+    "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+    "pdf_page": 14,
+    "text": "r good performance) when estimating φk|y=0 and φk|y=1, we add 1 to the numerators and |V | to the denominators, and obtain: φk|y=1 = ∑ m i=1 ∑ ni j=1 1{x(i) j = k ∧ y(i) = 1 } + 1 ∑ m i=1 1{y(i) = 1 }ni + |V | φk|y=0 = ∑ m i=1 ∑ ni j=1 1{x(i) j = k ∧ y(i) = 0 } + 1 ∑ m i=1 1{y(i) = 0 }ni + |V | . While not necessarily the very best classiﬁcation algorith m, the Naive Bayes classiﬁer often works surprisingly well. It is often also a v ery good “ﬁrst thing to try,” given its simplicity and ease of implementation.",
+    "text_sha256": "2621b6ca6c1983957b3f5d86d6ac34e2cf307b354f97177b29012ed826458f3a"
+  },
+  {
+    "id": "EXT-W2V-P001-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 1,
+    "text": "CS224n: Natural Language Processing with Deep Learning 1 1 Course Instructors: Christopher Manning, Richard SocherLecture Notes: Part I Word Vectors I: Introduction, SVD and Word2Vec 2 2 Authors: Francois Chaubard, Michael Fang, Guillaume Genthial, Rohit Mundra, Richard SocherWinter 2019 Keyphrases: Natural Language Processing. Word Vectors. Singu- lar Value Decomposition. Skip-gram. Continuous Bag of Words (CBOW). Negative Sampling. Hierarchical Softmax. Word 2Vec. This set of notes begins by introducing the concept of Natural Language Processing (NLP) and the problems NLP faces today. We then move forward to discuss the concept of representing words as numeric vectors. Lastly, we discuss popular approaches to designing word vectors. 1 Introduction to Natural Language Processing We begin ",
+    "text_sha256": "03c9259f5e00624a9d7b2037db6dcd39b57b3d7a4dbd4664c44d289982258d66"
+  },
+  {
+    "id": "EXT-W2V-P001-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 1,
+    "text": "ing words as numeric vectors. Lastly, we discuss popular approaches to designing word vectors. 1 Introduction to Natural Language Processing We begin with a general discussion of what is NLP . 1.1 What is so special about NLP? What’s so special about human (natural) language? Human language is a system speciﬁcally constructed to convey meaning, and is not produced by a physical manifestation of any kind. In that way, it is very different from vision or any other machine learning task. Natural language is a dis- crete/symbolic/categorical systemMost words are just symbols for an extra-linguistic entity : the word is a signiﬁer that maps to a signiﬁed (idea or thing). For instance, the word \"rocket\" refers to the concept of a rocket, and by extension can designate an instance of a rocket. Th",
+    "text_sha256": "f74a594af2fe07cd9ae4f5bdb675b89d5f7e1d1cf72d4a624706ca53e539d76d"
+  },
+  {
+    "id": "EXT-W2V-P001-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 1,
+    "text": "igniﬁed (idea or thing). For instance, the word \"rocket\" refers to the concept of a rocket, and by extension can designate an instance of a rocket. There are some exceptions, when we use words and letters for expressive sig- naling, like in \"Whooompaa\". On top of this, the symbols of language can be encoded in several modalities : voice, gesture, writing, etc that are transmitted via continuous signals to the brain, which itself appears to encode things in a continuous manner. (A lot of work in philosophy of language and linguistics has been done to conceptu- alize human language and distinguish words from their references, meanings, etc. Among others, see works by Wittgenstein, Frege, Rus- sell and Mill.) 1.2 Examples of tasks There are different levels of tasks in NLP , from speech proce",
+    "text_sha256": "4d357485434141af0213952b32bb86c264c6a6e253bc76fc1fadeba0e5105859"
+  },
+  {
+    "id": "EXT-W2V-P001-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 1,
+    "text": "ng others, see works by Wittgenstein, Frege, Rus- sell and Mill.) 1.2 Examples of tasks There are different levels of tasks in NLP , from speech processing to semantic interpretation and discourse processing. The goal of NLP is to be able to design algorithms to allow computers to \"understand\"",
+    "text_sha256": "5f7f7648be58af6d6ee6ceb4168842f07b0bfa1e20f33787b8a61ae1a9badd8c"
+  },
+  {
+    "id": "EXT-W2V-P002-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 2,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 2 natural language in order to perform some task. Example tasks come in varying level of difﬁculty: Easy • Spell Checking • Keyword Search • Finding Synonyms Medium • Parsing information from websites, documents, etc. Hard • Machine Translation (e.g. Translate Chinese text to English) • Semantic Analysis (What is the meaning of query statement?) • Coreference (e.g. What does \"he\" or \"it\" refer to given a docu- ment?) • Question Answering (e.g. Answering Jeopardy questions). 1.3 How to represent words? The ﬁrst and arguably most important common denominator across all NLP tasks is how we represent words as input to any of our mod- els. Much of the earlier NLP work t",
+    "text_sha256": "0f898bfd753f9f6c483fd621b88f301bf980a3bed17d931d77ffc89e65a40656"
+  },
+  {
+    "id": "EXT-W2V-P002-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 2,
+    "text": "uably most important common denominator across all NLP tasks is how we represent words as input to any of our mod- els. Much of the earlier NLP work that we will not cover treats words as atomic symbols. To perform well on most NLP tasks we ﬁrst need to have some notion of similarity and difference between words. With word vectors, we can quite easily encode this ability in the vectors themselves (using distance measures such as Jaccard, Cosine, Eu- clidean, etc). 2 Word Vectors There are an estimated 13 million tokens for the English language but are they all completely unrelated? Feline to cat, hotel to motel? I think not. Thus, we want to encode word tokens each into some vector that represents a point in some sort of \"word\" space. This is paramount for a number of reasons but the most ",
+    "text_sha256": "927050a86156a173075912b245091b3b6cc720ca02b60b1fd4400ac778bd1fe0"
+  },
+  {
+    "id": "EXT-W2V-P002-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 2,
+    "text": "encode word tokens each into some vector that represents a point in some sort of \"word\" space. This is paramount for a number of reasons but the most intuitive reason is that perhaps there actually exists some N-dimensional space (such that N ≪13 million) that is sufﬁcient to encode all semantics of our language. Each dimension would encode some meaning that we transfer using speech. For instance, semantic dimensions might",
+    "text_sha256": "565f3deddd791c4d7fe5d824a97ffabc430c222d535537985844c195a0602137"
+  },
+  {
+    "id": "EXT-W2V-P003-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 3,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 3 indicate tense (past vs. present vs. future), count (singular vs. plural), and gender (masculine vs. feminine). One-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. So let’s dive into our ﬁrst word vector and arguably the most simple, the one-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. In this notation, |V|is the size of our vocabulary. Word vectors in this type of encoding would appear as the following: waardvark =   1 0 0 ... 0   , wa =   0 1 0 ... 0   , wat =",
+    "text_sha256": "2d34c0a718ac89e30389fafa1fc9829a1af3b91d686987bf7898a25bcc27ecb4"
+  },
+  {
+    "id": "EXT-W2V-P003-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 3,
+    "text": "ors in this type of encoding would appear as the following: waardvark =   1 0 0 ... 0   , wa =   0 1 0 ... 0   , wat =   0 0 1 ... 0   , ··· wzebra =   0 0 0 ... 1   Fun fact: The term \"one-hot\" comes from digital circuit design, meaning \"a group of bits among which the legal combinations of values are only those with a single high ( 1) bit and all the others low (0)\". We represent each word as a completely independent entity. As we previously discussed, this word representation does not give us directly any notion of similarity. For instance, (whotel )Twmotel = (whotel )Twcat = 0 Denotational semantics: The concept of representing an idea as a symbol (a word or a one-hot vector). It is sparse and cannot capture similarity. Th",
+    "text_sha256": "00538508724f25cf99fcd4e290bd5fffaf5b607eb84a33707515f07f81556bce"
+  },
+  {
+    "id": "EXT-W2V-P003-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 3,
+    "text": "0 Denotational semantics: The concept of representing an idea as a symbol (a word or a one-hot vector). It is sparse and cannot capture similarity. This is a \"localist\" representation. So maybe we can try to reduce the size of this space from R|V|to something smaller and thus ﬁnd a subspace that encodes the rela- tionships between words. 3 SVD Based Methods For this class of methods to ﬁnd word embeddings (otherwise known as word vectors), we ﬁrst loop over a massive dataset and accumu- late word co-occurrence counts in some form of a matrix X, and then perform Singular Value Decomposition on X to get a USV T decom- position. We then use the rows of U as the word embeddings for all words in our dictionary. Let us discuss a few choices of X. 3.1 Word-Document Matrix Distributional semantics",
+    "text_sha256": "5b1587ebe44764ab3e61da5abc9d8290e4c94b77513cc08666f7a1f3fec50562"
+  },
+  {
+    "id": "EXT-W2V-P003-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 3,
+    "text": "rows of U as the word embeddings for all words in our dictionary. Let us discuss a few choices of X. 3.1 Word-Document Matrix Distributional semantics: The concept of representing the meaning of a word based on the context in which it usually appears. It is dense and can better capture similarity. As our ﬁrst attempt, we make the bold conjecture that words that are related will often appear in the same documents. For instance, \"banks\", \"bonds\", \"stocks\", \"money\", etc. are probably likely to ap- pear together. But \"banks\", \"octopus\", \"banana\", and \"hockey\" would probably not consistently appear together. We use this fact to build a word-document matrix, X in the following manner: Loop over billions of documents and for each time word i appears in docu- ment j, we add one to entry Xij . This",
+    "text_sha256": "4836dce09e88a2d312801d26f5c913f6d226640dd94e245f465fae044e906095"
+  },
+  {
+    "id": "EXT-W2V-P003-02600",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 3,
+    "text": "nt matrix, X in the following manner: Loop over billions of documents and for each time word i appears in docu- ment j, we add one to entry Xij . This is obviously a very large matrix (R|V|×M) and it scales with the number of documents ( M). So per- haps we can try something better.",
+    "text_sha256": "67aeababff25a810e2d46f79b35c4c5aee7ed1690aa4fe35299701b39957b531"
+  },
+  {
+    "id": "EXT-W2V-P004-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 4,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and the window size be 1: Using Word-Word Co-occurrence Matrix: • Generate |V|×|V|co-occurrence matrix, X. • Apply SVD on X to get X = USV T. • Select the ﬁrst k columns of U to get a k-dimensional word vectors. • ∑k i=1 σi ∑|V| i=1 σi indicates the amou",
+    "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a"
+  },
+  {
+    "id": "EXT-W2V-P004-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 4,
+    "text": "X. • Apply SVD on X to get X = USV T. • Select the ﬁrst k columns of U to get a k-dimensional word vectors. • ∑k i=1 σi ∑|V| i=1 σi indicates the amount of variance captured by the ﬁrst k dimensions. 1. I enjoy ﬂying. 2. I like NLP . 3. I like deep learning. The resulting counts matrix will then be: X =   I like enjoy deep learning NLP f lying . I 0 2 1 0 0 0 0 0 like 2 0 0 1 0 1 0 0 enjoy 1 0 0 0 0 0 1 0 deep 0 1 0 0 1 0 0 0 learning 0 0 0 1 0 0 0 1 NLP 0 1 0 0 0 0 0 1 f lying 0 0 1 0 0 0 0 1 . 0 0 0 0 1 1 1 0   3.3 Applying SVD to the cooccurrence matrix We now perform SVD on X, observe the singular values (the diago- nal entries in the resulting S matrix), and cut them off at some index k based on the desired percentage variance captured: ∑k i=1 σi ∑|V| i=1 σ",
+    "text_sha256": "870cc13d5b1d51ff6f5d2fb15e3f3de3037450176f10be7117c9707575123ccb"
+  },
+  {
+    "id": "EXT-W2V-P004-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 4,
+    "text": "iago- nal entries in the resulting S matrix), and cut them off at some index k based on the desired percentage variance captured: ∑k i=1 σi ∑|V| i=1 σi We then take the submatrix of U1:|V|,1:k to be our word embedding matrix. This would thus give us a k-dimensional representation of every word in the vocabulary. Applying SVD to X:   |V| |V| X   =   |V| | | |V| u1 u2 ··· | |     |V| σ1 0 ··· |V| 0 σ2 ··· ... ... ...     |V| − v1 − |V| − v2 − ...  ",
+    "text_sha256": "346094d736fb1aadf88485074c233db6d383ec09e5704e00a1e499dce6318cd2"
+  },
+  {
+    "id": "EXT-W2V-P005-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 5,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 5 Reducing dimensionality by selecting ﬁrst k singular vectors:   |V| |V| ˆX   =   k | | |V| u1 u2 ··· | |     k σ1 0 ··· k 0 σ2 ··· ... ... ...     |V| − v1 − k − v2 − ...   Both of these methods give us word vectors that are more than sufﬁcient to encode semantic and syntactic (part of speech) informa- tion but are associated with many other problems: • The dimensions of the matrix change very often (new words are added very frequently and corpus changes in size). SVD based methods do not scale well for big matrices and it is hard to incorporate new words or documents. Computational cost for a m ×n matrix is O(mn2) • The matrix is extr",
+    "text_sha256": "e4e5bba5ec7462f246ff224940b767c34f4cf81d19f54dea7447f6ff97312426"
+  },
+  {
+    "id": "EXT-W2V-P005-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 5,
+    "text": " scale well for big matrices and it is hard to incorporate new words or documents. Computational cost for a m ×n matrix is O(mn2) • The matrix is extremely sparse since most words do not co-occur. • The matrix is very high dimensional in general ( ≈106 ×106) • Quadratic cost to train (i.e. to perform SVD) • Requires the incorporation of some hacks on X to account for the drastic imbalance in word frequency However, count-based method make an efﬁcient use of the statisticsSome solutions to exist to resolve some of the issues discussed above: • Ignore function words such as \"the\", \"he\", \"has\", etc. • Apply a ramp window – i.e. weight the co-occurrence count based on distance between the words in the document. • Use Pearson correlation and set negative counts to 0 instead of using just raw co",
+    "text_sha256": "f4ec334b66c3cde524c49553521d5f77db2e482a40bc242d2e693286db79884e"
+  },
+  {
+    "id": "EXT-W2V-P005-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 5,
+    "text": "urrence count based on distance between the words in the document. • Use Pearson correlation and set negative counts to 0 instead of using just raw count. As we see in the next section, iteration based methods solve many of these issues in a far more elegant manner. 4 Iteration Based Methods - Word2vec For an overview of Word2vec, a note map can be found here : https:// myndbook.com/view/4900 A detailed summary of word2vec mod- els can also be found here [Rong, 2014] Iteration-based methods capture cooc- currence of words one at a time instead of capturing all cooccurrence counts directly like in SVD methods. Let us step back and try a new approach. Instead of computing and storing global information about some huge dataset (which might be billions of sentences), we can try to create a mod",
+    "text_sha256": "58cd31565d441a61bc1072b803b95629029ffb7084a8daede913f3c8b7b0302f"
+  },
+  {
+    "id": "EXT-W2V-P005-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 5,
+    "text": "proach. Instead of computing and storing global information about some huge dataset (which might be billions of sentences), we can try to create a model that will be able to learn one iteration at a time and eventually be able to encode the probability of a word given its context. The idea is to design a model whose parameters are the word vec- tors. Then, train the model on a certain objective. At every iteration we run our model, evaluate the errors, and follow an update rule that has some notion of penalizing the model parameters that caused the error. Thus, we learn our word vectors. This idea is a very old",
+    "text_sha256": "ea738fda3be7bbe3d17c576fd23472a05584bad28ad9b538ca7c3448a2d3b82d"
+  },
+  {
+    "id": "EXT-W2V-P006-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 6,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 6 one dating back to 1986. We call this method \"backpropagating\" the errors (see [Rumelhart et al., 1988]). The simpler the model and the task, the faster it will be to train it. Context of a word: The context of a word is the set of m surrounding words. For instance, the m = 2 context of the word \"fox\" in the sentence \"The quick brown fox jumped over the lazy dog\" is {\"quick\", \"brown\", \"jumped\", \"over\"}. Several approaches have been tested. [Collobert et al., 2011] design models for NLP whose ﬁrst step is to transform each word in a vec- tor. For each special task (Named Entity Recognition, Part-of-Speech tagging, etc. ) they train not only the model’s parameters ",
+    "text_sha256": "4d7a82ed1b195f27c346f627708fae01002ca912807fadd6b0afcf9b258ccbb8"
+  },
+  {
+    "id": "EXT-W2V-P006-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 6,
+    "text": "m each word in a vec- tor. For each special task (Named Entity Recognition, Part-of-Speech tagging, etc. ) they train not only the model’s parameters but also the vectors and achieve great performance, while computing good word vectors! Other interesting reading would be [Bengio et al., 2003]. This model relies on a very important hypothesis in linguistics, distributional similarity, the idea that similar words have similar context. In this class, we will present a simpler, more recent, probabilistic method by [Mikolov et al., 2013] : word2vec. Word2vec is a software package that actually includes : - 2 algorithms: continuous bag-of-words (CBOW) and skip-gram. CBOW aims to predict a center word from the surrounding context in terms of word vectors. Skip-gram does the opposite, and predicts",
+    "text_sha256": "5118cc35ac3e553cce57c5ea09be5f55243d84b0e81ea28d3d34809f202b46a9"
+  },
+  {
+    "id": "EXT-W2V-P006-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 6,
+    "text": "OW) and skip-gram. CBOW aims to predict a center word from the surrounding context in terms of word vectors. Skip-gram does the opposite, and predicts the distribution (probability) of context words from a center word. - 2 training methods: negative sampling and hierarchical softmax. Negative sampling deﬁnes an objective by sampling negative exam- ples, while hierarchical softmax deﬁnes an objective using an efﬁcient tree structure to compute probabilities for all the vocabulary. 4.1 Language Models (Unigrams, Bigrams, etc.) First, we need to create such a model that will assign a probability to a sequence of tokens. Let us start with an example: \"The cat jumped over the puddle.\" A good language model will give this sentence a high probability because this is a completely valid sentence, s",
+    "text_sha256": "3b19645e654c4ca26745585de5581870e18e2c8af08a4572d364239233dbbd3f"
+  },
+  {
+    "id": "EXT-W2V-P006-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 6,
+    "text": "ple: \"The cat jumped over the puddle.\" A good language model will give this sentence a high probability because this is a completely valid sentence, syntactically and semanti- cally. Similarly, the sentence \"stock boil ﬁsh is toy\" should have a very low probability because it makes no sense. Mathematically, we can call this probability on any given sequence of n words: P(w1, w2, ··· , wn) We can take the unary language model approach and break apart this probability by assuming the word occurrences are completely independent: P(w1, w2, ··· , wn) = n ∏ i=1 P(wi) Unigram model: P(w1, w2, ··· , wn) = n ∏ i=1 P(wi) However, we know this is a bit ludicrous because we know the next word is highly contingent upon the previous sequence of words. And the silly sentence example might actually score ",
+    "text_sha256": "7b8cb628c9f959e772dade7934e6fe7fa6089537a0c2d1fd20e91c0b31c29334"
+  },
+  {
+    "id": "EXT-W2V-P006-02600",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 6,
+    "text": "ludicrous because we know the next word is highly contingent upon the previous sequence of words. And the silly sentence example might actually score highly. So per- haps we let the probability of the sequence depend on the pairwise",
+    "text_sha256": "473f46f5381b2b5264830424478968c834444c5093d7075f6d54df53882c420c"
+  },
+  {
+    "id": "EXT-W2V-P007-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 7,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 7 probability of a word in the sequence and the word next to it. We call this the bigram model and represent it as: P(w1, w2, ··· , wn) = n ∏ i=2 P(wi|wi−1) Bigram model: P(w1, w2, ··· , wn) = n ∏ i=2 P(wi|wi−1) Again this is certainly a bit naive since we are only concerning ourselves with pairs of neighboring words rather than evaluating a whole sentence, but as we will see, this representation gets us pretty far along. Note in the Word-Word Matrix with a context of size 1, we basically can learn these pairwise probabilities. But again, this would require computing and storing global information about a massive dataset. Now that we understand how we can think abo",
+    "text_sha256": "af821777eeed6bf31aaf3fe82fd8ed1d32c14f02ce0e0ef4dd211752bb9424c9"
+  },
+  {
+    "id": "EXT-W2V-P007-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 7,
+    "text": "abilities. But again, this would require computing and storing global information about a massive dataset. Now that we understand how we can think about a sequence of tokens having a probability, let us observe some example models that could learn these probabilities. 4.2 Continuous Bag of Words Model (CBOW) One approach is to treat {\"The\", \"cat\", ’over\", \"the’, \"puddle\"} as a context and from these words, be able to predict or generate the center word \"jumped\". This type of model we call a Continuous Bag of Words (CBOW) Model. CBOW Model: Predicting a center word from the surrounding context For each word, we want to learn 2 vectors - v: (input vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. ",
+    "text_sha256": "2bdbc6859906391156cc512f534bcfae7fe2c86ec01d2e78146fe1da24dc9e2e"
+  },
+  {
+    "id": "EXT-W2V-P007-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 7,
+    "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Notation for CBOW Model: • wi: Word i from vocabulary V • V∈ Rn×|V|: Input word matrix • vi: i-th column of V, the input vector representation of word wi • U∈ R|V|×n: Output word matrix • ui: i-th row of U, the output vector representation of word wi We ",
+    "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f"
+  },
+  {
+    "id": "EXT-W2V-P007-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 7,
+    "text": " of V, the input vector representation of word wi • U∈ R|V|×n: Output word matrix • ui: i-th row of U, the output vector representation of word wi We create two matrices, V ∈Rn×|V|and U ∈R|V|×n. Where n is an arbitrary size which deﬁnes the size of our embedding space. Vis the input word matrix such that the i-th column of Vis the n- dimensional embedded vector for word wi when it is an input to this model. We denote this n ×1 vector as vi. Similarly, Uis the output word matrix. The j-th row of Uis an n-dimensional embedded vector for word wj when it is an output of the model. We denote this row of Uas uj. Note that we do in fact learn two vectors for every word wi (i.e. input word vector vi and output word vector ui). We breakdown the way this model works in these steps: 1. We generate ou",
+    "text_sha256": "5bf890aa06c306a6f3343b9b9bc63e43b4d6e0c02e83dad224c5bf2b272d0933"
+  },
+  {
+    "id": "EXT-W2V-P007-02600",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 7,
+    "text": "ctors for every word wi (i.e. input word vector vi and output word vector ui). We breakdown the way this model works in these steps: 1. We generate our one hot word vectors for the input context of size m : ( x(c−m), . . . ,x(c−1), x(c+1), . . . ,x(c+m) ∈R|V|).",
+    "text_sha256": "2bb7ccb65d629d8244531271bc2a6cb71e7fc0fe42579ba935007afa54349609"
+  },
+  {
+    "id": "EXT-W2V-P008-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 8,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 8 2. We get our embedded word vectors for the context ( vc−m = Vx(c−m), vc−m+1 = Vx(c−m+1), . . ., vc+m = Vx(c+m) ∈Rn) 3. Average these vectors to get ˆv = vc−m+vc−m+1+...+vc+m 2m ∈Rn 4. Generate a score vector z = Uˆv ∈R|V|. As the dot product of similar vectors is higher, it will push similar words close to each other in order to achieve a high score. 5. Turn the scores into probabilities ˆy = softmax(z) ∈R|V|. The softmax is an operator that we’ll use very frequently. It transforms a vec- tor into a vector whose i-th component is e ˆyi ∑|V| k=1 e ˆyk . - exponentiate to make positive - Dividing by ∑|V| k=1 e ˆyk normalizes the vector (∑n k=1 ˆyk = 1) to give pro",
+    "text_sha256": "c13a66918005e4efb09e559c21eb5eafeec6b59f94a024630637e4dff0f57f4c"
+  },
+  {
+    "id": "EXT-W2V-P008-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 8,
+    "text": "th component is e ˆyi ∑|V| k=1 e ˆyk . - exponentiate to make positive - Dividing by ∑|V| k=1 e ˆyk normalizes the vector (∑n k=1 ˆyk = 1) to give probability 6. We desire our probabilities generated, ˆy ∈R|V|, to match the true probabilities, y ∈R|V|, which also happens to be the one hot vector of the actual word. Figure 1: This image demonstrates how CBOW works and how we must learn the transfer matrices So now that we have an understanding of how our model would work if we had a Vand U, how would we learn these two matrices? Well, we need to create an objective function. Very often when we are trying to learn a probability from some true probability, we look to information theory to give us a measure of the distance between two distributions. Here, we use a popular choice of distance/lo",
+    "text_sha256": "b428bdbe9d3a395ea20333c3938b114f12e025edc68cd2dd9e46924e9b3bea72"
+  },
+  {
+    "id": "EXT-W2V-P008-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 8,
+    "text": "robability, we look to information theory to give us a measure of the distance between two distributions. Here, we use a popular choice of distance/loss measure, cross entropy H( ˆy, y). The intuition for the use of cross-entropy in the discrete case can be derived from the formulation of the loss function: H( ˆy, y) =− |V| ∑ j=1 yj log( ˆyj) ˆy ↦→H( ˆy, y) is minimum when ˆy = y. Then, if we found a ˆy such that H( ˆy, y) is close to the minimum, we have ˆy ≈y. This means that our model is very good at predicting the center word! Let us concern ourselves with the case at hand, which is that y is a one-hot vector. Thus we know that the above loss simpliﬁes to simply: H( ˆy, y) =−yi log( ˆyi) In this formulation, c is the index where the correct word’s one hot vector is 1. We can now consid",
+    "text_sha256": "6f3341e6a4927c7b2c4449787aff59ea59bb043313ff2c06eb1eec4fede6dcf8"
+  },
+  {
+    "id": "EXT-W2V-P008-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 8,
+    "text": "loss simpliﬁes to simply: H( ˆy, y) =−yi log( ˆyi) In this formulation, c is the index where the correct word’s one hot vector is 1. We can now consider the case where our predic- tion was perfect and thus ˆyc = 1. We can then calculate H( ˆy, y) = −1 log(1) = 0. Thus, for a perfect prediction, we face no penalty or loss. Now let us consider the opposite case where our prediction was very bad and thus ˆyc = 0.01. As before, we can calculate our loss to be H( ˆy, y) = −1 log(0.01) ≈4.605. We can thus see that for proba- bility distributions, cross entropy provides us with a good measure of distance. We thus formulate our optimization objective as: To learn the vectors (the matrices U and V) CBOW deﬁnes a cost that measures how good it is at predicting the center word. Then, we optimize this",
+    "text_sha256": "a6870727d8f63f4d2f28f5fa68e3007193a3fcfe99e33af7e596e9f720dc34d5"
+  },
+  {
+    "id": "EXT-W2V-P008-02600",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 8,
+    "text": " as: To learn the vectors (the matrices U and V) CBOW deﬁnes a cost that measures how good it is at predicting the center word. Then, we optimize this cost by updating the matrices U and V thanks to stochastic gradient descent",
+    "text_sha256": "70254512a60cf41b46f0c7fff9835cb77b59f815b05a1a8b28a6dff69b9742cb"
+  },
+  {
+    "id": "EXT-W2V-P009-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 9,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 9 minimize J = −log P(wc|wc−m, . . . ,wc−1, wc+1, . . . ,wc+m) = −log P(uc|ˆv) = −log exp(uT c ˆv) ∑|V| j=1 exp(uT j ˆv) = −uT c ˆv + log |V| ∑ j=1 exp(uT j ˆv) We use stochastic gradient descent to update all relevant word vec- tors uc and vj. Stochastic gradient descent (SGD) computes gradients for a window and updates the parameters Unew ←Uold −α∇UJ Vold ←Vold −α∇VJ 4.3 Skip-Gram Model Skip-Gram Model: Predicting surrounding context words given a center word Another approach is to create a model such that given the center word \"jumped\", the model will be able to predict or generate the surrounding words \"The\", \"cat\", \"over\", \"the\", \"puddle\". Here we call the wor",
+    "text_sha256": "c60ef01fe1d2858cbfac0a4b8dcd048b504d59f2e027e5776f32bdcda27def5d"
+  },
+  {
+    "id": "EXT-W2V-P009-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 9,
+    "text": " center word \"jumped\", the model will be able to predict or generate the surrounding words \"The\", \"cat\", \"over\", \"the\", \"puddle\". Here we call the word \"jumped\" the context. We call this type of model a Skip- Gram model. Notation for Skip-Gram Model: • wi: Word i from vocabulary V • V∈ Rn×|V|: Input word matrix • vi: i-th column of V, the input vector representation of word wi • U∈ Rn×|V|: Output word matrix • ui: i-th row of U, the output vector representation of word wi Let’s discuss the Skip-Gram model above. The setup is largely the same but we essentially swap our x and y i.e. x in the CBOW are now y and vice-versa. The input one hot vector (center word) we will represent with an x (since there is only one). And the output vectors as y(j). We deﬁne Vand Uthe same as in CBOW. Figure 2:",
+    "text_sha256": "52400bbff67d3b1db7ac2f932c7b5ee3ee4a48523a00164616570d904ee0a707"
+  },
+  {
+    "id": "EXT-W2V-P009-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 9,
+    "text": "tor (center word) we will represent with an x (since there is only one). And the output vectors as y(j). We deﬁne Vand Uthe same as in CBOW. Figure 2: This image demonstrates how Skip-Gram works and how we must learn the transfer matrices We breakdown the way this model works in these 6 steps: 1. We generate our one hot input vector x ∈R|V|of the center word. 2. We get our embedded word vector for the center word vc = Vx ∈ Rn 3. Generate a score vector z = Uvc. 4. Turn the score vector into probabilities, ˆy = softmax(z). Note that ˆyc−m, . . . ,ˆyc−1, ˆyc+1, . . . ,ˆyc+m are the probabilities of observing each context word. 5. We desire our probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actua",
+    "text_sha256": "6a2d6dbd587597d229e9908a955efc50e80207b9927972758d230c1379e24219"
+  },
+  {
+    "id": "EXT-W2V-P009-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 9,
+    "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+    "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41"
+  },
+  {
+    "id": "EXT-W2V-P010-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 10,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 10 independence assumption. In other words, given the center word, all output words are completely independent. minimize J = −log P(wc−m, . . . ,wc−1, wc+1, . . . ,wc+m|wc) = −log 2m ∏ j=0,j̸=m P(wc−m+j|wc) = −log 2m ∏ j=0,j̸=m P(uc−m+j|vc) = −log 2m ∏ j=0,j̸=m exp(uT c−m+jvc) ∑|V| k=1 exp(uT k vc) = − 2m ∑ j=0,j̸=m uT c−m+jvc + 2m log |V| ∑ k=1 exp(uT k vc) With this objective function, we can compute the gradients with respect to the unknown parameters and at each iteration update them via Stochastic Gradient Descent. Only one probability vector ˆy is com- puted. Skip-gram treats each context word equally : the models computes the probability for each word of app",
+    "text_sha256": "11d984605dc88c1a4c763033b93c282fe19bdcceb24e0632218050c4f05abc35"
+  },
+  {
+    "id": "EXT-W2V-P010-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 10,
+    "text": "t. Only one probability vector ˆy is com- puted. Skip-gram treats each context word equally : the models computes the probability for each word of appear- ing in the context independently of its distance to the center word Note that J = − 2m ∑ j=0,j̸=m log P(uc−m+j|vc) = 2m ∑ j=0,j̸=m H( ˆy, yc−m+j) where H( ˆy, yc−m+j) is the cross-entropy between the probability vector ˆy and the one-hot vector yc−m+j. 4.4 Negative Sampling Loss functions J for CBOW and Skip- Gram are expensive to compute because of the softmax normalization, where we sum over all |V|scores! Lets take a second to look at the objective function. Note that the summation over |V|is computationally huge! Any update we do or evaluation of the objective function would take O(|V|) time which if we recall is in the millions. A s",
+    "text_sha256": "cb1382ca9ca437de238d0859ac24198832681f7896b84a9137b88123bc5a35ca"
+  },
+  {
+    "id": "EXT-W2V-P010-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 10,
+    "text": "|V|is computationally huge! Any update we do or evaluation of the objective function would take O(|V|) time which if we recall is in the millions. A simple idea is we could instead just approximate it. For every training step, instead of looping over the entire vocabu- lary, we can just sample several negative examples! We \"sample\" from a noise distribution ( Pn(w)) whose probabilities match the ordering of the frequency of the vocabulary. To augment our formulation of the problem to incorporate Negative Sampling, all we need to do is update the: • objective function",
+    "text_sha256": "5278bdfc787e8584caf1f699ac715ae150a8ce68d1bdc7fa873df526aab82ed4"
+  },
+  {
+    "id": "EXT-W2V-P011-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 11,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corpus data. Correspondingly, P(D = 0|w, c) will be the probability that (w, c) did not come from the corpus data. First, let’s model P(D = 1|w, c) with the sigmoid function: The sigmoid function σ(x) = 1 1+e−x is the 1D version of the softmax and can be",
+    "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966"
+  },
+  {
+    "id": "EXT-W2V-P011-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 11,
+    "text": "rpus data. First, let’s model P(D = 1|w, c) with the sigmoid function: The sigmoid function σ(x) = 1 1+e−x is the 1D version of the softmax and can be used to model a probability Figure 3: Sigmoid function P(D = 1|w, c, θ) =σ(vT c vw) = 1 1 + e(−vTc vw) Now, we build a new objective function that tries to maximize the probability of a word and context being in the corpus data if it in- deed is, and maximize the probability of a word and context not being in the corpus data if it indeed is not. We take a simple maxi- mum likelihood approach of these two probabilities. (Here we take θ to be the parameters of the model, and in our case it is Vand U.) θ = argmax θ ∏ (w,c)∈D P(D = 1|w, c, θ) ∏ (w,c)∈˜D P(D = 0|w, c, θ) = argmax θ ∏ (w,c)∈D P(D = 1|w, c, θ) ∏ (w,c)∈˜D (1 −P(D = 1|w, c, θ)) = arg",
+    "text_sha256": "77699d7ea836375480d638130abe5d7162c7408294e6f944927ea9ec448c9067"
+  },
+  {
+    "id": "EXT-W2V-P011-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 11,
+    "text": "d U.) θ = argmax θ ∏ (w,c)∈D P(D = 1|w, c, θ) ∏ (w,c)∈˜D P(D = 0|w, c, θ) = argmax θ ∏ (w,c)∈D P(D = 1|w, c, θ) ∏ (w,c)∈˜D (1 −P(D = 1|w, c, θ)) = argmax θ ∑ (w,c)∈D log P(D = 1|w, c, θ) + ∑ (w,c)∈˜D log(1 −P(D = 1|w, c, θ)) = argmax θ ∑ (w,c)∈D log 1 1 + exp(−uTwvc) + ∑ (w,c)∈˜D log(1 − 1 1 + exp(−uTwvc)) = argmax θ ∑ (w,c)∈D log 1 1 + exp(−uTwvc) + ∑ (w,c)∈˜D log( 1 1 + exp(uTwvc)) Note that maximizing the likelihood is the same as minimizing the negative log likelihood J = − ∑ (w,c)∈D log 1 1 + exp(−uTwvc) − ∑ (w,c)∈˜D log( 1 1 + exp(uTwvc)) Note that ˜D is a \"false\" or \"negative\" corpus. Where we would have sentences like \"stock boil ﬁsh is toy\". Unnatural sentences that should get a low probability of ever occurring. We can generate ˜D on the ﬂy by randomly sampling this negative from",
+    "text_sha256": "6bb07ee42eacc8989317a6036fa71cd060ff1e952521725382f2e7c0740e9dad"
+  },
+  {
+    "id": "EXT-W2V-P011-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 11,
+    "text": "is toy\". Unnatural sentences that should get a low probability of ever occurring. We can generate ˜D on the ﬂy by randomly sampling this negative from the word bank.",
+    "text_sha256": "2ceaa1cdd962df2517d5adb9d4c1b7756230ff4243b29610de7c37d684fed7b5"
+  },
+  {
+    "id": "EXT-W2V-P012-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 12,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 12 For skip-gram, our new objective function for observing the con- text word c −m + j given the center word c would be −log σ(uT c−m+j ·vc) − K ∑ k=1 log σ(−˜uT k ·vc) To compare with the regular softmax loss for skip-gram −uT c−m+jvc + log ∑|V| k=1 exp(uT k vc) For CBOW, our new objective function for observing the center word uc given the context vector ˆv = vc−m+vc−m+1+...+vc+m 2m would be −log σ(uT c ·ˆv) − K ∑ k=1 log σ(−˜uT k ·ˆv) To compare with the regular softmax loss for CBOW −uT c ˆv + log ∑|V| j=1 exp(uT j ˆv)In the above formulation, {˜uk|k = 1 . . .K}are sampled from Pn(w). Let’s discuss what Pn(w) should be. While there is much discussion of what ma",
+    "text_sha256": "5d74f68578d9a7e29f18387e7ad806911242b02f71e23005e4ad3824cbbda1a4"
+  },
+  {
+    "id": "EXT-W2V-P012-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 12,
+    "text": "j ˆv)In the above formulation, {˜uk|k = 1 . . .K}are sampled from Pn(w). Let’s discuss what Pn(w) should be. While there is much discussion of what makes the best approximation, what seems to work best is the Unigram Model raised to the power of 3/4. Why 3/4? Here’s an example that might help gain some intuition: is: 0.93/4 = 0.92 Constitution: 0.093/4 = 0.16 bombastic: 0.013/4 = 0.032 \"Bombastic\" is now 3x more likely to be sampled while \"is\" only went up marginally. 4.5 Hierarchical Softmax Mikolov et al. also present hierarchical softmax as a much more efﬁcient alternative to the normal softmax. In practice, hierarchical softmax tends to be better for infrequent words, while negative sam- pling works better for frequent words and lower dimensional vectors. Hierarchical Softmax uses a bi",
+    "text_sha256": "d533cd24ec1ddfcfac62535f17dffed09794ef1cc323c1bf92182e0aaef99abc"
+  },
+  {
+    "id": "EXT-W2V-P012-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 12,
+    "text": "e better for infrequent words, while negative sam- pling works better for frequent words and lower dimensional vectors. Hierarchical Softmax uses a binary tree where leaves are the words. The probability of a word being the output word is deﬁned as the probability of a random walk from the root to that word’s leaf. Computational cost becomes O(log(|V|)) instead of O(|V|). Hierarchical softmax uses a binary tree to represent all words in the vocabulary. Each leaf of the tree is a word, and there is a unique path from root to leaf. In this model, there is no output representation for words. Instead, each node of the graph (except the root and the leaves) is associated to a vector that the model is going to learn. In this model, the probability of a word w given a vector wi, P(w|wi), is equal",
+    "text_sha256": "4a777615d90d621e5e0fd0b081d7d8c5bee8ebf0a95b64009a566599f8dff45f"
+  },
+  {
+    "id": "EXT-W2V-P012-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 12,
+    "text": "he leaves) is associated to a vector that the model is going to learn. In this model, the probability of a word w given a vector wi, P(w|wi), is equal to the probability of a random walk starting in the root and ending in the leaf node corresponding to w. The main advantage in computing the probability this way is that the cost is only O(log(|V|)), corresponding to the length of the path. Figure 4: Binary tree for Hierarchical softmax Let’s introduce some notation. Let L(w) be the number of nodes in the path from the root to the leaf w. For instance, L(w2) in Figure 4 is 3. Let’s write n(w, i) as the i-th node on this path with associated",
+    "text_sha256": "439a64ad30ac7ec95ab999430ed178abd8eef44411c9e873a52eef5b02a1ca58"
+  },
+  {
+    "id": "EXT-W2V-P013-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 13,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 13 vector vn(w,i). So n(w, 1) is the root, while n(w, L(w)) is the father of w. Now for each inner node n, we arbitrarily choose one of its children and call it ch(n) (e.g. always the left node). Then, we can compute the probability as P(w|wi) = L(w)−1 ∏ j=1 σ([n(w, j + 1) =ch(n(w, j))] ·vT n(w,j)vwi ) where [x] =    1 if x is true −1 otherwise . and σ(·) is the sigmoid function. This formula is fairly dense, so let’s examine it more closely. First, we are computing a product of terms based on the shape of the path from the root ( n(w, 1)) to the leaf ( w). If we assume ch(n) is always the left node of n, then term [n(w, j + 1) =ch(n(w, j))] returns 1 when the p",
+    "text_sha256": "36a18feefe680c5351fa7e0e291b173f5a9a79ea793969d3f6520d6f97ea2bec"
+  },
+  {
+    "id": "EXT-W2V-P013-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 13,
+    "text": " from the root ( n(w, 1)) to the leaf ( w). If we assume ch(n) is always the left node of n, then term [n(w, j + 1) =ch(n(w, j))] returns 1 when the path goes left, and - 1 if right. Furthermore, the term [n(w, j + 1) =ch(n(w, j))] provides normal- ization. At a node n, if we sum the probabilities for going to the left and right node, you can check that for any value of vT n vwi , σ(vT n vwi ) +σ(−vT n vwi ) =1 The normalization also ensures that ∑|V| w=1 P(w|wi) = 1, just as in the original softmax. Finally, we compare the similarity of our input vector vwi to each inner node vector vT n(w,j) using a dot product. Let’s run through an example. Taking w2 in Figure 4, we must take two left edges and then a right edge to reach w2 from the root, so P(w2|wi) =p(n(w2, 1), left) ·p(n(w2, 2), left",
+    "text_sha256": "000369d2b4c68c8612117d057b42d4e47a38b05a6a4172734a0d560201047609"
+  },
+  {
+    "id": "EXT-W2V-P013-01300",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 13,
+    "text": ". Taking w2 in Figure 4, we must take two left edges and then a right edge to reach w2 from the root, so P(w2|wi) =p(n(w2, 1), left) ·p(n(w2, 2), left) ·p(n(w2, 3), right) = σ(vT n(w2,1)vwi ) ·σ(vT n(w2,2)vwi ) ·σ(−vT n(w2,3)vwi ) To train the model, our goal is still to minimize the negative log likelihood −log P(w|wi). But instead of updating output vectors per word, we update the vectors of the nodes in the binary tree that are in the path from root to leaf node. The speed of this method is determined by the way in which the binary tree is constructed and words are assigned to leaf nodes. Mikolov et al. use a binary Huffman tree, which assigns frequent words shorter paths in the tree. References [Bengio et al., 2003] Bengio, Y., Ducharme, R., Vincent, P ., and Janvin, C. ( 2003). A neur",
+    "text_sha256": "1a1f01d79a3bb3d735794144d03e1598c67135d011c3f8fbc91813352d510084"
+  },
+  {
+    "id": "EXT-W2V-P013-01950",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 13,
+    "text": "igns frequent words shorter paths in the tree. References [Bengio et al., 2003] Bengio, Y., Ducharme, R., Vincent, P ., and Janvin, C. ( 2003). A neural probabilistic language model. J. Mach. Learn. Res., 3:1137–1155.",
+    "text_sha256": "83f0d6eca447785341cf9c445d72f3f00be0038863d0c28ade640be352de6671"
+  },
+  {
+    "id": "EXT-W2V-P014-00000",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 14,
+    "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 14 [Collobert et al., 2011] Collobert, R., Weston, J., Bottou, L., Karlen, M., Kavukcuoglu, K., and Kuksa, P . P . (2011). Natural language processing (almost) from scratch. CoRR, abs/1103.0398. [Mikolov et al., 2013] Mikolov, T., Chen, K., Corrado, G., and Dean, J. ( 2013). Efﬁcient estimation of word representations in vector space. CoRR, abs/1301.3781. [Rong, 2014] Rong, X. ( 2014). word 2vec parameter learning explained. CoRR, abs/1411.2738. [Rumelhart et al., 1988] Rumelhart, D. E., Hinton, G. E., and Williams, R. J. ( 1988). Neurocomputing: Foundations of research. chapter Learning Representations by Back-propagating Errors, pages 696–699. MIT Press, Cambridg",
+    "text_sha256": "b7d139b438b59590e40eb24c651c8eb3c313f3cbb460b5150a3cc185962f5dd7"
+  },
+  {
+    "id": "EXT-W2V-P014-00650",
+    "course": "IT4653",
+    "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+    "pdf_page": 14,
+    "text": ". J. ( 1988). Neurocomputing: Foundations of research. chapter Learning Representations by Back-propagating Errors, pages 696–699. MIT Press, Cambridge, MA, USA.",
+    "text_sha256": "428b45ed39acd13856cedd22b9194cb73c0ad934bc2b50462dae5651da62d54d"
+  },
+  {
+    "id": "EXT-RUNTIME-P001-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 1,
+    "text": "1 Instructor: Fredrik Kjolstad Slide design by Prof. Alex Aiken, with modifications Runtime Environments CS143 Lecture 11",
+    "text_sha256": "324b5d8e6e8f24fd16a50e51ab29c1a2db2a5e3925700706b774b048d714583c"
+  },
+  {
+    "id": "EXT-RUNTIME-P002-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 2,
+    "text": "2 Status • We have covered the front-end phases – Lexical analysis – Parsing – Semantic analysis • Next are the back-end phases – Optimization – Code generation • We’ll do code generation first . . .",
+    "text_sha256": "4964950e59799f8bd9fb4ef70f60c9d2ab09893301614bdf04f1eb2317909770"
+  },
+  {
+    "id": "EXT-RUNTIME-P003-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 3,
+    "text": "3 Run-time environments • Before discussing code generation, we need to understand what we are trying to generate • There are a number of standard techniques for structuring executable code that are widely used",
+    "text_sha256": "745021fb18c160abf3434437b37730110f5961f5a15f5f37543575ba56deccce"
+  },
+  {
+    "id": "EXT-RUNTIME-P004-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 4,
+    "text": "4 Outline • Management of run-time resources • Correspondence between – static (compile-time) and – dynamic (run-time) structures • Storage organization",
+    "text_sha256": "ad65b962b6ff3cea8956f0e5dcb2316517d3f8f9f2e770f17ddc5d0b2d51f51b"
+  },
+  {
+    "id": "EXT-RUNTIME-P005-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 5,
+    "text": "5 Run-time Resources • Execution of a program is initially under the control of the operating system • When a program is invoked: – The OS allocates space for the program – The code is loaded into part of the space – The OS jumps to the entry point (i.e., “main”)",
+    "text_sha256": "f7463fee0d0ce6d25e9aecaf327b24c4fbefc65e9331bed31c3e71fa6149b95c"
+  },
+  {
+    "id": "EXT-RUNTIME-P006-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 6,
+    "text": "6 Memory Layout Low Address High Address Memory Code Other Space",
+    "text_sha256": "7a9ec280ce0a2aeb9f40a65318a361fac33044dd9bf38254565424f1a2f3562c"
+  },
+  {
+    "id": "EXT-RUNTIME-P007-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 7,
+    "text": "7 Notes • By tradition, pictures of machine organization have: – Low address at the top – High address at the bottom – Lines delimiting areas for different kinds of data • These pictures are simplifications – E.g., not all memory need be contiguous",
+    "text_sha256": "6fee6af7a52d486cbd2bb1413b3d957ee8384200b5f5d114ce9151066bb6869b"
+  },
+  {
+    "id": "EXT-RUNTIME-P008-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 8,
+    "text": "8 What is Other Space? • Holds all data for the program • Other Space = Data Space • Compiler is responsible for: – Generating code – Orchestrating use of the data area",
+    "text_sha256": "a38578b48197a2494b315045ffed5a2bf18c26ad049f112cafe93ba87860541f"
+  },
+  {
+    "id": "EXT-RUNTIME-P009-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 9,
+    "text": "9 Code Generation Goals • Two goals: – Correctness – Speed • Most complications in code generation come from trying to be fast as well as correct",
+    "text_sha256": "e21d3ee79539bb8448ec5300730cb8e09a79f43b9dc4a1e8b69214e00fab2f08"
+  },
+  {
+    "id": "EXT-RUNTIME-P010-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 10,
+    "text": "10 Assumptions about Execution 1. Execution is sequential; control moves from one point in a program to another in a well-defined order 2. When a procedure is called, control eventually returns to the point immediately after the call Do these assumptions always hold?",
+    "text_sha256": "d52aa7026fcc6b490a1318b7cc18be8e0a2c19c95cf3458760c77f3f5ed95a71"
+  },
+  {
+    "id": "EXT-RUNTIME-P011-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 11,
+    "text": "11 Activations • An invocation of procedure P is an activation of P • The lifetime of an activation of P is – All the steps to execute P – Including all the steps in procedures P calls",
+    "text_sha256": "e0f9108f61dde32f9dde318f4b268d2c5d87970b7c0d3fea029223b36d0f0147"
+  },
+  {
+    "id": "EXT-RUNTIME-P012-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 12,
+    "text": "12 Lifetimes of Variables • The lifetime of a variable x is the portion of execution in which x is defined • Note that – Lifetime is a dynamic (run-time) concept – Scope is a static concept",
+    "text_sha256": "db0656bb28c5df5094eed816affc35cb72a9c532eeb38341b13f0039ebece34a"
+  },
+  {
+    "id": "EXT-RUNTIME-P013-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 13,
+    "text": "13 Activation Trees • Assumption (2) requires that when P calls Q, then Q returns before P does • Lifetimes of procedure activations are properly nested • Activation lifetimes can be depicted as a tree",
+    "text_sha256": "b221334f2e43d450bdad1fd3099f1c56ff4075ee336516407788e6f709dcb4b9"
+  },
+  {
+    "id": "EXT-RUNTIME-P014-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 14,
+    "text": "14 Example Class Main { g() : Int { 1 }; f(): Int { g() }; main(): Int {{ g(); f(); }}; } main fg g",
+    "text_sha256": "551e972107b951bfe6d66f29d161ca9c3f2f0ef32ceaf7900446bf341f5e2057"
+  },
+  {
+    "id": "EXT-RUNTIME-P015-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 15,
+    "text": "15 Example 2 Class Main { g() : Int { 1 }; f(x:Int): Int { if x = 0 then g() else f(x - 1) fi }; main(): Int { f(3) }; } What is the activation tree for this example?",
+    "text_sha256": "8e1ce6e40d50a4da7901ab2af1f3d638a4a55f0e9fcd778b54d7f5f65952a4f6"
+  },
+  {
+    "id": "EXT-RUNTIME-P016-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 16,
+    "text": "16 Notes • The activation tree depends on run-time behavior • The activation tree may be different for every program input • Since activations are properly nested, a stack can track currently active procedures",
+    "text_sha256": "ec985b539451f6fdb17b98118f9026a69f9f9f3672c333b5524667ce6492333f"
+  },
+  {
+    "id": "EXT-RUNTIME-P017-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 17,
+    "text": "17 Example Class Main { g() : Int { 1 }; f(): Int { g() }; main(): Int {{ g(); f(); }}; } main Stack main",
+    "text_sha256": "5bc6c4ce75178fb9d86778528d44eb25d09c7d8aeb54d667dcf227aff18a3be5"
+  },
+  {
+    "id": "EXT-RUNTIME-P018-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 18,
+    "text": "18 Example Class Main { g() : Int { 1 }; f(): Int { g() }; main(): Int {{ g(); f(); }}; } main g Stack main g",
+    "text_sha256": "57e3f696b910744e67c1aeca8a4aadad0d01d1176a9e91b6cbeeac6b790292f6"
+  },
+  {
+    "id": "EXT-RUNTIME-P019-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 19,
+    "text": "19 Example Class Main { g() : Int { 1 }; f(): Int { g() }; main(): Int {{ g(); f(); }}; } main g f Stack main f",
+    "text_sha256": "5ce0bb4357e1d1dd6ac67fe60e4aff93ddc72fac9f0099c8de53db402888c2e1"
+  },
+  {
+    "id": "EXT-RUNTIME-P020-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 20,
+    "text": "20 Example Class Main { g() : Int { 1 }; f(): Int { g() }; main(): Int {{ g(); f(); }}; } main fg g Stack main f g",
+    "text_sha256": "4749fd5fb0be8ec0b2654c54694bb8541d16b759b80a0f99a9210c2a5f884dc1"
+  },
+  {
+    "id": "EXT-RUNTIME-P021-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 21,
+    "text": "21 Revised Memory Layout Low Address High Address Memory Code Stack",
+    "text_sha256": "2895456f3a719f05acc76128be0976859ddb4c8aff8e49b042b6cdeea8416160"
+  },
+  {
+    "id": "EXT-RUNTIME-P022-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 22,
+    "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+    "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5"
+  },
+  {
+    "id": "EXT-RUNTIME-P023-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 23,
+    "text": "23 What is in G’s AR when F calls G? • F is “suspended” until G completes, at which point F resumes. G’s AR contains information needed to resume execution of F. • G’s AR may also contain: – G’s return value (needed by F) – Actual parameters to G (supplied by F) – Space for G’s local variables",
+    "text_sha256": "3febee1b1e786b9b45e342d1e594ea24114e2ea613ebe60baa7a758a9caf6bcf"
+  },
+  {
+    "id": "EXT-RUNTIME-P024-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 24,
+    "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+    "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181"
+  },
+  {
+    "id": "EXT-RUNTIME-P025-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 25,
+    "text": "25 Example 2, Revisited Class Main { g() : Int { 1 }; f(x:Int):Int { if x=0 then g() else f(x - 1)(**) fi }; main(): Int { f(3)(*) }; } AR for f: result argument control link return address",
+    "text_sha256": "b72a2a88b7bbfdf385ec000b662b6ddd2989c92dc8eb66f410c6bffca0b874c8"
+  },
+  {
+    "id": "EXT-RUNTIME-P026-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 26,
+    "text": "26 Stack After Two Calls to f main (**) 2 (result)f (*) 3 (result)f …",
+    "text_sha256": "c476cd502fc1242db7d63d494d9220283c10a2b2e4d7c50b4d7855f50a3f5091"
+  },
+  {
+    "id": "EXT-RUNTIME-P027-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 27,
+    "text": "27 Notes • main has no argument or local variables and its result is never used; its AR is uninteresting • (*) and (**) are return addresses of the invocations of f – The return address is where execution resumes after a procedure call finishes • This is only one of many possible AR designs – Would also work for C, Pascal, FORTRAN, etc.",
+    "text_sha256": "570fcf9bdbc0641b4c437ac7752cc7aa8518dee2a50005ee38c77a4d6b512724"
+  },
+  {
+    "id": "EXT-RUNTIME-P028-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 28,
+    "text": "28 The Main Point The compiler must determine, at compile-time, the layout of activation records and generate code that correctly accesses locations in the activation record Thus, the AR layout and the code generator must be designed together!",
+    "text_sha256": "35f183a439663cc666d5c82a71218dc970430dce99a24a6e32eb4b4746732504"
+  },
+  {
+    "id": "EXT-RUNTIME-P029-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 29,
+    "text": "29 Example The picture shows the state after the call to the 2nd invocation of f returns Main (**) 2 1f (*) 3 (result)f",
+    "text_sha256": "b7f5d839f3479f4ccc38e84c02ebe57a2a697b9a3f8232e015cad1f819285a0e"
+  },
+  {
+    "id": "EXT-RUNTIME-P030-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 30,
+    "text": "30 Discussion • The advantage of placing the return value 1st in a frame is that the caller can find it at a fixed offset from its own frame • There is nothing magic about this organization – Can rearrange order of frame elements – Can divide caller/callee responsibilities differently – An organization is better if it improves execution speed or simplifies code generation",
+    "text_sha256": "bd15aa7d345ee15a92e24e2719dd9f4a8929309d6bdf60f367d523634bb799cf"
+  },
+  {
+    "id": "EXT-RUNTIME-P031-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 31,
+    "text": "31 Discussion (Cont.) • Real compilers hold as much of the frame as possible in registers – Especially the method result and arguments",
+    "text_sha256": "c2b63dcedc089661a77182c09dd5406e694889bcf9a151e0ac19ed9aac84739f"
+  },
+  {
+    "id": "EXT-RUNTIME-P032-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 32,
+    "text": "32 Globals • All references to a global variable point to the same object – Can’t store a global in an activation record • Globals are assigned a fixed address once – Variables with fixed address are “statically allocated” • Depending on the language, there may be other statically allocated values",
+    "text_sha256": "d5807d9de2efdb4cd77af49b8c14fd1bf0b6bca26969d4f5a85261d2fdcb4fec"
+  },
+  {
+    "id": "EXT-RUNTIME-P033-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 33,
+    "text": "33 Memory Layout with Static Data Low Address High Address Memory Code Stack Static Data",
+    "text_sha256": "e19a8da6c3d86d075693570d5daff5d188fa0afe3b80e5f3dc06c7dff0f6cc03"
+  },
+  {
+    "id": "EXT-RUNTIME-P034-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 34,
+    "text": "34 Heap Storage • A value that outlives the procedure that creates it cannot be kept in the AR method foo() { new Bar } The Bar value must survive deallocation of foo’s AR • Languages with dynamically allocated data use a heap to store dynamic data",
+    "text_sha256": "3f14e7640e9dec74f3f045cd9a27c16cdf60d07bf732f70438da1b85a074ba14"
+  },
+  {
+    "id": "EXT-RUNTIME-P035-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 35,
+    "text": "35 Notes • The code area contains object code – For most languages, fixed size and read only • The static area contains data (not code) with fixed addresses (e.g., global data) – Fixed size, may be readable or writable • The stack contains an AR for each currently active procedure – Each AR usually fixed size, contains locals • Heap contains all other data – In C, heap is managed by malloc and free",
+    "text_sha256": "2609f1b592ed4428030e87e0899cf82d8eb3d6eb05f1d58bc3538eafd878d804"
+  },
+  {
+    "id": "EXT-RUNTIME-P036-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 36,
+    "text": "36 Notes (Cont.) • Both the heap and the stack grow • Must take care that they don’t grow into each other • Solution: start heap and stack at opposite ends of memory and let them grow towards each other",
+    "text_sha256": "61a82992f8ace81f56ae1ace26cc8b8e630a2126c10be4ff99741377cdc5c0bd"
+  },
+  {
+    "id": "EXT-RUNTIME-P037-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 37,
+    "text": "37 Memory Layout with Heap Low Address High Address Memory Code Stack Static Data Heap",
+    "text_sha256": "edc18136802bfffe222d08ca1d721ba6c311f5e7a2ecb9e6ba4659fc64180719"
+  },
+  {
+    "id": "EXT-RUNTIME-P038-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 38,
+    "text": "38 Data Layout • Low-level details of machine architecture are important in laying out data for correct code and maximum performance • Chief among these concerns is alignment",
+    "text_sha256": "30b5a04599f34eeb52d6de148ca65f64c61017dd003f43ace9430ec6b47eb47d"
+  },
+  {
+    "id": "EXT-RUNTIME-P039-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 39,
+    "text": "39 Alignment • Most machines are 32 or 64 bit – 8 bits in a byte – 4 bytes in a word – Machines are either byte or word addressable • Data is word aligned if it begins at a word boundary • Most machines have some alignment restrictions – Or performance penalties for poor alignment",
+    "text_sha256": "0b326c9a5e600e89c3f28b24acf02b05ea0db5138812b609d732f999a772ccb8"
+  },
+  {
+    "id": "EXT-RUNTIME-P040-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 40,
+    "text": "40 Alignment (Cont.) • Example: A string “Hello” Takes 5 characters (without a terminating \\0) • To word align next datum, add 3 “padding” characters to the string • The padding is not part of the string, it’s just unused memory",
+    "text_sha256": "fa0b14510a81f3662f2d23b766f1a77b4d890730f6ad154a852c263a9f844a36"
+  },
+  {
+    "id": "EXT-RUNTIME-P041-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 41,
+    "text": "41 Next Topic: Stack Machines • A simple evaluation model for expressions • No variables or registers • A stack of values for intermediate results • Each instruction: – Takes its operands from the top of the stack – Removes those operands from the stack – Computes the required operation on them – Pushes the result on the stack",
+    "text_sha256": "bc0e0f7fe7d725af8655cfe8df91089ded594e711d53b0e6f814feeda2a69561"
+  },
+  {
+    "id": "EXT-RUNTIME-P042-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 42,
+    "text": "42 Example of Stack Machine Operation • The addition operation on a stack machine 5 7 9 … 5 7 9 … pop pop ⊕ add 12 9 … push",
+    "text_sha256": "3f27dd13a51a8122abb531d00bc9191e4ac8ad551f4b09b560c2b09c1feff705"
+  },
+  {
+    "id": "EXT-RUNTIME-P043-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 43,
+    "text": "43 Example of a Stack Machine Program • Consider two instructions – push i - place the integer i on top of the stack – add - pop two elements, add them and put the result back on the stack • A program to compute 7 + 5: push 7 push 5 add",
+    "text_sha256": "8f94ffca5d7c7b018193f94cc33ff65fb3285f136d595dfa64ddd0e570cea93c"
+  },
+  {
+    "id": "EXT-RUNTIME-P044-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 44,
+    "text": "44 Why Use a Stack Machine? • Each operation takes operands from the same place and puts results in the same place • This means a uniform compilation scheme • And therefore a simpler compiler",
+    "text_sha256": "733a4f6b6da58e4f7f0778388721b6d750c2f1cb548221bd4ab239aacc27b1ec"
+  },
+  {
+    "id": "EXT-RUNTIME-P045-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 45,
+    "text": "45 Why Use a Stack Machine? • Location of the operands is implicit – Always on the top of the stack • No need to specify operands explicitly • No need to specify the location of the result • Instruction “add” as opposed to “add r1, r2” ⇒ Smaller encoding of instructions ⇒ More compact programs • This is one reason why Java Bytecodes and WebAssembly use a stack evaluation model",
+    "text_sha256": "bd181dc605912371eaf580e61337e0e53cc7d020d7a99b397d7fa30a9eacfc42"
+  },
+  {
+    "id": "EXT-RUNTIME-P046-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 46,
+    "text": "46 Optimizing the Stack Machine • The add instruction does 3 memory operations – Two reads and one write to the stack – The top of the stack is frequently accessed • Idea: keep the top of the stack in a register (called accumulator) – Register accesses are faster • The “add” instruction is now acc ← acc + top_of_stack – Only one memory operation!",
+    "text_sha256": "35172adcabf45b14fc2225d58788ab83e92b457650591936c43a30414d55047b"
+  },
+  {
+    "id": "EXT-RUNTIME-P047-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 47,
+    "text": "47 Stack Machine with Accumulator Invariants • The result of an expression is in the accumulator • For op(e1,…,e n) – Evaluate each of e1,…,e n-1 and push results on the stack – Evaluating en leaves the result in the accumulator – Evaluating op pops n-1 values from the stack and updates the accumulator • Expression evaluation preserves the stack",
+    "text_sha256": "6a5b1adc98a144702e6cb267d113b37a7de61ec648b80f37b9027a692dcc08f2"
+  },
+  {
+    "id": "EXT-RUNTIME-P048-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 48,
+    "text": "48 Stack Machine with Accumulator. Example • Compute 7 + 5 using an accumulator … acc stack 5 7 … push acc acc ← 5 12 … ⊕ acc ← acc + top_of_stack pop … 7 acc ← 7",
+    "text_sha256": "33f52c07d212e96221583d7959beb844a92d77c2f0b93a56a6aeda1b08f3c9fa"
+  },
+  {
+    "id": "EXT-RUNTIME-P049-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 49,
+    "text": "49 A Bigger Example: 3 + (7 + 5) Code Acc Stack acc ← 3 3 <init> push acc 3 3, <init> acc ← 7 7 3, <init> push acc 7 7, 3, <init> acc ← 5 5 7, 3, <init> acc ← acc + top_of_stack 12 7, 3, <init> pop 12 3, <init> acc ← acc + top_of_stack 15 3, <init> pop 15 <init>",
+    "text_sha256": "c34fa41687e2f7015e226ffdd38fd127259f6c2fe23242ac43c0dc95c55229d9"
+  },
+  {
+    "id": "EXT-RUNTIME-P050-00000",
+    "course": "IT3323",
+    "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+    "pdf_page": 50,
+    "text": "50 Notes • It is very important evaluation of a subexpression preserves the stack – Stack before the evaluation of 7 + 5 is 3, <init> – Stack after the evaluation of 7 + 5 is 3, <init> – The first operand is on top of the stack",
+    "text_sha256": "7328cf24f7a5b0795e9d32bfddef374d2ed35c6e1bd6390566d136653f34e69f"
+  }
+]

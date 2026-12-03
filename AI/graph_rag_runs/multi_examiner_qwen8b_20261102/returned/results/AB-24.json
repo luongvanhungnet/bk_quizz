@@ -1,0 +1,243 @@
+{
+  "id": "AB-24",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"RA là đại lượng được sử dụng để làm gì trong quá trình gọi hàm?\",\"answer\":\"Tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"distractors\":[\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Hồi phục ngữ cảnh của chương trình gọi\",\"Truy nhập các biến phi cục bộ\"]}",
+      "input_tokens": 1499,
+      "new_tokens": 73,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.612116490000062,
+      "prompt_sha256": "8459d8c2d6b0ec7e235da488553dd819735d4a8a9a55a003c3e11da221fa1690"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc là gì?\",\"answer\":\"10\",\"distractors\":[\"5\",\"7\",\"9\"]}",
+      "input_tokens": 248,
+      "new_tokens": 41,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 4.719565814999896,
+      "prompt_sha256": "16573e326712e882da0aa2828ffc20b5d34a1cda58db346bea18f599c3dfcbdf"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"RA\",\"giá trị số\",\"kết thúc hàm\"],\"operation\":\"đọc hiểu và trích dẫn thông tin\"}",
+      "input_tokens": 155,
+      "new_tokens": 29,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.2417750069998874,
+      "prompt_sha256": "aaf7b3ec0aea99180fa41db67102e613e823338ae2ca95c60cc0b2b5cbf9db92"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C06-R03\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1250,
+      "new_tokens": 39,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 5.594268950000014,
+      "prompt_sha256": "77b95fd1de080a1b03c0f0a8ae8f8039935e85db23d0f8b827be67e2b1457ccb"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"RA là gì trong ngữ cảnh của một lần gọi hàm hiện tại kết thúc?\",\"answer\":\"Lưu trữ địa chỉ của lệnh tiếp theo\",\"distractors\":[\"Lưu trữ giá trị trả về\",\"Lưu trữ biến cục bộ\",\"Lưu trữ tham số truyền vào\"]}",
+      "input_tokens": 1390,
+      "new_tokens": 63,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.311450321999928,
+      "prompt_sha256": "9b523c9d2fc63971a97b1979bc5ee68f4e14d484eecfa91c575e41b9a8f21f39"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì RA (return address) là địa chỉ của lệnh tiếp theo trong caller khi callee kết thúc, như được mô tả trong nguồn. Các đáp án khác không liên quan trực tiếp đến RA.\"}",
+      "input_tokens": 535,
+      "new_tokens": 79,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.81979027300008,
+      "prompt_sha256": "416ba1d25f75135692f52b298e584112d570196d18b8d61559fd9b59a6909e00"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.522225119984214
+          },
+          {
+            "id": "KG-C06-R01",
+            "subject": "RV",
+            "object": "Giá trị trả về",
+            "predicate": "RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm",
+            "text": "RV | RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm | Giá trị trả về",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3019414032513324
+          },
+          {
+            "id": "KG-C06-R02",
+            "subject": "DL",
+            "object": "Ngữ cảnh",
+            "predicate": "DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi",
+            "text": "DL | DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi | Ngữ cảnh",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.11221388208135122
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.2472213429522677
+          },
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.24535014026019122
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R03",
+          "KG-C06-R01",
+          "KG-C06-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P024-00000",
+          "EXT-RUNTIME-P022-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "0f67037ed205b1b56238ef360788509c3dedc8b513904d98b0bc824ee2bb7c5c"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.37306633725403604
+          },
+          {
+            "id": "KG-C06-R01",
+            "subject": "RV",
+            "object": "Giá trị trả về",
+            "predicate": "RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm",
+            "text": "RV | RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm | Giá trị trả về",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.37193621773412217
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "RA giá trị số kết thúc hàm activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R03",
+          "KG-C06-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "cacf045385c04b2e29c52a9de8483db5e75deeef5b0581b9286d80650eb870f0"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc là gì?\",\"answer\":\"10\",\"distractors\":[\"5\",\"7\",\"9\"]}",
+    "enriched_one_shot": "{\"question\":\"RA là đại lượng được sử dụng để làm gì trong quá trình gọi hàm?\",\"answer\":\"Tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"distractors\":[\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Hồi phục ngữ cảnh của chương trình gọi\",\"Truy nhập các biến phi cục bộ\"]}",
+    "multi_candidate": "{\"question\":\"RA là gì trong ngữ cảnh của một lần gọi hàm hiện tại kết thúc?\",\"answer\":\"Lưu trữ địa chỉ của lệnh tiếp theo\",\"distractors\":[\"Lưu trữ giá trị trả về\",\"Lưu trữ biến cục bộ\",\"Lưu trữ tham số truyền vào\"]}",
+    "multi_accepted": "{\"question\":\"RA là gì trong ngữ cảnh của một lần gọi hàm hiện tại kết thúc?\",\"answer\":\"Lưu trữ địa chỉ của lệnh tiếp theo\",\"distractors\":[\"Lưu trữ giá trị trả về\",\"Lưu trữ biến cục bộ\",\"Lưu trữ tham số truyền vào\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"RA là gì trong ngữ cảnh của một lần gọi hàm hiện tại kết thúc?\",\"answer\":\"Lưu trữ địa chỉ của lệnh tiếp theo\",\"distractors\":[\"Lưu trữ giá trị trả về\",\"Lưu trữ biến cục bộ\",\"Lưu trữ tham số truyền vào\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì RA (return address) là địa chỉ của lệnh tiếp theo trong caller khi callee kết thúc, như được mô tả trong nguồn. Các đáp án khác không liên quan trực tiếp đến RA.\"}",
+  "model_calls": 6
+}

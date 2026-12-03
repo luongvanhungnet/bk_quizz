@@ -1,0 +1,24 @@
+{
+  "id": "IT10-03",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-03",
+    "source_id": "KG-C02",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+  },
+  "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một mối quan hệ phụ thuộc có điều kiện\",\"một tham số mô hình\",\"một biến quan sát được\"],\"explanation\":\"Đáp án đúng là 'một biến ngẫu nhiên' vì theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên. Các đáp án sai không trùng nghĩa và không được nêu trong nội dung nguồn.\"}",
+  "quiz": {
+    "question": "Mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho gì?",
+    "answer": "một biến ngẫu nhiên",
+    "distractors": [
+      "một mối quan hệ phụ thuộc có điều kiện",
+      "một tham số mô hình",
+      "một biến quan sát được"
+    ],
+    "explanation": "Đáp án đúng là 'một biến ngẫu nhiên' vì theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên. Các đáp án sai không trùng nghĩa và không được nêu trong nội dung nguồn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

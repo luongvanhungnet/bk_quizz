@@ -1,0 +1,284 @@
+{
+  "base_model": "Qwen/Qwen3-1.7B",
+  "scope": "Qwen3-1.7B lineage only; preserve each pipeline contract; no cross-dataset overall ranking",
+  "variants": [
+    {
+      "id": "base",
+      "label": "Qwen3 1.7B base",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": null,
+      "ollama_tag": "qwen3:1.7b",
+      "lineage_evidence": "AI/Qwen_cpt_version/local_qwen3/imported/import_record.json",
+      "inference_contract": "grounded JSON",
+      "runtime_status": "ollama_ready",
+      "ollama_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "id": "cpt_it3170",
+      "label": "Base + CPT IT3170",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": null,
+      "ollama_tag": "qwen3-it3170-cpt:1.7b",
+      "lineage_evidence": "AI/Qwen_cpt_version/local_qwen3/imported/import_record.json",
+      "inference_contract": "grounded JSON",
+      "runtime_status": "ollama_ready",
+      "ollama_digest": "58367a7dbadf623e0fcb5d1326e7b1a9ae70f8b68cca816b1ac5975eb0d0f3fa",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "id": "cpt27",
+      "label": "Base + CPT 27 courses",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/train/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/COMPARISON.md",
+      "inference_contract": "grounded JSON",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "b46d53c4807be3fdb4e246dc1066ea3dc4895128abbce5902cf65ee1e9c6a120",
+      "adapter_config_sha256": "332b12c48d0421ed269f01bb9110224f005d8b50cac571c6f0ba0a5d0d470499"
+    },
+    {
+      "id": "sft_native",
+      "label": "Base + SFT native, no CPT",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/sft_only_training/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/COMPARISON.md",
+      "inference_contract": "grounded JSON",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "b306e99e6da93760075af49f8339ad5f47164c0abe54598fa62799692d1267a4",
+      "adapter_config_sha256": "fa3e771ec68b623a76a5d7b1d4a686e198e70a026f263d0b8aba159d9e386590"
+    },
+    {
+      "id": "cpt27_sft_native",
+      "label": "Base + CPT27 + SFT native",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_cpt_sft/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_cpt_sft/MODEL_PROVENANCE.json",
+      "inference_contract": "grounded JSON; complete adapter, do not stack CPT again",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "1fc9e9f64d7a7d00c4d31939f594df089d166cc56f41ec94b58ad73623569f35",
+      "adapter_config_sha256": "0b0d97756b2cdfaa761468d0265f763e7405296907128619af822f8d5086cf43"
+    },
+    {
+      "id": "sft_theory_v2",
+      "label": "Base + theory SFT v2",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/Qweun_sft_version/model_comparisons/theory_v2_20261026/returned_analysis/extracted/training/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/model_comparisons/theory_v2_20261026/returned_analysis/extracted/training/MODEL_PROVENANCE.json",
+      "inference_contract": "theory-v2 runtime/contract",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "7366567d26cfe4f649cc78744e4e1855b53444e327e28b82e056dd21484b7060",
+      "adapter_config_sha256": "b00f9b22eb9079db4e65a521b0011d3a93b5dce761af8757e11ba37704454088"
+    },
+    {
+      "id": "sft_compact50",
+      "label": "Base + compact SFT pilot",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/Qweun_sft_version/training_runs/compact_seed50_base_sft_20261030/returned/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/training_runs/compact_seed50_base_sft_20261030/REPORT.md",
+      "inference_contract": "compact codec; not raw grounded JSON",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "8e18f5cc4c9c911a27220d0ceeb3d84c2bffce34509b90644ba82fd36f7d27db",
+      "adapter_config_sha256": "ad704e3bb2b34701c29d64dfd1c88682e11a5dcaede9e14302353c20c1412bcf"
+    },
+    {
+      "id": "sft_minimal100",
+      "label": "Base + minimal100 SFT",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/Qweun_sft_version/training_runs/minimal100_base_sft_20261031/returned/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/training_runs/minimal100_base_sft_20261031/REPORT.md",
+      "inference_contract": "minimal-v1: question/answer/distractors or null",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "3a7bd5b4a5b9fafc530df09e44ead1acf0c6305f4d6cb417f4294d60c3334157",
+      "adapter_config_sha256": "c8bfdab32832c011717b58c2db15663c5e7542ded6c13aafbcf869de52c4f395"
+    },
+    {
+      "id": "sft_repair200",
+      "label": "Base + repair200 selected checkpoint-25",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "adapter_directory": "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/final/results/final/adapter",
+      "ollama_tag": null,
+      "lineage_evidence": "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/REPORT.md",
+      "inference_contract": "minimal-v1: question/answer/distractors or null",
+      "runtime_status": "adapter_only_requires_serving_export",
+      "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+      "adapter_config_sha256": "d6d90c7881e80d8ce06a173ec1bbdff3886aedf76132f52eeb03fa5c9a2f7c2f"
+    }
+  ],
+  "unique_adapter_weights": [
+    {
+      "sha256": "0b12f4ee0c482c02d07c8d6003d2e4d3fa0eee817c447e51694263a42ca51acb",
+      "aliases": [
+        "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/smoke/checkpoint-1"
+      ],
+      "selected_variant_ids": []
+    },
+    {
+      "sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+      "aliases": [
+        "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/final/results/final/adapter",
+        "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/weights/lr5e5/checkpoint-25",
+        "AI/graph_rag_runs/quiz_ablation_sft17b_20261102/input/adapter"
+      ],
+      "selected_variant_ids": [
+        "sft_repair200"
+      ]
+    },
+    {
+      "sha256": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+      "aliases": [
+        "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/weights/lr2e5/checkpoint-50"
+      ],
+      "selected_variant_ids": []
+    },
+    {
+      "sha256": "1fc9e9f64d7a7d00c4d31939f594df089d166cc56f41ec94b58ad73623569f35",
+      "aliases": [
+        "AI/Qweun_sft_version/model_comparisons/four_way_20261025/input/models/cpt_sft",
+        "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_cpt_sft/adapter",
+        "AI/Qweun_sft_version/sft_v2_releases/theory_v2_20261025/diagnostics_input/models/cpt_sft",
+        "AI/Qweun_sft_version/sft_v2_releases/theory_v2_curated_20261025/diagnostics_input/models/cpt_sft"
+      ],
+      "selected_variant_ids": [
+        "cpt27_sft_native"
+      ]
+    },
+    {
+      "sha256": "384a1a51e7141fb9590bf44c96835e2a63889afdfdbc871b2d44ead435c101b6",
+      "aliases": [
+        "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/smoke/adapter",
+        "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/smoke/checkpoint-2"
+      ],
+      "selected_variant_ids": []
+    },
+    {
+      "sha256": "3a7bd5b4a5b9fafc530df09e44ead1acf0c6305f4d6cb417f4294d60c3334157",
+      "aliases": [
+        "AI/Qweun_sft_version/training_runs/minimal100_base_sft_20261031/returned/adapter"
+      ],
+      "selected_variant_ids": [
+        "sft_minimal100"
+      ]
+    },
+    {
+      "sha256": "7366567d26cfe4f649cc78744e4e1855b53444e327e28b82e056dd21484b7060",
+      "aliases": [
+        "AI/Qweun_sft_version/model_comparisons/theory_v2_20261026/returned_analysis/extracted/training/adapter"
+      ],
+      "selected_variant_ids": [
+        "sft_theory_v2"
+      ]
+    },
+    {
+      "sha256": "872db05b604aa3373f795192282d4040d7ff181e2e7e4503182bd37acf4e9be3",
+      "aliases": [
+        "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/train/checkpoint-375"
+      ],
+      "selected_variant_ids": []
+    },
+    {
+      "sha256": "8e18f5cc4c9c911a27220d0ceeb3d84c2bffce34509b90644ba82fd36f7d27db",
+      "aliases": [
+        "AI/Qweun_sft_version/training_runs/compact_seed50_base_sft_20261030/returned/adapter"
+      ],
+      "selected_variant_ids": [
+        "sft_compact50"
+      ]
+    },
+    {
+      "sha256": "a0fc23c97a55fbd195b7061bc19f55db60697ee41eb9d4bfd0088ba33608351d",
+      "aliases": [
+        "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/weights/lr2e5/checkpoint-25"
+      ],
+      "selected_variant_ids": []
+    },
+    {
+      "sha256": "b306e99e6da93760075af49f8339ad5f47164c0abe54598fa62799692d1267a4",
+      "aliases": [
+        "AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/sft_only_training/adapter",
+        "AI/Qweun_sft_version/sft_v2_releases/theory_v2_20261025/diagnostics_input/models/sft",
+        "AI/Qweun_sft_version/sft_v2_releases/theory_v2_curated_20261025/diagnostics_input/models/sft"
+      ],
+      "selected_variant_ids": [
+        "sft_native"
+      ]
+    },
+    {
+      "sha256": "b46d53c4807be3fdb4e246dc1066ea3dc4895128abbce5902cf65ee1e9c6a120",
+      "aliases": [
+        "AI/Qweun_sft_version/datasets/sft_completed_native_20261025/payload/assets/cpt_adapter",
+        "AI/Qweun_sft_version/model_comparisons/four_way_20261025/input/data/assets/cpt_adapter",
+        "AI/Qweun_sft_version/sft_v2_releases/theory_v2_20261025/diagnostics_input/models/cpt",
+        "AI/Qweun_sft_version/sft_v2_releases/theory_v2_curated_20261025/diagnostics_input/models/cpt",
+        "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/train/adapter",
+        "AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/train/checkpoint-395"
+      ],
+      "selected_variant_ids": [
+        "cpt27"
+      ]
+    },
+    {
+      "sha256": "c7a08930b6a63dc9ee1d9fef164db8d4c2313fea2aeff228fb80b3394d907a8e",
+      "aliases": [
+        "AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/weights/lr5e5/checkpoint-50"
+      ],
+      "selected_variant_ids": []
+    }
+  ],
+  "pipelines": [
+    {
+      "id": "repair200_text",
+      "weights_variant": "sft_repair200",
+      "context_mode": "text",
+      "runtime": "AI/graph_rag_tools/quiz_ablation_runtime.py",
+      "evidence": "AI/graph_rag_runs/quiz_ablation_sft17b_20261102/REPORT.md",
+      "ollama_ready": false
+    },
+    {
+      "id": "repair200_graph_auto",
+      "weights_variant": "sft_repair200",
+      "context_mode": "graph_auto",
+      "runtime": "AI/graph_rag_tools/quiz_ablation_runtime.py",
+      "evidence": "AI/graph_rag_runs/quiz_ablation_sft17b_20261102/REPORT.md",
+      "ollama_ready": false
+    },
+    {
+      "id": "repair200_graph_reviewed",
+      "weights_variant": "sft_repair200",
+      "context_mode": "graph_reviewed",
+      "runtime": "AI/graph_rag_tools/quiz_ablation_runtime.py",
+      "evidence": "AI/graph_rag_runs/quiz_ablation_sft17b_20261102/REPORT.md",
+      "ollama_ready": false
+    },
+    {
+      "id": "repair200_text_graph_auto",
+      "weights_variant": "sft_repair200",
+      "context_mode": "text_graph_auto",
+      "runtime": "AI/graph_rag_tools/quiz_ablation_runtime.py",
+      "evidence": "AI/graph_rag_runs/quiz_ablation_sft17b_20261102/REPORT.md",
+      "ollama_ready": false
+    }
+  ],
+  "excluded": [
+    "Qwen2.5 models",
+    "Qwen3-4B",
+    "Qwen3-8B",
+    "self_refine_qwen8b_20261101",
+    "mcq_three_stage_qwen8b_20261101",
+    "multi_examiner_qwen8b_20261102",
+    "it3190_five_methods_20261102 (Qwen3-8B generator)",
+    "graphmaker_qwen8b_20261102 (8B graph builder; distinct from 1.7B quiz ablation)"
+  ],
+  "notes": [
+    "Smoke adapters and unselected checkpoints are inventory artifacts, not default comparison candidates.",
+    "Duplicate adapter hashes are aliases, not new trained versions.",
+    "Existing historical metrics use different datasets/contracts; do not aggregate them into a single accuracy ranking.",
+    "The Ollama base tag is not proven to be the identical pinned HF revision used in adapter experiments."
+  ]
+}

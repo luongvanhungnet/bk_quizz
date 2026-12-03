@@ -94,3 +94,10 @@ def test_short_document_reports_specific_error() -> None:
 
     assert captured.value.code == "RAG_DOCUMENT_TEXT_INSUFFICIENT"
     assert captured.value.retryable is False
+
+
+def test_title_only_pages_cannot_accumulate_into_usable_quiz_context():
+    chunks = [_chunk("doc-a", i, "Giải thuật lan truyền ngược\n\n" + str(i + 1)) for i in range(10)]
+    with pytest.raises(ServiceError) as captured:
+        QuizContextSelector(16000).select("Lan truyền ngược", [_corpus(chunks)])
+    assert captured.value.code == "RAG_DOCUMENT_TEXT_INSUFFICIENT"

@@ -1,0 +1,18 @@
+{
+  "total": 30,
+  "answer_seeded_cases": 24,
+  "host_missing_seed": 6,
+  "status": "generated_awaiting_source_review",
+  "config_sha256": "2c13c4f1f961d6bffa4589f95af19008158654da7b4690e755decc461f9f154c",
+  "variants": {
+    "control.json": "f3d91e7b9d7523cc41b5d2680f54c83c71d0fc7ed46b0acb39ec22443f14bb23",
+    "candidate.json": "d8a3f56767a46b0e4cb64d0816bdd52339e20368cddc5a4d42aebcc7937677fe",
+    "accepted.json": "d8a3f56767a46b0e4cb64d0816bdd52339e20368cddc5a4d42aebcc7937677fe"
+  },
+  "status_counts": {
+    "ACCEPTED": 22,
+    "MISSING_VERIFIED_ANSWER": 6,
+    "INVALID_VERIFICATION": 2
+  },
+  "serving_changed": false
+}

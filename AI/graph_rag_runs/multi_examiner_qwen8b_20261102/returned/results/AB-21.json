@@ -1,0 +1,228 @@
+{
+  "id": "AB-21",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ là gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Địa chỉ truy nhập các biến phi cục bộ\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ liên kết động\"]}",
+      "input_tokens": 232,
+      "new_tokens": 62,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.623845185000164,
+      "prompt_sha256": "8d5c4d757ac35450c35cb825e48707869802421c9446e820a47e576f6b37a2d1"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}",
+      "input_tokens": 1291,
+      "new_tokens": 47,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.66070674599996,
+      "prompt_sha256": "735ed2bd9b211eee9ae2a6cfa3b7bfb47817ee8cf80047b392dc963eeecdb504"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"trường RV\",\"dữ liệu\"],\"operation\":\"xác định loại dữ liệu được lưu trữ trong trường RV\"}",
+      "input_tokens": 139,
+      "new_tokens": 27,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 2.9948203619999276,
+      "prompt_sha256": "2f809779cf61e59876596c3ab843ad2d55f94af9606e3ae0827db5db5f9190db"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C06-R01\",\"EXT-RUNTIME-P024-00000\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"đặt tình huống liên quan đến khái niệm RV và dữ liệu được lưu trữ trong trường RV\"}",
+      "input_tokens": 1231,
+      "new_tokens": 66,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.321090224000045,
+      "prompt_sha256": "3a4ec20ded524fb4b309b27da302ab4aab0fa0dbf45608298e7ad949de3b82e8"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}",
+      "input_tokens": 1399,
+      "new_tokens": 47,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.75331022599994,
+      "prompt_sha256": "54ca734976f5c6902b3ca1bc017bae5578e4e529042c300c46d8baf3aa21a991"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án D đúng vì theo nguồn, RV (return value) lưu trữ giá trị trả về cho mỗi hàm. Các đáp án khác không liên quan trực tiếp đến định nghĩa của RV.\"}",
+      "input_tokens": 503,
+      "new_tokens": 75,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.27246475800007,
+      "prompt_sha256": "3de43704d5252c1346f684989f1a9155fca42ae4c60d7c00bb103ca51e35a943"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R01",
+            "subject": "RV",
+            "object": "Giá trị trả về",
+            "predicate": "RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm",
+            "text": "RV | RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm | Giá trị trả về",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.39362029428098355
+          },
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.09870407509039307
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Loại dữ liệu mà trường RV lưu trữ. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R01",
+          "KG-C06-R03"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "98452c7f5f50561f09d9c10a11eedcd24d4bedcd2dada7fcc3c3ca8bd8014b8f"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R01",
+            "subject": "RV",
+            "object": "Giá trị trả về",
+            "predicate": "RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm",
+            "text": "RV | RV là đại lượng lưu trữ giá trị trả về cho mỗi hàm | Giá trị trả về",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RV (return value): Lưu trữ giá trị trả về cho mỗi hàm",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.27833157929872787
+          },
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.13958864165432627
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "trường RV dữ liệu activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R01",
+          "KG-C06-R03"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "82a65d12478c579e6152e0a6a8a3928ec2d0cd6924cea1fe65058977acc4bd98"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ là gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Địa chỉ truy nhập các biến phi cục bộ\",\"Địa chỉ lệnh tiếp theo của caller\",\"Địa chỉ liên kết động\"]}",
+    "enriched_one_shot": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}",
+    "multi_candidate": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}",
+    "multi_accepted": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án D đúng vì theo nguồn, RV (return value) lưu trữ giá trị trả về cho mỗi hàm. Các đáp án khác không liên quan trực tiếp đến định nghĩa của RV.\"}",
+  "model_calls": 6
+}

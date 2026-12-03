@@ -1,0 +1,198 @@
+{
+  "id": "AB-10",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này là gì?\",\"answer\":\"Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"distractors\":[\"Ngữ nghĩa phân tán là cách xác định tập từ thuộc ngữ cảnh\",\"Tập từ thuộc ngữ cảnh được xác định bằng cách phân tích ý nghĩa của từ trong văn bản\",\"Tập từ thuộc ngữ cảnh được xác định dựa trên các từ xuất hiện gần nó trong văn bản\"]}",
+      "input_tokens": 277,
+      "new_tokens": 128,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 14.09582018399999,
+      "prompt_sha256": "0c47d702892af87868e76647d1f11b3ef43a2d0f24c0a6b61b09e412376ad94d"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một câu cụ thể.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển từ ngữ.\"]}",
+      "input_tokens": 1290,
+      "new_tokens": 136,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 16.134793833000003,
+      "prompt_sha256": "2c81b4f5ea7deae3419473997131c33b8ec7436b1822d2290ba829b53e810c90"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"tập từ\",\"ngữ cảnh\",\"ví dụ cửa sổ\",\"từ khóa\"],\"operation\":\"xác định khái niệm thông qua ví dụ\"}",
+      "input_tokens": 151,
+      "new_tokens": 35,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.010508631999983,
+      "prompt_sha256": "84fa6ee2815d9e9abe3f5e19463e7af0d8dd1dc51fa4a3ccf9b0f489b59d1c0a"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C03-R01\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1239,
+      "new_tokens": 39,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 5.6130291649999435,
+      "prompt_sha256": "331843fdb877b4d7afeb044762d94ed25c2fb73cc99787b5eea86603075e5262"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển chuyên ngành.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một văn bản có nội dung liên quan.\"]}",
+      "input_tokens": 1379,
+      "new_tokens": 137,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 16.389070514000082,
+      "prompt_sha256": "6bb119c4c5e16ed052e8a965a6f98e0653b65ea731f087cfabbba64b00575935"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì nguồn xác định rằng tập từ thuộc ngữ cảnh là các từ xuất hiện bên cạnh trong một cửa sổ có kích thước cố định. Các đáp án khác không chính xác vì không đề cập đến cửa sổ cố định như trong nguồn.\"}",
+      "input_tokens": 641,
+      "new_tokens": 85,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.627398358999926,
+      "prompt_sha256": "a27340abe410101c21a3327523cea58b6d5d7bf8b7916c9107d2779f32ef1b8e"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5582905262390825
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P007-02600",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "ctors for every word wi (i.e. input word vector vi and output word vector ui). We breakdown the way this model works in these steps: 1. We generate our one hot word vectors for the input context of size m : ( x(c−m), . . . ,x(c−1), x(c+1), . . . ,x(c+m) ∈R|V|).",
+            "text_sha256": "2bb7ccb65d629d8244531271bc2a6cb71e7fc0fe42579ba935007afa54349609",
+            "retrieval_score": 0.15563868166279674
+          },
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.15051024604092267
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này. word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P007-02600",
+          "EXT-W2V-P007-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "a7e24870eefdfea752a5090da3258fc640512689adea3bc4cac7c53001bd687b"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5669467095138409
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P007-02600",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "ctors for every word wi (i.e. input word vector vi and output word vector ui). We breakdown the way this model works in these steps: 1. We generate our one hot word vectors for the input context of size m : ( x(c−m), . . . ,x(c−1), x(c+1), . . . ,x(c+m) ∈R|V|).",
+            "text_sha256": "2bb7ccb65d629d8244531271bc2a6cb71e7fc0fe42579ba935007afa54349609",
+            "retrieval_score": 0.15563868166279674
+          },
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.15051024604092267
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "tập từ ngữ cảnh ví dụ cửa sổ từ khóa word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P007-02600",
+          "EXT-W2V-P007-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "4671106343c2463576bd933b42de2024ccf9ed93db38dca18be17a8ee62499b7"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này là gì?\",\"answer\":\"Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là tập hợp các từ xuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"distractors\":[\"Ngữ nghĩa phân tán là cách xác định tập từ thuộc ngữ cảnh\",\"Tập từ thuộc ngữ cảnh được xác định bằng cách phân tích ý nghĩa của từ trong văn bản\",\"Tập từ thuộc ngữ cảnh được xác định dựa trên các từ xuất hiện gần nó trong văn bản\"]}",
+    "enriched_one_shot": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một câu cụ thể.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển từ ngữ.\"]}",
+    "multi_candidate": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển chuyên ngành.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một văn bản có nội dung liên quan.\"]}",
+    "multi_accepted": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển chuyên ngành.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một văn bản có nội dung liên quan.\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển chuyên ngành.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một văn bản có nội dung liên quan.\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì nguồn xác định rằng tập từ thuộc ngữ cảnh là các từ xuất hiện bên cạnh trong một cửa sổ có kích thước cố định. Các đáp án khác không chính xác vì không đề cập đến cửa sổ cố định như trong nguồn.\"}",
+  "model_calls": 6
+}

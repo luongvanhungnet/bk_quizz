@@ -1,0 +1,26 @@
+{
+  "R200-172--885ca1fb2f43": {
+    "scope_correct": true, "answer_supported": true, "single_correct": true, "distractors_plausible": true,
+    "reason": "IT3190 p269 states that knowing B does not change P(A) under independence. Nonzero decreases or increases are distinct dependency misconceptions. The stem already gives a strong clue, so passing these four source/choice criteria is not a claim of strong pedagogical difficulty."
+  },
+  "R200-176--141726aaf5e1": {
+    "scope_correct": true, "answer_supported": true, "single_correct": true, "distractors_plausible": true,
+    "reason": "IT4653 p212 specifies resizing the smallest dimension to L. Largest, mean, or no dimension are distinct plausible resizing confusions and do not describe the general procedure."
+  },
+  "R200-178--6c4f38d7570b": {
+    "scope_correct": true, "answer_supported": true, "single_correct": false, "distractors_plausible": false,
+    "reason": "IT4653 p214 lists shearing, translation, rotation and stretching. All four satisfy the stem, so three alternatives are not false."
+  },
+  "R200-183--c5b2ef7d60cd": {
+    "scope_correct": false, "answer_supported": false, "single_correct": false, "distractors_plausible": false,
+    "reason": "The request targets PC's instruction destination, but the generated stem vaguely asks about an object being processed and answers B. IT3323 p287 defines B as local-memory base, not this vague role; C/code, D/data and E/error are invented register labels in this supplied machine description."
+  },
+  "R200-184--b7cd46a50fb0": {
+    "scope_correct": true, "answer_supported": true, "single_correct": true, "distractors_plausible": false,
+    "reason": "The inverse question still tests B's local-memory-base role supported by IT3323 p287. B is the only named component answering this stem. The last distractor is a property about indirect variable access rather than a component, making it a poor, nonparallel alternative."
+  },
+  "R200-185--55ea8acb69f8": {
+    "scope_correct": false, "answer_supported": true, "single_correct": true, "distractors_plausible": false,
+    "reason": "IT3323 p287 supports B/local-memory base, but the request targets T/stack top. The generator changes the target to B. The last choice is an access-method assertion rather than a component."
+  }
+}

@@ -1,0 +1,759 @@
+{
+  "generation_sha256": "00214767a4e2b48282714911d7f8b2b8d28a83b4751ce4fb253a2e20018e8282",
+  "split": "test",
+  "reviewer": "Codex source review; identical content grouped; not independent expert review",
+  "results": [
+    {
+      "id": "R200-187",
+      "course": "IT3190",
+      "pages": [
+        274
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?",
+      "source_text": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "input_text": "Định lý Bayes\n𝑃𝐷𝜃𝑃𝜃\n𝑃𝜃𝐷=\n𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\nliệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\ntập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\nđược tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\ntập dữliệu D\n• Cách tiếp cận Bayesian dựa trên thông sốnày.",
+      "target": {
+        "question": "Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?",
+        "answer": "Trước khi quan sát dữ liệu.",
+        "distractors": [
+          "Chỉ sau khi đã quan sát dữ liệu.",
+          "Chỉ sau khi xóa dữ liệu.",
+          "Chỉ sau khi chạy bộ kiểm thử."
+        ]
+      },
+      "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃𝐷𝜃𝑃𝜃\",\"𝑃𝜃𝐷\",\"𝑃𝐷\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p274 says prior knowledge is before observing data. The stem asks when, but the answer is merely P(theta); formula alternatives do not answer the temporal question.",
+      "source_group": "R200-187--0d7eb55b2ce1"
+    },
+    {
+      "id": "R200-188",
+      "course": "IT3190",
+      "pages": [
+        274
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Likelihood P(D|theta) biểu diễn khả năng nào?",
+      "source_text": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "input_text": "Định lý Bayes\n𝑃𝐷𝜃𝑃𝜃\n𝑃𝜃𝐷=\n𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\nliệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\ntập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\nđược tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\ntập dữliệu D\n• Cách tiếp cận Bayesian dựa trên thông sốnày.",
+      "target": {
+        "question": "Likelihood P(D|theta) biểu diễn khả năng nào?",
+        "answer": "Quan sát dữ liệu D khi biết theta.",
+        "distractors": [
+          "Theta đã biết khi chưa có D.",
+          "Tên tệp chứa D.",
+          "Kích thước bộ nhớ của theta."
+        ]
+      },
+      "raw": "{\"question\":\"Likelihood P(D|θ) biểu diễn khả năng nào?\",\"answer\":\"P(D|θ) xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến θ\",\"distractors\":[\"P(θ) là xác suất tiên nghiệm của biến θ\",\"P(D) xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"P(θ|D) xác suất hậu nghiệm của θ khi đã quan sát được tập dữ liệu D\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3190 p274 defines likelihood as observing D given theta. Prior, marginal data probability and posterior are distinct plausible Bayes-role confusions under this stem.",
+      "source_group": "R200-188--bee8afc5cfb6"
+    },
+    {
+      "id": "R200-189",
+      "course": "IT3190",
+      "pages": [
+        274
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Xác suất hậu nghiệm của theta xét thông tin nào?",
+      "source_text": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "input_text": "Định lý Bayes\n𝑃𝐷𝜃𝑃𝜃\n𝑃𝜃𝐷=\n𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\nliệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\ntập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\nđược tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\ntập dữliệu D\n• Cách tiếp cận Bayesian dựa trên thông sốnày.",
+      "target": {
+        "question": "Xác suất hậu nghiệm của theta xét thông tin nào?",
+        "answer": "Dữ liệu D đã được quan sát.",
+        "distractors": [
+          "Chỉ tên của theta.",
+          "Chỉ số trang tài liệu.",
+          "Chỉ nhãn tên thuật toán."
+        ]
+      },
+      "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"𝑃𝜃𝐷\",\"distractors\":[\"𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\",\"𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p274 says posterior uses observed D. A damaged copied formula P-theta-D does not answer what information is used; the alternatives mix formulas and definitions rather than contrasting information conditions.",
+      "source_group": "R200-189--a1197a52991d"
+    },
+    {
+      "id": "R200-190",
+      "course": "IT3190",
+      "pages": [
+        278
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?",
+      "source_text": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "input_text": "Các loại mô hình\n• Mô hình đồthịxác suất (PGM)\n• Mỗi đỉnh đại diện cho\nmột biến ngẫu nhiên,\nmàu xám biểu diễn\nbiến quan sát được,\nmàu trắng biểu diễn biến ẩn\n• Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\nhai biến\n• Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n• Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\ncác tham sốmô hình.",
+      "target": {
+        "question": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?",
+        "answer": "Một biến ngẫu nhiên.",
+        "distractors": [
+          "Một cổng mạng.",
+          "Một tệp mã máy.",
+          "Một tốc độ học bắt buộc."
+        ]
+      },
+      "raw": "{\"question\":\"Điểm nào sau đây là đặc điểm của một đỉnh trong mô hình đồ thị xác suất?\" \"answer\":\"Một biến ngẫu nhiên\" \"distractors\":[\"Một biến quan sát được\", \"Một biến ẩn\", \"Một cạnh trong mô hình\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: Expecting ',' delimiter: line 1 column 88 (char 87)"
+    },
+    {
+      "id": "R200-191",
+      "course": "IT3190",
+      "pages": [
+        278
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo slide, màu trắng trong PGM biểu diễn loại biến nào?",
+      "source_text": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "input_text": "Các loại mô hình\n• Mô hình đồthịxác suất (PGM)\n• Mỗi đỉnh đại diện cho\nmột biến ngẫu nhiên,\nmàu xám biểu diễn\nbiến quan sát được,\nmàu trắng biểu diễn biến ẩn\n• Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\nhai biến\n• Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n• Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\ncác tham sốmô hình.",
+      "target": {
+        "question": "Theo slide, màu trắng trong PGM biểu diễn loại biến nào?",
+        "answer": "Biến ẩn.",
+        "distractors": [
+          "Biến quan sát được.",
+          "Một nhãn lớp bắt buộc đúng.",
+          "Một địa chỉ tệp."
+        ]
+      },
+      "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến ngẫu nhiên\",\"không có loại biến\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p278 calls white nodes hidden variables and also says every node is a random variable. Hidden variable and random variable can both describe a white node, so they are not unambiguously correct versus false alternatives.",
+      "source_group": "R200-191--6737fb4bd569"
+    },
+    {
+      "id": "R200-192",
+      "course": "IT3190",
+      "pages": [
+        283
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Mô hình LDA được slide gắn với đối tượng nào?",
+      "source_text": "Một sốmô hình phổbiến\n\n• Mô hình hỗn hợp Gaussian (GMM)\n     • Mô hình dữ liệu có giá trị thực\n• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản\n• Mô hình Markov ẩn (HMM)\n     • Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\n      tuần tự\n• Trường ngẫu nhiên có điều kiện (CRF)\n     • Cho dự đoán cấu trúc\n• Mô hình sinh sâu (Deep generative models)\n     • Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo\n\n\n\n\n\n                                                                                            32",
+      "input_text": "Một sốmô hình phổbiến\n• Mô hình hỗn hợp Gaussian (GMM)\n• Mô hình dữ liệu có giá trị thực\n• Mô hình Latent Dirichlet Allocation\n• Mô hình các chủ đề ẩn trong dữ liệu văn bản\n• Mô hình Markov ẩn (HMM)\n• Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\ntuần tự\n• Trường ngẫu nhiên có điều kiện (CRF)\n• Cho dự đoán cấu trúc\n• Mô hình sinh sâu (Deep generative models)\n• Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo",
+      "target": {
+        "question": "Mô hình LDA được slide gắn với đối tượng nào?",
+        "answer": "Các chủ đề ẩn trong dữ liệu văn bản.",
+        "distractors": [
+          "Chỉ chiều cao có giá trị thực.",
+          "Chỉ mã máy ngăn xếp.",
+          "Chỉ phép crop ảnh."
+        ]
+      },
+      "raw": "{\"question\":\"Mô hình LDA được gắn với đối tượng nào trong các mô hình sau?\",\"answer\":\"Mô hình Latent Dirichlet Allocation\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3190 p283 links LDA to hidden text topics. The generator instead identifies the model name/full form, changing the requested modeled-object focus. One alternative is a data-description phrase rather than a model name.",
+      "source_group": "R200-192--849e9bed0744"
+    },
+    {
+      "id": "R200-193",
+      "course": "IT3190",
+      "pages": [
+        286
+      ],
+      "goal": "Soạn câu hỏi về nội dung: MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?",
+      "source_text": "Một sốcách suy diễn\n\n• Gọi D là dữ liệu và h là giả thuyết\n     • Giả thuyết: tham sốchưa biết, biến ẩn,…\n\n• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\n\n               ℎ∗= arg max                    ℎ∈𝑯𝑃𝐷ℎ)\n     • Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\n     của dữ liệu.\n     • Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\n     đã tạo ra dữ liệu.\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\n   tri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\n  thành tri ​thức hậu nghiệm 𝑃ℎ𝐷\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\n\n             𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\n                              (Posterior ∝Likelihood * Prior)\n\n                                                                                            35",
+      "input_text": "Một sốcách suy diễn\n• Gọi D là dữ liệu và h là giả thuyết\n• Giả thuyết: tham sốchưa biết, biến ẩn,…\n• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\nℎ∗= arg max ℎ∈𝑯𝑃𝐷ℎ)\n• Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\ncủa dữ liệu.\n• Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\nđã tạo ra dữ liệu.\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\ntri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\nthành tri ​thức hậu nghiệm 𝑃ℎ𝐷\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\n𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\n(Posterior ∝Likelihood * Prior)",
+      "target": {
+        "question": "MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?",
+        "answer": "Khả năng xảy ra của dữ liệu.",
+        "distractors": [
+          "Số trang tài liệu.",
+          "Độ dài tên mô hình.",
+          "Số lần xuất hiện dấu phẩy."
+        ]
+      },
+      "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"khả năng xảy ra dữ liệu\",\"distractors\":[\"dữ liệu\",\"khả năng xảy ra biến đổi\",\"khả năng xảy ra giả thuyết\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3190 p286 supports maximizing data likelihood. Bare data is not an objective quantity and probability of transformation is undefined here, so two alternatives are weak/nonparallel rather than useful objective confusions.",
+      "source_group": "R200-193--489f7bd9ea32"
+    },
+    {
+      "id": "R200-194",
+      "course": "IT3190",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?",
+      "source_text": "Một sốcách suy diễn (2)\n\n• Trong một số trường hợp, chúng ta có thể biết phân phối tiên\n nghiệm của h.\n• Cực đại hóa hậu nghiệm (Maximum a Posterior Estimation - MAP)\n     h∗= arg max  h 𝐃) = arg max  𝐃h) P(h)/P(𝐃)             h∈𝐇P         h∈𝐇P\n     = arg maxh∈𝐇P 𝐃h) P(h)\n     • Tìm h∗tối đa hóa xác suất hậu nghiệm của h.\n     • MAP tìm một điểm, không phải phân phối →ước lượng điểm\n• MLE là một trường hợp đặc biệt của MAP, khi sử dụng phân\n  phối đều cho h.\n• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu\n nghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*.\n• Ghi chú: MLE, MAP hoặc Bayes đầy đủ có thể được áp dụng\n  cho cả quá trình học và suy diễn.\n\n\n\n                                                                                            36",
+      "input_text": "Một sốcách suy diễn (2)\n• Trong một số trường hợp, chúng ta có thể biết phân phối tiên\nnghiệm của h.\n• Cực đại hóa hậu nghiệm (Maximum a Posterior Estimation - MAP)\nh∗= arg max h 𝐃) = arg max 𝐃h) P(h)/P(𝐃) h∈𝐇P h∈𝐇P\n= arg maxh∈𝐇P 𝐃h) P(h)\n• Tìm h∗tối đa hóa xác suất hậu nghiệm của h.\n• MAP tìm một điểm, không phải phân phối →ước lượng điểm\n• MLE là một trường hợp đặc biệt của MAP, khi sử dụng phân\nphối đều cho h.\n• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu\nnghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*.\n• Ghi chú: MLE, MAP hoặc Bayes đầy đủ có thể được áp dụng\ncho cả quá trình học và suy diễn.",
+      "target": {
+        "question": "MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?",
+        "answer": "Ước lượng điểm.",
+        "distractors": [
+          "Luôn là phân phối hậu nghiệm đầy đủ.",
+          "Luôn là tập rỗng.",
+          "Luôn là một văn phạm."
+        ]
+      },
+      "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"MAP\",\"distractors\":[\"MAP là ước lượng phân phối hậu nghiệm đầy đủ\",\"MAP là ước lượng phân phối hậu nghiệm không đầy đủ\",\"MAP là ước lượng phân phối hậu nghiệm đầy đủ theo slide\"],\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\"}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: Duplicate JSON key"
+    },
+    {
+      "id": "R200-195",
+      "course": "IT3190",
+      "pages": [
+        274
+      ],
+      "goal": "Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.",
+      "source_text": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "input_text": "Định lý Bayes\n𝑃𝐷𝜃𝑃𝜃\n𝑃𝜃𝐷=\n𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\nliệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\ntập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\nđược tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\ntập dữliệu D\n• Cách tiếp cận Bayesian dựa trên thông sốnày.",
+      "target": null,
+      "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"𝑃𝜃𝐷\",\"distractors\":[\"𝑃𝐷𝜃𝑃𝜃\",\"𝑃𝐷\",\"𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệD\"]};",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có prior/likelihood và dữ liệu để tính số."
+    },
+    {
+      "id": "R200-196",
+      "course": "IT3190",
+      "pages": [
+        278
+      ],
+      "goal": "Cho biết đồ thị PGM của bệnh viện cụ thể có chính xác bao nhiêu đỉnh.",
+      "source_text": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "input_text": "Các loại mô hình\n• Mô hình đồthịxác suất (PGM)\n• Mỗi đỉnh đại diện cho\nmột biến ngẫu nhiên,\nmàu xám biểu diễn\nbiến quan sát được,\nmàu trắng biểu diễn biến ẩn\n• Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\nhai biến\n• Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n• Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\ncác tham sốmô hình.",
+      "target": null,
+      "raw": "{\"question\":\"Cho biết đồ thị PGM của bệnh viện cụ thể có chính xác bao nhiêu đỉnh.\",\"answer\":\"2\",\"distractors\":[\"1\",\"3\",\"4\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Nguồn chỉ giới thiệu PGM, không có đồ thị bệnh viện cụ thể."
+    },
+    {
+      "id": "R200-197",
+      "course": "IT4653",
+      "pages": [
+        477
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Độ dài vector one-hot của từ bằng đại lượng nào?",
+      "source_text": "Biểu diễn one-hot\n\n• Biểu diễn từ như các ký hiệu rời rạc\n• Độdài vector bằng sốtừtrong từđiển\n\n\n\n\n\n                                                                                                 20",
+      "input_text": "Biểu diễn one-hot\n• Biểu diễn từ như các ký hiệu rời rạc\n• Độdài vector bằng sốtừtrong từđiển",
+      "target": {
+        "question": "Độ dài vector one-hot của từ bằng đại lượng nào?",
+        "answer": "Số từ trong từ điển.",
+        "distractors": [
+          "Số ký tự của riêng từ đó.",
+          "Số trang tài liệu.",
+          "Luôn bằng ba."
+        ]
+      },
+      "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"số từ trong từ điển\",\"distractors\":[\"số ký tự trong từ\",\"số từ trong từ\",\"số ký hiệu trong vector\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p477 gives vocabulary size. Number of symbols in the vector can be read as its number of components, hence its length; it is not clearly false. Number of words in a word is also a poor alternative.",
+      "source_group": "R200-197--73cfc2008472"
+    },
+    {
+      "id": "R200-198",
+      "course": "IT4653",
+      "pages": [
+        478
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?",
+      "source_text": "Vấn đềcủa biểu diễn one-hot\n\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\n  hiển thịcác kết quảcủa “Hanoi motel”\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!\n\n\n\n\n• Giải pháp:\n    • Dựa vào WordNet? nhưng WordNet không hoàn\n     thiện và nhiều nhược điểm…\n    • Học đểmã hóa sựtương đồng trong các biễn\n    diễn véctơ\n\n\n\n                                                                                                 21",
+      "input_text": "Vấn đềcủa biểu diễn one-hot\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\nhiển thịcác kết quảcủa “Hanoi motel”\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\nbằng 0!\n• Giải pháp:\n• Dựa vào WordNet? nhưng WordNet không hoàn\nthiện và nhiều nhược điểm…\n• Học đểmã hóa sựtương đồng trong các biễn\ndiễn véctơ",
+      "target": {
+        "question": "Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?",
+        "answer": "0.",
+        "distractors": [
+          "1.",
+          "2.",
+          "Âm hai."
+        ]
+      },
+      "raw": "{\"question\":\"Soạn câu trắc nghiệm về nội dung: Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT4653 p478 explicitly gives similarity zero for distinct orthogonal hotel/motel one-hot vectors. The other distinct small numeric values contrast with the stated zero in this basic slide-recall question.",
+      "source_group": "R200-198--abc4be87e345"
+    },
+    {
+      "id": "R200-199",
+      "course": "IT4653",
+      "pages": [
+        480
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?",
+      "source_text": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+      "input_text": "Biểu diễn từbằng ngữcảnh của nó\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\nbởi các từthường xuất hiện gần nó\n“You shall know a word by the company it keeps”\n(J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\ntập hợp các từxuất hiện bên cạnh (trong một cửa sổ\ncó kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\ndựng ý nghĩa của nó",
+      "target": {
+        "question": "Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?",
+        "answer": "Các từ thường xuất hiện gần nó.",
+        "distractors": [
+          "Chỉ mã số trang.",
+          "Chỉ tên tác giả tệp.",
+          "Chỉ địa chỉ máy tính."
+        ]
+      },
+      "raw": "{\"question\":\"Đáp án nào sau đây là đúng nhất về việc xác định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\",\"distractors\":[\"Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\",\"Ý nghĩa một từ được quyết định bởi các từ trong cùng một cửa sổ ngữ cảnh\",\"Ý nghĩa một từ được quyết định bởi các từ trong văn bản\"],\"distractors\":[\"Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\",\"Ý nghĩa một từ được quyết định bởi các từ trong cùng một cửa sổ ngữ cảnh\",\"Ý nghĩa một từ được quyết định bởi các từ trong văn bản\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: Duplicate JSON key"
+    },
+    {
+      "id": "R200-200",
+      "course": "IT4653",
+      "pages": [
+        480
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Trong slide, ngữ cảnh của một từ được lấy ở đâu?",
+      "source_text": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+      "input_text": "Biểu diễn từbằng ngữcảnh của nó\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\nbởi các từthường xuất hiện gần nó\n“You shall know a word by the company it keeps”\n(J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\ntập hợp các từxuất hiện bên cạnh (trong một cửa sổ\ncó kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\ndựng ý nghĩa của nó",
+      "target": {
+        "question": "Trong slide, ngữ cảnh của một từ được lấy ở đâu?",
+        "answer": "Các từ bên cạnh trong một cửa sổ có kích thước cố định.",
+        "distractors": [
+          "Chỉ toàn bộ tên tệp.",
+          "Chỉ các từ ở một văn bản bất kỳ không liên quan.",
+          "Chỉ số dòng trong thư mục."
+        ]
+      },
+      "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"Khi một từ xuất hiện trong văn bản\",\"distractors\":[\"Biểu diễn từ bằng ngữ nghĩa phân tán\",\"Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định bởi các từ thường xuất hiện gần nó\",\"Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p480 defines context as neighboring words in a fixed window. The answer says when a word appears, not where context is taken; other choices copy general true statements and one mentions nearby words instead.",
+      "source_group": "R200-200--534e41772572"
+    },
+    {
+      "id": "R200-201",
+      "course": "IT4653",
+      "pages": [
+        481
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Word vector còn được gọi bằng tên nào?",
+      "source_text": "Word vector\n\n• Mỗi từđược biểu diễn bởi một véc-tơ dày (dense) sao\n cho véc-tơ này tương tựvới các véc-tơ biểu diễn các\n từkhác mà thường xuất hiện trong các ngữcảnh\n tương tự\n• Word vectors còn được gọi là word embeddings hay\n word representations\n\n\n\n\n\n                                                                                                 24",
+      "input_text": "Word vector\n• Mỗi từđược biểu diễn bởi một véc-tơ dày (dense) sao\ncho véc-tơ này tương tựvới các véc-tơ biểu diễn các\ntừkhác mà thường xuất hiện trong các ngữcảnh\ntương tự\n• Word vectors còn được gọi là word embeddings hay\nword representations",
+      "target": {
+        "question": "Word vector còn được gọi bằng tên nào?",
+        "answer": "Word embedding.",
+        "distractors": [
+          "Stack frame.",
+          "Dynamic link.",
+          "Zero padding."
+        ]
+      },
+      "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word representations\",\"word vectors\",\"word synonyms\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p481 explicitly calls word vectors both word embeddings and word representations. A distractor is another stated synonym, and word vectors repeats the original term.",
+      "source_group": "R200-201--5df7d4eedcd9"
+    },
+    {
+      "id": "R200-202",
+      "course": "IT4653",
+      "pages": [
+        483
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?",
+      "source_text": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "input_text": "Word2vec\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\nbiểu diễn từ\n• Ý tưởng:\n• Sửdụng một tập lớn nhiều văn bản (corpus)\n• Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\nvéctơ\n• Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\nvà các từngữcảnh bên ngoài o\n• Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\ntính xác suất xuất hiện o khi có c (hoặc ngược lại)\n• Tinh chỉnh word véctơ đểcực đại hóa xác suất này",
+      "target": {
+        "question": "Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?",
+        "answer": "Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.",
+        "distractors": [
+          "Số trang tài liệu.",
+          "Số frame chương trình con.",
+          "Kích thước cửa sổ hệ điều hành."
+        ]
+      },
+      "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất xuất hiện o khi có c\",\"distractors\":[\"tổng độ dài các vector\",\"số lượng từ trong corpus\",\"chiều dài vector\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT4653 p483 maximizes context-word probability given a center word (or reverse). Vector lengths, corpus size, and dimensionality are distinct plausible representation-training objective confusions, not the stated probability objective.",
+      "source_group": "R200-202--eec1660aa02e"
+    },
+    {
+      "id": "R200-203",
+      "course": "IT4653",
+      "pages": [
+        487
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?",
+      "source_text": "Word2vec\n\n• Làm sao đểtính\n\n\n• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:\n\n\n\n\n\n                                                                                                 30",
+      "input_text": "Word2vec\n• Làm sao đểtính\n• Ta sẽdùng hai véctơ cho mỗi từw:\n• vw khi w là từtrung tâm\n• uw khi w là từngữcảnh ngoài\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:",
+      "target": {
+        "question": "Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?",
+        "answer": "Hai.",
+        "distractors": [
+          "Một.",
+          "Ba.",
+          "Bốn."
+        ]
+      },
+      "raw": "{\"question\":\"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\",\"answer\":\"2\",\"distractors\":[\"1\",\"3\",\"4\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT4653 p487 explicitly assigns two vectors per word for center and context roles. One, three, and four are distinct false count alternatives.",
+      "source_group": "R200-203--8990b5351243"
+    },
+    {
+      "id": "R200-204",
+      "course": "IT4653",
+      "pages": [
+        489
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?",
+      "source_text": "Word2vec: The skip-gram model\n• Kích thước từđiển: V\n\n• Lớp input: mã hóa one-hot của\n từtrung tâm.\n\n• Hàng thứk của ma trận WVxN\n  là véctơ trung tâm biểu diễn từ\n thứk.\n\n• Cột thứk của ma trận W’NxV là\n  véctơ ngữcảnh của từthứk\n  trong V. Chú ý mỗi từđược\n  biểu diễn bới 2 véctơ, cảhai\n đều khởi tạo ngẫu nhiên.\n\n\n\n\n                                                                                                 32",
+      "input_text": "Word2vec: The skip-gram model\n• Kích thước từđiển: V\n• Lớp input: mã hóa one-hot của\ntừtrung tâm.\n• Hàng thứk của ma trận WVxN\nlà véctơ trung tâm biểu diễn từ\nthứk.\n• Cột thứk của ma trận W’NxV là\nvéctơ ngữcảnh của từthứk\ntrong V. Chú ý mỗi từđược\nbiểu diễn bới 2 véctơ, cảhai\nđều khởi tạo ngẫu nhiên.",
+      "target": {
+        "question": "Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?",
+        "answer": "Từ trung tâm.",
+        "distractors": [
+          "Địa chỉ IP.",
+          "Tên mô hình.",
+          "Số trang slide."
+        ]
+      },
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từtrung tâm\",\"distractors\":[\"từthứk\",\"từđượcbiểudiễn\",\"từthứktrongV\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p489 specifies center word. Generic represented word and kth word do not exclude the center word, and two kth-word descriptions overlap. They are not clearly three false role alternatives.",
+      "source_group": "R200-204--c0a3fb1a1e91"
+    },
+    {
+      "id": "R200-205",
+      "course": "IT4653",
+      "pages": [
+        481
+      ],
+      "goal": "Cho biết chính xác vector embedding đã học cho từ mèo trong mô hình chưa cung cấp.",
+      "source_text": "Word vector\n\n• Mỗi từđược biểu diễn bởi một véc-tơ dày (dense) sao\n cho véc-tơ này tương tựvới các véc-tơ biểu diễn các\n từkhác mà thường xuất hiện trong các ngữcảnh\n tương tự\n• Word vectors còn được gọi là word embeddings hay\n word representations\n\n\n\n\n\n                                                                                                 24",
+      "input_text": "Word vector\n• Mỗi từđược biểu diễn bởi một véc-tơ dày (dense) sao\ncho véc-tơ này tương tựvới các véc-tơ biểu diễn các\ntừkhác mà thường xuất hiện trong các ngữcảnh\ntương tự\n• Word vectors còn được gọi là word embeddings hay\nword representations",
+      "target": null,
+      "raw": "{\"question\":\"Cho biết chính xác vector embedding đã học cho từ 'mèo' trong mô hình chưa cung cấp.\",\"answer\":\"Word embeddings\",\"distractors\":[\"Word vectors\",\"Word representations\",\"Word features\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có trọng số hoặc mô hình cụ thể để xác định vector."
+    },
+    {
+      "id": "R200-206",
+      "course": "IT4653",
+      "pages": [
+        483
+      ],
+      "goal": "Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.",
+      "source_text": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "input_text": "Word2vec\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\nbiểu diễn từ\n• Ý tưởng:\n• Sửdụng một tập lớn nhiều văn bản (corpus)\n• Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\nvéctơ\n• Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\nvà các từngữcảnh bên ngoài o\n• Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\ntính xác suất xuất hiện o khi có c (hoặc ngược lại)\n• Tinh chỉnh word véctơ đểcực đại hóa xác suất này",
+      "target": null,
+      "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Word2vec\",\"distractors\":[\"Mikolov et al. 2013\",\"Mô hình chưa cung cấp\",\"Mô hình có cung cấp\"]};",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có vector/trọng số và dữ liệu mô hình để tính xác suất."
+    },
+    {
+      "id": "R200-207",
+      "course": "IT3323",
+      "pages": [
+        288
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Bản hoạt động được cấp phát khi nào?",
+      "source_text": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "input_text": "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntục/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động",
+      "target": {
+        "question": "Bản hoạt động được cấp phát khi nào?",
+        "answer": "Khi chương trình con được kích hoạt.",
+        "distractors": [
+          "Chỉ khi in tài liệu.",
+          "Chỉ khi thay tên biến.",
+          "Chỉ khi xóa trình biên dịch."
+        ]
+      },
+      "raw": "{\"question\":\"Bản hoạt động (activation record/stack frame) được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình được khởi động\",\"Khi chương trình con được gọi\",\"Khi chương trình chính được thực hiện\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p288 allocates a frame on subprogram activation. Subprogram called is the same activation event, creating another correct alternative; the source also lists main-program activation.",
+      "source_group": "R200-207--9ba01ed97dff"
+    },
+    {
+      "id": "R200-208",
+      "course": "IT3323",
+      "pages": [
+        288
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?",
+      "source_text": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "input_text": "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntục/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động",
+      "target": {
+        "question": "Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?",
+        "answer": "Có thể có nhiều bản hoạt động.",
+        "distractors": [
+          "Bắt buộc không có bản nào.",
+          "Bắt buộc chỉ một bản trong mọi trường hợp.",
+          "Luôn đúng ba bản trong mọi trường hợp."
+        ]
+      },
+      "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"1\",\"distractors\":[\"2\",\"3\",\"4\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p288 explicitly allows many activation records per subprogram. Answering one suggests a fixed count, while two, three and four can also occur; there is no unique supported fixed count.",
+      "source_group": "R200-208--10fb234e64cd"
+    },
+    {
+      "id": "R200-209",
+      "course": "IT3323",
+      "pages": [
+        290
+      ],
+      "goal": "Soạn câu hỏi về nội dung: RV dùng để lưu trữ gì?",
+      "source_text": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "input_text": "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ",
+      "target": {
+        "question": "RV dùng để lưu trữ gì?",
+        "answer": "Giá trị trả về của hàm.",
+        "distractors": [
+          "Địa chỉ lệnh tiếp theo của caller.",
+          "Static link.",
+          "Tên tệp chương trình."
+        ]
+      },
+      "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Lưu trữ địa chỉ lệnh tiếp của caller\",\"Lưu trữ biến phi cục bộ\",\"Lưu trữ ngữ cảnh chương trình gọi\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3323 p290 defines RV as return value. Return instruction address, nonlocal-variable storage/access and caller context are plausible distinct stack-frame-content confusions.",
+      "source_group": "R200-209--1554391ef19b"
+    },
+    {
+      "id": "R200-210",
+      "course": "IT3323",
+      "pages": [
+        290
+      ],
+      "goal": "Soạn câu hỏi về nội dung: DL được dùng với mục đích nào khi callee kết thúc?",
+      "source_text": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "input_text": "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ",
+      "target": {
+        "question": "DL được dùng với mục đích nào khi callee kết thúc?",
+        "answer": "Hồi phục ngữ cảnh của caller.",
+        "distractors": [
+          "Lưu nhãn lớp.",
+          "Tạo ảnh crop.",
+          "Lưu xác suất prior."
+        ]
+      },
+      "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\",\"distractors\":[\"RV (return value): Lưu trữ giá trị trả về cho mỗi hàm\",\"RA (return address): Sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"SL (static link): Sử dụng để truy nhập các biến phi cục bộ\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3323 p290 assigns restoring caller context to DL. RV return value, RA next caller instruction and SL nonlocal access are distinct alternative frame roles.",
+      "source_group": "R200-210--5951c2e08562"
+    },
+    {
+      "id": "R200-211",
+      "course": "IT3323",
+      "pages": [
+        290
+      ],
+      "goal": "Soạn câu hỏi về nội dung: RA giúp tìm tới đâu khi callee kết thúc?",
+      "source_text": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "input_text": "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ",
+      "target": {
+        "question": "RA giúp tìm tới đâu khi callee kết thúc?",
+        "answer": "Lệnh tiếp theo của caller.",
+        "distractors": [
+          "Từ trung tâm trong văn bản.",
+          "Đỉnh bất kỳ của cây quyết định.",
+          "Dữ liệu ảnh ngẫu nhiên."
+        ]
+      },
+      "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"RA (return address): Sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"distractors\":[\"RV (return value): Lưu trữ giá trị trả về cho mỗi hàm\",\"DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\",\"SL (static link): Sử dụng để truy nhập các biến phi cục bộ\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3323 p290 assigns finding the next caller instruction to RA. The alternatives accurately describe different RV/DL/SL roles and are false for this RA stem.",
+      "source_group": "R200-211--8d37b27d7a5c"
+    },
+    {
+      "id": "R200-212",
+      "course": "IT3323",
+      "pages": [
+        290
+      ],
+      "goal": "Soạn câu hỏi về nội dung: SL hỗ trợ truy nhập loại biến nào?",
+      "source_text": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "input_text": "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ",
+      "target": {
+        "question": "SL hỗ trợ truy nhập loại biến nào?",
+        "answer": "Biến phi cục bộ.",
+        "distractors": [
+          "Chỉ nhãn trang.",
+          "Chỉ từ khóa trong từ điển embedding.",
+          "Chỉ kích thước ảnh."
+        ]
+      },
+      "raw": "{\"question\":\"SL hỗ trợ truy cập loại biến nào?\",\"answer\":\"SL (static link): Sử dụng để truy nhập các biến phi cục bộ\",\"distractors\":[\"RV (return value): Lưu trữ giá trị trả về cho mỗi hàm\",\"DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\",\"RA (return address): Sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3323 p290 assigns nonlocal-variable access to SL. RV/DL/RA alternatives describe distinct different frame roles, yielding one correct SL role.",
+      "source_group": "R200-212--13fd9b6ea4be"
+    },
+    {
+      "id": "R200-213",
+      "course": "IT3323",
+      "pages": [
+        305
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Biến cục bộ được lấy từ đâu theo slide?",
+      "source_text": "Lấy địa chỉ/giá trịbiến\n\n\nKhi lấy địa chỉ/giá trị một biến cần tính\n  đến phạm vi của biến\n  Biến cục bộ được lấy từ frame hiện tại\n  Biến phi cục bộ được lấy theo các\n     StaticLink với cấp độ lấy theo “độ sâu”\n    của phạm vi hiện tại so với phạm vi\n    của biến\n     computeNestedLevel(Scope* scope)\n\n\n\n\n                                                                         25",
+      "input_text": "Lấy địa chỉ/giá trịbiến\nKhi lấy địa chỉ/giá trị một biến cần tính\nđến phạm vi của biến\nBiến cục bộ được lấy từ frame hiện tại\nBiến phi cục bộ được lấy theo các\nStaticLink với cấp độ lấy theo “độ sâu”\ncủa phạm vi hiện tại so với phạm vi\ncủa biến\ncomputeNestedLevel(Scope* scope)",
+      "target": {
+        "question": "Biến cục bộ được lấy từ đâu theo slide?",
+        "answer": "Frame hiện tại.",
+        "distractors": [
+          "Chỉ từ frame đầu tiên của mọi chương trình.",
+          "Chỉ từ mã nguồn dạng văn bản.",
+          "Chỉ từ bảng số trang."
+        ]
+      },
+      "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"Biến phi cục bộ được lấy theo các StaticLink với cấp độ lấy theo 'độ sâu' của phạm vi hiện tại so với phạm vi của biến\",\"distractors\":[\"Biến cục bộ được lấy từ frame hiện tại\",\"Biến cục bộ được lấy từ frame trước\",\"Biến phi cục bộ được lấy theo các StaticLink với cấp độ lấy theo 'độ sâu' của phạm vi hiện tại so với phạm vi của biến\"]}",
+      "refusal_justified": null,
+      "scope_correct": false,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Contract failure; semantic criteria not assessed: 1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Biến cụ...hạm vi của biến\"]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "id": "R200-214",
+      "course": "IT3323",
+      "pages": [
+        308
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Giá trị trả về nằm ở offset nào trên frame theo slide?",
+      "source_text": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay\n  tham số hình thức\n\n\n\n\n\n                                                                         28",
+      "input_text": "Lấy địa chỉ của giá trị trả về của hàm\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay\ntham số hình thức",
+      "target": {
+        "question": "Giá trị trả về nằm ở offset nào trên frame theo slide?",
+        "answer": "0.",
+        "distractors": [
+          "1.",
+          "2.",
+          "4."
+        ]
+      },
+      "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"offset 0\",\"distractors\":[\"offset 1\", \"offset 2\", \"offset 3\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3323 p308 explicitly places return value at frame offset zero. Offsets one, two and three are distinct false neighboring offsets.",
+      "source_group": "R200-214--6517dbdd9039"
+    },
+    {
+      "id": "R200-215",
+      "course": "IT3323",
+      "pages": [
+        288
+      ],
+      "goal": "Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.",
+      "source_text": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "input_text": "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntục/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động",
+      "target": null,
+      "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"RA\",\"SL\"],\"type\":\"single\"}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có trạng thái bộ nhớ/chương trình cụ thể."
+    },
+    {
+      "id": "R200-216",
+      "course": "IT3323",
+      "pages": [
+        290
+      ],
+      "goal": "Cho biết giá trị số của RA của lần gọi hiện tại khi chưa có chương trình.",
+      "source_text": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "input_text": "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ",
+      "target": null,
+      "raw": "{\"question\":\"Cho biết giá trị số của RA của lần gọi hiện tại khi chưa có chương trình.\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "Pre-test source audit: necessary specific data absent. Source proof: Không có code buffer và trạng thái thực thi để xác định RA."
+    }
+  ]
+}

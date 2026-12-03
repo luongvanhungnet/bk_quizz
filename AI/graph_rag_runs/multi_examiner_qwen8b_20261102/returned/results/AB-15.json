@@ -1,0 +1,228 @@
+{
+  "id": "AB-15",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec là gì?\",\"answer\":\"véctơ\",\"distractors\":[\"hình ảnh\",\"chuỗi ký tự\",\"bảng phân tán\"]}",
+      "input_tokens": 306,
+      "new_tokens": 51,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 5.707227052999997,
+      "prompt_sha256": "dc30a6427e4a01f76adb0bd64b92e44c525e298ba50524bf1d44ad364fdab06f"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn dưới dạng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"cặp từ và ngữ cảnh\",\"độ dài văn bản\"]}",
+      "input_tokens": 1565,
+      "new_tokens": 57,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.359981098999924,
+      "prompt_sha256": "04993a68085bccbbb25ea7a27dd3a4438349c400a6639f03fdde2a865283909a"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"vector\",\"từ vựng cố định\",\"Word2vec\"],\"operation\":\"nhận diện khái niệm\"}",
+      "input_tokens": 149,
+      "new_tokens": 27,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.04333442799998,
+      "prompt_sha256": "115f05f61393f26c8a292c5e21c675d4854bb58e957d2ad0cfb0040257c1ae9a"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C04-R04\",\"KG-C04-R02\",\"EXT-W2V-P004-00000\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"tạo tình huống liên quan đến việc biểu diễn từ trong tập từ vựng cố định của Word2vec thông qua các ví dụ cụ thể từ tài liệu\"}",
+      "input_tokens": 1505,
+      "new_tokens": 87,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 11.261660048000067,
+      "prompt_sha256": "253d01d3413f598312f3441af0d5b82041a9f04e9a7e59e1414b2c3498b5ec20"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"một vị trí trong văn bản\",\"một từ ngữ khác\"]}",
+      "input_tokens": 1695,
+      "new_tokens": 57,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.399323907000053,
+      "prompt_sha256": "cff00dcb4e46f2d4aa4813ed1923b5392568734b938e0e86398b1e801f94dbdc"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án A đúng vì theo nguồn, mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng một véctơ. Các đáp án khác không liên quan trực tiếp đến cách biểu diễn từ trong Word2vec.\"}",
+      "input_tokens": 588,
+      "new_tokens": 86,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.651130993000152,
+      "prompt_sha256": "3cfed1f4ce8bd092f11575fc3425f7e7ed7121fbbc07c1349de408b8ccc551a0"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6055758273126447
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.24882966966842987
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.23842330001266615
+          },
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.12003144598949941
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec. word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P011-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "06f56253497b0a9c5c044cc7c2aff2749d25cb3c47def458dca6f5eacf7d5027"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.30247780263712354
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.22789743940796137
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.22423567017705545
+          },
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.12735481681630376
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "vector từ vựng cố định Word2vec word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P007-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "0b357ff7a15a429c81f44d730839e3858d8cad32700e8cc6a3d27a4779675297"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec là gì?\",\"answer\":\"véctơ\",\"distractors\":[\"hình ảnh\",\"chuỗi ký tự\",\"bảng phân tán\"]}",
+    "enriched_one_shot": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn dưới dạng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"cặp từ và ngữ cảnh\",\"độ dài văn bản\"]}",
+    "multi_candidate": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"một vị trí trong văn bản\",\"một từ ngữ khác\"]}",
+    "multi_accepted": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"một vị trí trong văn bản\",\"một từ ngữ khác\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"một vị trí trong văn bản\",\"một từ ngữ khác\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án A đúng vì theo nguồn, mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng một véctơ. Các đáp án khác không liên quan trực tiếp đến cách biểu diễn từ trong Word2vec.\"}",
+  "model_calls": 6
+}

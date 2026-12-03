@@ -1,0 +1,9 @@
+{
+  "checkpoint": "results/lr2e5/checkpoint-50",
+  "archive": "backup-lr2e5-50.zip",
+  "archive_sha256": "934cf2fce3a3cbd213effcca88396d3ccc0a5d84e45440b0a0606e51ef831062",
+  "adapter_sha256": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+  "original_adapter_sha256": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+  "matches_original": true,
+  "receipt_source": "Colab training stdout checkpoint callback"
+}

@@ -1,0 +1,12 @@
+{
+  "outputs": [
+    {
+      "output_type": "stream",
+      "name": "stdout",
+      "text": [
+        "LOCAL_ZIP_SHA256_VERIFIED: 418dd4742be20088fb36763d3479bf0d1a63c1801aca1cc502dba076c1920de9\n",
+        "33 tasks / 132 outputs saved locally. Calling runtime.unassign now.\n"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+﻿BKQUIZ — 20 LỆNH POWERSHELL QUAN TRỌNG
+Cập nhật: 11/11/2026 | Thư mục dự án: D:\BKQuiz
+
+ĐIỀU KIỆN
+- Node.js 24/npm, Java 17, Python 3.11; RAG đã có .venv trong rag-service.
+- Cấu hình backend\.env.local, rag-service\.env và frontend\.env.local từ file .env.example tương ứng.
+- Backend cần PostgreSQL và JWT secret; RAG_INTERNAL_API_KEY của backend phải khớp SPRING_BOOT_INTERNAL_API_KEY của RAG.
+- RAG_SERVICE_URL=http://127.0.0.1:8090; Redis localhost:6379; Qdrant localhost:6333.
+- Gemini/model embedding và Resend cần cấu hình nếu dùng tính năng liên quan.
+- Lệnh Docker cần Docker Desktop đang chạy; lần kiểm kê trước chưa tìm thấy docker trên máy.
+- Hai launcher Redis/Qdrant cần WSL Ubuntu đã cài service systemd tương ứng.
+- Mỗi mục có đủ D:, cd tới thư mục thực tế và lệnh chạy để sao chép vào PowerShell. Không chạy cả danh sách nối tiếp.
+
+CHUẨN BỊ VÀ CHẠY LOCAL
+
+01. Cài dependencies frontend
+D:
+cd "D:\BKQuiz\frontend"
+npm.cmd ci
+
+02. Cài dependencies RAG và bộ test vào venv có sẵn
+D:
+cd "D:\BKQuiz\rag-service"
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+
+03. Khởi động PostgreSQL bằng Docker Compose
+D:
+cd "D:\BKQuiz"
+docker compose up -d postgres
+Bỏ qua nếu đã có PostgreSQL local đúng cấu hình; tránh trùng cổng 5432.
+
+04. Khởi động Redis local qua WSL
+D:
+cd "D:\BKQuiz"
+& .\infra\redis\start-local.ps1
+
+05. Khởi động Qdrant local qua WSL
+D:
+cd "D:\BKQuiz"
+& .\infra\qdrant\start-local.ps1
+
+06. Cập nhật schema database RAG
+D:
+cd "D:\BKQuiz\rag-service"
+.\.venv\Scripts\python.exe -m alembic upgrade head
+Có thay đổi database theo cấu hình hiện tại.
+
+07. Chạy Spring API và Spring worker chung một tiến trình
+D:
+cd "D:\BKQuiz"
+& .\backend\run-local.ps1 -Mode Combined
+Giữ terminal riêng; cổng mặc định 8080. Worker cần cấu hình mail/job phù hợp.
+
+08. Chạy RAG API
+D:
+cd "D:\BKQuiz\rag-service"
+& .\scripts\run_local.ps1 -Service api
+Giữ terminal riêng; launcher hiện dùng cổng 8090.
+
+09. Chạy RAG Celery worker
+D:
+cd "D:\BKQuiz\rag-service"
+& .\scripts\run_local.ps1 -Service worker
+Giữ terminal riêng; cần Redis và JOB_DISPATCH_BACKEND=celery.
+
+10. Chạy RAG Celery beat
+D:
+cd "D:\BKQuiz\rag-service"
+& .\scripts\run_local.ps1 -Service beat
+Giữ terminal riêng; dùng cho lịch xử lý/reconcile với Celery.
+
+11. Chạy giao diện phát triển
+D:
+cd "D:\BKQuiz\frontend"
+npm.cmd run dev -- --host 127.0.0.1 --port 5173
+Giữ terminal riêng; mở http://127.0.0.1:5173.
+
+KIỂM TRA VÀ BUILD
+
+12. Kiểm tra backend theo CI
+D:
+cd "D:\BKQuiz\backend"
+.\mvnw.cmd -B verify
+Một số test integration có thể cần Docker/dịch vụ theo cấu hình test.
+
+13. Kiểm tra lint frontend
+D:
+cd "D:\BKQuiz\frontend"
+npm.cmd run lint
+
+14. Kiểm tra kiểu dữ liệu frontend
+D:
+cd "D:\BKQuiz\frontend"
+npm.cmd run typecheck
+
+15. Chạy test frontend
+D:
+cd "D:\BKQuiz\frontend"
+npm.cmd test
+
+16. Build frontend
+D:
+cd "D:\BKQuiz\frontend"
+npm.cmd run build
+Kết quả trong frontend\dist.
+
+17. Chạy bộ test RAG
+D:
+cd "D:\BKQuiz\rag-service"
+.\.venv\Scripts\python.exe -m pytest -q
+Một số test cần dịch vụ/credential/dữ liệu; không đồng nghĩa mọi test chạy offline.
+
+18. Kiểm tra readiness của RAG
+D:
+cd "D:\BKQuiz"
+Invoke-RestMethod 'http://127.0.0.1:8090/health/ready'
+Chạy sau khi API/worker/hạ tầng đã khởi động; response lỗi cần xem dependency chưa sẵn sàng.
+
+PHƯƠNG ÁN CHẠY TOÀN BỘ BẰNG DOCKER
+
+19. Build và chạy toàn bộ stack, gồm RAG và S3/MinIO
+D:
+cd "D:\BKQuiz"
+docker compose --profile rag --profile s3 up --build -d
+Đây là phương án thay cho các tiến trình local. Dừng tiến trình đang chiếm cổng trước khi dùng. RAG trong Compose dùng cổng 8000, khác local 8090.
+
+20. Dừng stack Docker Compose
+D:
+cd "D:\BKQuiz"
+docker compose --profile rag --profile s3 down
+Không có -v nên không chủ động xóa named volumes. Các tiến trình local foreground dừng bằng Ctrl+C trong terminal tương ứng.
+
+GHI CHÚ XÁC MINH
+Danh sách đã đối chiếu launcher/package.json/Compose/CI của dự án. Đây là bản chọn lọc 20 tác vụ quan trọng, không còn là danh mục phủ toàn bộ file. Không khẳng định toàn bộ 20 tác vụ đã chạy thành công; Docker, dịch vụ, model và credential vẫn là điều kiện thực thi.
+

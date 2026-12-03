@@ -547,6 +547,8 @@ def test_invalid_cognitive_checkpoint_has_a_specific_error_code(settings) -> Non
                     "options": [
                         {"text": "A", "correct": True},
                         {"text": "B", "correct": False},
+                        {"text": "C", "correct": False},
+                        {"text": "D", "correct": False},
                     ],
                     "acceptedAnswers": [],
                     "questionCitations": [{

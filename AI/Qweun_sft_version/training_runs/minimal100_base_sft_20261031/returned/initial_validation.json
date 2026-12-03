@@ -1,0 +1,7 @@
+{
+  "initial_validation_loss": 3.307828426361084,
+  "initial_validation_model_preparation_time": 0.0051,
+  "initial_validation_runtime": 10.5549,
+  "initial_validation_samples_per_second": 1.895,
+  "initial_validation_steps_per_second": 1.895
+}

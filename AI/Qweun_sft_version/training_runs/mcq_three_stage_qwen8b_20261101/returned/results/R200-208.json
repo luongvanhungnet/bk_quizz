@@ -1,0 +1,199 @@
+{
+  "id": "R200-208",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"explanation\":\"Đáp án đúng là 'Có thể có nhiều bản hoạt động' vì khi một chương trình con được gọi nhiều lần, mỗi lần gọi sẽ tạo ra một bản hoạt động riêng biệt để lưu trữ thông tin liên quan đến lần gọi đó.\",\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntục/chương trình chính) khi chúng được kích hoạt\\n Lưu giá trị tham số\\n Lưu giá trị biến cục bộ\\n Lưu các thông tin khác\\no Giá trị trả về của hàm – RV\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\ngọi tới (caller) – DL\\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\nbao ngoài – SL\\n Một chương trình con có thể có nhiều bản hoạt động\"],\"distractors\":[\"Chỉ có một bản hoạt động\",\"Không có bản hoạt động\",\"Chỉ có một bản hoạt động duy nhất\"]}",
+      "seconds": 29.36383950200002,
+      "new_tokens": 275,
+      "input_tokens": 368,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\"}",
+      "seconds": 2.737735147000194,
+      "new_tokens": 23,
+      "input_tokens": 325,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án\",\"evidence\":[\"Một chương trình con có thể có nhiều bản hoạt động\"],\"reason\":\"Nội dung nguồn khẳng định rằng một chương trình con có thể có nhiều bản hoạt động, phù hợp với câu hỏi.\"}",
+      "seconds": 8.705154351999909,
+      "new_tokens": 75,
+      "input_tokens": 426,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Chỉ có một bản hoạt động\",\"Không có bản hoạt động\",\"Tối đa một bản hoạt động\"]}",
+      "seconds": 3.3078181559999393,
+      "new_tokens": 28,
+      "input_tokens": 422,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Câu hỏi phù hợp với nội dung nguồn và đáp án được hỗ trợ bởi dữ liệu, các lựa chọn nhiễu hợp lý và không tiết lộ đáp án.\"}",
+      "seconds": 8.773246624999956,
+      "new_tokens": 75,
+      "input_tokens": 522,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\", \"answer\": \"Có thể có nhiều bản hoạt động.\", \"distractors\": [\"Chỉ có một bản hoạt động\", \"Không có bản hoạt động\", \"Chỉ có một bản hoạt động duy nhất\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?",
+    "options": [
+      {
+        "text": "Chỉ có một bản hoạt động",
+        "correct": false
+      },
+      {
+        "text": "Có thể có nhiều bản hoạt động.",
+        "correct": true
+      },
+      {
+        "text": "Chỉ có một bản hoạt động duy nhất",
+        "correct": false
+      },
+      {
+        "text": "Không có bản hoạt động",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Đáp án đúng là 'Có thể có nhiều bản hoạt động' vì khi một chương trình con được gọi nhiều lần, mỗi lần gọi sẽ tạo ra một bản hoạt động riêng biệt để lưu trữ thông tin liên quan đến lần gọi đó.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "evidence": [
+      "Một chương trình con có thể có nhiều bản hoạt động"
+    ],
+    "reason": "Nội dung nguồn khẳng định rằng một chương trình con có thể có nhiều bản hoạt động, phù hợp với câu hỏi."
+  },
+  "backend_evidence": [
+    "Một chương trình con có thể có nhiều bản hoạt động"
+  ],
+  "candidate_raw": "{\"question\": \"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\", \"answer\": \"Có thể có nhiều bản hoạt động.\", \"distractors\": [\"Chỉ có một bản hoạt động\", \"Không có bản hoạt động\", \"Tối đa một bản hoạt động\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?",
+    "options": [
+      {
+        "text": "Chỉ có một bản hoạt động",
+        "correct": false
+      },
+      {
+        "text": "Có thể có nhiều bản hoạt động.",
+        "correct": true
+      },
+      {
+        "text": "Tối đa một bản hoạt động",
+        "correct": false
+      },
+      {
+        "text": "Không có bản hoạt động",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Câu hỏi phù hợp với nội dung nguồn và đáp án được hỗ trợ bởi dữ liệu, các lựa chọn nhiễu hợp lý và không tiết lộ đáp án."
+  },
+  "accepted_raw": "{\"question\": \"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\", \"answer\": \"Có thể có nhiều bản hoạt động.\", \"distractors\": [\"Chỉ có một bản hoạt động\", \"Không có bản hoạt động\", \"Tối đa một bản hoạt động\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?",
+    "options": [
+      {
+        "text": "Chỉ có một bản hoạt động",
+        "correct": false
+      },
+      {
+        "text": "Có thể có nhiều bản hoạt động.",
+        "correct": true
+      },
+      {
+        "text": "Tối đa một bản hoạt động",
+        "correct": false
+      },
+      {
+        "text": "Không có bản hoạt động",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Một chương trình con có thể có nhiều bản hoạt động"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

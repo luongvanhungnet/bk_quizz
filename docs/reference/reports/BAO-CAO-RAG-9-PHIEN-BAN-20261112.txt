@@ -1,0 +1,88 @@
+BÁO CÁO CHẠY 9 PHIÊN BẢN QWEN3-1.7B TRÊN RAG — 12/11/2026
+
+KẾT QUẢ
+Đợt chính: rag-clustering-20261112-v3.
+Đã chạy đủ 9 phiên bản x 5 mức L1-L5 = 45/45 ô, độ phủ thực thi 100%.
+34/45 đầu ra đạt kiểm tra codec gốc; 11/45 không đạt sau tối đa 3 lần sinh.
+Giữ nguyên đầu ra, lỗi và lịch sử thử; không sửa đáp án để biến lỗi thành đạt.
+Đọc sơ bộ bởi Codex: 5 PASSED, 2 WARNING, 27 REJECTED, 11 NOT_ASSESSABLE.
+Đây không phải đánh giá chuyên gia độc lập hoặc bằng chứng chất lượng tổng thể.
+Chưa đạt yêu cầu nếu hiểu 100% là mọi phiên bản sinh câu đúng và đúng mức khó.
+
+ĐỘ PHỦ VÀ ĐỊNH DẠNG
+Phiên bản            Đã chạy     Đạt codec    Mức lỗi codec
+base                 5/5         5/5          Không
+cpt_it3170           5/5         5/5          Không
+cpt27                5/5         5/5          Không
+sft_native           5/5         5/5          Không
+cpt27_sft_native     5/5         1/5          L1,L2,L3,L5
+sft_theory_v2        5/5         5/5          Không
+sft_compact50        5/5         4/5          L2
+sft_minimal100       5/5         2/5          L1,L4,L5
+sft_repair200        5/5         2/5          L1,L2,L4
+
+L1 Nhận biết; L2 Hiểu; L3 Áp dụng; L4 Phân tích; L5 Thử thách.
+EASY/MEDIUM/HARD ánh xạ tương ứng EASY,MEDIUM,MEDIUM,HARD,HARD.
+BALANCED/MIXED là cách phối trộn, không phải hai mức nhận thức bổ sung.
+Mỗi ô chỉ có một câu cuối và tối đa ba lần thử theo điều kiện định dạng;
+không đủ để ước lượng tỷ lệ thành công tổng thể hoặc xếp hạng các phiên bản.
+Các lỗi nội dung thường gặp: nhiều phương án cùng đúng, giải thích sai khoảng
+cách, câu thiếu dữ kiện, chỉ hỏi nhớ/hiểu dù yêu cầu phân tích hoặc thiết kế.
+
+NGUỒN RAG
+Tài khoản yêu cầu: luongvanhungnet1@gmail.com.
+Document: L4-5-clustering.pdf, ID 24109b08-c51c-4066-8613-a1dfbe46352d.
+Lần lập chỉ mục: 11/11/2026 22:14:42 +07.
+31 chunk active_snapshot; metadata tổng 32 chunk, một chunk không hoạt động.
+SHA256 snapshot:
+e42f04791a3ed9694d0572093c1b68395cb794e47e1da88a9aa9a59b6ad56428
+Nguồn được đóng băng để cả 9 phiên bản dùng cùng dữ liệu; chọn đoạn liên quan
+cố định cho từng mức. Đây là phủ đủ mức câu hỏi, không phải hỏi mọi chi tiết
+trong tài liệu. Không cộng gộp các đợt v1/v2 do khác prompt/decoder.
+
+ĐIỀU KIỆN CHẠY
+Tesla T4 15 GiB; Qwen/Qwen3-1.7B revision:
+70d244cc86ccca08cf5af4e1e306ecf908b1ad5e.
+NF4, FP16 compute; lần lượt nạp từng phiên bản, không train.
+torch 2.14.1+cu130 được giữ nguyên, transformers 4.57.6, peft 0.18.1,
+accelerate 1.12.0, bitsandbytes 0.49.1, xgrammar 0.2.8.
+Sinh batch tối đa 5 mức, tối đa 1400 token/câu, giới hạn 150 giây/batch.
+Thời gian/VRAM của batch không phải độ trễ độc lập của một câu. Có retry khi
+định dạng lỗi; số đo từng lần nằm trong bằng chứng, không diễn giải thành SLA.
+IT3170 dùng adapter gốc trên Drive theo sự cho phép của người dùng.
+Các adapter còn lại được kiểm tra hash theo registry. Hash adapter IT3170:
+7777c5070cd900ed88f8246c9a02fe8d20524ed982d34430bba35193c0e09acb
+
+DATABASE VÀ GIAO DIỆN
+Đã lưu đủ 45 bản ghi đợt chính vào bảng ai_comparison_runs của đúng tài khoản.
+GET /api/ai-comparisons trả dữ liệu riêng theo chủ sở hữu cùng mẫu nghiên cứu chung.
+Mở http://127.0.0.1:5173/quiz/compare rồi đăng nhập tài khoản trên, bấm Làm mới.
+Chọn đợt rag-clustering-20261112-v3; xem ma trận, lọc mức, chọn phiên bản,
+đọc câu, raw output, số đo, kiểm tra codec và nhận xét nội dung từng bản ghi.
+Trang cũng mở từ So sánh AI trong trang tạo quiz. Mọi tài khoản truy cập được
+trang; kết quả từ RAG cá nhân không được công bố cho tài khoản khác.
+Kết quả nghiên cứu không tự tạo câu hỏi vào kho học tập cá nhân.
+
+BẰNG CHỨNG VÀ KẾT THÚC COLAB
+Notebook: https://colab.research.google.com/drive/177YoPDJktX6R_LMThSdIFU1smhe90fle
+Drive: MyDrive/BKQuiz_Benchmarks/rag-clustering-20261112-v3.
+Local riêng tư (gitignored): D:/BKQuiz/tmp/rag-benchmark-20261112/
+- results/: 45 JSON đợt v3 và các lượt thử trước, raw/attempts giữ nguyên.
+- final-evidence/: snapshot, manifest, runner, môi trường, log và verification.json.
+- native-validation.json và reviews-all.json: kiểm tra/nhận xét dẫn xuất.
+- final-evidence/cleanup.json: bằng chứng trạng thái kết thúc runtime.
+Đã so khớp canonical JSON SHA256 của đủ 45 kết quả local với Colab.
+Đã chạy runtime.unassign() sau khi lưu; UI Active sessions: No active sessions.
+Hai lượt thủ công quan sát được: mở tab Edge ở tiền cảnh và cấp quyền Drive.
+Các thao tác upload/chạy/lấy kết quả/cleanup dùng Edge Playwright MCP.
+Không cần cài thêm công cụ cho lượt chạy đã hoàn tất này.
+
+KIỂM CHỨNG CUỐI
+Database: 45 bản ghi v3, đủ 9 phiên bản x 5 mức, một snapshot chung,
+34 native_contract_valid=true và đủ 45 nhận xét nội dung đã đọc lại từ SQL.
+Frontend: 7 test ModelComparisonPanel đạt; typecheck và ESLint các file so sánh
+đạt; production build đạt (còn cảnh báo kích thước bundle của dự án).
+Runner: 7 unit test matrix/fast/native validator đạt.
+Tab web hiện yêu cầu đăng nhập, vì vậy chưa xác minh trực quan ma trận riêng
+trong phiên đăng nhập chủ tài khoản. Không tự đăng nhập thay hoặc đổi mật khẩu.
+Sau khi đăng nhập đúng tài khoản, bấm Làm mới để đọc 45 kết quả từ database.

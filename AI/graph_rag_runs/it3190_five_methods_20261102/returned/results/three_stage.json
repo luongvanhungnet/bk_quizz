@@ -1,0 +1,242 @@
+[
+  {
+    "id": "IT10-01",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-01",
+      "source_id": "KG-C01",
+      "level": "Nhận biết",
+      "cognitive": "L1",
+      "goal": "Nhận diện ý nghĩa xác suất tiên nghiệm P(theta)."
+    },
+    "raw": "{\n  \"question\": \"Xác suất tiên nghiệm P(theta) là gì?\",\n  \"answer\": \"Xác suất tiên nghiệm P(theta) là sự không chắc chắn của chúng ta về biến theta trước khi quan sát dữ liệu.\",\n  \"distractors\": [\n    \"Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D khi biết theta.\",\n    \"Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D mà không biết theta.\",\n    \"Xác suất tiên nghiệm P(theta) là xác suất hậu nghiệm của theta sau khi quan sát dữ liệu.\"\n  ],\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu KG-C01, IT3190, trang PDF 274. Trong tài liệu, xác suất tiên nghiệm P(theta) được định nghĩa là 'sự không chắc chắn của chúng ta về theta trước khi quan sát dữ liệu', phù hợp với câu trả lời được cung cấp. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như likelihood, xác suất quan sát dữ liệu không biết theta, và xác suất hậu nghiệm.\"\n}",
+    "quiz": {
+      "question": "Xác suất tiên nghiệm P(theta) là gì?",
+      "answer": "Xác suất tiên nghiệm P(theta) là sự không chắc chắn của chúng ta về biến theta trước khi quan sát dữ liệu.",
+      "distractors": [
+        "Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D khi biết theta.",
+        "Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D mà không biết theta.",
+        "Xác suất tiên nghiệm P(theta) là xác suất hậu nghiệm của theta sau khi quan sát dữ liệu."
+      ],
+      "explanation": "Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu KG-C01, IT3190, trang PDF 274. Trong tài liệu, xác suất tiên nghiệm P(theta) được định nghĩa là 'sự không chắc chắn của chúng ta về theta trước khi quan sát dữ liệu', phù hợp với câu trả lời được cung cấp. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như likelihood, xác suất quan sát dữ liệu không biết theta, và xác suất hậu nghiệm."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-02",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-02",
+      "source_id": "KG-C01",
+      "level": "Nhận biết",
+      "cognitive": "L1",
+      "goal": "Nhận diện ý nghĩa likelihood P(D|theta)."
+    },
+    "raw": "{\n  \"question\": \"Ý nghĩa của P(D|theta) là gì?\",\n  \"answer\": \"P(D|theta) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta.\",\n  \"distractors\": [\n    \"P(D|theta) là xác suất tiên nghiệm của biến theta trước khi quan sát dữ liệu.\",\n    \"P(D|theta) là xác suất hậu nghiệm của biến theta sau khi quan sát dữ liệu.\",\n    \"P(D|theta) là xác suất để biến theta xuất hiện trong tập dữ liệu D.\"\n  ],\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi định nghĩa trong tài liệu nguồn. P(D|theta) được xác định là xác suất (likelihood) để quan sát dữ liệu D khi biết trước giá trị của tham số theta. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như tiên nghiệm, hậu nghiệm và xác suất xuất hiện của theta trong D.\"\n}",
+    "quiz": {
+      "question": "Ý nghĩa của P(D|theta) là gì?",
+      "answer": "P(D|theta) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta.",
+      "distractors": [
+        "P(D|theta) là xác suất tiên nghiệm của biến theta trước khi quan sát dữ liệu.",
+        "P(D|theta) là xác suất hậu nghiệm của biến theta sau khi quan sát dữ liệu.",
+        "P(D|theta) là xác suất để biến theta xuất hiện trong tập dữ liệu D."
+      ],
+      "explanation": "Câu hỏi và đáp án được hỗ trợ bởi định nghĩa trong tài liệu nguồn. P(D|theta) được xác định là xác suất (likelihood) để quan sát dữ liệu D khi biết trước giá trị của tham số theta. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như tiên nghiệm, hậu nghiệm và xác suất xuất hiện của theta trong D."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-03",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-03",
+      "source_id": "KG-C02",
+      "level": "Nhận biết",
+      "cognitive": "L1",
+      "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+    },
+    "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một mối quan hệ phụ thuộc có điều kiện\",\"một tham số mô hình\",\"một biến quan sát được\"],\"explanation\":\"Đáp án đúng là 'một biến ngẫu nhiên' vì theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên. Các đáp án sai không trùng nghĩa và không được nêu trong nội dung nguồn.\"}",
+    "quiz": {
+      "question": "Mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho gì?",
+      "answer": "một biến ngẫu nhiên",
+      "distractors": [
+        "một mối quan hệ phụ thuộc có điều kiện",
+        "một tham số mô hình",
+        "một biến quan sát được"
+      ],
+      "explanation": "Đáp án đúng là 'một biến ngẫu nhiên' vì theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên. Các đáp án sai không trùng nghĩa và không được nêu trong nội dung nguồn."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-04",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-04",
+      "source_id": "KG-C01",
+      "level": "Thông hiểu",
+      "cognitive": "L2",
+      "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+    },
+    "raw": "{\n  \"question\": \"Theo thời điểm quan sát dữ liệu, tiên nghiệm và hậu nghiệm được phân biệt như thế nào?\",\n  \"answer\": \"Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến sau khi đã quan sát được dữ liệu.\",\n  \"distractors\": [\n    \"Tiên nghiệm là xác suất của biến sau khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến trước khi quan sát dữ liệu.\",\n    \"Tiên nghiệm là xác suất của biến dựa trên thông tin bên ngoài, trong khi hậu nghiệm là xác suất của biến dựa trên thông tin nội bộ.\",\n    \"Tiên nghiệm là xác suất của biến dựa trên dữ liệu thực nghiệm, trong khi hậu nghiệm là xác suất của biến dựa trên lý thuyết.\"\n  ],\n  \"explanation\": \"Đáp án đúng phản ánh chính xác khái niệm tiên nghiệm (xác suất trước khi quan sát dữ liệu) và hậu nghiệm (xác suất sau khi quan sát dữ liệu) như được nêu trong nguồn. Các đáp án sai đều không đúng về thời điểm quan sát dữ liệu hoặc không phản ánh đúng bản chất của tiên nghiệm và hậu nghiệm.\"\n}",
+    "quiz": {
+      "question": "Theo thời điểm quan sát dữ liệu, tiên nghiệm và hậu nghiệm được phân biệt như thế nào?",
+      "answer": "Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến sau khi đã quan sát được dữ liệu.",
+      "distractors": [
+        "Tiên nghiệm là xác suất của biến sau khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến trước khi quan sát dữ liệu.",
+        "Tiên nghiệm là xác suất của biến dựa trên thông tin bên ngoài, trong khi hậu nghiệm là xác suất của biến dựa trên thông tin nội bộ.",
+        "Tiên nghiệm là xác suất của biến dựa trên dữ liệu thực nghiệm, trong khi hậu nghiệm là xác suất của biến dựa trên lý thuyết."
+      ],
+      "explanation": "Đáp án đúng phản ánh chính xác khái niệm tiên nghiệm (xác suất trước khi quan sát dữ liệu) và hậu nghiệm (xác suất sau khi quan sát dữ liệu) như được nêu trong nguồn. Các đáp án sai đều không đúng về thời điểm quan sát dữ liệu hoặc không phản ánh đúng bản chất của tiên nghiệm và hậu nghiệm."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-05",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-05",
+      "source_id": "KG-C02",
+      "level": "Thông hiểu",
+      "cognitive": "L2",
+      "goal": "Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả."
+    },
+    "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất, cạnh có hướng và cạnh vô hướng có ý nghĩa gì?\",\n  \"answer\": \"Cạnh có hướng đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến và tuân theo một chiều. Cạnh vô hướng không có chiều trên các cạnh.\",\n  \"distractors\": [\n    \"Cạnh có hướng biểu thị mối quan hệ nhân quả giữa các biến, còn cạnh vô hướng biểu thị mối quan hệ tương hỗ giữa các biến.\",\n    \"Cạnh có hướng thể hiện sự phụ thuộc giữa các biến, còn cạnh vô hướng thể hiện sự độc lập giữa các biến.\",\n    \"Cạnh có hướng biểu thị sự tương quan giữa các biến, còn cạnh vô hướng biểu thị sự liên kết giữa các biến.\"\n  ],\n  \"explanation\": \"Đáp án đúng nêu rõ ý nghĩa của cạnh có hướng và cạnh vô hướng trong mô hình đồ thị xác suất mà không suy diễn quan hệ nhân quả. Các đáp án sai đều đưa ra các diễn giải không chính xác hoặc trùng nghĩa với nhau, không phản ánh đúng nội dung trong nguồn.\"\n}",
+    "quiz": {
+      "question": "Trong mô hình đồ thị xác suất, cạnh có hướng và cạnh vô hướng có ý nghĩa gì?",
+      "answer": "Cạnh có hướng đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến và tuân theo một chiều. Cạnh vô hướng không có chiều trên các cạnh.",
+      "distractors": [
+        "Cạnh có hướng biểu thị mối quan hệ nhân quả giữa các biến, còn cạnh vô hướng biểu thị mối quan hệ tương hỗ giữa các biến.",
+        "Cạnh có hướng thể hiện sự phụ thuộc giữa các biến, còn cạnh vô hướng thể hiện sự độc lập giữa các biến.",
+        "Cạnh có hướng biểu thị sự tương quan giữa các biến, còn cạnh vô hướng biểu thị sự liên kết giữa các biến."
+      ],
+      "explanation": "Đáp án đúng nêu rõ ý nghĩa của cạnh có hướng và cạnh vô hướng trong mô hình đồ thị xác suất mà không suy diễn quan hệ nhân quả. Các đáp án sai đều đưa ra các diễn giải không chính xác hoặc trùng nghĩa với nhau, không phản ánh đúng nội dung trong nguồn."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-06",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-06",
+      "source_id": "KG-C02",
+      "level": "Thông hiểu",
+      "cognitive": "L2",
+      "goal": "Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn."
+    },
+    "raw": "{\n  \"question\": \"Khác biệt giữa mô hình biến ẩn và mô hình Bayes là gì theo nguồn?\",\n  \"answer\": \"Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình.\",\n  \"distractors\": [\n    \"Mô hình biến ẩn là một PGM không có biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các biến quan sát.\",\n    \"Mô hình biến ẩn là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình Bayes là một PGM có ít nhất 1 biến ẩn.\",\n    \"Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM không có xác suất tiên nghiệm trên các tham số mô hình.\"\n  ],\n  \"explanation\": \"Đáp án đúng phản ánh chính xác định nghĩa trong nguồn: mô hình biến ẩn là PGM có ít nhất một biến ẩn, mô hình Bayes là PGM có xác suất tiên nghiệm trên các tham số mô hình. Các distractor sai đều thay đổi nội dung hoặc đảo ngược định nghĩa, không trùng nghĩa với thông tin trong nguồn.\"\n}",
+    "quiz": {
+      "question": "Khác biệt giữa mô hình biến ẩn và mô hình Bayes là gì theo nguồn?",
+      "answer": "Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình.",
+      "distractors": [
+        "Mô hình biến ẩn là một PGM không có biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các biến quan sát.",
+        "Mô hình biến ẩn là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình Bayes là một PGM có ít nhất 1 biến ẩn.",
+        "Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM không có xác suất tiên nghiệm trên các tham số mô hình."
+      ],
+      "explanation": "Đáp án đúng phản ánh chính xác định nghĩa trong nguồn: mô hình biến ẩn là PGM có ít nhất một biến ẩn, mô hình Bayes là PGM có xác suất tiên nghiệm trên các tham số mô hình. Các distractor sai đều thay đổi nội dung hoặc đảo ngược định nghĩa, không trùng nghĩa với thông tin trong nguồn."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-07",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-07",
+      "source_id": "KG-C01",
+      "level": "Vận dụng",
+      "cognitive": "L3",
+      "goal": "Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi."
+    },
+    "raw": "{\n  \"question\": \"Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.5 và xác suất quan sát D cho trước θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?\",\n  \"answer\": \"0.64\",\n  \"distractors\": [\n    \"0.32\",\n    \"0.5\",\n    \"0.8\"\n  ],\n  \"explanation\": \"Theo định lý Bayes, xác suất hậu nghiệm P(θ|D) được tính bằng [P(D|θ) * P(θ)] / P(D). Với P(θ) = 0.4, P(D|θ) = 0.8 và P(D) = 0.5, ta có P(θ|D) = (0.8 * 0.4) / 0.5 = 0.64. Các đáp án sai không phản ánh đúng công thức tính xác suất hậu nghiệm.\"\n}",
+    "quiz": {
+      "question": "Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.5 và xác suất quan sát D cho trước θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?",
+      "answer": "0.64",
+      "distractors": [
+        "0.32",
+        "0.5",
+        "0.8"
+      ],
+      "explanation": "Theo định lý Bayes, xác suất hậu nghiệm P(θ|D) được tính bằng [P(D|θ) * P(θ)] / P(D). Với P(θ) = 0.4, P(D|θ) = 0.8 và P(D) = 0.5, ta có P(θ|D) = (0.8 * 0.4) / 0.5 = 0.64. Các đáp án sai không phản ánh đúng công thức tính xác suất hậu nghiệm."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-08",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-08",
+      "source_id": "KG-C02",
+      "level": "Vận dụng",
+      "cognitive": "L3",
+      "goal": "Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn."
+    },
+    "raw": "{\n  \"question\": \"Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, thì mô hình này được gọi là gì?\",\n  \"answer\": \"mô hình biến ẩn\",\n  \"distractors\": [\n    \"mô hình đồ thị có hướng\",\n    \"mô hình Bayes\",\n    \"mô hình xác suất tiên nghiệm\"\n  ],\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu. Trong PGM, đỉnh màu trắng biểu thị biến ẩn và đỉnh màu xám biểu thị biến quan sát. Mô hình biến ẩn là một PGM có ít nhất một biến ẩn, điều này phù hợp với tình huống trong câu hỏi.\"\n}",
+    "quiz": {
+      "question": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, thì mô hình này được gọi là gì?",
+      "answer": "mô hình biến ẩn",
+      "distractors": [
+        "mô hình đồ thị có hướng",
+        "mô hình Bayes",
+        "mô hình xác suất tiên nghiệm"
+      ],
+      "explanation": "Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu. Trong PGM, đỉnh màu trắng biểu thị biến ẩn và đỉnh màu xám biểu thị biến quan sát. Mô hình biến ẩn là một PGM có ít nhất một biến ẩn, điều này phù hợp với tình huống trong câu hỏi."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-09",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-09",
+      "source_id": "KG-C02",
+      "level": "Vận dụng cao",
+      "cognitive": "L4",
+      "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+    },
+    "raw": "{\n  \"question\": \"Trong phân tích hai thiết kế PGM, thiết kế nào có biến ẩn nhưng không có prior tham số, và thiết kế nào có prior tham số nhưng tất cả biến được quan sát?\",\n  \"answer\": \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.\",\n  \"distractors\": [\n    \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn.\",\n    \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn không phải mô hình Bayes.\",\n    \"Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.\"\n  ],\n  \"explanation\": \"Câu hỏi yêu cầu phân tích hai thiết kế PGM dựa trên sự có mặt của biến ẩn và prior tham số. Đáp án xác định rằng thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes, và thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes. Điều này phù hợp với định nghĩa trong tài liệu nguồn: 'Mô hình Bayes: một PGM có xác suất tiên nghiệm trên các tham số mô hình'.\"\n}",
+    "quiz": {
+      "question": "Trong phân tích hai thiết kế PGM, thiết kế nào có biến ẩn nhưng không có prior tham số, và thiết kế nào có prior tham số nhưng tất cả biến được quan sát?",
+      "answer": "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.",
+      "distractors": [
+        "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn.",
+        "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình biến ẩn không phải mô hình Bayes.",
+        "Thiết kế có biến ẩn nhưng không có prior tham số là mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes."
+      ],
+      "explanation": "Câu hỏi yêu cầu phân tích hai thiết kế PGM dựa trên sự có mặt của biến ẩn và prior tham số. Đáp án xác định rằng thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes, và thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes. Điều này phù hợp với định nghĩa trong tài liệu nguồn: 'Mô hình Bayes: một PGM có xác suất tiên nghiệm trên các tham số mô hình'."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-10",
+    "method": "three_stage",
+    "task": {
+      "id": "IT10-10",
+      "source_id": "KG-C02",
+      "level": "Vận dụng cao",
+      "cognitive": "L5",
+      "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+    },
+    "raw": "{\n  \"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, cần thực hiện điều gì để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes?\",\n  \"answer\": \"Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.\",\n  \"distractors\": [\n    \"Chuyển PGM thành mô hình vô hướng và thêm prior cho các biến quan sát\",\n    \"Thay đổi hướng của các cạnh trong PGM và thêm prior cho các biến ẩn\",\n    \"Thay đổi prior cho các biến quan sát và giữ nguyên cấu trúc PGM\"\n  ],\n  \"explanation\": \"Câu trả lời đúng yêu cầu thêm biến ẩn (để đáp ứng mô hình biến ẩn) và xác định prior tham số (để đáp ứng mô hình Bayes). Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện, hoặc thay đổi yếu tố không liên quan như hướng cạnh, prior cho biến quan sát, hoặc cấu trúc PGM.\"\n}",
+    "quiz": {
+      "question": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, cần thực hiện điều gì để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes?",
+      "answer": "Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.",
+      "distractors": [
+        "Chuyển PGM thành mô hình vô hướng và thêm prior cho các biến quan sát",
+        "Thay đổi hướng của các cạnh trong PGM và thêm prior cho các biến ẩn",
+        "Thay đổi prior cho các biến quan sát và giữ nguyên cấu trúc PGM"
+      ],
+      "explanation": "Câu trả lời đúng yêu cầu thêm biến ẩn (để đáp ứng mô hình biến ẩn) và xác định prior tham số (để đáp ứng mô hình Bayes). Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện, hoặc thay đổi yếu tố không liên quan như hướng cạnh, prior cho biến quan sát, hoặc cấu trúc PGM."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  }
+]

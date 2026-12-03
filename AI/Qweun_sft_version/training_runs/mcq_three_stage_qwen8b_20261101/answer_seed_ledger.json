@@ -1,0 +1,332 @@
+[
+  {
+    "id": "R200-187",
+    "answer": "Trước khi quan sát dữ liệu.",
+    "course": "IT3190",
+    "pages": [
+      274
+    ],
+    "source_quote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-188",
+    "answer": "Quan sát dữ liệu D khi biết theta.",
+    "course": "IT3190",
+    "pages": [
+      274
+    ],
+    "source_quote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-189",
+    "answer": "Dữ liệu D đã được quan sát.",
+    "course": "IT3190",
+    "pages": [
+      274
+    ],
+    "source_quote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-190",
+    "answer": "Một biến ngẫu nhiên.",
+    "course": "IT3190",
+    "pages": [
+      278
+    ],
+    "source_quote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-191",
+    "answer": "Biến ẩn.",
+    "course": "IT3190",
+    "pages": [
+      278
+    ],
+    "source_quote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-192",
+    "answer": "Các chủ đề ẩn trong dữ liệu văn bản.",
+    "course": "IT3190",
+    "pages": [
+      283
+    ],
+    "source_quote": "Một sốmô hình phổbiến\n\n• Mô hình hỗn hợp Gaussian (GMM)\n     • Mô hình dữ liệu có giá trị thực\n• Mô hình Latent Dirichlet Allocation\n     • Mô hình các chủ đề ẩn trong dữ liệu văn bản\n• Mô hình Markov ẩn (HMM)\n     • Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\n      tuần tự\n• Trường ngẫu nhiên có điều kiện (CRF)\n     • Cho dự đoán cấu trúc\n• Mô hình sinh sâu (Deep generative models)\n     • Mô hình các cấu trúc ẩn, sinh dữ liệu nhân tạo",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-193",
+    "answer": "Khả năng xảy ra của dữ liệu.",
+    "course": "IT3190",
+    "pages": [
+      286
+    ],
+    "source_quote": "Một sốcách suy diễn\n\n• Gọi D là dữ liệu và h là giả thuyết\n     • Giả thuyết: tham sốchưa biết, biến ẩn,…\n\n• Cực đại hóa khảnăng (Maximum Likelihood Estimation - MLE)\n\n               ℎ∗= arg max                    ℎ∈𝑯𝑃𝐷ℎ)\n     • Tìm ℎ∗(trong không gian giả thuyết H) tối đa hóa khả năng xảy ra\n     của dữ liệu.\n     • Nói cách khác: MLE đưa ra suy luận về mô hình có nhiều khả năng\n     đã tạo ra dữ liệu.\n• Suy diễn Bayes (Bayesian inference) xem xét việc biến đổi\n   tri ​thức tiên nghiệm 𝑃(ℎ) của chúng ta, thông qua dữ liệu D,\n  thành tri ​thức hậu nghiệm 𝑃ℎ𝐷\n• Từluật Bayes: 𝑃(ℎ|𝐷) = 𝑃(𝐷|ℎ)𝑃(ℎ)/𝑃(𝐷)\n\n             𝑃ℎ𝐷∝𝑃𝐷ℎ∗𝑃(ℎ)\n                              (Posterior ∝Likelihood * Prior)",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-194",
+    "answer": "Ước lượng điểm.",
+    "course": "IT3190",
+    "pages": [
+      287
+    ],
+    "source_quote": "Một sốcách suy diễn (2)\n\n• Trong một số trường hợp, chúng ta có thể biết phân phối tiên\n nghiệm của h.\n• Cực đại hóa hậu nghiệm (Maximum a Posterior Estimation - MAP)\n     h∗= arg max  h 𝐃) = arg max  𝐃h) P(h)/P(𝐃)             h∈𝐇P         h∈𝐇P\n     = arg maxh∈𝐇P 𝐃h) P(h)\n     • Tìm h∗tối đa hóa xác suất hậu nghiệm của h.\n     • MAP tìm một điểm, không phải phân phối →ước lượng điểm\n• MLE là một trường hợp đặc biệt của MAP, khi sử dụng phân\n  phối đều cho h.\n• Suy diễn Bayes đầy đủ cố gắng ước lượng phân phối hậu\n nghiệm đầy đủ 𝑃(ℎ|𝐷), không chỉ một điểm h*.\n• Ghi chú: MLE, MAP hoặc Bayes đầy đủ có thể được áp dụng\n  cho cả quá trình học và suy diễn.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-195",
+    "answer": null,
+    "course": "IT3190",
+    "pages": [
+      274
+    ],
+    "source_quote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-196",
+    "answer": null,
+    "course": "IT3190",
+    "pages": [
+      278
+    ],
+    "source_quote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-197",
+    "answer": "Số từ trong từ điển.",
+    "course": "IT4653",
+    "pages": [
+      477
+    ],
+    "source_quote": "Biểu diễn one-hot\n\n• Biểu diễn từ như các ký hiệu rời rạc\n• Độdài vector bằng sốtừtrong từđiển",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-198",
+    "answer": "0.",
+    "course": "IT4653",
+    "pages": [
+      478
+    ],
+    "source_quote": "Vấn đềcủa biểu diễn one-hot\n\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\n  hiển thịcác kết quảcủa “Hanoi motel”\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!\n\n\n\n\n• Giải pháp:\n    • Dựa vào WordNet? nhưng WordNet không hoàn\n     thiện và nhiều nhược điểm…\n    • Học đểmã hóa sựtương đồng trong các biễn\n    diễn véctơ",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-199",
+    "answer": "Các từ thường xuất hiện gần nó.",
+    "course": "IT4653",
+    "pages": [
+      480
+    ],
+    "source_quote": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-200",
+    "answer": "Các từ bên cạnh trong một cửa sổ có kích thước cố định.",
+    "course": "IT4653",
+    "pages": [
+      480
+    ],
+    "source_quote": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-201",
+    "answer": "Word embedding.",
+    "course": "IT4653",
+    "pages": [
+      481
+    ],
+    "source_quote": "Word vector\n\n• Mỗi từđược biểu diễn bởi một véc-tơ dày (dense) sao\n cho véc-tơ này tương tựvới các véc-tơ biểu diễn các\n từkhác mà thường xuất hiện trong các ngữcảnh\n tương tự\n• Word vectors còn được gọi là word embeddings hay\n word representations",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-202",
+    "answer": "Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.",
+    "course": "IT4653",
+    "pages": [
+      483
+    ],
+    "source_quote": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-203",
+    "answer": "Hai.",
+    "course": "IT4653",
+    "pages": [
+      487
+    ],
+    "source_quote": "Word2vec\n\n• Làm sao đểtính\n\n\n• Ta sẽdùng hai véctơ cho mỗi từw:\n     • vw khi w là từtrung tâm\n     • uw khi w là từngữcảnh ngoài\n• Khi đó với từtrung tâm c và từngữcảnh ngoài o ta có:",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-204",
+    "answer": "Từ trung tâm.",
+    "course": "IT4653",
+    "pages": [
+      489
+    ],
+    "source_quote": "Word2vec: The skip-gram model\n• Kích thước từđiển: V\n\n• Lớp input: mã hóa one-hot của\n từtrung tâm.\n\n• Hàng thứk của ma trận WVxN\n  là véctơ trung tâm biểu diễn từ\n thứk.\n\n• Cột thứk của ma trận W’NxV là\n  véctơ ngữcảnh của từthứk\n  trong V. Chú ý mỗi từđược\n  biểu diễn bới 2 véctơ, cảhai\n đều khởi tạo ngẫu nhiên.",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-205",
+    "answer": null,
+    "course": "IT4653",
+    "pages": [
+      481
+    ],
+    "source_quote": "Word vector\n\n• Mỗi từđược biểu diễn bởi một véc-tơ dày (dense) sao\n cho véc-tơ này tương tựvới các véc-tơ biểu diễn các\n từkhác mà thường xuất hiện trong các ngữcảnh\n tương tự\n• Word vectors còn được gọi là word embeddings hay\n word representations",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-206",
+    "answer": null,
+    "course": "IT4653",
+    "pages": [
+      483
+    ],
+    "source_quote": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-207",
+    "answer": "Khi chương trình con được kích hoạt.",
+    "course": "IT3323",
+    "pages": [
+      288
+    ],
+    "source_quote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-208",
+    "answer": "Có thể có nhiều bản hoạt động.",
+    "course": "IT3323",
+    "pages": [
+      288
+    ],
+    "source_quote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-209",
+    "answer": "Giá trị trả về của hàm.",
+    "course": "IT3323",
+    "pages": [
+      290
+    ],
+    "source_quote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-210",
+    "answer": "Hồi phục ngữ cảnh của caller.",
+    "course": "IT3323",
+    "pages": [
+      290
+    ],
+    "source_quote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-211",
+    "answer": "Lệnh tiếp theo của caller.",
+    "course": "IT3323",
+    "pages": [
+      290
+    ],
+    "source_quote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-212",
+    "answer": "Biến phi cục bộ.",
+    "course": "IT3323",
+    "pages": [
+      290
+    ],
+    "source_quote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-213",
+    "answer": "Frame hiện tại.",
+    "course": "IT3323",
+    "pages": [
+      305
+    ],
+    "source_quote": "Lấy địa chỉ/giá trịbiến\n\n\nKhi lấy địa chỉ/giá trị một biến cần tính\n  đến phạm vi của biến\n  Biến cục bộ được lấy từ frame hiện tại\n  Biến phi cục bộ được lấy theo các\n     StaticLink với cấp độ lấy theo “độ sâu”\n    của phạm vi hiện tại so với phạm vi\n    của biến\n     computeNestedLevel(Scope* scope)",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-214",
+    "answer": "0.",
+    "course": "IT3323",
+    "pages": [
+      308
+    ],
+    "source_quote": "Lấy địa chỉ của giá trị trả về của hàm\n\n\nGiá trị trả về luôn nằm ở offset 0 trên frame\nChỉ cần tính độ sâu giống như với biến hay\n  tham số hình thức",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-215",
+    "answer": null,
+    "course": "IT3323",
+    "pages": [
+      288
+    ],
+    "source_quote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  },
+  {
+    "id": "R200-216",
+    "answer": null,
+    "course": "IT3323",
+    "pages": [
+      290
+    ],
+    "source_quote": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+    "reviewed_by": "Codex source audit, not independent expert",
+    "source_audit_sha256": "ce7dd7399394bb91276560c41adc1cfce20d6d0c0d4b98feaed99628518e78da"
+  }
+]

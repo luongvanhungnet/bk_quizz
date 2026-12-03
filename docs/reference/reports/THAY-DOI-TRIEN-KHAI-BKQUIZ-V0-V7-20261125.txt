@@ -1,0 +1,286 @@
+TỔNG HỢP CÁC THAY ĐỔI ĐÃ THỰC HIỆN — TRIỂN KHAI BKQUIZ V0–V7 (25/11/2026)
+Ngày lập báo cáo: 25/11/2026
+Thư mục lưu: docs/reference/reports/THAY-DOI-TRIEN-KHAI-BKQUIZ-V0-V7-20261125.txt
+(Lưu ý vị trí: thư mục gốc docs/ hiện đã tổ chức lại theo các thư mục con
+architecture/, guides/, reference/ và tutorials/. Báo cáo thử
+nghiệm dạng .txt của BKQuiz được đặt trong docs/reference/reports/.)
+
+PHẠM VI ĐỐI CHIẾU:
+1. Đoạn log phiên triển khai BKQuiz V0–V7 người dùng cung cấp (từ mốc lập kế
+   hoạch lúc 6:48 AM đến bước tạo receive_artifact.py).
+2. Đối chiếu thực tế trên workspace trong cùng ngày 25/11/2026 tại
+   AI/qwen3_17b_versions/teacher_distillation/ và
+   tmp/deepseek-qwen17b-v0-v7-20261125/ để ghi nhận tách bạch các thay đổi
+   được thực hiện kế tiếp sau điểm cắt của đoạn log.
+
+THÔNG SỐ KHÓA CHUNG:
+- Mô hình nền tảng (student): Qwen/Qwen3-1.7B,
+  revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e, seed 42.
+- Mô hình giáo viên (teacher): deepseek-flash (đọc DEEPSEEK_API_KEY,
+  DEEPSEEK_BASE_URL, DEEPSEEK_MODEL từ .env trên máy cá nhân).
+- Nguồn tài liệu mới: tài liệu chuẩn Python tag v3.13.5 từ python/cpython
+  kèm LICENSE, tách biệt hoàn toàn theo module giữa train, validation và test.
+
+================================================================================
+PHẦN I. CÁC TỆP MÃ NGUỒN MỚI TẠO VÀ CHỈNH SỬA TRONG ĐOẠN LOG
+================================================================================
+
+Toàn bộ mã triển khai mới được tạo trong gói
+AI/qwen3_17b_versions/teacher_distillation/:
+
+1. AI/qwen3_17b_versions/teacher_distillation/protocol.py (Tạo mới: +157 -0)
+--------------------------------------------------------------------------------
+- Định nghĩa giao thức dùng chung giữa máy local và Colab (worker Colab không
+  import bất kỳ thông tin xác thực API nào).
+- Khóa hằng số BASE ("Qwen/Qwen3-1.7B"), REVISION
+  ("70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"), SEED (42), LEVELS (L1–L5),
+  TRAIN_COUNTS (40 mẫu/nhóm cho L1–L5 và 40 mẫu thiếu dữ kiện = 240 mẫu),
+  PASS_LIMIT (2), QUIZ_KEYS và prompt SYSTEM tiếng Việt chuẩn hóa đầu ra JSON.
+- Xây dựng trình kiểm tra JSON nghiêm ngặt strict_json (từ chối khóa JSON
+  trùng và giá trị số không hữu hạn), kiểm tra cấu trúc và trích dẫn nguyên văn
+  tối thiểu 5 từ liên tục từ nguồn (structural_check, valid_rationale,
+  check_output, answer_matches).
+- Xây dựng hàm validate_cases kiểm tra không trùng ID, hợp lệ split/level và
+  không giao thoa tài liệu hoặc đoạn nguồn chuẩn hóa giữa train/validation/test.
+- Cung cấp hàm ghi tệp nguyên tử write_text, write_json, write_rows qua tệp tạm.
+
+2. AI/qwen3_17b_versions/teacher_distillation/source_snapshot.py (Tạo mới: +144 -0 trong log)
+--------------------------------------------------------------------------------
+- Tải và đóng băng các tệp .rst từ python/cpython tag v3.13.5 cùng tệp LICENSE.
+- Chia module tách biệt theo tập:
+  + train: 20 module (argparse, array, calendar, collections, contextlib, copy,
+    dataclasses, decimal, enum, fractions, functools, heapq, itertools, math,
+    operator, random, statistics, textwrap, time, unicodedata).
+  + validation: 8 module (bisect, csv, difflib, fnmatch, graphlib, pprint,
+    string, stringprep).
+  + test: 14 module (abc, colorsys, configparser, datetime, dis, doctest,
+    filecmp, json, pathlib, pydoc, sched, struct, tomllib, weakref).
+- Trích xuất đoạn nguồn ứng viên từ các directive tài liệu, tạo cặp yêu cầu
+  đủ dữ kiện (L1–L5) và thiếu dữ kiện (tham chiếu hàm/thuộc tính ngoại lai
+  không có trong đoạn nguồn), đóng băng train.jsonl (300 dòng),
+  validation.jsonl (60 dòng), test.jsonl (120 dòng), pilot.jsonl (12 dòng) và
+  sources.json (ghi URL và SHA-256 từng nguồn và từng tập).
+
+3. AI/qwen3_17b_versions/teacher_distillation/teacher.py
+   (Tạo mới: +302 -0; sau đó sửa trong log: +80 -5, +1 -1, +1 -1)
+--------------------------------------------------------------------------------
+- Cài đặt client DeepSeek chạy trên máy cá nhân: đọc .env, kiểm tra endpoint
+  chính thức (https://api.deepseek.com hoặc /v1), chặn HTTP redirect
+  (NoRedirect), retry tối đa 3 lần khi gặp HTTP 429/500/502/503/504 hoặc lỗi
+  kết nối, tắt thinking mode ("thinking": {"type": "disabled"}), ép
+  response_format={"type": "json_object"}.
+- Cache phản hồi theo request_id (SHA-256 của payload + nonce) vào
+  teacher-cache/ để tiếp tục được khi gián đoạn; chặn mọi yêu cầu không thuộc
+  split == "train" thông qua require_train.
+- Hỗ trợ các tác vụ: pilot, warm, build (xây dựng bộ dữ liệu V1–V5 kèm bằng
+  chứng và manifest), feedback (chuẩn bị lô sửa lỗi + replay cho từng vòng V6),
+  calibrate (hiệu chuẩn hàm thưởng), rewards (phục vụ chấm thưởng GRPO).
+- Các lần chỉnh sửa ghi nhận trực tiếp trong log:
+  + (+80 -5): mở rộng build_datasets để nhận nhiều tệp --generations và cập
+    nhật logic tạo/sắp xếp dữ liệu phản hồi.
+  + (+1 -1): bổ sung row["id"] vào khóa sắp xếp trong prepare_feedback_round
+    (gặp SyntaxError: unmatched ')' do thừa dấu ngoặc đóng).
+  + (+1 -1): sửa lỗi cú pháp thừa dấu ngoặc ')' vừa phát sinh để chạy lại warm.
+
+4. AI/qwen3_17b_versions/teacher_distillation/student.py
+   (Tạo mới: +300 -0; sau đó sửa trong log: +1 -3, +2 -0)
+--------------------------------------------------------------------------------
+- Cài đặt runner chạy trên GPU Colab với các lệnh probe, generate và train.
+- Nạp Qwen/Qwen3-1.7B đúng revision bằng QLoRA 4-bit NF4 (bitsandbytes),
+  LoRA r=16, alpha=32, dropout=0.05 trên 7 linear projections
+  (q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj),
+  enable_thinking=False khi áp dụng chat template.
+- Hàm generate sinh theo batch, lưu nối tiếp và kiểm tra tệp .spec.json để
+  khớp manifest/cấu hình; ghi nhận new_tokens, thời gian batch và peak VRAM.
+- Hàm train hỗ trợ SFT (cho V1–V4, V6), sft-control (đối chứng V5 trên chosen),
+  DPO (cho V5: nạp adapter V1 đóng băng dưới tên "reference",
+  precompute_ref_log_probs=True, beta=0.1, lr=5e-6) và GRPO (cho V7:
+  num_generations=4, beta=0.0, lr=1e-6, gọi hàm thưởng chờ kết quả từ bridge).
+- Các lần chỉnh sửa ghi nhận trực tiếp trong log:
+  + (+1 -3): dọn bỏ các import dư thừa ở đầu tệp.
+  + (+2 -0): thêm kiểm tra bắt buộc (V0 không được truyền --adapter, còn mọi
+    phiên bản V1–V7 và V5-control bắt buộc phải có --adapter).
+
+5. AI/qwen3_17b_versions/teacher_distillation/review.py (Tạo mới: +154 -0)
+--------------------------------------------------------------------------------
+- Subcommand prepare: kiểm tra đủ số lượng đầu ra theo manifest, tách các quiz
+  có status="ok" ở trường hợp answerable vào review-packet.jsonl (đã xáo trộn
+  ẩn tên model) và lưu ánh xạ đầy đủ vào review-key.jsonl cùng
+  review-manifest.json.
+- Subcommand score: kiểm tra đủ 6 tiêu chí boolean (correct, unique, grounded,
+  self_contained, difficulty, distractors) và lý do reason; tính riêng tỷ lệ
+  usable, false_refusals, correct_refusals, json_valid, schema_valid, tốc độ
+  sinh và peak VRAM.
+- Hỗ trợ chọn checkpoint trên validation theo ngưỡng từ chối nhầm
+  (false_refusals <= baseline + PASS_LIMIT) và so sánh ghép cặp theo cụm tài
+  liệu bằng cluster bootstrap 95% CI (paired_interval).
+
+6. AI/qwen3_17b_versions/teacher_distillation/test_experiment.py (Tạo mới: +79 -0)
+--------------------------------------------------------------------------------
+- Viết bộ unit test cục bộ kiểm tra:
+  + strict_json và kiểm tra trích dẫn/phương án trùng;
+  + chặn gửi mẫu split="test" tới teacher;
+  + reward bridge bảo toàn thứ tự theo hash và áp mức phạt cứng (-1);
+  + gói chấm ẩn tên model, chọn checkpoint theo ngưỡng từ chối nhầm và tính
+    khoảng tin cậy ghép cặp theo cụm tài liệu.
+
+7. AI/qwen3_17b_versions/teacher_distillation/bundle.py (Tạo mới: +94 -0)
+--------------------------------------------------------------------------------
+- Đóng gói ZIP theo allow-list cho từng giai đoạn (pilot, sources, training,
+  test), gồm protocol.py, student.py, colab_bootstrap.py, setup_environment.py
+  và requirements-colab.txt bổ sung trl==0.26.2.
+- Sinh notebook Colab tương ứng (BKQuiz_DeepSeek_{phase}.ipynb) gồm các cell:
+  xác minh SHA-256 tệp ZIP đầu vào + GPU CUDA, chạy setup và probe môi trường,
+  chạy stage và ghi last-run.log, đóng gói /content/bkquiz-deepseek-evidence.zip
+  in kích thước + SHA-256, và cell cuối gọi runtime.unassign() chỉ khi người
+  vận hành đặt local_archive_verified = True.
+
+8. AI/qwen3_17b_versions/teacher_distillation/receive_artifact.py (Tạo mới: +93 -0)
+--------------------------------------------------------------------------------
+- Tạo máy chủ HTTP loopback (127.0.0.1) với đường dẫn token ngẫu nhiên nhằm
+  nhận tệp archive từ Colab theo từng mảnh (tối đa 2 MiB/lần, lưu tạm vào
+  .part để nối tiếp nếu gián đoạn) và đối chiếu chính xác kích thước lẫn SHA-256
+  khi giao diện Files của Colab không tải xuống được trực tiếp.
+
+================================================================================
+PHẦN II. CÁC THAO TÁC MÔI TRƯỜNG, DỮ LIỆU, API VÀ COLAB ĐÃ CHẠY TRONG ĐOẠN LOG
+================================================================================
+
+1. Kiểm tra môi trường và tài liệu thư viện
+--------------------------------------------------------------------------------
+- Kiểm tra cấu hình thư viện local (tokenizers==0.22.2, safetensors==0.7.0,
+  pydantic>=2.10,<3) và mẫu script bootstrap môi trường HF/PEFT.
+- Tra cứu tài liệu chính thức Hugging Face TRL v0.26.2 cho GRPOTrainer,
+  DPOTrainer (tham số ref_adapter_name), Transformers 4.57.6 và PEFT.
+- Kiểm tra kết nối DeepSeek API từ .env: xác thực thành công
+  ({"authenticated": true, "configuredModel": "deepseek-flash",
+  "modelListed": true}).
+
+2. Khóa nguồn dữ liệu và chạy DeepSeek trên máy cá nhân
+--------------------------------------------------------------------------------
+- Chạy source_snapshot.py tạo bộ nguồn ban đầu tại
+  tmp/deepseek-qwen17b-v0-v7-20261125/:
+  train = 300 (50 mỗi mức L1–L5 + 50 thiếu dữ kiện), validation = 60,
+  test = 120, pilot = 12.
+- Chạy teacher.py pilot:
+  + Tổng số mẫu: 12; hoàn tất với model deepseek-flash trong 17,92 giây tổng
+    thời gian gọi API.
+  + Token tiêu thụ: 7.716 prompt tokens, 2.911 completion tokens, tổng 10.627
+    tokens.
+  + Kết quả kiểm tra tự động: 11/12 mẫu khớp trạng thái và cấu trúc (9/10 quiz
+    đủ dữ kiện, 2/2 từ chối đúng).
+- Chạy teacher.py warm --limit 240:
+  + Tạo và kiểm tra phản hồi đầu tiên cho 240 yêu cầu train -> 214 hợp lệ
+    (valid), 26 không hợp lệ (invalid).
+- Chạy rg kiểm tra URL docs.python.org/(3.13|3)/library hoặc
+  raw.githubusercontent.com/python/cpython trong các tệp JSON/JSONL cũ của kho:
+  không có kết quả trùng khớp.
+
+3. Kết nối Colab, chạy pilot trên GPU T4 và tải về bằng chứng
+--------------------------------------------------------------------------------
+- Thử colab-mcp.open_colab_browser_connection trả về false; chuyển sang điều
+  khiển qua Edge Playwright MCP trên tab scratchpad - Colab đã đăng nhập và
+  cấp GPU Tesla T4.
+- Xác minh CUDA/nvidia-smi và giải nén colab-setup.zip (SHA-256:
+  5de112962bad44d007828629ce2cc9951ad977152f608286eb045e8a0d9f46de), cài môi
+  trường và nạp đúng checkpoint/revision Qwen/Qwen3-1.7B.
+- Đưa colab-pilot.zip (20.307 bytes, SHA-256:
+  05082c434c244732e08f1eacff9a0d774653b5ea37656fd8d1a566f47ac6b553) và
+  colab-train-input.zip (SHA-256:
+  236b067154fba6f745ff30a5e68c76f2354e23e693a44a38912b6c111c77d3ad) lên Colab;
+  tạo bkquiz-deepseek-sources.zip (154.738 bytes, SHA-256:
+  e0a14ac3dd597647a4f04c960bdc7c6ad7c53faf58eab9402b15f1041ffdfc90) cùng
+  BKQuiz_DeepSeek_sources.ipynb ở local.
+- Chạy thử trên Colab T4: V0 sinh đủ 12 đầu ra pilot; V1 chạy thử 4 bước
+  huấn luyện SFT.
+- Khi người dùng yêu cầu kill session Colab sau khi xác nhận xong để tiết kiệm
+  CCU, tiến trình thử tải bkquiz-evidence-pilot-metrics.zip từ Colab Files UI
+  bị timeout ở sự kiện download của trình duyệt; đã chuyển sang đọc payload
+  base64 từ output cell và xác minh nguyên vẹn tệp lưu tại local
+  (21.304 bytes, SHA-256:
+  e195534d2621cade90acefe612717fcdf0a95a0a3fb766375e90b577542b8678), đồng thời
+  viết receive_artifact.py cho các tệp kích thước lớn hơn.
+
+================================================================================
+PHẦN III. GHI NHẬN BỔ SUNG CÁC THAY ĐỔI KẾ TIẾP TRÊN WORKSPACE (SAU ĐOẠN LOG)
+================================================================================
+
+Đoạn log người dùng cung cấp dừng ở bước tạo receive_artifact.py. Đối chiếu các
+tệp thực tế hiện có trên đĩa trong ngày 25/11/2026 (cập nhật đến 09:40 AM) cho
+thấy phiên làm việc đã thực hiện thêm các bước sau:
+
+1. Tệp mới tạo thêm và nâng cấp mã nguồn
+--------------------------------------------------------------------------------
+- AI/qwen3_17b_versions/teacher_distillation/README.md (23 dòng): tóm tắt quy
+  trình 7 bước và lệnh chạy kiểm thử local.
+- AI/qwen3_17b_versions/teacher_distillation/reward_bridge.py (81 dòng): máy
+  chủ HTTP loopback cục bộ nhận yêu cầu rollout GRPO (4 completions/yêu cầu,
+  kiểm tra case thuộc allow-list train và giới hạn kích thước), chuyển cho
+  Teacher chấm và lưu biên nhận vào reward-receipts/.
+- AI/qwen3_17b_versions/teacher_distillation/core_matrix.py (55 dòng): script
+  chạy tuần tự SFT cho V1–V4 trên một runtime CUDA, tự động thử lại với
+  --precision fp32 nếu gặp lỗi Non-finite, sau đó sinh validation và ghi
+  matrix-progress.json.
+- Cập nhật mở rộng các tệp đã tạo trong log:
+  + source_snapshot.py (lên 231 dòng): bổ sung --augment-refusals và
+    --augment-positive để mở rộng ứng viên train khi lọc ngữ nghĩa thiếu chỉ
+    tiêu.
+  + teacher.py (lên 451 dòng): bổ sung cơ chế retry cho explain/repair, cờ
+    --partial trong build_datasets, và chọn teacher candidate yếu hơn làm
+    rejected khi đầu ra V0 bị lỗi cấu trúc.
+  + student.py (lên 340 dòng): chuẩn hóa thứ tự khóa completion với "status"
+    đứng đầu (completion_key_order: "status_first"), bổ sung --precision
+    auto|fp32 (tự dùng fp32 cho DPO/GRPO trên GPU không hỗ trợ bf16 như T4),
+    thêm callback StopNonfinite dừng sớm khi loss/grad_norm/reward/kl không hữu
+    hạn.
+  + review.py (lên 157 dòng) và test_experiment.py (lên 84 dòng, chạy unittest
+    local đạt 6/6 test PASS trong 0,161 giây).
+
+2. Hoàn tất bộ dữ liệu train 240 mẫu, hiệu chuẩn và các lượt chạy thử nghiệm
+--------------------------------------------------------------------------------
+- Mở rộng ứng viên train để đủ chỉ tiêu sau lọc chất lượng: thêm 160 ứng viên
+  thiếu dữ kiện (train-augmentation.jsonl) và 175 ứng viên đủ dữ kiện
+  (train-positive-augmentation.jsonl). Sinh tổng 635 đầu ra V0 trên tập train
+  (trong đó V0-train.jsonl 300 mẫu ban đầu chạy mất 795,88 giây, peak
+  allocated 3.469.809.152 bytes).
+- Hoàn tất khóa đủ 5 bộ dữ liệu train tại tmp/deepseek-qwen17b-v0-v7-20261125/:
+  train-V1.jsonl .. train-V5.jsonl, mỗi tệp đúng 240 mẫu (40 mẫu/lớp cho L1–L5
+  và 40 mẫu thiếu dữ kiện). So với V1, V3 thay đổi 12 mẫu và V4 thay đổi 200
+  mẫu. Tổng số phản hồi DeepSeek thành công là 2.438 lượt (1.828.825 input
+  tokens, 806.869 output tokens).
+- Kiểm tra trùng lặp nguồn (source-audit.json): dùng 9-word n-gram với ngưỡng
+  0,65 ghi nhận 0 cặp gần trùng giữa các tập (max containment train-val =
+  0,0676, train-test = 0,0288, val-test = 0); riêng việc quét toàn bộ kho dữ
+  liệu cũ ngoài provenance URL Python vẫn chưa thực hiện xong.
+- Hiệu chuẩn phần thưởng (reward-calibration-summary.json): đạt 6/6 ca mẫu.
+- Probe kỹ thuật DPO và GRPO ở chế độ fp32 trên T4 (dùng checkpoint pilot-v1):
+  + DPO (9 cặp, max_steps=2): train_runtime 48,2642 giây, train_loss 0,5903,
+    peak allocated 6.054.873.088 bytes.
+  + GRPO (8 mẫu, max_steps=8): train_runtime 575,7826 giây, peak allocated
+    3.456.731.136 bytes; thu 8 nhóm thưởng nhưng chỉ 2 nhóm có điểm phân biệt và
+    0 lượt gọi chấm ngữ nghĩa từ teacher.
+- Chạy đánh giá V0 trên validation (60 mẫu: 0/50 quiz dùng được, 16/50 từ chối
+  nhầm, 6/10 từ chối đúng, 37/60 JSON hợp lệ, 25/60 schema hợp lệ, tốc độ
+  26,33 tokens/s, peak allocated 3.131.554.816 bytes) và sinh đầu ra V0 trên
+  đủ 120 mẫu test (V0-test.jsonl).
+- Lần huấn luyện V1 đầy đủ 240 mẫu đầu tiên đã hoàn tất train nhưng bị từ chối
+  ở bước validation vì từ chối nhầm 49/50 ca đủ dữ kiện (0 câu đủ điều kiện vào
+  gói review-packet.jsonl); gói archive đầy đủ lần đầu chưa xác minh xong.
+- Trạng thái Colab và lưu trữ (status-local.json & cleanup-before-retry.json):
+  phiên T4 trước đó đã tự kết thúc khi kiểm tra Manage sessions lúc 02:11:06Z
+  (accountSessionCount: 0, "No active sessions"); một phiên T4 mới có ghi nhận
+  kết nối lại và đang ở trạng thái chưa xác minh sau hộp thoại cấp quyền trình
+  duyệt. Tổng cộng 19 gói .zip trong thư mục chạy (bao gồm cả
+  bkquiz-deepseek-resume.zip dung lượng 838.271 bytes) đều đã được xác minh
+  SHA-256 trên máy cá nhân.
+
+================================================================================
+PHẦN IV. CÁC HẠNG MỤC CHƯA THAY ĐỔI HOẶC CHƯA HOÀN TẤT SO VỚI KẾ HOẠCH
+================================================================================
+
+- AI/qwen3_17b_versions/registry.json chưa được cập nhật thêm V0–V7.
+- Chưa hoàn tất huấn luyện đạt cổng validation cho V1 (bản sửa sau khi bị từ
+  chối ở 49/50 ca từ chối nhầm), V2, V3, V4, V5 (+ nhánh đối chứng sft-control),
+  V6 (các vòng phản hồi lặp) và V7 (mở rộng GRPO 64/240 mẫu).
+- Chưa chạy test và chấm ẩn tên cho V1–V7; chưa có báo cáo so sánh đối chiếu
+  toàn bộ V0–V7 và các adapter CPT/SFT cũ.

@@ -1,0 +1,3 @@
+{
+  "raw": "{\"pass\":false,\"issues\":[\"Câu trả lời đúng trong explanation không khớp với nội dung nguồn. Theo nguồn, mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình, không phải trên các biến. Trong khi đó, mô hình biến ẩn là một PGM có ít nhất một biến ẩn. Do đó, đáp án đúng phải là: 'Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình.' Tuy nhiên, trong explanation, người soạn đã gán định nghĩa sai cho mô hình Bayes (thay vì tham số thì lại nói là biến).\"],\"suggestion\":\"Đáp án đúng là: 'Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình.'\"}"
+}

@@ -6,7 +6,7 @@ describe("questionToFormState", () => {
     const question = {
       id: "question-1",
       quizId: "quiz-1",
-      type: "MULTIPLE_SELECT",
+      type: "SINGLE_CHOICE",
       prompt: "Chọn các đáp án đúng",
       explanation: "Giải thích",
       points: 2.5,
@@ -26,12 +26,12 @@ describe("questionToFormState", () => {
     } satisfies Question;
 
     expect(questionToFormState(question)).toEqual({
-      type: "MULTIPLE_SELECT",
+      type: "SINGLE_CHOICE",
       prompt: "Chọn các đáp án đúng",
       explanation: "Giải thích",
       points: "2.5",
       cognitiveLevel: "L2",
-      options: ["A", "B", "C"],
+      options: ["A", "B", "C", ""],
       correct: [0, 2],
       answers: "",
     });
@@ -44,7 +44,7 @@ describe("questionToFormState", () => {
       explanation: "  Giải thích mới  ",
       points: "2",
       cognitiveLevel: "L4",
-      options: ["Đúng", "Sai"],
+      options: ["Đúng", "Sai", "Khác", "Không rõ"],
       correct: [1],
       answers: "",
     })).toEqual({
@@ -58,8 +58,17 @@ describe("questionToFormState", () => {
       options: [
         { text: "Đúng", correct: false },
         { text: "Sai", correct: true },
+        { text: "Khác", correct: false },
+        { text: "Không rõ", correct: false },
       ],
       acceptedAnswers: [],
     });
   });
 });
+
+ it("rejects a quiz question with multiple correct answers", () => {
+   expect(() => questionFormToRequest({
+     type: "SINGLE_CHOICE", prompt: "Question", explanation: "", points: "1",
+     cognitiveLevel: "L1", options: ["A", "B", "C", "D"], correct: [0, 1], answers: "",
+   })).toThrow();
+ });

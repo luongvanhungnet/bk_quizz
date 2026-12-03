@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-02-final-check",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ:\n{\"question\": \"Ý nghĩa của P(D|theta) là gì?\", \"choices\": [\"P(D|theta) là xác suất hậu nghiệm của biến theta sau khi quan sát dữ liệu.\", \"P(D|theta) là xác suất tiên nghiệm của biến theta trước khi quan sát dữ liệu.\", \"P(D|theta) là xác suất để biến theta xuất hiện trong tập dữ liệu D.\", \"P(D|theta) là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta.\"], \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi định nghĩa trong tài liệu nguồn. P(D|theta) được xác định là xác suất (likelihood) để quan sát dữ liệu D khi biết trước giá trị của tham số theta. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như tiên nghiệm, hậu nghiệm và xác suất xuất hiện của theta trong D.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án đúng (đáp án 4) trùng nghĩa với câu hỏi, không thể phân biệt được với các đáp án khác dựa trên nội dung nguồn.\",\n    \"Câu hỏi yêu cầu 'nhận biết' (nhớ một sự kiện/định nghĩa), nhưng đáp án đúng không thể phân biệt được với các distractor nếu không có sự khác biệt rõ ràng về nghĩa.\"\n  ],\n  \"suggestion\": \"Cần điều chỉnh đáp án để đảm bảo chỉ có một lựa chọn đúng với nghĩa chính xác, và các distractor sai nhưng hợp lý, không trùng nghĩa với đáp án đúng.\"\n}\n```",
+  "input_tokens": 546,
+  "new_tokens": 146,
+  "hit_token_cap": false,
+  "seconds": 16.634239030000117
+}

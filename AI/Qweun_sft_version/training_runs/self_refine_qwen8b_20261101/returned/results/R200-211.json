@@ -1,0 +1,105 @@
+{
+  "id": "R200-211",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+        "new_tokens": 52,
+        "input_tokens": 228,
+        "seconds": 5.33099527000013,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"\\nRA (return address): Sử dụng để tìm tới lệnh tiếp\\ntheo của caller khi callee kết thúc\"]}",
+        "new_tokens": 62,
+        "input_tokens": 373,
+        "seconds": 7.154419263999898,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+        "new_tokens": 52,
+        "input_tokens": 420,
+        "seconds": 5.659111721000045,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+        "new_tokens": 52,
+        "input_tokens": 420,
+        "seconds": 5.659111721000045,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ trực tiếp từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"\\nRA (return address): Sử dụng để tìm tới lệnh tiếp\\ntheo của caller khi callee kết thúc\"]}",
+        "new_tokens": 62,
+        "input_tokens": 373,
+        "seconds": 7.207947275999686,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ trực tiếp từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+        "new_tokens": 52,
+        "input_tokens": 420,
+        "seconds": 5.640172566999809,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+        "new_tokens": 52,
+        "input_tokens": 420,
+        "seconds": 5.640172566999809,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

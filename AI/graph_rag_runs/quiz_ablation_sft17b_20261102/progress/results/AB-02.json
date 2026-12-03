@@ -1,0 +1,49 @@
+{
+  "id": "AB-02",
+  "chunk_id": "KG-C01",
+  "batch_seconds": 37.36962413399999,
+  "arm_order": [
+    "graph_auto",
+    "graph_reviewed",
+    "text_graph_auto",
+    "text"
+  ],
+  "outputs": {
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) là gì?\",\"answer\":\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\",\"distractors\":[\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\",\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\",\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\" ]}",
+      "input_tokens": 269,
+      "new_tokens": 135,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn... biến θ. (đúng).']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "85f9204e2a9f9d785846349b625ac2c7ea8d162272cede12207fe37dfb966a3f",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) là gì?\",\"answer\":\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\",\"distractors\":[\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\",\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\",\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\" ]}",
+      "input_tokens": 269,
+      "new_tokens": 135,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn... biến θ. (đúng).']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "85f9204e2a9f9d785846349b625ac2c7ea8d162272cede12207fe37dfb966a3f",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) là gì?\",\"answer\":\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\",\"distractors\":[\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\" ,\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\" ,\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\" ]}",
+      "input_tokens": 446,
+      "new_tokens": 123,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...t trước biến θ.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "b03b06fbc8d121d61423913f8de521722abf73b37283e0c3b4e60b718ac821c7",
+      "context_sha256": "58112810f5ecb3fa3650956f49061a3cd7dc13bcf50278e88e7bd6e01aaf02aa"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) = P(θ|D) * P(D) / P(D|θ) ?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Sai\"]}",
+      "input_tokens": 285,
+      "new_tokens": 53,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...'Đúng', 'Sai', 'Sai']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "1a82deb948013f334b8a697d11076617cc386f07e8825a3ac10c1a6cb82749d7",
+      "context_sha256": "f130029de79a4f2047e9a6902ecc056f2e9a62ce928c92c7d42c7b025fa032cc"
+    }
+  }
+}

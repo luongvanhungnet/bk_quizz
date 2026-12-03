@@ -1,0 +1,246 @@
+{
+  "id": "AB-16",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn trên trang này là bao nhiêu?\",\"answer\":\"100\",\"distractors\":[\"50\",\"200\",\"500\"]}",
+      "input_tokens": 1585,
+      "new_tokens": 46,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.097551523999982,
+      "prompt_sha256": "4066ffb647aee4764ff7b8b5d626cf68ae914fca348551f47f9e7f69881bed23"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn trên trang này là bao nhiêu?\",\"answer\":\"300\",\"distractors\":[\"50\",\"100\",\"200\"]}",
+      "input_tokens": 306,
+      "new_tokens": 46,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 5.145485274000066,
+      "prompt_sha256": "623da740a0190386c2208af9dc08553244eec656cc5b47e3ffc10f3945b47e4e"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"vector Word2vec\",\"số chiều vector\"],\"operation\":\"đọc hiểu và xác định thông tin cụ thể\"}",
+      "input_tokens": 149,
+      "new_tokens": 27,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.035556465000127,
+      "prompt_sha256": "915194e7046cef7b90f81e1e66fe9354ddd224d925c52429dfe70c0b4d05e1d5"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C04-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"tình huống đặt vấn đề về cách biểu diễn từ trong Word2vec và yêu cầu học sinh xác định số chiều của vector từ dựa trên thông tin trong tài liệu\"}",
+      "input_tokens": 1524,
+      "new_tokens": 65,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.860335644000088,
+      "prompt_sha256": "ec7a10ced4e1ee77934735a88be1a70c07eb3c058d92685536d8f60378fc24a2"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn là bao nhiêu?\",\"answer\":\"Số chiều của các vector Word2vec được chọn là số lượng từ trong tập từ vựng.\",\"distractors\":[\"Số chiều bằng số từ trong câu\",\"Số chiều bằng số từ trong đoạn văn\",\"Số chiều bằng số từ trong văn bản\"]}",
+      "input_tokens": 1690,
+      "new_tokens": 78,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.734880048999912,
+      "prompt_sha256": "a926818a78f02adad80edb488e7826cdaba68cc85e82c85af1342867a7f0e36d"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[],\"scope_ok\":false,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Nguồn không cung cấp thông tin cụ thể về số chiều của các vector Word2vec. Các lựa chọn A, B, C, D đều không chính xác dựa trên thông tin trong nguồn. Câu hỏi cần thêm dữ kiện để xác định số chiều.\"}",
+      "input_tokens": 609,
+      "new_tokens": 87,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.73202941600016,
+      "prompt_sha256": "497349ff37f199d65331fb6a7fc9af2404bce41d78b3bb939d548b19f54cab37"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn là bao nhiêu?\",\"answer\":\"Số chiều của các vector Word2vec được chọn là số lượng từ trong tập từ vựng.\",\"distractors\":[\"Số chiều bằng số từ trong câu\",\"Số chiều bằng số từ trong đoạn văn\",\"Số chiều bằng số từ trong văn bản\"]}",
+      "input_tokens": 1933,
+      "new_tokens": 78,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.017572893000079,
+      "prompt_sha256": "1aed0a056acccdeebb0cc7049bc38b8e45b4f9ec29751d095393ea44f8015d3e"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[],\"scope_ok\":false,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Nguồn không cung cấp thông tin cụ thể về số chiều của các vector Word2vec. Các lựa chọn A, B, C, D đều không chính xác dựa trên thông tin trong nguồn. Câu hỏi cần thêm dữ kiện để xác định số chiều.\"}",
+      "input_tokens": 609,
+      "new_tokens": 87,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.629947967999897,
+      "prompt_sha256": "497349ff37f199d65331fb6a7fc9af2404bce41d78b3bb939d548b19f54cab37"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.30247780263712354
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.22789743940796137
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P003-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 3,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 3 indicate tense (past vs. present vs. future), count (singular vs. plural), and gender (masculine vs. feminine). One-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. So let’s dive into our ﬁrst word vector and arguably the most simple, the one-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of tha",
+            "text_sha256": "2d34c0a718ac89e30389fafa1fc9829a1af3b91d686987bf7898a25bcc27ecb4",
+            "retrieval_score": 0.14945128928249138
+          },
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.14941423190276304
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này. word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P003-00000",
+          "EXT-W2V-P007-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "eea40649b3dc4a8cc8363db7301c79c471fc476a1ddf90f92efe93fb12a93d8e"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.27854186321793356
+          },
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.24748135128547144
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P003-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 3,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 3 indicate tense (past vs. present vs. future), count (singular vs. plural), and gender (masculine vs. feminine). One-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. So let’s dive into our ﬁrst word vector and arguably the most simple, the one-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of tha",
+            "text_sha256": "2d34c0a718ac89e30389fafa1fc9829a1af3b91d686987bf7898a25bcc27ecb4",
+            "retrieval_score": 0.17369998666596007
+          },
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.1725299607062721
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "vector Word2vec số chiều vector word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R02",
+          "KG-C04-R04"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P003-00000",
+          "EXT-W2V-P007-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "c7205d19c701410cbcb628c3329dbe179fcc7c55210e41c39e55d00249c0aa00"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Số chiều của các vector Word2vec được chọn trên trang này là bao nhiêu?\",\"answer\":\"300\",\"distractors\":[\"50\",\"100\",\"200\"]}",
+    "enriched_one_shot": "{\"question\":\"Số chiều của các vector Word2vec được chọn trên trang này là bao nhiêu?\",\"answer\":\"100\",\"distractors\":[\"50\",\"200\",\"500\"]}",
+    "multi_candidate": "{\"question\":\"Số chiều của các vector Word2vec được chọn là bao nhiêu?\",\"answer\":\"Số chiều của các vector Word2vec được chọn là số lượng từ trong tập từ vựng.\",\"distractors\":[\"Số chiều bằng số từ trong câu\",\"Số chiều bằng số từ trong đoạn văn\",\"Số chiều bằng số từ trong văn bản\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn là bao nhiêu?\",\"answer\":\"Số chiều của các vector Word2vec được chọn là số lượng từ trong tập từ vựng.\",\"distractors\":[\"Số chiều bằng số từ trong câu\",\"Số chiều bằng số từ trong đoạn văn\",\"Số chiều bằng số từ trong văn bản\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[],\"scope_ok\":false,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Nguồn không cung cấp thông tin cụ thể về số chiều của các vector Word2vec. Các lựa chọn A, B, C, D đều không chính xác dựa trên thông tin trong nguồn. Câu hỏi cần thêm dữ kiện để xác định số chiều.\"}",
+  "model_calls": 8
+}

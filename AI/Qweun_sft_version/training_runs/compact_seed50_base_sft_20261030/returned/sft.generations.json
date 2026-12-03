@@ -1,0 +1,32 @@
+[
+  {
+    "id": "CQ50-007",
+    "raw": "{\"status\":\"OK\",\"questions\":[{\"stem\":\"Theo nguồn, khai phá dữ liệu là gì?\",\"options\":[\"Một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"Một quá trình phân tích dữ liệu theo một khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"Một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"Một quá trình phân tích dữ liệu theo một khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\"],\"answer_index\":0,\"explanation\":\"Nguồn mô tả khai phá dữ liệu là một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"evidence_ids\":[\"E1\"]}],\"reason\":null}",
+    "seconds": 25.005806627000084,
+    "new_tokens": 204
+  },
+  {
+    "id": "CQ50-017",
+    "raw": "{\"status\":\"INSUFFICIENT_EVIDENCE\",\"questions\":[],\"reason\":\"Không có nguồn nào nói rõ về số quan sát trong bài.\"",
+    "seconds": 4.054403278999871,
+    "new_tokens": 30
+  },
+  {
+    "id": "CQ50-031",
+    "raw": "{\"status\":\"OK\",\"questions\":[{\"stem\":\"Mục đích của Tensorflow Lite là gì?\",\"options\":[\"Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"Tối ưu mô hình Tensorflow, làm mô hình lớn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\"],\"answer_index\":0,\"explanation\":\"Nguồn mô tả Tensorflow Lite giúp tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"evidence_ids\":[\"E1\"]}],\"reason\":null}",
+    "seconds": 24.576772119999987,
+    "new_tokens": 199
+  },
+  {
+    "id": "CQ50-032",
+    "raw": "{\"status\":\"INSUFFICIENT_EVIDENCE\",\"questions\":[],\"reason\":\"Không có nguồn nào nói về thời gian cụ thể của mô hình Tensorflow Lite trong bài.\"}",
+    "seconds": 4.997472554000069,
+    "new_tokens": 37
+  },
+  {
+    "id": "CQ50-048",
+    "raw": "{\"status\":\"OK\",\"questions\":[{\"stem\":\"Thuộc tính tổng hợp và kế thừa có đặc điểm gì khác nhau?\",\"options\":[\"Thuộc tính tổng hợp có thể được xác định từ các nút con của nó.\",\"Thuộc tính kế thừa có thể được xác định từ các nút con của nó.\",\"Thuộc tính kế thừa có thể được xác định từ các nút cha và các nút anh em của nó.\",\"Thuộc tính tổng hợp có thể được xác định từ các nút cha và các nút anh em của nó.\"],\"answer_index\":0,\"explanation\":\"Thuộc tính tổng hợp được xác định từ các nút con của nó. Thuộc tính kế thừa được xác định từ các nút cha và các nút anh em của nó.\",\"evidence_ids\":[\"E1\"]}],\"reason\":null}",
+    "seconds": 21.694408794000083,
+    "new_tokens": 175
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "status": "trained_and_evaluated",
+  "dataset": "D:\\BKQuiz\\AI\\Qweun_sft_version\\datasets\\minimal_repair200_v2_20261031",
+  "run": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101",
+  "report": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\REPORT.md",
+  "model": "Qwen/Qwen3-1.7B",
+  "selected_checkpoint": "results/lr5e5/checkpoint-25",
+  "adapter": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\final\\results\\final\\adapter\\adapter_model.safetensors",
+  "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+  "semantic_improvement_demonstrated": false,
+  "serving_changed": false,
+  "test_used_for_selection": false
+}

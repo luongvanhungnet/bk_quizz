@@ -1,0 +1,158 @@
+{
+  "id": "R200-212",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"explanation\":\"SL (static link) được sử dụng để truy nhập các biến phi cục bộ, vì nó giúp liên kết đến phạm vi khai báo biến trong ngữ cảnh tĩnh của chương trình.\",\"evidence\":[\"Máy ngăn xếp\\nSL (static link): Sử dụng để truy nhập các biến phi\\ncục bộ\"],\"distractors\":[\"Biến cục bộ.\",\"Biến toàn cục.\",\"Biến động (dynamic variable).\"]}",
+      "seconds": 12.123952476000113,
+      "new_tokens": 109,
+      "input_tokens": 300,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\"}",
+      "seconds": 1.8964042599998265,
+      "new_tokens": 15,
+      "input_tokens": 257,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.\",\"evidence\":[\"SL (static link): Sử dụng để truy nhập các biến phi cục bộ\"],\"reason\":\"Nguồn cung cấp thông tin trực tiếp về loại biến mà SL hỗ trợ truy nhập.\"}",
+      "seconds": 8.547438906000025,
+      "new_tokens": 75,
+      "input_tokens": 350,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Biến cục bộ.\",\"Biến toàn cục.\",\"Biến động tĩnh.\"]}",
+      "seconds": 2.6295340609999585,
+      "new_tokens": 22,
+      "input_tokens": 354,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Câu hỏi và đáp án được hỗ trợ trực tiếp bởi nguồn, các lựa chọn nhiễu hợp lý và không tiết lộ thông tin không cần thiết.\"}",
+      "seconds": 8.165531053999985,
+      "new_tokens": 73,
+      "input_tokens": 444,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"SL hỗ trợ truy nhập loại biến nào?\", \"answer\": \"Biến phi cục bộ.\", \"distractors\": [\"Biến cục bộ.\", \"Biến toàn cục.\", \"Biến động (dynamic variable).\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "evidence": [
+      "SL (static link): Sử dụng để truy nhập các biến phi cục bộ"
+    ],
+    "reason": "Nguồn cung cấp thông tin trực tiếp về loại biến mà SL hỗ trợ truy nhập."
+  },
+  "backend_evidence": [
+    "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+  ],
+  "candidate_raw": "{\"question\": \"SL hỗ trợ truy nhập loại biến nào?\", \"answer\": \"Biến phi cục bộ.\", \"distractors\": [\"Biến cục bộ.\", \"Biến toàn cục.\", \"Biến động tĩnh.\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "SL hỗ trợ truy nhập loại biến nào?",
+    "options": [
+      {
+        "text": "Biến cục bộ.",
+        "correct": false
+      },
+      {
+        "text": "Biến phi cục bộ.",
+        "correct": true
+      },
+      {
+        "text": "Biến toàn cục.",
+        "correct": false
+      },
+      {
+        "text": "Biến động tĩnh.",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Câu hỏi và đáp án được hỗ trợ trực tiếp bởi nguồn, các lựa chọn nhiễu hợp lý và không tiết lộ thông tin không cần thiết."
+  },
+  "accepted_raw": "{\"question\": \"SL hỗ trợ truy nhập loại biến nào?\", \"answer\": \"Biến phi cục bộ.\", \"distractors\": [\"Biến cục bộ.\", \"Biến toàn cục.\", \"Biến động tĩnh.\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "SL hỗ trợ truy nhập loại biến nào?",
+    "options": [
+      {
+        "text": "Biến cục bộ.",
+        "correct": false
+      },
+      {
+        "text": "Biến phi cục bộ.",
+        "correct": true
+      },
+      {
+        "text": "Biến toàn cục.",
+        "correct": false
+      },
+      {
+        "text": "Biến động tĩnh.",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

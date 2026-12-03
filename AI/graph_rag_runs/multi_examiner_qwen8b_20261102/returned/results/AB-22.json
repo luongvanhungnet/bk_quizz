@@ -1,0 +1,228 @@
+{
+  "id": "AB-22",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Nhiệm vụ của DL là gì?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}",
+      "input_tokens": 1317,
+      "new_tokens": 61,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.17486903200006,
+      "prompt_sha256": "ab9c86ccba8ff31a95bd7df98ff6c615fbeeaeb45efff23ce846cfdedbab1d08"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Trong ngữ cảnh của máy ngăn xếp, nhiệm vụ nào sau đây thuộc về DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"Truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+      "input_tokens": 244,
+      "new_tokens": 87,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.27040526199994,
+      "prompt_sha256": "f5db060a8709779071f1f70b0c824f42d88fe8efe1cce1c5381bfec65b55858a"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"nhiệm vụ hồi phục ngữ cảnh của DL\", \"nhiệm vụ tìm lệnh tiếp theo của RA\", \"DL\", \"RA\"], \"operation\":\"so sánh\"}",
+      "input_tokens": 151,
+      "new_tokens": 41,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.450567729000113,
+      "prompt_sha256": "1afe0f2f23c7ea31e1f6ca33e6f5715c33757871f684d76d417a11c081ae85e0"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C06-R02\",\"KG-C06-R03\",\"EXT-RUNTIME-P024-00000\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"đặt tình huống so sánh nhiệm vụ của DL và RA dựa trên định nghĩa trong slide\"}",
+      "input_tokens": 1270,
+      "new_tokens": 73,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 9.1042628900002,
+      "prompt_sha256": "086ea5859f9aa314155b430372a9a2f20864d023d8e821462018e8f83701e51c"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Nhiệm vụ nào sau đây là nhiệm vụ của DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}",
+      "input_tokens": 1446,
+      "new_tokens": 65,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.797984047,
+      "prompt_sha256": "0fdf7e388fcc0f2ed30d38474a57d00662e31436e5c12f8f07f8dcc0eb865cb4"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì DL (dynamic link) được mô tả là 'Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc' trong nguồn. Các đáp án khác không liên quan trực tiếp đến DL.\"}",
+      "input_tokens": 533,
+      "new_tokens": 91,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 10.008903895000003,
+      "prompt_sha256": "c94f1f218c7547131f07b3d00da3478c04281a3c9296d50ea37851ab5bdf36b9"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.604375572387635
+          },
+          {
+            "id": "KG-C06-R02",
+            "subject": "DL",
+            "object": "Ngữ cảnh",
+            "predicate": "DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi",
+            "text": "DL | DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi | Ngữ cảnh",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5676409926262889
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R03",
+          "KG-C06-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "3a2e2c9c4d15fad793df23b317fbe1256cb4381ccdab27697ed159969e80b749"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5922322541649423
+          },
+          {
+            "id": "KG-C06-R02",
+            "subject": "DL",
+            "object": "Ngữ cảnh",
+            "predicate": "DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi",
+            "text": "DL | DL là đại lượng sử dụng để hồi phục ngữ cảnh của chương trình gọi | Ngữ cảnh",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5744120284795838
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "nhiệm vụ hồi phục ngữ cảnh của DL nhiệm vụ tìm lệnh tiếp theo của RA DL RA activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R03",
+          "KG-C06-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "a4052052952bf70088ddc5f5c886889226e804189760954d790c3257f56abbe2"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Trong ngữ cảnh của máy ngăn xếp, nhiệm vụ nào sau đây thuộc về DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"Truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+    "enriched_one_shot": "{\"question\":\"Nhiệm vụ của DL là gì?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}",
+    "multi_candidate": "{\"question\":\"Nhiệm vụ nào sau đây là nhiệm vụ của DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}",
+    "multi_accepted": "{\"question\":\"Nhiệm vụ nào sau đây là nhiệm vụ của DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Nhiệm vụ nào sau đây là nhiệm vụ của DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì DL (dynamic link) được mô tả là 'Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc' trong nguồn. Các đáp án khác không liên quan trực tiếp đến DL.\"}",
+  "model_calls": 6
+}

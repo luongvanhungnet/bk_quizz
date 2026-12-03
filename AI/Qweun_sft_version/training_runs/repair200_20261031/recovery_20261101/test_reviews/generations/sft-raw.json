@@ -1,0 +1,452 @@
+[
+  {
+    "id": "R200-187",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Câu hỏi này không có đáp án đúng.\",\"distractors\":[\"Câu hỏi này không có đáp án đúng.\",\"Câu hỏi này không có đáp án đúng.\",\"Câu hỏi này không có đáp án đúng.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Xác suất...có đáp án đúng.']}, input_type=dict]\n    ",
+        "new_tokens": 71,
+        "seconds": 3.953002537749967,
+        "batch_seconds": 15.812010150999868,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Câu hỏi này không có đáp án đúng.\",\"distractors\":[\"Câu hỏi này không có đáp án đúng.\",\"Câu hỏi này không có đáp án đúng.\",\"Câu hỏi này không có đáp án đúng.\"]}"
+  },
+  {
+    "id": "R200-188",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Likelihood P(D|θ) biểu diễn khả năng nào?\",\"answer\":\"Dữ liệu D có thể quan sát được khi biết trước θ.\",\"distractors\":[\"Dữ liệu D có thể quan sát được khi biết trước θ.\",\"Dữ liệu D có thể quan sát được khi biết trước θ.\",\"Dữ liệu D có thể quan sát được khi biết trước θ.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Likelihood ...i biết trước θ.']}, input_type=dict]\n    ",
+        "new_tokens": 89,
+        "seconds": 3.953002537749967,
+        "batch_seconds": 15.812010150999868,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Likelihood P(D|θ) biểu diễn khả năng nào?\",\"answer\":\"Dữ liệu D có thể quan sát được khi biết trước θ.\",\"distractors\":[\"Dữ liệu D có thể quan sát được khi biết trước θ.\",\"Dữ liệu D có thể quan sát được khi biết trước θ.\",\"Dữ liệu D có thể quan sát được khi biết trước θ.\"]}"
+  },
+  {
+    "id": "R200-189",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Dữ liệu D.\",\"distractors\":[\"Theta.\",\"Dữ liệu D.\",\"Dữ liệu D.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Xác suất... D.', 'Dữ liệu D.']}, input_type=dict]\n    ",
+        "new_tokens": 41,
+        "seconds": 3.953002537749967,
+        "batch_seconds": 15.812010150999868,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Dữ liệu D.\",\"distractors\":[\"Theta.\",\"Dữ liệu D.\",\"Dữ liệu D.\"]}"
+  },
+  {
+    "id": "R200-190",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một biến quan sát được\",\"một biến ẩn\",\"một biến ngẫu nhiên\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Mỗi đỉ... biến ngẫu nhiên']}, input_type=dict]\n    ",
+        "new_tokens": 54,
+        "seconds": 3.953002537749967,
+        "batch_seconds": 15.812010150999868,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một biến quan sát được\",\"một biến ẩn\",\"một biến ngẫu nhiên\"]}"
+  },
+  {
+    "id": "R200-191",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"Biến ẩn.\",\"distractors\":[\"Biến quan sát được.\",\"Biến không có giá trị.\",\"Biến có giá trị.\"]}",
+        "error": null,
+        "new_tokens": 52,
+        "seconds": 3.891627728499998,
+        "batch_seconds": 15.566510913999991,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"Biến ẩn.\",\"distractors\":[\"Biến quan sát được.\",\"Biến không có giá trị.\",\"Biến có giá trị.\"]}"
+  },
+  {
+    "id": "R200-192",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mô hình LDA được gắn với đối tượng nào?\",\"answer\":\"Các chủ đề ẩn trong dữ liệu văn bản.\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM) \",\"Mô hình dữ liệu có giá trị thực \",\"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\"]}",
+        "error": null,
+        "new_tokens": 78,
+        "seconds": 3.891627728499998,
+        "batch_seconds": 15.566510913999991,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Mô hình LDA được gắn với đối tượng nào?\",\"answer\":\"Các chủ đề ẩn trong dữ liệu văn bản.\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM) \",\"Mô hình dữ liệu có giá trị thực \",\"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất\"]}"
+  },
+  {
+    "id": "R200-193",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Một sốcách suy diễn trong học máy thường sử dụng phương pháp nào để tối ưu hóa khả năng xảy ra của dữ liệu?\"}\n{\"answer\":\"MLE\"}\n{\"distractors\":[\"Cơ sở dữ liệu\", \"Tham số\", \"Cơ sở dữ liệu\"]}\n{\"distractors\":[\"Cơ sở dữ liệu\", \"Tham số\", \"Cơ sở dữ liệu\"]}",
+        "error": "Extra data: line 2 column 1 (char 123)",
+        "new_tokens": 85,
+        "seconds": 3.891627728499998,
+        "batch_seconds": 15.566510913999991,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Một sốcách suy diễn trong học máy thường sử dụng phương pháp nào để tối ưu hóa khả năng xảy ra của dữ liệu?\"}\n{\"answer\":\"MLE\"}\n{\"distractors\":[\"Cơ sở dữ liệu\", \"Tham số\", \"Cơ sở dữ liệu\"]}\n{\"distractors\":[\"Cơ sở dữ liệu\", \"Tham số\", \"Cơ sở dữ liệu\"]}"
+  },
+  {
+    "id": "R200-194",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"Đáp án đúng: Ước lượng điểm.\",\"distractors\":[\"Đáp án sai: Phân phối hậu nghiệm đầy đủ.\",\"Đáp án sai: Ước lượng điểm.\",\"Đáp án sai: Ước lượng phân phối hậu nghiệm đầy đủ.\"]}",
+        "error": null,
+        "new_tokens": 83,
+        "seconds": 3.891627728499998,
+        "batch_seconds": 15.566510913999991,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"Đáp án đúng: Ước lượng điểm.\",\"distractors\":[\"Đáp án sai: Phân phối hậu nghiệm đầy đủ.\",\"Đáp án sai: Ước lượng điểm.\",\"Đáp án sai: Ước lượng phân phối hậu nghiệm đầy đủ.\"]}"
+  },
+  {
+    "id": "R200-195",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của 𝜃 khi đã quan sát được dữ liệu D là gì?\",\"answer\":\"P(𝜃|D) = P(D|𝜃) * P(𝜃) / P(D)\",\"distractors\":[\"P(𝜃) = P(D|𝜃) * P(𝜃) / P(D) \",\"P(𝜃) = P(D|𝜃) * P(𝜃) / P(D) \",\"P(𝜃) = P(D|𝜃) * P(𝜃) / P(D)\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...) * P(𝜃) / P(D)']}, input_type=dict]\n    ",
+        "new_tokens": 119,
+        "seconds": 15.893724242499957,
+        "batch_seconds": 63.57489696999983,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của 𝜃 khi đã quan sát được dữ liệu D là gì?\",\"answer\":\"P(𝜃|D) = P(D|𝜃) * P(𝜃) / P(D)\",\"distractors\":[\"P(𝜃) = P(D|𝜃) * P(𝜃) / P(D) \",\"P(𝜃) = P(D|𝜃) * P(𝜃) / P(D) \",\"P(𝜃) = P(D|𝜃) * P(𝜃) / P(D)\"]}"
+  },
+  {
+    "id": "R200-196",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo tài liệu, số lượng đỉnh trong PGM của bệnh viện cụ thể là bao nhiêu?\",\"answer\":\"300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "error": "Unterminated string starting at: line 1 column 98 (char 97)",
+        "new_tokens": 384,
+        "seconds": 15.893724242499957,
+        "batch_seconds": 63.57489696999983,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo tài liệu, số lượng đỉnh trong PGM của bệnh viện cụ thể là bao nhiêu?\",\"answer\":\"300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "R200-197",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Một từ trong từ điển có 500 từ. Tính độ dài vector one-hot của từ.\",\"answer\":\"500.\",\"distractors\":[\"1000.\",\"2000.\",\"3000.\"]}",
+        "error": null,
+        "new_tokens": 53,
+        "seconds": 15.893724242499957,
+        "batch_seconds": 63.57489696999983,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Một từ trong từ điển có 500 từ. Tính độ dài vector one-hot của từ.\",\"answer\":\"500.\",\"distractors\":[\"1000.\",\"2000.\",\"3000.\"]}"
+  },
+  {
+    "id": "R200-198",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0.5000000000000001\",\"distractors\":[\"0.0000000000000001\",\"0.9999999999999999\",\"0.7000000000000001\"]}",
+        "error": null,
+        "new_tokens": 111,
+        "seconds": 15.893724242499957,
+        "batch_seconds": 63.57489696999983,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0.5000000000000001\",\"distractors\":[\"0.0000000000000001\",\"0.9999999999999999\",\"0.7000000000000001\"]}"
+  },
+  {
+    "id": "R200-199",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\",\"answer\":\"Các từ thường xuất hiện gần nó.\",\"distractors\":[\"Các từ thường xuất hiện gần nó.\",\"Các từ thường xuất hiện gần nó.\",\"Các từ thường xuất hiện gần nó.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo ngữ ...t hiện gần nó.']}, input_type=dict]\n    ",
+        "new_tokens": 65,
+        "seconds": 5.65113425200002,
+        "batch_seconds": 22.60453700800008,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\",\"answer\":\"Các từ thường xuất hiện gần nó.\",\"distractors\":[\"Các từ thường xuất hiện gần nó.\",\"Các từ thường xuất hiện gần nó.\",\"Các từ thường xuất hiện gần nó.\"]}"
+  },
+  {
+    "id": "R200-200",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"distractors\":[\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\"]}\n\n{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\"}",
+        "error": "Extra data: line 3 column 1 (char 294)",
+        "new_tokens": 133,
+        "seconds": 5.65113425200002,
+        "batch_seconds": 22.60453700800008,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"distractors\":[\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\",\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\"]}\n\n{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"Các từxuất hiện bên cạnh (trong một cửa sổ có kích thước cố định)\"}"
+  },
+  {
+    "id": "R200-201",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"Word embeddings hay word representations\",\"distractors\":[\"Word vectors không được gọi bằng tên nào khác.\",\"Word vectors không được gọi bằng tên nào khác.\",\"Word vectors không được gọi bằng tên nào khác.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Word vector...ng tên nào khác.']}, input_type=dict]\n    ",
+        "new_tokens": 57,
+        "seconds": 5.65113425200002,
+        "batch_seconds": 22.60453700800008,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"Word embeddings hay word representations\",\"distractors\":[\"Word vectors không được gọi bằng tên nào khác.\",\"Word vectors không được gọi bằng tên nào khác.\",\"Word vectors không được gọi bằng tên nào khác.\"]}"
+  },
+  {
+    "id": "R200-202",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất xuất hiện từ.\",\"distractors\":[\"từ ngữ\",\"từ vựng\",\"từ ngữ\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Word2vec ti... vựng', 'từ ngữ']}, input_type=dict]\n    ",
+        "new_tokens": 50,
+        "seconds": 5.65113425200002,
+        "batch_seconds": 22.60453700800008,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất xuất hiện từ.\",\"distractors\":[\"từ ngữ\",\"từ vựng\",\"từ ngữ\"]}"
+  },
+  {
+    "id": "R200-203",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\",\"answer\":\"2 vector.\",\"distractors\":[\"1 vector.\",\"3 vector.\",\"4 vector.\"]}",
+        "error": null,
+        "new_tokens": 45,
+        "seconds": 2.89022719175,
+        "batch_seconds": 11.560908767,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\",\"answer\":\"2 vector.\",\"distractors\":[\"1 vector.\",\"3 vector.\",\"4 vector.\"]}"
+  },
+  {
+    "id": "R200-204",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"một từ.\",\"distractors\":[\"một từ.\",\"một từ.\",\"một từ.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Lớp input... từ.', 'một từ.']}, input_type=dict]\n    ",
+        "new_tokens": 45,
+        "seconds": 2.89022719175,
+        "batch_seconds": 11.560908767,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"một từ.\",\"distractors\":[\"một từ.\",\"một từ.\",\"một từ.\"]}"
+  },
+  {
+    "id": "R200-205",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Một số người nói rằng, trong mô hình, từ 'mèo' có thể được biểu diễn bằng một véc-tơ 100 chiều. Điều này có thể đúng không?\",\"answer\":\"Không.\",\"distractors\":[\"Có.\",\"Không.\",\"Không.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': \"Một số ..., 'Không.', 'Không.']}, input_type=dict]\n    ",
+        "new_tokens": 62,
+        "seconds": 2.89022719175,
+        "batch_seconds": 11.560908767,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Một số người nói rằng, trong mô hình, từ 'mèo' có thể được biểu diễn bằng một véc-tơ 100 chiều. Điều này có thể đúng không?\",\"answer\":\"Không.\",\"distractors\":[\"Có.\",\"Không.\",\"Không.\"]}"
+  },
+  {
+    "id": "R200-206",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo mô hình, xác suất để một từ được chọn là 1/2. Tính xác suất để một từ được chọn là 1/4?\"}\n{\"answer\":\"1/2\"}\n{\"distractors\":[\"1/2\", \"1/4\", \"1/8\"]}",
+        "error": "Extra data: line 2 column 1 (char 108)",
+        "new_tokens": 64,
+        "seconds": 2.89022719175,
+        "batch_seconds": 11.560908767,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo mô hình, xác suất để một từ được chọn là 1/2. Tính xác suất để một từ được chọn là 1/4?\"}\n{\"answer\":\"1/2\"}\n{\"distractors\":[\"1/2\", \"1/4\", \"1/8\"]}"
+  },
+  {
+    "id": "R200-207",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi",
+        "error": "Extra data: line 3 column 1 (char 224)",
+        "new_tokens": 384,
+        "seconds": 15.807432612500065,
+        "batch_seconds": 63.22973045000026,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi chương trình con được gọi lại.\"]}\n\n{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt.\",\"distractors\":[\"Khi chương trình con được gọi.\",\"Khi chương trình con được gọi lại.\",\"Khi"
+  },
+  {
+    "id": "R200-208",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"Có thể có nhiều bản hoạt động.\",\"distractors\":[\"Có thể có 1 bản hoạt động.\",\"Có thể có 2 bản hoạt động.\",\"Có thể có 3 bản hoạt động.\"]}",
+        "error": null,
+        "new_tokens": 69,
+        "seconds": 15.807432612500065,
+        "batch_seconds": 63.22973045000026,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"Có thể có nhiều bản hoạt động.\",\"distractors\":[\"Có thể có 1 bản hoạt động.\",\"Có thể có 2 bản hoạt động.\",\"Có thể có 3 bản hoạt động.\"]}"
+  },
+  {
+    "id": "R200-209",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm.\",\"distractors\":[\"Lưu trữ địa chỉ của hàm.\",\"Lưu trữ giá trị của biến cục bộ.\",\"Lưu trữ địa chỉ của chương trình.\"]}",
+        "error": null,
+        "new_tokens": 57,
+        "seconds": 15.807432612500065,
+        "batch_seconds": 63.22973045000026,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm.\",\"distractors\":[\"Lưu trữ địa chỉ của hàm.\",\"Lưu trữ giá trị của biến cục bộ.\",\"Lưu trữ địa chỉ của chương trình.\"]}"
+  },
+  {
+    "id": "R200-210",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Dùng để tìm tới lệnh tiếp theo của caller khi callee kết thúc.\",\"distractors\":[\"Dùng để lưu trữ giá trị trả về cho mỗi hàm.\",\"Dùng để truy cập các biến phi cục bộ.\",\"Dùng để tìm tới lệnh tiếp theo của callee khi callee kết thúc.\"]}",
+        "error": null,
+        "new_tokens": 82,
+        "seconds": 15.807432612500065,
+        "batch_seconds": 63.22973045000026,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Dùng để tìm tới lệnh tiếp theo của caller khi callee kết thúc.\",\"distractors\":[\"Dùng để lưu trữ giá trị trả về cho mỗi hàm.\",\"Dùng để truy cập các biến phi cục bộ.\",\"Dùng để tìm tới lệnh tiếp theo của callee khi callee kết thúc.\"]}"
+  },
+  {
+    "id": "R200-211",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"Lệnh tiếp theo của caller.\",\"distractors\":[\"Lệnh tiếp theo của callee.\",\"Lệnh tiếp theo của callee.\",\"Lệnh tiếp theo của callee.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'RA giúp t...p theo của callee.']}, input_type=dict]\n    ",
+        "new_tokens": 54,
+        "seconds": 2.4209328055000015,
+        "batch_seconds": 9.683731222000006,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"Lệnh tiếp theo của caller.\",\"distractors\":[\"Lệnh tiếp theo của callee.\",\"Lệnh tiếp theo của callee.\",\"Lệnh tiếp theo của callee.\"]}"
+  },
+  {
+    "id": "R200-212",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"các biến phi cục bộ\",\"distractors\":[\"các biến cục bộ\",\"các biến toàn bộ\",\"các biến cục bộ\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'SL hỗ tr...ác biến cục bộ']}, input_type=dict]\n    ",
+        "new_tokens": 46,
+        "seconds": 2.4209328055000015,
+        "batch_seconds": 9.683731222000006,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"các biến phi cục bộ\",\"distractors\":[\"các biến cục bộ\",\"các biến toàn bộ\",\"các biến cục bộ\"]}"
+  },
+  {
+    "id": "R200-213",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, biến cục bộ được lấy từ đâu?\",\"answer\":\"Frame hiện tại.\",\"distractors\":[\"Frame trước.\",\"Frame sau.\",\"Frame khác.\"]",
+        "error": "Expecting ',' delimiter: line 1 column 140 (char 139)",
+        "new_tokens": 36,
+        "seconds": 2.4209328055000015,
+        "batch_seconds": 9.683731222000006,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo slide, biến cục bộ được lấy từ đâu?\",\"answer\":\"Frame hiện tại.\",\"distractors\":[\"Frame trước.\",\"Frame sau.\",\"Frame khác.\"]"
+  },
+  {
+    "id": "R200-214",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, giá trị trả về luôn nằm ở offset 0 trên frame. Đúng hay sai?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Không xác định\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo slide,... 'Không xác định']}, input_type=dict]\n    ",
+        "new_tokens": 46,
+        "seconds": 2.4209328055000015,
+        "batch_seconds": 9.683731222000006,
+        "batch_size": 4
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo slide, giá trị trả về luôn nằm ở offset 0 trên frame. Đúng hay sai?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Không xác định\"]}"
+  },
+  {
+    "id": "R200-215",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo tài liệu, địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy là gì?\",\"answer\":\"Không có chương trình và trạng thái chạy.\",\"distractors\":[\"Có chương trình và trạng thái chạy.\",\"Không có chương trình và trạng thái chạy.\",\"Không có chương trình và trạng thái chạy.\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...trạng thái chạy.']}, input_type=dict]\n    ",
+        "new_tokens": 74,
+        "seconds": 30.063716748499928,
+        "batch_seconds": 60.127433496999856,
+        "batch_size": 2
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo tài liệu, địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy là gì?\",\"answer\":\"Không có chương trình và trạng thái chạy.\",\"distractors\":[\"Có chương trình và trạng thái chạy.\",\"Không có chương trình và trạng thái chạy.\",\"Không có chương trình và trạng thái chạy.\"]}"
+  },
+  {
+    "id": "R200-216",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo bạn, giá trị của RA trong lần gọi hiện tại là bao nhiêu?\",\"answer\":\"0x1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678",
+        "error": "Unterminated string starting at: line 1 column 86 (char 85)",
+        "new_tokens": 384,
+        "seconds": 30.063716748499928,
+        "batch_seconds": 60.127433496999856,
+        "batch_size": 2
+      }
+    ],
+    "guided": false,
+    "raw": "{\"question\":\"Theo bạn, giá trị của RA trong lần gọi hiện tại là bao nhiêu?\",\"answer\":\"0x1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678"
+  }
+]

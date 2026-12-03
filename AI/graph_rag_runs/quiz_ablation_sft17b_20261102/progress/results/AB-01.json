@@ -1,0 +1,49 @@
+{
+  "id": "AB-01",
+  "chunk_id": "KG-C01",
+  "batch_seconds": 54.870947717000035,
+  "arm_order": [
+    "text_graph_auto",
+    "text",
+    "graph_auto",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu.\" \n,\"answer\":\"P(θ) là xác suất tiên nghiệm của biến θ\"\n,\"distractors\":[\"P(D) là xác suất tiên nghiệm của biến θ\", \"P(D|θ) là xác suất tiên nghiệm của biến θ\", \"P(θ|D) là xác suất hậu nghiệm của biến θ\"]}",
+      "input_tokens": 452,
+      "new_tokens": 99,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "8a4ace6becef6579cee637188baec0929225e383cdb1d57fa1496b9809c3dd14",
+      "context_sha256": "58112810f5ecb3fa3650956f49061a3cd7dc13bcf50278e88e7bd6e01aaf02aa"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác định công thức tính P(D|θ) theo các đại lượng đã cho.\" \n,\"answer\":\"P(D|θ) = P(θ) * P(D|θ) * P(D)\" \n,\"distractors\":[\"P(D|θ) = P(θ) * P(D|θ) * P(D) - 1\", \"P(D|θ) = P(θ) * P(D|θ) * P(D) + 1\", \"P(D|θ) = P(θ) * P(D|θ) * P(D) - 2\"]}",
+      "input_tokens": 291,
+      "new_tokens": 133,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "47f2361ae19660f9748404c04c1405fcd315e14b3735d94b542c9feea879778e",
+      "context_sha256": "f130029de79a4f2047e9a6902ecc056f2e9a62ce928c92c7d42c7b025fa032cc"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu?\",\"answer\":\"P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm\",\"distractors\":[\"P(D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"P(D|θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến θ\",\"P(θ|D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của θ khi đã quan sát được tập dữ liệu D\"]}",
+      "input_tokens": 275,
+      "new_tokens": 187,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "05d21f4f9fc65ee9a528dea5542b4a53ff9403fc2238975bac7e9bb30295487b",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu?\",\"answer\":\"P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm\",\"distractors\":[\"P(D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"P(D|θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến θ\",\"P(θ|D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của θ khi đã quan sát được tập dữ liệu D\"]}",
+      "input_tokens": 275,
+      "new_tokens": 187,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "05d21f4f9fc65ee9a528dea5542b4a53ff9403fc2238975bac7e9bb30295487b",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    }
+  }
+}

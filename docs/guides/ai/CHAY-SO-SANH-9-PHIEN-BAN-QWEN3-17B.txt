@@ -1,0 +1,157 @@
+HƯỚNG DẪN CHẠY SO SÁNH 9 PHIÊN BẢN QWEN3-1.7B
+
+HIỆN TRẠNG VÀ PHẠM VI
+Hiện chỉ base và CPT IT3170 có tag Ollama. Bảy bản còn lại có adapter đã kiểm tra
+hash, nhưng phải merge đúng base -> GGUF Q4_K_M -> import tag riêng trước.
+Hướng dẫn này so sánh TRỌNG SỐ qua cùng prompt và điều kiện phục vụ Ollama.
+Nó không tái hiện đầy đủ retrieval/codec/grammar/repair của chín pipeline gốc.
+Đặc biệt compact/minimal được train với hợp đồng khác grounded JSON; điểm thấp
+trên prompt chung không tự chứng minh chúng kém hơn khi chạy đúng pipeline.
+
+Chín ID trong AI/qwen3_17b_versions/registry.json:
+1. base                 -> qwen3:1.7b
+2. cpt_it3170           -> qwen3-it3170-cpt:1.7b
+3. cpt27                -> bkquiz-qwen3-17b-cpt27:q4km             (cần export)
+4. sft_native           -> bkquiz-qwen3-17b-sft_native:q4km        (cần export)
+5. cpt27_sft_native     -> bkquiz-qwen3-17b-cpt27_sft_native:q4km  (cần export)
+6. sft_theory_v2        -> bkquiz-qwen3-17b-sft_theory_v2:q4km     (cần export)
+7. sft_compact50        -> bkquiz-qwen3-17b-sft_compact50:q4km     (cần export)
+8. sft_minimal100       -> bkquiz-qwen3-17b-sft_minimal100:q4km    (cần export)
+9. sft_repair200        -> bkquiz-qwen3-17b-sft_repair200:q4km     (cần export)
+
+ĐIỀU KIỆN PHẦN CỨNG
+Máy được khảo sát có khoảng 8 GB RAM và ổ D còn khoảng 25.6 GiB ở lần kiểm tra.
+Không nên nạp/merge hoặc inference chín model song song trên máy này.
+Dự trù máy export có RAM 16 GB trở lên, hoặc GPU và môi trường PyTorch phù hợp.
+Giữ tất cả HF merged, F16 GGUF, Q4 và blob Ollama có thể cần khoảng 70–80 GB;
+đây là dự trù dung lượng, không phải số đã đo cho bảy export hoàn chỉnh.
+Hãy chọn ổ đủ chỗ hoặc chuyển công đoạn export sang máy phù hợp.
+Inference chín bản chạy TUẦN TỰ, mỗi lần một model. Không cần chín server.
+
+A. KHỞI ĐỘNG OLLAMA
+Terminal riêng, giữ chạy:
+D:
+cd "D:\BKQuiz"
+& .\infra\ollama\start-local.ps1 -Port 11434 -ModelsPath 'D:\ollama_models'
+
+Nếu cổng đã chạy, launcher báo dùng lại. Model được chọn khi gửi request.
+
+B. XEM BẢN NÀO ĐÃ SẴN SÀNG
+D:
+cd "D:\BKQuiz"
+$BkRegistry = Get-Content .\AI\qwen3_17b_versions\registry.json -Raw -Encoding UTF8 | ConvertFrom-Json
+$BkRegistry.variants | Select-Object id, runtime_status, ollama_tag | Format-Table -AutoSize
+
+C. KIỂM TRA KẾ HOẠCH EXPORT, CHƯA TẢI/MERGE
+D:
+cd "D:\BKQuiz"
+$BkExportRoot = Read-Host 'Nhập đường dẫn tuyệt đối thư mục xuất mới trên ổ có đủ dung lượng'
+$BkAdapterIds = @('cpt27','sft_native','cpt27_sft_native','sft_theory_v2','sft_compact50','sft_minimal100','sft_repair200')
+foreach ($BkId in $BkAdapterIds) {
+    python .\AI\qwen3_17b_versions\prepare_adapter.py --variant $BkId --output-root $BkExportRoot
+    if ($LASTEXITCODE -ne 0) { throw "Kiểm tra thất bại: $BkId" }
+}
+
+Chế độ mặc định chỉ in kế hoạch và xác minh lineage/hash adapter. Không tải model,
+không tạo output, không merge, không sửa registry. Output từng bản phải chưa có.
+
+D. CHUẨN BỊ VENV EXPORT RIÊNG (CHỈ TRÊN MÁY ĐỦ TÀI NGUYÊN)
+Các lệnh sau dành cho export CPU trên Windows; không sửa venv của RAG.
+D:
+cd "D:\BKQuiz"
+py -3.11 -m venv .venv-qwen-export
+& .\.venv-qwen-export\Scripts\python.exe -m pip install --upgrade pip
+& .\.venv-qwen-export\Scripts\python.exe -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+& .\.venv-qwen-export\Scripts\python.exe -m pip install -r .\AI\qwen3_17b_versions\requirements-export.txt
+& .\.venv-qwen-export\Scripts\python.exe -m pip check
+
+Nếu export CUDA, dùng venv với torch CUDA phù hợp thay cho bước CPU ở trên;
+helper có --device cuda. Không cài CPU torch đè lên môi trường train CUDA.
+
+E. EXPORT MỘT BẢN TRƯỚC
+Tiếp tục cùng terminal đã đặt $BkExportRoot ở bước C; nếu mở terminal mới,
+gán lại biến tới đúng thư mục xuất đã chọn.
+D:
+cd "D:\BKQuiz"
+& .\.venv-qwen-export\Scripts\python.exe -u .\AI\qwen3_17b_versions\prepare_adapter.py --variant cpt27 --output-root $BkExportRoot --device cpu --execute
+
+Lệnh --execute thực sự:
+- Tải/reuse HF Qwen/Qwen3-1.7B revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e.
+- Nạp đúng một adapter, merge và lưu HF vào thư mục riêng.
+- Chuyển GGUF F16 rồi quantize Q4_K_M bằng converter sẵn có trong dự án.
+- Import tag mới trên Ollama cổng 11434; giữ template/parameters của base.
+- Ghi export-evidence.json, backup registry cũ và đăng ký tag/digest mới.
+Không train. Có tải dữ liệu model và có thể tải công cụ converter nếu cache chưa có.
+Không dùng merged_hf_fp16 của CPT IT3170 làm base cho các adapter này.
+CPT27+SFT được nạp một lần, không chồng thêm adapter CPT27 cũ.
+Mỗi bản có đường dẫn GGUF riêng, không dùng output mặc định của CPT IT3170.
+Helper từ chối ghi đè tag và thư mục output. Nếu một bước lỗi, kiểm tra log/artifact
+trước khi chạy lại; không xóa checkpoint hay model đang có để vượt kiểm tra.
+
+F. EXPORT SÁU BẢN CÒN LẠI — TUẦN TỰ
+Chỉ chạy sau khi bước E hoàn tất, vẫn dùng cùng $BkExportRoot:
+D:
+cd "D:\BKQuiz"
+$BkRemaining = @('sft_native','cpt27_sft_native','sft_theory_v2','sft_compact50','sft_minimal100','sft_repair200')
+foreach ($BkId in $BkRemaining) {
+    & .\.venv-qwen-export\Scripts\python.exe -u .\AI\qwen3_17b_versions\prepare_adapter.py --variant $BkId --output-root $BkExportRoot --device cpu --execute
+    if ($LASTEXITCODE -ne 0) { throw "Dừng tại bản export lỗi: $BkId" }
+}
+
+Không chạy bước E lại sau khi export thành công. Không export song song vì dùng
+nhiều RAM và cập nhật cùng registry. Đối chiếu output/ID/export-evidence từng bản.
+
+G. KIỂM TRA ĐỦ CHÍN BẢN
+D:
+cd "D:\BKQuiz"
+$BkRegistry = Get-Content .\AI\qwen3_17b_versions\registry.json -Raw -Encoding UTF8 | ConvertFrom-Json
+$BkNotReady = @($BkRegistry.variants | Where-Object { $_.runtime_status -ne 'ollama_ready' -or -not $_.ollama_tag })
+if ($BkRegistry.variants.Count -ne 9 -or $BkNotReady.Count -ne 0) { throw 'Chưa đủ 9 bản được export và đăng ký.' }
+$BkRegistry.variants | Select-Object id, ollama_tag, quantization | Format-Table -AutoSize
+
+H. CHẠY SO SÁNH ĐỦ CHÍN BẢN — TUẦN TỰ, CÙNG PROMPT
+D:
+cd "D:\BKQuiz"
+$BkRegistry = Get-Content .\AI\qwen3_17b_versions\registry.json -Raw -Encoding UTF8 | ConvertFrom-Json
+if (@($BkRegistry.variants | Where-Object { -not $_.ollama_tag }).Count) { throw 'Cần export đủ bảy adapter trước.' }
+$BkModels = [string[]]@($BkRegistry.variants | ForEach-Object { $_.ollama_tag })
+$BkEndpoints = [string[]]@($BkModels | ForEach-Object { 'http://127.0.0.1:11434' })
+& .\rag-service\scripts\compare_ollama.ps1 -Endpoints $BkEndpoints -Models $BkModels -PromptFile .\docs\reference\ai\ollama-comparison-prompt.txt -MaxTokens 1024 -ContextSize 4096 -TimeoutSeconds 600
+
+Không thêm -Parallel trên máy RAM 8 GB. Ollama chỉ giữ một model mỗi instance
+theo launcher nên model trước sẽ được thay khi chạy model tiếp theo.
+Một prompt chỉ là smoke test. Đổi PromptFile để chạy thêm nguồn/mục tiêu khác;
+giữ input, seed, temperature, token budget giống nhau trong từng lượt đối chứng.
+Tốc độ có tính load/cache và chịu ảnh hưởng tiến trình khác; không dùng một lượt
+để kết luận cải thiện CPT/SFT. Dừng tác vụ sinh khác khi đo để giảm tranh chấp.
+
+I. KẾT QUẢ
+Script in thư mục mới: rag-service\evaluation\reports\ollama-...
+- results.json: prompt, settings, variant ID, tag/digest, câu trả lời và số liệu.
+- summary.csv: bảng tổng hợp mở bằng Excel.
+Đọc các cột Success, JsonValid, DoneReason, Seconds, TokensPerSecond.
+DoneReason=length có thể là hết token; JSON hợp lệ chưa chứng minh đúng nội dung.
+Cần chấm đáp án, duy nhất một lựa chọn đúng, distractor, bám nguồn, lời giải và
+từ chối đúng; không lấy loss của các bộ dữ liệu khác nhau để xếp hạng chung.
+
+J. NẾU MUỐN SO SÁNH ĐÚNG PIPELINE GỐC
+Không dùng cùng grounded-JSON prompt rồi kết luận cho mọi phương pháp.
+- Base/CPT27/SFT native/CPT27+SFT: runtime comparison_tools/evaluate_four_way.py,
+  notebook model_comparisons/four_way_20261025/BKQuiz_Compare_Base_CPT_SFT_CPTSFT.ipynb.
+- Theory-v2: sft_v2_tools/rag_quiz.py và runtime của release theory-v2.
+- Compact50: compact_sft_tools, codec compact và input đã khóa của lượt train.
+- Minimal100/repair200: codec minimal-v1 và runtime của từng run.
+- Graph ablation: cùng repair200, bốn chế độ context; không tính thành bốn model.
+Những runtime này hiện yêu cầu môi trường HF/PEFT/CUDA tương ứng. Hướng dẫn
+Ollama A–I ở trên không tự động thay thế hoặc tái lập các pipeline đó.
+
+MỨC KIỂM CHỨNG
+Đã kiểm tra hash/lineage của cả bảy adapter, test lập kế hoạch, cú pháp Python
+và cặp base/CPT IT3170 đang chạy. Chưa thực hiện tải/merge/export bảy adapter,
+chưa chạy đủ chín bản và chưa chứng minh chất lượng của các export mới.
+Lệnh --execute cần dependencies/tài nguyên đúng; không coi plan thành công là
+bằng chứng merge hoặc import thành công.
+
+THAM KHẢO KỸ THUẬT
+PEFT merge: https://huggingface.co/docs/peft/main/en/developer_guides/lora
+Pin model revision: https://huggingface.co/docs/huggingface_hub/guides/download

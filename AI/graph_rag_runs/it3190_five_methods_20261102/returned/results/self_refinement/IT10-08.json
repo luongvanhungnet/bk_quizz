@@ -1,0 +1,24 @@
+{
+  "id": "IT10-08",
+  "method": "self_refinement",
+  "task": {
+    "id": "IT10-08",
+    "source_id": "KG-C02",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn."
+  },
+  "raw": "{\"question\":\"Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, điều này cho thấy điều gì về mô hình?\",\"answer\":\"Mô hình có ít nhất một biến ẩn\",\"distractors\":[\"Mô hình là một mô hình Bayes\",\"Mô hình là một mô hình có hướng\",\"Mô hình là một mô hình không có biến ẩn\"],\"explanation\":\"Đỉnh màu trắng biểu diễn biến ẩn, do đó mô hình có ít nhất một biến ẩn, tức là mô hình biến ẩn.\"}",
+  "quiz": {
+    "question": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, điều này cho thấy điều gì về mô hình?",
+    "answer": "Mô hình có ít nhất một biến ẩn",
+    "distractors": [
+      "Mô hình là một mô hình Bayes",
+      "Mô hình là một mô hình có hướng",
+      "Mô hình là một mô hình không có biến ẩn"
+    ],
+    "explanation": "Đỉnh màu trắng biểu diễn biến ẩn, do đó mô hình có ít nhất một biến ẩn, tức là mô hình biến ẩn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

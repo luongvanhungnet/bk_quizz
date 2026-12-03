@@ -1,0 +1,87 @@
+{
+  "id": "R200-206",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+        "new_tokens": 155,
+        "input_tokens": 287,
+        "seconds": 16.68465308000009,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Câu hỏi không rõ ràng về mục tiêu tính xác suất (không chỉ ra cụ thể là xác suất của motel khi có hotel hay ngược lại).\",\"Đáp án không có căn cứ rõ ràng từ tài liệu.\",\"Ba đáp án nhiễu không hợp lý vì không phân biệt rõ ràng giữa các khái niệm trong tài liệu.\"],\"evidence\":[\"• Sử dụng độtương đồng của các véc-tơ biểu diễn c và o để tính xác suất xuất hiện o khi có c (hoặc ngược lại)\"],\"evidence\":[\"• Duyệt từng vị trí t trong văn bản, mỗi vị trí chứa từ trung tâm c và các từngữ cảnh bên ngoài o\"],\"evidence\":[\"• Mỗi từ trong tập từ vựng cố định được biểu diễn bằng một véctơ\"]}",
+        "new_tokens": 173,
+        "input_tokens": 545,
+        "seconds": 18.875165596999977,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": false,
+          "quotes_exact": false,
+          "value": null
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+        "new_tokens": 155,
+        "input_tokens": 712,
+        "seconds": 16.862128059000042,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+        "new_tokens": 155,
+        "input_tokens": 712,
+        "seconds": 16.862128059000042,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Câu hỏi không rõ ràng về mục tiêu tính xác suất (không chỉ ra cụ thể là xác suất của motel khi có hotel hay ngược lại).\",\"Đáp án không có căn cứ rõ ràng từ tài liệu.\",\"Ba đáp án nhiễu không hợp lý vì không phân biệt rõ ràng giữa các khái niệm trong tài liệu.\"],\"evidence\":[\"• Sử dụng độtương đồng của các véc-tơ biểu diễn c và o để tính xác suất xuất hiện o khi có c (hoặc ngược lại)\"],\"evidence\":[\"• Duyệt từng vị trí t trong văn bản, mỗi vị trí chứa từ trung tâm c và các từngữ cảnh bên ngoài o\"],\"evidence\":[\"• Mỗi từ trong tập từ vựng cố định được biểu diễn bằng một véctơ\"]}",
+        "new_tokens": 173,
+        "input_tokens": 545,
+        "seconds": 19.443943156000387,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": false,
+          "quotes_exact": false,
+          "value": null
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+        "new_tokens": 155,
+        "input_tokens": 712,
+        "seconds": 16.703475417999925,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+        "new_tokens": 155,
+        "input_tokens": 712,
+        "seconds": 16.703475417999925,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

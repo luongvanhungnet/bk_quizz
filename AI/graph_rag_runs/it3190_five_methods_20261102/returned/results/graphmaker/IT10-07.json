@@ -1,0 +1,24 @@
+{
+  "id": "IT10-07",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-07",
+    "source_id": "KG-C01",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi."
+  },
+  "raw": "{\"question\":\"Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến 𝜃 sau khi quan sát được tập dữ liệu D?\",\"answer\":\"P(𝜃|D)\",\"distractors\":[\"P(𝜃)\",\"P(D|𝜃)\",\"P(D)\"],\"explanation\":\"P(𝜃|D) là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D, theo định nghĩa trong định lý Bayes.\"}",
+  "quiz": {
+    "question": "Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến 𝜃 sau khi quan sát được tập dữ liệu D?",
+    "answer": "P(𝜃|D)",
+    "distractors": [
+      "P(𝜃)",
+      "P(D|𝜃)",
+      "P(D)"
+    ],
+    "explanation": "P(𝜃|D) là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D, theo định nghĩa trong định lý Bayes."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

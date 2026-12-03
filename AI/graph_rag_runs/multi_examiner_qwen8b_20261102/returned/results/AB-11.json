@@ -1,0 +1,198 @@
+{
+  "id": "AB-11",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Thao tác với các ngữ cảnh khác nhau được trang này nêu để làm gì?\",\"answer\":\"xây dựng ý nghĩa của một từ\",\"distractors\":[\"xác định nguồn gốc của từ\",\"phân tích cấu trúc từ\",\"đánh giá tần suất sử dụng từ\"]}",
+      "input_tokens": 281,
+      "new_tokens": 65,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.302293344999953,
+      "prompt_sha256": "375b478a9353cd4792e6f3c8d3f8111db6f8cefb675f37a8696a01c384892e99"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Theo tài liệu, ý nghĩa của một từ được xác định như thế nào?\",\"answer\":\"Bởi các từ thường xuất hiện gần nó\",\"distractors\":[\"Bởi các từ xuất hiện xa nó\",\"Bởi các từ không liên quan đến nó\",\"Bởi các từ có cùng nghĩa với nó\"]}",
+      "input_tokens": 1350,
+      "new_tokens": 68,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.784597683000129,
+      "prompt_sha256": "4ffe36756a5693e174602a754ecf080f308545352549c7300d289cc3e47333a7"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"ngữ cảnh\", \"xây dựng ý nghĩa\", \"từ\", \"thao tác\"], \"operation\":\"phân tích ngữ cảnh để xác định ý nghĩa của từ\"}",
+      "input_tokens": 154,
+      "new_tokens": 40,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.329881735999834,
+      "prompt_sha256": "48d40128bc9996fded2fab665ba0fbcc2a4ca77fbf0bc457b4453ee0fc03734b"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C03-R01\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"tạo tình huống thực hành với các ví dụ cụ thể để học sinh nhận biết và diễn giải ý nghĩa của từ thông qua các ngữ cảnh khác nhau\"}",
+      "input_tokens": 1301,
+      "new_tokens": 62,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.274194757000032,
+      "prompt_sha256": "4adbd792d27fe223954b130277e77608b3c6b765bf3a52209d156608abb736b7"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Theo tài liệu, cách nào được sử dụng để xây dựng ý nghĩa của một từ?\",\"answer\":\"Dùng nhiều ngữ cảnh khác nhau của một từ\",\"distractors\":[\"Dựa vào từ điển\",\"Dựa vào ngữ âm\",\"Dựa vào hình ảnh\"]}",
+      "input_tokens": 1464,
+      "new_tokens": 60,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.202764236999883,
+      "prompt_sha256": "6b1aa759e5eae75b34e3738fcf54b1472b9240e9a3a8581ce7abdaa727f7d1e7"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì tài liệu nêu rõ 'Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó'. Các đáp án khác không được đề cập trong tài liệu.\"}",
+      "input_tokens": 568,
+      "new_tokens": 76,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.515569836000168,
+      "prompt_sha256": "ba3898e5634d2e9e47e04c21754e0b52f6cc70509cb68433eb61a6691bf8addd"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6998542122237651
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P009-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+            "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41",
+            "retrieval_score": 0.25998817702245874
+          },
+          {
+            "id": "EXT-W2V-P009-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "tor (center word) we will represent with an x (since there is only one). And the output vectors as y(j). We deﬁne Vand Uthe same as in CBOW. Figure 2: This image demonstrates how Skip-Gram works and how we must learn the transfer matrices We breakdown the way this model works in these 6 steps: 1. We generate our one hot input vector x ∈R|V|of the center word. 2. We get our embedded word vector for the center word vc = Vx ∈ Rn 3. Generate a score vector z = Uvc. 4. Turn the score vector into probabilities, ˆy = softmax(z). Note that ˆyc−m, . . .",
+            "text_sha256": "6a2d6dbd587597d229e9908a955efc50e80207b9927972758d230c1379e24219",
+            "retrieval_score": 0.2081883931294915
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Thao tác với các ngữ cảnh khác nhau được trang này nêu để xây dựng ý nghĩa của một từ. word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P009-01950",
+          "EXT-W2V-P009-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "7aa7fd4e45c55ce88e687bcc92ccccd1778419bfa635ec44776eb7d2088b3181"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6943650748294136
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P009-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+            "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41",
+            "retrieval_score": 0.25998817702245874
+          },
+          {
+            "id": "EXT-W2V-P009-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "tor (center word) we will represent with an x (since there is only one). And the output vectors as y(j). We deﬁne Vand Uthe same as in CBOW. Figure 2: This image demonstrates how Skip-Gram works and how we must learn the transfer matrices We breakdown the way this model works in these 6 steps: 1. We generate our one hot input vector x ∈R|V|of the center word. 2. We get our embedded word vector for the center word vc = Vx ∈ Rn 3. Generate a score vector z = Uvc. 4. Turn the score vector into probabilities, ˆy = softmax(z). Note that ˆyc−m, . . .",
+            "text_sha256": "6a2d6dbd587597d229e9908a955efc50e80207b9927972758d230c1379e24219",
+            "retrieval_score": 0.2081883931294915
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "ngữ cảnh xây dựng ý nghĩa từ thao tác word2vec corpus word vector context conditional probability",
+        "graph_pool": 1,
+        "graph_ids": [
+          "KG-C03-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P009-01950",
+          "EXT-W2V-P009-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "87b7c63525cf682e207cbbf8ad6720404b2a79d026e2a36175d3a68c157a19a4"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Thao tác với các ngữ cảnh khác nhau được trang này nêu để làm gì?\",\"answer\":\"xây dựng ý nghĩa của một từ\",\"distractors\":[\"xác định nguồn gốc của từ\",\"phân tích cấu trúc từ\",\"đánh giá tần suất sử dụng từ\"]}",
+    "enriched_one_shot": "{\"question\":\"Theo tài liệu, ý nghĩa của một từ được xác định như thế nào?\",\"answer\":\"Bởi các từ thường xuất hiện gần nó\",\"distractors\":[\"Bởi các từ xuất hiện xa nó\",\"Bởi các từ không liên quan đến nó\",\"Bởi các từ có cùng nghĩa với nó\"]}",
+    "multi_candidate": "{\"question\":\"Theo tài liệu, cách nào được sử dụng để xây dựng ý nghĩa của một từ?\",\"answer\":\"Dùng nhiều ngữ cảnh khác nhau của một từ\",\"distractors\":[\"Dựa vào từ điển\",\"Dựa vào ngữ âm\",\"Dựa vào hình ảnh\"]}",
+    "multi_accepted": "{\"question\":\"Theo tài liệu, cách nào được sử dụng để xây dựng ý nghĩa của một từ?\",\"answer\":\"Dùng nhiều ngữ cảnh khác nhau của một từ\",\"distractors\":[\"Dựa vào từ điển\",\"Dựa vào ngữ âm\",\"Dựa vào hình ảnh\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Theo tài liệu, cách nào được sử dụng để xây dựng ý nghĩa của một từ?\",\"answer\":\"Dùng nhiều ngữ cảnh khác nhau của một từ\",\"distractors\":[\"Dựa vào từ điển\",\"Dựa vào ngữ âm\",\"Dựa vào hình ảnh\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì tài liệu nêu rõ 'Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó'. Các đáp án khác không được đề cập trong tài liệu.\"}",
+  "model_calls": 6
+}

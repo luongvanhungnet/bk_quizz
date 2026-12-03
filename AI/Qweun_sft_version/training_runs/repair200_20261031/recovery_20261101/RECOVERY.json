@@ -1,0 +1,9 @@
+{
+  "reason": "Colab idle disconnect replaced VM; previous in-session checkpoint weights no longer accessible",
+  "same_dataset": true,
+  "same_training_settings": true,
+  "skip_legacy_generation": true,
+  "backup_every_checkpoint": true,
+  "reuse_validation_only_if_adapter_and_dataset_sha_match": true,
+  "prior_test_executed": false
+}

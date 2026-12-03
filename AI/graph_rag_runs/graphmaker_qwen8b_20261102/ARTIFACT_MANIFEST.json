@@ -1,0 +1,17 @@
+{
+  "REPORT.md": "b308de493517a0e2f80b10de1cb48a5c8eeeaacfb70038ac76d0b9e1127647a7",
+  "EVALUATION.json": "1aaed8551086c99671757c9e3352bb507834780cd9d0fcb1912268d313019cf0",
+  "STATE.json": "fb3882fb3c150952d43fafc4af3f1418f913324b028a665c8a7553a66efe1221",
+  "reviews.json": "4c2bd1e142028006d86e9f4437a6b3536271724a73c561fb356a42cff029ec29",
+  "graphmaker_colab.ipynb": "25c75edafd01ad3eae798104c54fb7d3b61eb8d6a5d155e1b9be48c9e212cbfd",
+  "setup.py": "5791f9e21bf123af15aef30385fde037b4fb2a4e2be67b5fd76f58981273cac0",
+  "graphmaker_results.zip": "bb830d23104e1f0abea329a006675f7c1a2db9f09031063c6115c143b935fcd3",
+  "colab_review_audit.json": "ca9920d96f63a85bb112809240d43077d7fae489f665e7e58f205a89946a91f7",
+  "evidence/colab-results.jpg": "581b3c5a92ee260a66a9435f057b594bbf33ed186b1c954c54557c8ba8edf004",
+  "export/knowledge_graph.graphml": "816cb992849e3b915e65ccf489f2b01a6a660e414c5199b0456b0c33842fc63f",
+  "export/relational_context.txt": "4b45a710527b9d717a366a4e0f1114d6b36a3d31b65ac4972eb2679a3ca39503",
+  "export/relations.csv": "e4dede366bb4064bd21227e10389e1ec03b42837c3eeb7bbbd48e2a3d0aa9f5e",
+  "export/relations_reviewed.jsonl": "96321977560822b2d43408b0bd1fb0518e629e2aaa7acc71854814f05b280e56",
+  "export/sources.json": "c1c039fb31dbc9166200b4c3b082bd86d4be5ea49c1e86793730dc779fd03ad4",
+  "export/VAN_BAN_QUAN_HE.md": "cecc68ac5e75ca33e9b0c86dade0937dd21b1a35727066565a473fe7a23ea126"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "AB-14",
+  "chunk_id": "KG-C04",
+  "batch_seconds": 27.611217171999897,
+  "arm_order": [
+    "graph_reviewed",
+    "graph_auto",
+    "text_graph_auto",
+    "text"
+  ],
+  "outputs": {
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Một số người dùng đã chọn một từ trong danh sách để thay thế từ khác. Tuy nhiên, họ không thể làm điều này vì từ đó được chọn là từ chính xác. Điều gì xảy ra với từ đó?\" , \"answer\":\"Từ đó sẽ bị loại bỏ khỏi danh sách.\" , \"distractors\":[\"Từ đó sẽ bị giữ lại trong danh sách.\" , \"Từ đó sẽ bị thay đổi.\" , \"Từ đó sẽ bị ghi chú.\" ]}",
+      "input_tokens": 183,
+      "new_tokens": 107,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "f402b8567ccb343ff2906dc06a0379e66bb6ab970c208e970962a9132b61403d",
+      "context_sha256": "f0e4bbacd6c60c98f9520c000a1da03d79184ccdd24403682fac2543efcb43cb"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo tài liệu, phương pháp Word2vec sử dụng đại lượng xác suất để tính toán mối quan hệ giữa các từ trong văn bản. Đúng hay sai?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Không thể xác định\"]}",
+      "input_tokens": 253,
+      "new_tokens": 60,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...ng thể xác định']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "805aa99e787f0020889c0f37d41bb8e7245f9b4902b6dbfa39a686baaff85e41",
+      "context_sha256": "49ec12a46e0a81e84d22d079736fde5a1169466d274678ff0a5c906eef8378d7"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo mô hình Word2vec, đại lượng nào được dùng để tính xác suất xuất hiện của từ?\",\"answer\":\"Xác suất\",\"distractors\":[\"Xác suất\",\"Xác suất\",\"Xác suất\"]}",
+      "input_tokens": 430,
+      "new_tokens": 49,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo mô h...suất', 'Xác suất']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "c898308b86603f766d607155d05a17756466d011c0c05af5debe521b69d71632",
+      "context_sha256": "2b5c52c032c6f2427ffff43610f4f38ce2c0279b348bed9a63dec963452bf271"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo tài liệu, Word2vec sử dụng phương pháp nào để học biểu diễn từ?\",\"answer\":\"Tinh chỉnh vector biểu diễn từ theo hướng cực đại hóa xác suất xuất hiện từ khi có từ trước đó.\",\"distractors\":[\"Từ khóa không được dùng trong tài liệu\",\"Từ khóa không được dùng trong tài liệu\",\"Từ khóa không được dùng trong tài liệu\"]}",
+      "input_tokens": 289,
+      "new_tokens": 85,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...ng trong tài liệu']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "4dd735bc44e1d73c26186a9a8ceceda120435d0f22accb5d1e07a4cbb912f1bf",
+      "context_sha256": "39f9791dfc0b7fa27af4957111267198bacb9fe5a501a367250ca1a5229faa03"
+    }
+  }
+}

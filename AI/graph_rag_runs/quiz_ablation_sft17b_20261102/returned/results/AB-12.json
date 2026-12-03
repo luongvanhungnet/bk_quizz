@@ -1,0 +1,49 @@
+{
+  "id": "AB-12",
+  "chunk_id": "KG-C03",
+  "batch_seconds": 136.43060862800007,
+  "arm_order": [
+    "text",
+    "graph_auto",
+    "text_graph_auto",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nCửa sổ ngữ cảnh được chọn là:\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10",
+      "input_tokens": 267,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "de480ce5279e85e0960e748e36f6040bbb672b6a03f9185432e8642291a4fa04",
+      "context_sha256": "0a24f00fc86242f035e64660d244597f85ae6deb0b51e2a49c65faf1cf352de3"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\nA. 27\\nB. 28\\nC. 29\\nD. 30\\nE. 31\\nF. 32\\nG. 33\\nH. 34\\nI. 35\\nJ. 36\\nK. 37\\nL. 38\\nM. 39\\nN. 40\\nO. 41\\nP. 42\\nQ. 43\\nR. 44\\nS. 45\\nT. 46\\nU. 47\\nV. 48\\nW. 49\\nX. 50\\nY. 51\\nZ. 52\\nA. 53\\nB. 54\\nC. 55\\nD. 56\\nE. 57\\nF. 58\\nG. 59\\nH. 60\\nI. 61\\n",
+      "input_tokens": 213,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "df28db5449b79dd07c038c053f6532808868649fc2646ca3cfa343bc8289fe50",
+      "context_sha256": "801e55b89d15d0ea394db66d7d04ee5b9a70b9cf8d75029ec252873c7755509d"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nTrong ví dụ trên trang này, người ta đã chọn một cửa sổ ngữ cảnh có kích thước cố định. Hãy xác định số từ của cửa sổ ngữ cảnh được chọn.\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\nA. 27\\nB. 28\\nC. 29\\nD. 30\\nE. 31\\nF. 32\\nG. 33\\nH. 34\\nI. 35\\nJ. 36\\nK. 37\\nL. 38\\nM. 39\\nN. 40\\nO. 41\\nP. 42\\nQ. 43\\nR. 44\\nS. 45\\nT. 46\\nU. 47\\nV. 48\\nW. 49\\nX. 50\\nY. 51\\nZ. 52\\nA. 53\\nB. 54\\nC. ",
+      "input_tokens": 364,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "328526916e95a65b2dd6843b11130098d69bcb985d569c39d82f562db5af3883",
+      "context_sha256": "020713588014bda98077a6f48997f39bc14b80716510038904f51ffe652fa11a"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\nA. 27\\nB. 28\\nC. 29\\nD. 30\\nE. 31\\nF. 32\\nG. 33\\nH. 34\\nI. 35\\nJ. 36\\nK. 37\\nL. 38\\nM. 39\\nN. 40\\nO. 41\\nP. 42\\nQ. 43\\nR. 44\\nS. 45\\nT. 46\\nU. 47\\nV. 48\\nW. 49\\nX. 50\\nY. 51\\nZ. 52\\nA. 53\\nB. 54\\nC. 55\\nD. 56\\nE. 57\\nF. 58\\nG. 59\\nH. 60\\nI. 61\\n",
+      "input_tokens": 153,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "7ccca5fcc20935ae55313f72d247f1d13cd73e2779395155565303ab0b587468",
+      "context_sha256": "263307702064123b8b7bf4054a5b556bd096cef943ea995afcd8168b061157f2"
+    }
+  }
+}

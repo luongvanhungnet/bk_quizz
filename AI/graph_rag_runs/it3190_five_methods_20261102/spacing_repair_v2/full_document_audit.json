@@ -1,0 +1,516 @@
+{
+  "pages": 471,
+  "changed_pages": 127,
+  "inserted_spaces": 488,
+  "changes": [
+    {
+      "page": 7,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 27,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 32,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 53,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 54,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 55,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 56,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 57,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 58,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 59,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 60,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 61,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 62,
+      "inserted_spaces": 7
+    },
+    {
+      "page": 63,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 64,
+      "inserted_spaces": 3
+    },
+    {
+      "page": 65,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 66,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 67,
+      "inserted_spaces": 3
+    },
+    {
+      "page": 68,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 69,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 70,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 71,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 72,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 75,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 76,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 77,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 82,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 84,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 85,
+      "inserted_spaces": 9
+    },
+    {
+      "page": 86,
+      "inserted_spaces": 10
+    },
+    {
+      "page": 87,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 89,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 90,
+      "inserted_spaces": 14
+    },
+    {
+      "page": 91,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 92,
+      "inserted_spaces": 23
+    },
+    {
+      "page": 94,
+      "inserted_spaces": 9
+    },
+    {
+      "page": 96,
+      "inserted_spaces": 3
+    },
+    {
+      "page": 97,
+      "inserted_spaces": 8
+    },
+    {
+      "page": 98,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 170,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 181,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 190,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 193,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 194,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 203,
+      "inserted_spaces": 17
+    },
+    {
+      "page": 245,
+      "inserted_spaces": 3
+    },
+    {
+      "page": 246,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 254,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 255,
+      "inserted_spaces": 8
+    },
+    {
+      "page": 256,
+      "inserted_spaces": 7
+    },
+    {
+      "page": 257,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 261,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 262,
+      "inserted_spaces": 8
+    },
+    {
+      "page": 263,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 264,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 265,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 267,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 268,
+      "inserted_spaces": 3
+    },
+    {
+      "page": 272,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 273,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 274,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 276,
+      "inserted_spaces": 12
+    },
+    {
+      "page": 277,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 278,
+      "inserted_spaces": 9
+    },
+    {
+      "page": 280,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 283,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 286,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 287,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 288,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 289,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 290,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 291,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 292,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 296,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 301,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 304,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 305,
+      "inserted_spaces": 10
+    },
+    {
+      "page": 306,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 307,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 308,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 309,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 310,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 316,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 317,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 325,
+      "inserted_spaces": 10
+    },
+    {
+      "page": 328,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 329,
+      "inserted_spaces": 2
+    },
+    {
+      "page": 333,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 334,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 338,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 339,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 344,
+      "inserted_spaces": 8
+    },
+    {
+      "page": 350,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 355,
+      "inserted_spaces": 7
+    },
+    {
+      "page": 360,
+      "inserted_spaces": 9
+    },
+    {
+      "page": 382,
+      "inserted_spaces": 8
+    },
+    {
+      "page": 384,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 395,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 396,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 397,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 400,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 408,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 409,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 411,
+      "inserted_spaces": 8
+    },
+    {
+      "page": 412,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 424,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 427,
+      "inserted_spaces": 14
+    },
+    {
+      "page": 428,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 435,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 446,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 447,
+      "inserted_spaces": 3
+    },
+    {
+      "page": 450,
+      "inserted_spaces": 6
+    },
+    {
+      "page": 451,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 452,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 453,
+      "inserted_spaces": 4
+    },
+    {
+      "page": 456,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 457,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 458,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 459,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 460,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 461,
+      "inserted_spaces": 7
+    },
+    {
+      "page": 463,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 465,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 466,
+      "inserted_spaces": 7
+    },
+    {
+      "page": 468,
+      "inserted_spaces": 1
+    },
+    {
+      "page": 469,
+      "inserted_spaces": 5
+    },
+    {
+      "page": 470,
+      "inserted_spaces": 4
+    }
+  ],
+  "index_status": "Not republished: Qdrant localhost:6333 is offline. Re-embedding and atomic index replacement required before existing RAG retrieval uses corrected text."
+}

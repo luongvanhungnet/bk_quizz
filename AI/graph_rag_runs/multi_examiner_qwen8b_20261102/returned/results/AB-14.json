@@ -1,0 +1,228 @@
+{
+  "id": "AB-14",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Đại lượng nào mà Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện o khi có c\",\"distractors\":[\"tần suất từ xuất hiện trong văn bản\",\"độ dài vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}",
+      "input_tokens": 304,
+      "new_tokens": 68,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.499713933999828,
+      "prompt_sha256": "55b8cf78a708f50f1a2d5389ef14b7fd4a38949e9fbcf21aad548e41b175d709"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện\",\"distractors\":[\"tần suất từ\",\"độ dài vector\",\"tương đồng ngữ nghĩa\"]}",
+      "input_tokens": 1582,
+      "new_tokens": 54,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.892491044000053,
+      "prompt_sha256": "396ac6e36d4979ed3cfd94b00dbfd3b5f9389639bdb5e87a18cda722b9a5dfb4"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"Word2vec\", \"vector biểu diễn từ\", \"tinh chỉnh vector\"], \"operation\":\"phân tích khái niệm\"}",
+      "input_tokens": 148,
+      "new_tokens": 30,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.3402168490001714,
+      "prompt_sha256": "f535de8027e9043c5b0d673e66c0ffcb4c5956c5c59a8a7b9dccac14228a23d7"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C04-R04\",\"KG-C04-R02\",\"EXT-W2V-P007-01950\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"đặt tình huống liên quan đến việc sử dụng tập lớn nhiều văn bản và các đại lượng véctơ biểu diễn để tinh chỉnh vector từ trong Word2vec\"}",
+      "input_tokens": 1539,
+      "new_tokens": 88,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 11.423232823999797,
+      "prompt_sha256": "f48ee6b407b5cccb3ac73f6b8ab9ccc600022b9fe432d468ee798fc50976cb2c"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện của từ ngữ bên ngoài khi có từ trung tâm\",\"distractors\":[\"tần suất xuất hiện của từ trong văn bản\",\"độ dài của vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}",
+      "input_tokens": 1730,
+      "new_tokens": 77,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.649227468000163,
+      "prompt_sha256": "e6aa76ce23bbf2319fbedebd0fd935b64be2a9d47e6741b886f8f09cab6f3ef5"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì theo nguồn, Word2vec tinh chỉnh vector biểu diễn từ để cực đại hóa xác suất xuất hiện của từ ngữ bên ngoài (o) khi có từ trung tâm (c). Các đáp án khác không liên quan trực tiếp đến mục tiêu của Word2vec.\"}",
+      "input_tokens": 607,
+      "new_tokens": 96,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 10.790275778999785,
+      "prompt_sha256": "34eaf329148dc30a3c1e6652f8dd5869e3c82bed3cb56c4086fb19bf59502a41"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6605034601609101
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.12518685685658124
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P007-01300",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": "put vector) when the word is in the context - u: (output vector) when the word is in the center Let’s discuss the CBOW Model above in greater detail. First, we set up our known parameters. Let the known parameters in our model be the sentence represented by one-hot word vectors. The input one hot vectors or context we will represent with an x(c). And the output as y(c) and in the CBOW model, since we only have one output, so we just call this y which is the one hot vector of the known center word. Now let’s deﬁne our unknowns in our model. Nota",
+            "text_sha256": "ca7f18e9d4207cde050478b3f3710ab7bdb617bc8212072efea4f64630275a9f",
+            "retrieval_score": 0.1386418013113153
+          },
+          {
+            "id": "EXT-W2V-P003-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 3,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 3 indicate tense (past vs. present vs. future), count (singular vs. plural), and gender (masculine vs. feminine). One-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. So let’s dive into our ﬁrst word vector and arguably the most simple, the one-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of tha",
+            "text_sha256": "2d34c0a718ac89e30389fafa1fc9829a1af3b91d686987bf7898a25bcc27ecb4",
+            "retrieval_score": 0.13812729174727228
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Đại lượng Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ. word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P007-01300",
+          "EXT-W2V-P003-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "de72fd52c46ba026ccbf1c2a3c45e08da5cde98f0e207b984381438842255c9b"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.7001830779302116
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.1768208251529598
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P007-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 7,
+            "text": " of V, the input vector representation of word wi • U∈ R|V|×n: Output word matrix • ui: i-th row of U, the output vector representation of word wi We create two matrices, V ∈Rn×|V|and U ∈R|V|×n. Where n is an arbitrary size which deﬁnes the size of our embedding space. Vis the input word matrix such that the i-th column of Vis the n- dimensional embedded vector for word wi when it is an input to this model. We denote this n ×1 vector as vi. Similarly, Uis the output word matrix. The j-th row of Uis an n-dimensional embedded vector for word wj w",
+            "text_sha256": "5bf890aa06c306a6f3343b9b9bc63e43b4d6e0c02e83dad224c5bf2b272d0933",
+            "retrieval_score": 0.17110196419351603
+          },
+          {
+            "id": "EXT-W2V-P003-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 3,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 3 indicate tense (past vs. present vs. future), count (singular vs. plural), and gender (masculine vs. feminine). One-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of that word in the sorted english language. So let’s dive into our ﬁrst word vector and arguably the most simple, the one-hot vector: Represent every word as an R|V|×1 vector with all 0s and one 1 at the index of tha",
+            "text_sha256": "2d34c0a718ac89e30389fafa1fc9829a1af3b91d686987bf7898a25bcc27ecb4",
+            "retrieval_score": 0.1638197346640978
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Word2vec vector biểu diễn từ tinh chỉnh vector word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P007-01950",
+          "EXT-W2V-P003-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "91ae9a4f4270063d6e0a2fa8af709a982a2895fb2f6165353b3585092dbe7e73"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Đại lượng nào mà Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện o khi có c\",\"distractors\":[\"tần suất từ xuất hiện trong văn bản\",\"độ dài vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}",
+    "enriched_one_shot": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện\",\"distractors\":[\"tần suất từ\",\"độ dài vector\",\"tương đồng ngữ nghĩa\"]}",
+    "multi_candidate": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện của từ ngữ bên ngoài khi có từ trung tâm\",\"distractors\":[\"tần suất xuất hiện của từ trong văn bản\",\"độ dài của vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}",
+    "multi_accepted": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện của từ ngữ bên ngoài khi có từ trung tâm\",\"distractors\":[\"tần suất xuất hiện của từ trong văn bản\",\"độ dài của vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện của từ ngữ bên ngoài khi có từ trung tâm\",\"distractors\":[\"tần suất xuất hiện của từ trong văn bản\",\"độ dài của vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì theo nguồn, Word2vec tinh chỉnh vector biểu diễn từ để cực đại hóa xác suất xuất hiện của từ ngữ bên ngoài (o) khi có từ trung tâm (c). Các đáp án khác không liên quan trực tiếp đến mục tiêu của Word2vec.\"}",
+  "model_calls": 6
+}

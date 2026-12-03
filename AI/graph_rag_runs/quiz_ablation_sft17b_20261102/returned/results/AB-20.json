@@ -1,0 +1,49 @@
+{
+  "id": "AB-20",
+  "chunk_id": "KG-C05",
+  "batch_seconds": 139.35287225000002,
+  "arm_order": [
+    "text_graph_auto",
+    "graph_reviewed",
+    "text",
+    "graph_auto"
+  ],
+  "outputs": {
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Xác định địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"0x1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678\",\"distractors\":[\"0x1234567890123456789012345678901234567890123456789012",
+      "input_tokens": 441,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 412 (char 411)",
+      "prompt_sha256": "f6be297170db9eef2251099a05d75315fce4ed526248109a2035856c2e9ed88c",
+      "context_sha256": "951cb830bc2249c5e35e3c1d21959994b545ef38f634e4fc628aa37acec673db"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"0x1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\",\"distractors\":[\"0x10000000000000000000000000000000000000000000000000",
+      "input_tokens": 266,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 422 (char 421)",
+      "prompt_sha256": "4c2e39b4d214f50809e6dabd9d60d323c12c028c4cbf37dc8a3aedee93707461",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    },
+    "text": {
+      "raw": "{\"question\":\"Xác định địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này. \\n\\nTrang này là phần tử của chương trình con, có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\\nCó thể có nhiều bản hoạt động trong chương trình con. \\n\\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \\n\" , \"answer\":\"1000\", \"distractors\":[\"1001\", \"1002\", \"1003\"]}",
+      "input_tokens": 290,
+      "new_tokens": 236,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "14d74b15aec56e009f76dcb37a67bcf2cf741a9e1838bf77f4d7c05e49513ed4",
+      "context_sha256": "1ac8a86e20819cff272b6e0f6a0d7c6eb8ed17b4517fbc946782bd65d84fdecf"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"0x1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\",\"distractors\":[\"0x10000000000000000000000000000000000000000000000000",
+      "input_tokens": 266,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 422 (char 421)",
+      "prompt_sha256": "4c2e39b4d214f50809e6dabd9d60d323c12c028c4cbf37dc8a3aedee93707461",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    }
+  }
+}

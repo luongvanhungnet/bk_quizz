@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "archive_bytes": 422276,
+  "archive_sha256": "15abd9559f77218aac5b5115c01b6e16d16027a0f59214df638fbf0bf7d5508d",
+  "completion": {
+    "methods": {
+      "base": 10,
+      "self_refinement": 10,
+      "three_stage": 10,
+      "graphmaker": 10,
+      "multi_examiner": 10
+    },
+    "calls": 173,
+    "seconds": 3728.554898932999,
+    "token_caps": [
+      "multi_examiner-IT10-06-explorador",
+      "multi_examiner-IT10-01-explorador",
+      "self_refinement-IT10-07-critic2"
+    ]
+  }
+}

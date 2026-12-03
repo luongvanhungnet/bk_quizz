@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "lrs": [
+    2e-05,
+    5e-05
+  ],
+  "epochs": 2,
+  "batch": 2,
+  "accumulation": 4,
+  "rank": 16,
+  "alpha": 32,
+  "seed": 42,
+  "max_new_tokens": 384,
+  "selection": "manual source-based validation review; test after locked selection",
+  "dataset_sha256": "ce66d0154215b6365b0347d1721257e99bd28ef1a8047bd9f9d33bb02c6145e0",
+  "runtime_sha256": "17153e7c2e696a72a19ca42d99adf75289fecc64ad6476ebaef09bc9124953af",
+  "cpt_weights_loaded": false,
+  "recovery": true,
+  "legacy_generation_skipped": true
+}

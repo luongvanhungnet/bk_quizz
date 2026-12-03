@@ -1,0 +1,17 @@
+{
+  "parent_runtime_sha256": "d47878c86982c6deb7021ee5a52efaa7c58dcefcb8edf7c2da0f3c73f3c2f118",
+  "runtime_sha256": "27f37ba0b919917ba2256dcebee23886d183d1673fe15fa69b774501b701b1ae",
+  "dataset_manifest_sha256": "ce66d0154215b6365b0347d1721257e99bd28ef1a8047bd9f9d33bb02c6145e0",
+  "batch_size": 4,
+  "explicit_unicode_alphabet": true,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "cpt_weights_loaded": false,
+  "checkpoint_inference": "fresh base plus saved adapter; nonquantized modules use base fp16 on T4",
+  "max_new_tokens": 384,
+  "repetition_penalty": 1.05,
+  "do_sample": false,
+  "seed": 42,
+  "test_used_for_selection": false,
+  "reason": "Default nested JSON parser blocked valid Vietnamese token paths; corrected before test"
+}

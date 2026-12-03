@@ -1,0 +1,24 @@
+{
+  "id": "IT10-09",
+  "method": "base",
+  "task": {
+    "id": "IT10-09",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L4",
+    "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+  },
+  "raw": "{\"question\":\"Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?\",\"answer\":\"Cả hai thiết kế đều có mối quan hệ phụ thuộc có điều kiện giữa các biến được biểu diễn bằng các cạnh trong đồ thị.\",\"distractors\":[\"Cả hai thiết kế đều có prior tham số trên các biến ẩn.\",\"Cả hai thiết kế đều không có biến ẩn.\",\"Cả hai thiết kế đều là mô hình Bayes.\"],\"explanation\":\"Đúng vì cả hai thiết kế đều sử dụng các cạnh để biểu diễn mối quan hệ phụ thuộc có điều kiện giữa các biến, bất kể có biến ẩn hay không.\"}",
+  "quiz": {
+    "question": "Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?",
+    "answer": "Cả hai thiết kế đều có mối quan hệ phụ thuộc có điều kiện giữa các biến được biểu diễn bằng các cạnh trong đồ thị.",
+    "distractors": [
+      "Cả hai thiết kế đều có prior tham số trên các biến ẩn.",
+      "Cả hai thiết kế đều không có biến ẩn.",
+      "Cả hai thiết kế đều là mô hình Bayes."
+    ],
+    "explanation": "Đúng vì cả hai thiết kế đều sử dụng các cạnh để biểu diễn mối quan hệ phụ thuộc có điều kiện giữa các biến, bất kể có biến ẩn hay không."
+  },
+  "structural_valid": true,
+  "schema_retry": true
+}

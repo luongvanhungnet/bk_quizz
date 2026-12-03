@@ -1,0 +1,34 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "input_manifest_sha256": "2fd71ddfeeb1c36c436e559671f00d895be55fa391a46954ec60564edabb52dc",
+  "runtime_sha256": "79ef97047358826c8eb64c34f1a97ebdf4c198a7c78a1782d20b30f43017c781",
+  "verified_answer_supplied": true,
+  "seed_answers_reviewed_by": "Codex, not independent expert",
+  "reference_distractors_supplied": false,
+  "phases": [
+    "question",
+    "verification",
+    "distractors",
+    "final_check"
+  ],
+  "control": "joint one-call with same answer/source/goal",
+  "batch": 1,
+  "enable_thinking": false,
+  "do_sample": false,
+  "seed": 42,
+  "quantization": "NF4 double quant",
+  "compute_dtype": "float16",
+  "max_input_tokens": 4096,
+  "reused_test": true,
+  "missing_answer_host_gate": 6,
+  "serving_changed": false,
+  "stage_caps": {
+    "control_joint": 384,
+    "question": 160,
+    "verification": 384,
+    "distractors": 192,
+    "final_check": 256
+  },
+  "automatic_retries": 0
+}

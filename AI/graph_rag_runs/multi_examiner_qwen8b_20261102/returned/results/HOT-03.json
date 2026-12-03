@@ -1,0 +1,288 @@
+{
+  "id": "HOT-03",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Trong thiết kế quy trình suy luận Bayes, bước nào sau đây mô tả đúng thứ tự thực hiện?\",\"answer\":\"Có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Không có niềm tin trước dữ liệu, chỉ quan sát dữ liệu\",\"Chỉ quan sát dữ liệu rồi mới có niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\"]}",
+      "input_tokens": 362,
+      "new_tokens": 95,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.273861861999876,
+      "prompt_sha256": "c2900baf023ab7eeb4464e0a49b494c4df4842675f0601836c2a6b1a76b6b09c"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào sau đây mô tả đúng thứ tự các bước thực hiện?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin\",\"distractors\":[\"Chỉ quan sát dữ liệu rồi mới xác định niềm tin\",\"Chỉ xác định niềm tin trước dữ liệu mà không quan sát\",\"Không cần niềm tin trước dữ liệu, chỉ quan sát dữ liệu\"]}",
+      "input_tokens": 2133,
+      "new_tokens": 99,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 13.82858171199996,
+      "prompt_sha256": "1a2f111fe5e983b38f00e1ef1896ee9f6edf616c73612fbf4a2b3815f85d191c"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"quy trình suy luận Bayes\",\"niềm tin trước\",\"cập nhật niềm tin\",\"dữ liệu\",\"phương án\"],\"operation\":\"phân biệt\"}",
+      "input_tokens": 201,
+      "new_tokens": 38,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.276024343000017,
+      "prompt_sha256": "b68c45b25c1ee47b04d4f855502f290d1cb6e27dc775368504b57e5a84fb1084"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C01-R01\",\"KG-C01-R02\",\"KG-C01-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 2072,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 9.040264440999863,
+      "prompt_sha256": "289ed3db2c384b95a56010f2e238c38af9b6cc2800c9e18cd37016c4d6166a4f"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào diễn ra trước và bước nào diễn ra sau khi quan sát dữ liệu?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Quan sát dữ liệu trước, sau đó xác định niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\",\"Xác định niềm tin sau khi quan sát dữ liệu\"]}",
+      "input_tokens": 2230,
+      "new_tokens": 99,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 14.198675417000004,
+      "prompt_sha256": "f775313715bae66388d677212400ef711dc09366c25fd8a25e3cf5c664cde154"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án A đúng vì theo định nghĩa trong nguồn, quy trình suy luận Bayes bắt đầu với niềm tin trước (prior), sau đó quan sát dữ liệu và cập nhật niềm tin (posterior). Các đáp án khác không mô tả đầy đủ trình tự các bước trong quy trình suy luận Bayes.\"}",
+      "input_tokens": 707,
+      "new_tokens": 100,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 11.335393953999983,
+      "prompt_sha256": "a89016ce4f35c3e8f90d25c99417df7dbc77e25d7b2dde08fbd0e67d77d2423a"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.621216274270824
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.49026177754177364
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.33934934380113513
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.22851179127053348
+          }
+        ],
+        "bloom_search": {
+          "id": "create_proxy",
+          "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P011-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 11,
+            "text": "11 Thus, for a house with living area 890 square feet, we would se t the value of the corresponding feature xj to 3. We can then apply the Naive Bayes algorithm, and model p(xj|y) with a multinomial distribution, as described previously. When the original, continuous-valued attribu tes are not well- modeled by a multivariate normal distribution, discretizi ng the features and using Naive Bayes (instead of GDA) will often result in a better classiﬁer. 2.1 Laplace smoothing The Naive Bayes algorithm as we have described it will work fai rly well ",
+            "text_sha256": "3616b32b6ad24a41489a226b497a90c4d2080dd3c97cddd5472f565f4bc28b0e",
+            "retrieval_score": 0.08753691541313992
+          },
+          {
+            "id": "EXT-BAYES-P008-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 8,
+            "text": "8 almost always do better than GDA. For this reason, in practice logistic re- gression is used more often than GDA. (Some related considera tions about discriminative vs. generative models also apply for the Naiv e Bayes algorith- m that we discuss next, but the Naive Bayes algorithm is still c onsidered a very good, and is certainly also a very popular, classiﬁcati on algorithm.) 2 Naive Bayes In GDA, the feature vectors x were continuous, real-valued vectors. Let’s now talk about a diﬀerent learning algorithm in which the xj’s are discrete- v",
+            "text_sha256": "e03ec2a51b0a3e657e155b2da40c396127f26855f1746f071e25150e1d8b868f",
+            "retrieval_score": 0.07591646177977356
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Chọn một thiết kế quy trình suy luận Bayes trong bốn phương án: phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin. Câu hỏi cần mô tả đủ các bước để phân biệt phương án. Đây là chọn thiết kế có sẵn (create_proxy), không phải yêu cầu người học tự sáng tạo. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R03",
+          "KG-C01-R02",
+          "KG-C01-R04",
+          "KG-C01-R01"
+        ],
+        "bloom_id": "create_proxy",
+        "domain_ids": [
+          "EXT-BAYES-P011-00000",
+          "EXT-BAYES-P008-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "5f0aa3722bd3288e9310925f6ce57bdefac20d8c8818a4a22d3631ee88873198"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.41286708927902716
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.1992841587073512
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.18599016531241183
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.11451862881598056
+          }
+        ],
+        "bloom_search": {
+          "id": "create_proxy",
+          "operation": "MCQ chỉ chọn một thiết kế được cung cấp. Đưa tiêu chí/ràng buộc và bốn phương án thiết kế cụ thể. Không gán kết quả này là chứng minh Bloom Create thực sự.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P011-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 11,
+            "text": "11 Thus, for a house with living area 890 square feet, we would se t the value of the corresponding feature xj to 3. We can then apply the Naive Bayes algorithm, and model p(xj|y) with a multinomial distribution, as described previously. When the original, continuous-valued attribu tes are not well- modeled by a multivariate normal distribution, discretizi ng the features and using Naive Bayes (instead of GDA) will often result in a better classiﬁer. 2.1 Laplace smoothing The Naive Bayes algorithm as we have described it will work fai rly well ",
+            "text_sha256": "3616b32b6ad24a41489a226b497a90c4d2080dd3c97cddd5472f565f4bc28b0e",
+            "retrieval_score": 0.12290162835638417
+          },
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.12222864177474513
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "quy trình suy luận Bayes niềm tin trước cập nhật niềm tin dữ liệu phương án Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R03",
+          "KG-C01-R02",
+          "KG-C01-R04",
+          "KG-C01-R01"
+        ],
+        "bloom_id": "create_proxy",
+        "domain_ids": [
+          "EXT-BAYES-P011-00000",
+          "EXT-BAYES-P002-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "157e7ba9053fea13e7e89c5798a93eff0c1eef3423ae3c4918dbfe0e4a6e1cbe"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Trong thiết kế quy trình suy luận Bayes, bước nào sau đây mô tả đúng thứ tự thực hiện?\",\"answer\":\"Có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Không có niềm tin trước dữ liệu, chỉ quan sát dữ liệu\",\"Chỉ quan sát dữ liệu rồi mới có niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\"]}",
+    "enriched_one_shot": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào sau đây mô tả đúng thứ tự các bước thực hiện?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin\",\"distractors\":[\"Chỉ quan sát dữ liệu rồi mới xác định niềm tin\",\"Chỉ xác định niềm tin trước dữ liệu mà không quan sát\",\"Không cần niềm tin trước dữ liệu, chỉ quan sát dữ liệu\"]}",
+    "multi_candidate": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào diễn ra trước và bước nào diễn ra sau khi quan sát dữ liệu?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Quan sát dữ liệu trước, sau đó xác định niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\",\"Xác định niềm tin sau khi quan sát dữ liệu\"]}",
+    "multi_accepted": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào diễn ra trước và bước nào diễn ra sau khi quan sát dữ liệu?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Quan sát dữ liệu trước, sau đó xác định niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\",\"Xác định niềm tin sau khi quan sát dữ liệu\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào diễn ra trước và bước nào diễn ra sau khi quan sát dữ liệu?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Quan sát dữ liệu trước, sau đó xác định niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\",\"Xác định niềm tin sau khi quan sát dữ liệu\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án A đúng vì theo định nghĩa trong nguồn, quy trình suy luận Bayes bắt đầu với niềm tin trước (prior), sau đó quan sát dữ liệu và cập nhật niềm tin (posterior). Các đáp án khác không mô tả đầy đủ trình tự các bước trong quy trình suy luận Bayes.\"}",
+  "model_calls": 6
+}

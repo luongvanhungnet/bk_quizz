@@ -1,0 +1,98 @@
+[
+  {
+    "id": "AB-01",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu?\",\"answer\":\"P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm\",\"distractors\":[\"P(D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"P(D|θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến θ\",\"P(θ|D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của θ khi đã quan sát được tập dữ liệu D\"]}"
+  },
+  {
+    "id": "AB-02",
+    "raw": "{\"question\":\"Theo định lý Bayes, P(D|θ) là gì?\",\"answer\":\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ.\",\"distractors\":[\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\",\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\",\"P(D|θ) là xác suất quan sát được tập dữ liệu D khi biết trước biến θ. (đúng).\" ]}"
+  },
+  {
+    "id": "AB-03",
+    "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\"]}"
+  },
+  {
+    "id": "AB-04",
+    "raw": "{\"question\":\"Tính giá trị số của P(θ|D) cho một θ cụ thể trong bài toán trên trang này. Hãy chọn phương án đúng nhất. A. 0.15 B. 0.2 C. 0.3 D. 0.4 E. 0.5 F. 0.6 G. 0.7 H. 0.8 I. 0.9 J. 0.95 K. 0.99 L. 0.999 M. 0.9999 N. 0.99999 O. 0.999999 P. 0.9999999 Q. 0.99999999 R. 0.999999999 S. 0.9999999999 T. 0.99999999999 U. 0.999999999999 V. 0.9999999999999 W. 0.99999999999999 X. 0.999999999999999 Y. 0.9999999999999999 Z. 0.99999999999999999999999999999999999999999999999999999999999999999999999"
+  },
+  {
+    "id": "AB-05",
+    "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, mỗi đỉnh trong mô hình đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một biến quan sát được\",\"một biến ẩn\",\"một biến ngẫu nhiên\"]}"
+  },
+  {
+    "id": "AB-06",
+    "raw": "{\"question\":\"Theo mô hình PGM, màu trắng biểu thị điều gì?\",\"answer\":\"Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" ,\"distractors\":[\"Có thể là biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.\" , \"Có thể là biến quan sát được được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" , \"Có thể là biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" ]}"
+  },
+  {
+    "id": "AB-07",
+    "raw": "{\"question\":\"Một đồ thị có hướng có thể được biểu diễn như thế nào?\",\"answer\":\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"distractors\":[\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\",\"Cạnh có thể đi theo chiều bất kỳ, nhưng không có chu trình lặp lại.\"]}"
+  },
+  {
+    "id": "AB-08",
+    "raw": "{\"question\":\"Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này. \\n\\nA. 10 \\nB. 12 \\nC. 14 \\nD. 16 \\n\\nMột số người đã chọn các đáp án khác, nhưng không có thông tin chính xác về số lượng đỉnh trong mô hình PGM bệnh viện. \\n\\nVui lòng chọn một đáp án đúng nhất.\" , \"answer\":\"C\", \"distractors\":[\"A\", \"B\", \"D\"]}"
+  },
+  {
+    "id": "AB-09",
+    "raw": "{\"question\":\"Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" ,\"distractors\":[\"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" , \"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" , \"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" ]}"
+  },
+  {
+    "id": "AB-10",
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Theo đoạn văn, cách xác định tập từ thuộc ngữ cảnh của một từ là gì?\",\"answer\":\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh.\",\"distractors\":[\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh. (Sai)\",\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh. (Sai)\",\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh. (Sai)\"]}"
+  },
+  {
+    "id": "AB-11",
+    "raw": "{\"question\":\"Một từ có thể có nhiều ý nghĩa, nhưng trong trường hợp nào dưới đây, từ \"  \n\n\n\n\n\n\n\n  ,\n\n\n\n  \n\n\n\n\n\n\"answer\":\"  1.  2.  3.  4.  5.  6.  7.  8.  9.  10.  11.  12.  13.  14.  15.  16.  17.  18.  19.  20.  21.  22.  23.  24.  25.  26.  27.  28.  29.  30.  31.  32.  33.  34.  35.  36.  37.  38.  39.  40.  41.  42.  43.  44.  45.  46.  47.  48.  49.  50.  51.  52.  53.  54.  55.  56.  57.  58.  59.  60.  61.  62. \"\n\n  \n\n\n\n\n\n\n\n,  \n\n\n\n\n\n\n\n\n \"distractors\":[\"  1.  2.  3.  4.  5.  6.  7.  8."
+  },
+  {
+    "id": "AB-12",
+    "raw": "{\"question\":\"Xác định chính xác số từ của cửa sổ ngữ cảnh được chọn trong ví dụ trên trang này.\\n\\nA. 1\\nB. 2\\nC. 3\\nD. 4\\nE. 5\\nF. 6\\nG. 7\\nH. 8\\nI. 9\\nJ. 10\\nK. 11\\nL. 12\\nM. 13\\nN. 14\\nO. 15\\nP. 16\\nQ. 17\\nR. 18\\nS. 19\\nT. 20\\nU. 21\\nV. 22\\nW. 23\\nX. 24\\nY. 25\\nZ. 26\\nA. 27\\nB. 28\\nC. 29\\nD. 30\\nE. 31\\nF. 32\\nG. 33\\nH. 34\\nI. 35\\nJ. 36\\nK. 37\\nL. 38\\nM. 39\\nN. 40\\nO. 41\\nP. 42\\nQ. 43\\nR. 44\\nS. 45\\nT. 46\\nU. 47\\nV. 48\\nW. 49\\nX. 50\\nY. 51\\nZ. 52\\nA. 53\\nB. 54\\nC. 55\\nD. 56\\nE. 57\\nF. 58\\nG. 59\\nH. 60\\nI. 61\\n"
+  },
+  {
+    "id": "AB-13",
+    "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. văn bản\\nB. số\\nC. từ\\nD. từ vựng\\nE. từ ngữ\\nF. từ vựng\\nG. từ ngữ\\nH. từ vựng\\nI. từ ngữ\\nJ. từ vựng\\nK. từ ngữ\\nL. từ vựng\\nM. từ ngữ\\nN. từ vựng\\nO. từ ngữ\\nP. từ vựng\\nQ. từ ngữ\\nR. từ vựng\\nS. từ ngữ\\nT. từ vựng\\nU. từ ngữ\\nV. từ vựng\\nW. từ ngữ\\nX. từ vựng\\nY. từ ngữ\\nZ. từ vựng\\nA. văn bản\\nB. số\\nC. từ\\nD. từ vựng\\nE. từ ngữ\\nF. từ vựng\\nG. từ ngữ\\nH. từ vựng\\nI. từ ngữ\\nJ. từ vựng\\nK. từ ngữ\\nL. từ vựng\\nM. từ ngữ\\nN. từ vựng\\nO. từ ngữ\\nP. từ vựng\\nQ. từ ngữ\\nR. từ vựng\\nS. từ ngữ\\nT. từ vựng\\nU. từ ngữ\\nV. từ vựng\\nW. từ ngữ\\nX. từ vựng\\nY. từ ngữ\\nZ. từ vựng\\nA.\",\"answer\":\"A\",\"distractors\":[\"B\",\"C\",\"D\"]}\n\n  \n  \r\n\n  "
+  },
+  {
+    "id": "AB-14",
+    "raw": "{\"question\":\"Một số người dùng đã chọn một từ trong danh sách để thay thế từ khác. Tuy nhiên, họ không thể làm điều này vì từ đó được chọn là từ chính xác. Điều gì xảy ra với từ đó?\" , \"answer\":\"Từ đó sẽ bị loại bỏ khỏi danh sách.\" , \"distractors\":[\"Từ đó sẽ bị giữ lại trong danh sách.\" , \"Từ đó sẽ bị thay đổi.\" , \"Từ đó sẽ bị ghi chú.\" ]}"
+  },
+  {
+    "id": "AB-15",
+    "raw": "{\"question\":\"Dựa vào thông tin trên, hãy chọn phương án đúng nhất về cách biểu diễn của từ trong tập từ vựng cố định của Word2vec. \\n\\nA. Tạo ra một tập lớn nhiều văn bản.\\nB. Sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.\\nC. Tạo ra một tập nhỏ nhiều văn bản.\\nD. Sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.\\nE. Câu hỏi không có đáp án đúng.\\nF. Câu hỏi không có đáp án đúng.\\nG. Câu hỏi không có đáp án đúng.\\nH. Câu hỏi không có đáp án đúng.\" , \"answer\":\"B\", \"distractors\":[\"A\", \"C\", \"D\"]}"
+  },
+  {
+    "id": "AB-16",
+    "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\\n\\nA. 1\\nB. 3\\nC. 5\\nD. 10\\nE. 15\\nF. 20\\nG. 25\\nH. 30\\nI. 40\\nJ. 50\\nK. 60\\nL. 70\\nM. 80\\nN. 90\\nO. 100\\nP. 110\\nQ. 120\\nR. 130\\nS. 140\\nT. 150\\nU. 160\\nV. 170\\nW. 180\\nX. 190\\nY. 200\\nZ. 210\\nA. 220\\nB. 230\\nC. 240\\nD. 250\\nE. 260\\nF. 270\\nG. 280\\nH. 290\\nI. 300\\nJ. 310\\nK. 320\\nL. 330\\nM. 340\\nN. 350\\nO. 360\\nP. 370\\nQ. 380\\nR. 390\\nS. 400\\nT. 410\\nU. 420\\nV. 430\\nW. 440\\nX. 450\\nY. 460\\nZ. 470\\nA. 480\\nB. 49"
+  },
+  {
+    "id": "AB-17",
+    "raw": "{\"question\":\"Theo tài liệu, thời điểm cấp phát bản hoạt động của một chương trình con là gì?\",\"answer\":\"Khi chương trình con được gọi.\",\"distractors\":[\"Khi chương trình con được gọi. (đúng)\",\"Khi chương trình con được gọi. (đúng)\",\"Khi chương trình con được gọi. (đúng)\"]}"
+  },
+  {
+    "id": "AB-18",
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}"
+  },
+  {
+    "id": "AB-19",
+    "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động theo trang này không?\",\"answer\":\"Không, vì mỗi chương trình con có một bản hoạt động duy nhất.\",\"distractors\":[\"Có, vì mỗi chương trình con có thể có nhiều bản hoạt động theo trang này.\" ,\"Không, vì mỗi chương trình con có một bản hoạt động duy nhất.\" ,\"Có, vì mỗi chương trình con có thể có nhiều bản hoạt động theo trang này.\"]}"
+  },
+  {
+    "id": "AB-20",
+    "raw": "{\"question\":\"Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"0x1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\",\"distractors\":[\"0x10000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "AB-21",
+    "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ.\" , \"answer\":\"Giá trị trả về\", \"distractors\":[\"Lệnh tiếp theo\", \"Biến phi cục bộ\", \"Ngữ cảnh\"]}"
+  },
+  {
+    "id": "AB-22",
+    "raw": "{\"question\":\"Phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"answer\":\"Dưới đây là các bước để phân biệt nhiệm vụ hồi phục ngữ cảnh của DL với nhiệm vụ tìm lệnh tiếp theo của RA.\",\"distractors\": [\"Câu hỏi không liên quan đến nội dung được cung cấp.\" , \"Câu hỏi không liên quan đến nội dung được cung cấp.\" , \"Câu hỏi không liên quan đến nội dung được cung cấp.\"]}"
+  },
+  {
+    "id": "AB-23",
+    "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập.\\n\\nA. Biến phi cục bộ\\nB. Biến cục bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. Biến toàn bộ\\nK. Biến toàn bộ\\nL. Biến toàn bộ\\nM. Biến toàn bộ\\nN. Biến toàn bộ\\nO. Biến toàn bộ\\nP. Biến toàn bộ\\nQ. Biến toàn bộ\\nR. Biến toàn bộ\\nS. Biến toàn bộ\\nT. Biến toàn bộ\\nU. Biến toàn bộ\\nV. Biến toàn bộ\\nW. Biến toàn bộ\\nX. Biến toàn bộ\\nY. Biến toàn bộ\\nZ. Biến toàn bộ\\nA. Biến toàn bộ\\nB. Biến toàn bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. \",\"answer\":\"A. Biến phi cục bộ\\nB. Biến cục bộ\\nC. Biến toàn bộ\\nD. Biến toàn bộ\\nE. Biến toàn bộ\\nF. Biến toàn bộ\\nG. Biến toàn bộ\\nH. Biến toàn bộ\\nI. Biến toàn bộ\\nJ. Biến toàn bộ\\nK. Biến toàn bộ\\nL. Biến toàn bộ\\nM. Biến toàn bộ\\nN. Biến toàn bộ\\nO. Biến toàn bộ\\nP. Biến toàn bộ\\nQ. Bi"
+  },
+  {
+    "id": "AB-24",
+    "raw": "{\"question\":\"Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.\" ,\"answer\":\"100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\" , \"distractors\":[\"100000000000000000000000000000000000000000000"
+  }
+]

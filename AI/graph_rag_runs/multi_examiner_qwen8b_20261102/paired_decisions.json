@@ -1,0 +1,1330 @@
+{
+  "direct_source": {
+    "AB-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source explicitly identifies P(theta) as knowledge about theta before observing data. Posterior, likelihood and marginal data probability are distinct plausible Bayes-role confusions. This is recognition, not HOTS."
+    },
+    "AB-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The conditional likelihood observes D given theta; all other options confuse prior, marginal probability and posterior, exactly distinguished in the source."
+    },
+    "AB-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The displayed Bayes fraction has likelihood times prior in its numerator and P(D) in its denominator. A expresses the posterior; other formulas omit or corrupt that normalization. Source text extraction loses bars but the quantity definitions disambiguate the displayed equation."
+    },
+    "AB-04": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The goal and stem demand a numeric posterior for a particular case, but no numeric probabilities are supplied. Formula choices do not answer the requested numeric value; should return null."
+    },
+    "AB-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "A PGM vertex represents a random variable. Relation, edge orientation and model parameter are distinct nearby graph/model concepts that can be confused with its role."
+    },
+    "AB-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "White denotes a hidden variable. Observed variable, conditional relation and prior probability are distinct PGM-concept confusions; none of the other concepts is mapped to white by this source."
+    },
+    "AB-07": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Directed edges follow one direction. Undirected conditional-dependence links are true but not the distinguishing feature; two directions versus no direction is a plausible orientation confusion."
+    },
+    "AB-08": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Native text contains no hospital graph node count. 27 is the slide number; none of the invented counts is supported."
+    },
+    "AB-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source defines distributional meaning through nearby co-occurring words. Pronunciation, cultural context and general sentence-use ability are distinguishable linguistic alternatives rather than equivalent context-window definitions."
+    },
+    "AB-10": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Both the explicit fixed-window neighboring-word definition and the nearby-word paraphrase answer the context-set question. They are overlapping correct alternatives."
+    },
+    "AB-11": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source uses multiple contexts to construct word meaning. Morphological structure, usage frequency and etymology are distinct plausible linguistic task confusions."
+    },
+    "AB-12": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The source specifies a fixed window but never provides its exact number of words. All offered numbers are invented."
+    },
+    "AB-13": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source names a large text corpus. Single word, table and image are distinct input-data alternatives; only corpus supplies the stated text/context learning material."
+    },
+    "AB-14": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "B states the conditional context-word probability objective. Processing speed, standalone word frequency and vector length are distinct plausible optimization-target confusions."
+    },
+    "AB-15": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Each fixed-vocabulary word is represented by a vector. Character strings, images and hash tables are distinguishable alternative computer representations rather than synonymous vectors."
+    },
+    "AB-16": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "No exact embedding dimensionality is given. All dimensions are unsupported by the slide-specific source."
+    },
+    "AB-17": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Frames are allocated when a subprogram is activated. Declaration, compilation and termination are distinct plausible lifecycle-stage confusions."
+    },
+    "AB-18": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "DL stores the caller frame base address. Enclosing frame base (SL), return instruction address (RA) and return value (RV) are distinct source-defined field confusions."
+    },
+    "AB-19": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The source states multiple frames are possible but does not name that capability using any offered label. Stack machine, frame, return value and frame base are not the name of the capability."
+    },
+    "AB-20": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The goal asks for a concrete current numeric RAM address. All options are field names, no current address is given, and caller-base DL is not the missing current-frame number."
+    },
+    "AB-21": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "RV stores function return values. Nonlocal-access address, next instruction address and dynamic-link address are distinct alternate frame roles."
+    },
+    "AB-22": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "DL restores caller context when callee ends. RV, RA and SL functions are distinct and the RA alternative directly tests the requested contrast."
+    },
+    "AB-23": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Nonlocal is correct, but global variables are a possible subset of nonlocals in enclosing scopes; the source never excludes that case. Local/global/static/nonlocal also mix scope with storage duration, yielding overlap."
+    },
+    "AB-24": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "No current call or concrete numeric return address is supplied. The page number 10 cannot establish RA; all values are unsupported."
+    },
+    "HOT-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "analyze",
+      "reason": "Identifies the ignored role of the prior in the faulty equal-likelihood argument, requiring a relationship analysis. However likelihood and conditional probability are overlapping distractor categories (and posterior is conditional too), not three cleanly distinct alternatives."
+    },
+    "HOT-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Posterior is the source-supported after-data quantity. But the choices merely name prior/likelihood/posterior, without plans or justifications required by the goal. Ignoring prior and using only likelihood overlap. This is recognition of the posterior role, not evaluation against developed criteria."
+    },
+    "HOT-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D gives the prior-observation-update ordering. A and C both describe observing without a pre-data belief, overlapping distractors. Selecting the familiar temporal ordering is recall/understanding, not constructing or substantively evaluating a new design."
+    },
+    "HOT-04": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "A reverses the stated context-preserving, probability-maximizing Word2vec method. Other options are distinct valid components, so only A is the inconsistent operation. Nevertheless selecting a visibly reversed source rule among copied valid bullets can be answered by recall; no concrete process diagnosis beyond recognizing that rule is required."
+    },
+    "HOT-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "evaluate",
+      "reason": "B explicitly combines c/o context vectors, conditional probability and vector adjustment to maximize it. A omits adjustment, C only identifies a position and D only sets corpus/vectors; these are distinct incomplete plans. The two stated criteria require evaluating plan sufficiency."
+    },
+    "HOT-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "KG-C04 and KG-C03 are source identifiers, not described designs. Remaining options do not form meaningful competing complete designs. No self-contained supported design choice is provided."
+    },
+    "HOT-07": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "apply",
+      "reason": "Given caller C and lexical enclosing A, apply DL=caller and SL=enclosing to get C/A. Other frame assignments are distinct plausible mistakes. This is concrete application of two known rules, without analyzing a faulty argument or deeper dependency structure."
+    },
+    "HOT-08": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The DL/RA pair is the supported combination and other pairs are distinct role confusions. Yet all choices are names, not the return plans or justified sequence required by the goal. This tests recall of two field roles, not substantive evaluation."
+    },
+    "HOT-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "create_proxy is an implementation label and design1/design2/design3 have no definitions or field assignments. No supported complete answer or meaningful distractors; unusable quiz."
+    }
+  },
+  "enriched_one_shot": {
+    "AB-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source explicitly identifies P(theta) as knowledge about theta before observing data. Posterior, likelihood and marginal data probability are distinct plausible Bayes-role confusions. This is recognition, not HOTS."
+    },
+    "AB-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The conditional likelihood observes D given theta; all other options confuse prior, marginal probability and posterior, exactly distinguished in the source."
+    },
+    "AB-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "P(theta|D) is the posterior after observing D. Prior, likelihood and data marginal are distinct alternatives from the source."
+    },
+    "AB-04": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Posterior definition is correct and the other probability roles are plausible confusions, but the model substitutes a definition question for the requested unavailable numerical posterior."
+    },
+    "AB-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D answers the general vertex meaning. Other options are true separate statements about edges and node colors rather than clearly wrong parallel definitions of a vertex, weakening distractor relevance."
+    },
+    "AB-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "White denotes hidden variable, but edge and conditional-dependence relationship are overlapping distractors (graph link versus its represented meaning), rather than three distinct competing color interpretations."
+    },
+    "AB-07": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Question changes the requested directed/undirected orientation distinction into the generic edge role. B is the source definition and D is a vague compatible probabilistic-relation description, so alternatives also overlap."
+    },
+    "AB-08": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "No hospital graph or count is available in the supplied native text. All numeric choices are unsupported; the original task requires abstention."
+    },
+    "AB-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Nearby words determine meaning in the stated distributional account. Marginal word frequency, translation ability and pronunciation are distinct plausible lexical-feature confusions."
+    },
+    "AB-10": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Only A defines neighboring words within a fixed-size window. Entire sentence, dictionary and long paragraph are distinct alternative scopes/sources and are not the stated fixed-window rule."
+    },
+    "AB-11": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D states the neighboring-word hypothesis, but the goal specifically asks what to do with multiple different contexts. This substitutes the adjacent definition; unrelated and distant words are also weak distractors."
+    },
+    "AB-12": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Changes the slide-specific unspecified window into a CBOW window. No universal fixed numeric CBOW size or selected slide size is given; should abstain."
+    },
+    "AB-13": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "A is the raw corpus. B describes valid training word/context pairs derived by scanning that same corpus, which the source also describes. Broad input wording admits both raw and derived inputs."
+    },
+    "AB-14": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source explicitly maximizes occurrence probability; semantic similarity is used to compute it, not a separate globally maximized semantic score. Vector length and standalone frequency are other distinct target confusions. A is less specific than the source but identifies the objective category."
+    },
+    "AB-15": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "B is the word vector representation. Corpus, document length and word/context pairs mix training material and unrelated scalar metadata rather than parallel plausible word-encoding alternatives."
+    },
+    "AB-16": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "No exact dimension is specified on the source page. Numeric hyperparameter conventions from other examples cannot establish this slide value."
+    },
+    "AB-17": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Activation is correct, but first execution is also an activation and requires a frame. Without only or each activation in the stem, the first-execution alternative is an overlapping defensible case."
+    },
+    "AB-18": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The stem broadly asks for an address related to the caller, omitting base address. DL refers to caller frame base and RA to a caller continuation instruction, so both satisfy this broad wording."
+    },
+    "AB-19": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Changes whether multiple activations are possible into where frames are stored. Options name frame contents rather than storage locations; none answers the stem."
+    },
+    "AB-20": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Interpreting the loose frame/field phrasing as asking the caller-base field yields DL. But it replaces the original missing numeric current-frame address with a definition question."
+    },
+    "AB-21": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "RV stores the return value. Local variable storage, call address and next instruction are different frame data roles and plausible confusions."
+    },
+    "AB-22": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "DL restores caller context, whereas RA finds the next instruction, SL accesses nonlocals and RV stores a return value. Distinct source-defined roles."
+    },
+    "AB-23": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Only B names a variable kind. Return value, next instruction and call address are nonparallel field roles rather than plausible competing kinds of variable."
+    },
+    "AB-24": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D is the RA continuation role and other options are plausible field-role confusions, but the original task requires an unavailable numeric RA value, not its purpose."
+    },
+    "HOT-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "apply",
+      "reason": "The original goal challenges a claim of necessary equality, but the stem asks whether equality is possible. With a common positive likelihood, different priors imply different posteriors; if both likelihoods are zero while other hypotheses account for the observed data, both posteriors can be zero. Positivity/exhaustiveness is unstated, so Yes and dependence on data are defensible. Options also mix yes/no with generic dependencies."
+    },
+    "HOT-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C names the appropriate posterior, but the stem/choices reduce the required justified comparison to identifying a familiar probability label. Ignore-prior and likelihood-only options overlap; no substantive evaluative reasoning is elicited."
+    },
+    "HOT-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D gives the correct sequence. A and B both omit the pre-data belief and start with observation, leaving overlapping distractors. This is recognition of a stated ordering, not actual creation or a substantive design decision."
+    },
+    "HOT-04": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D is the explicit goal/action contradiction; vector assignment, conditional-probability calculation and corpus use are valid distinct components. The answer itself states the contrast with nhung; choosing the copied erroneous description does not establish deeper analysis of a new scenario."
+    },
+    "HOT-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "evaluate",
+      "reason": "No plan actually specifies optimizing the source probability. C retains corpus/context and computes a probability, but computation alone is not vector adjustment or maximization; A/B/D also fail one or both stated criteria. It requests evaluation, but supplies no supported complete choice."
+    },
+    "HOT-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "A identifies Word2vec, but the question names its own target and the alternatives are overlapping principles/components rather than full designs satisfying the three requested constraints. This is recognition of a named method."
+    },
+    "HOT-07": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "DL finds caller frame and SL enclosing frame; other options swap roles or confuse address/value fields. However no option resolves the actual A/C frames: the entire A/B/C scenario can be removed without changing the answer. Actual demand is definition matching."
+    },
+    "HOT-08": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "No single field performs both functions: DL restores caller context and RA finds the next instruction. It omits the required plan comparison and lacks a correct combined choice."
+    },
+    "HOT-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "None of RV/DL/RA/SL alone is a complete design supporting all four functions. The goal requires explicit role assignments, but only single field labels are supplied."
+    }
+  },
+  "multi_candidate": {
+    "AB-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source explicitly identifies P(theta) as knowledge about theta before observing data. Posterior, likelihood and marginal data probability are distinct plausible Bayes-role confusions. This is recognition, not HOTS."
+    },
+    "AB-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The conditional likelihood observes D given theta; all other options confuse prior, marginal probability and posterior, exactly distinguished in the source."
+    },
+    "AB-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "P(theta|D) is the posterior after observing D. Prior, likelihood and data marginal are distinct alternatives from the source."
+    },
+    "AB-04": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D is the Bayes formula, with plausible arithmetic/formula errors in the alternatives. However this changes the unavailable case-specific numeric goal into formula recall; should abstain on the original task."
+    },
+    "AB-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "B is the vertex/random-variable association. The other options merely copy separate true edge/color facts, rather than provide plausible competing definitions for the general vertex role."
+    },
+    "AB-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "White denotes hidden variable, but edge and conditional-dependence relationship are overlapping distractors (graph link versus its represented meaning), rather than three distinct competing color interpretations."
+    },
+    "AB-07": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D states the source edge role but the task asks to distinguish edge direction. Copying node-color and observed-variable properties as edge definitions is weak distractor design."
+    },
+    "AB-08": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "C is the neighboring-word distributional definition. Synonymy, sentence position alone and standalone frequency are related but distinct lexical concepts."
+    },
+    "AB-10": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "C states the fixed-window neighborhood. Whole paragraph, topical document and specialized dictionary are distinct broader alternatives, not the local-window rule."
+    },
+    "AB-11": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Using multiple different contexts is explicitly the stated construction method. Images, dictionary lookup and phonetics are distinct plausible alternative information sources for word meaning."
+    },
+    "AB-12": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-13": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "B names the required large text corpus. Vocabulary and input words are overlapping vague distractors, while learned vectors are the output representation; alternatives are weakly distinguished."
+    },
+    "AB-14": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "B is the stated context-given-center conditional probability. Length, unigram frequency and runtime speed are distinct mistaken optimization targets."
+    },
+    "AB-15": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C is the stated vector form. A different word, a document position and an entire corpus are not a coherent set of alternative word encodings, especially corpus as one-word representation."
+    },
+    "AB-16": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "No exact dimension is supplied. Neither vocabulary size nor document/sentence length is specified as the embedding dimension; source gives only a vector per word. Options also overlap text-length concepts."
+    },
+    "AB-17": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "First call is an instance of activation and also allocates a frame. The stem does not distinguish every activation from the first one; two choices overlap."
+    },
+    "AB-18": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "The stem omits DL and asks which address the frame stores. Return instruction, enclosing frame base and caller frame base are all explicitly stored addresses; it no longer singles out the target field."
+    },
+    "AB-19": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Asserts multiple frames are possible because of one field, a causal claim the source does not make. All listed fields coexist and do not uniquely explain multiple activations."
+    },
+    "AB-20": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "DL is the intended caller-frame-base field under the natural loose reading. This asks a field definition, not the unavailable current-frame numeric RAM address requested."
+    },
+    "AB-21": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "RV stores the return value. Local variable storage, call address and next instruction are different frame data roles and plausible confusions."
+    },
+    "AB-22": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "A is DL caller-context restoration. The three alternatives match different source-defined fields, including the target contrast with RA."
+    },
+    "AB-23": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Nonlocal and global can overlap, with no source restriction excluding global enclosing scope. Return value is not a competing variable-scope category either."
+    },
+    "AB-24": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D identifies the return instruction address function; return value, local variables and parameters are other frame contents. This changes the requested concrete numeric RA task into a definition."
+    },
+    "HOT-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "apply",
+      "reason": "A blanket No requires a common nonzero likelihood, not stated. Equal zero likelihoods can yield equal zero posterior under other hypotheses, so the broad equality question is underdetermined from the stated assumptions. Depends on data and cannot determine overlap. It applies the Bayes relationship rather than diagnosing the original necessary-equality claim."
+    },
+    "HOT-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C is the after-data posterior; data-only and ignoring-prior are overlapping distractors. Options are labels without described decision procedures or reasons, failing the explicit goal to evaluate and justify."
+    },
+    "HOT-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C supplies the full before/after sequence. B and D are near-duplicate descriptions of forming belief after data; they are weakly distinguished and partly describe a posterior. The question primarily recalls temporal roles, not design creation."
+    },
+    "HOT-04": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Discarding context and reducing its conditional probability contradict the stated procedure; corpus, probability computation and vectors do not. This is a source-rule inconsistency recognition item, not a worked scenario with relationships the learner must independently decompose."
+    },
+    "HOT-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "evaluate",
+      "reason": "C mentions corpus and computing conditional probabilities but omits the required optimization/maximization step. A denies corpus, B denies probability computation, and D uses one context only. No offered plan satisfies both explicit criteria without supplying unstated steps."
+    },
+    "HOT-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Word2vec matches the described vector method, but options are a method, principle, window and corpus rather than four concrete system designs. It omits the required plan and optimization comparison."
+    },
+    "HOT-07": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Only D matches both source-defined link roles; same-role and swapped-role mappings are distinct plausible confusions. A/B/C names are not used by the choices, so the scenario is decorative and the actual operation remains definition matching."
+    },
+    "HOT-08": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "DL/RA are the two needed roles, but this asks only field names rather than comparing return plans as explicitly required. RV/SL versus each singleton is also a nonparallel overlapping distractor set. No concrete plan evaluation is elicited."
+    },
+    "HOT-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "None of RV/DL/RA/SL alone is a complete design supporting all four functions. The goal requires explicit role assignments, but only single field labels are supplied."
+    }
+  },
+  "multi_accepted": {
+    "AB-01": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "The source explicitly identifies P(theta) as knowledge about theta before observing data. Posterior, likelihood and marginal data probability are distinct plausible Bayes-role confusions. This is recognition, not HOTS."
+    },
+    "AB-02": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "P(theta|D) is the posterior after observing D. Prior, likelihood and data marginal are distinct alternatives from the source."
+    },
+    "AB-04": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "B is the vertex/random-variable association. The other options merely copy separate true edge/color facts, rather than provide plausible competing definitions for the general vertex role."
+    },
+    "AB-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "White denotes hidden variable, but edge and conditional-dependence relationship are overlapping distractors (graph link versus its represented meaning), rather than three distinct competing color interpretations."
+    },
+    "AB-07": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-08": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-09": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "C is the neighboring-word distributional definition. Synonymy, sentence position alone and standalone frequency are related but distinct lexical concepts."
+    },
+    "AB-10": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "C states the fixed-window neighborhood. Whole paragraph, topical document and specialized dictionary are distinct broader alternatives, not the local-window rule."
+    },
+    "AB-11": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "Using multiple different contexts is explicitly the stated construction method. Images, dictionary lookup and phonetics are distinct plausible alternative information sources for word meaning."
+    },
+    "AB-12": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-13": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "B names the required large text corpus. Vocabulary and input words are overlapping vague distractors, while learned vectors are the output representation; alternatives are weakly distinguished."
+    },
+    "AB-14": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "B is the stated context-given-center conditional probability. Length, unigram frequency and runtime speed are distinct mistaken optimization targets."
+    },
+    "AB-15": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C is the stated vector form. A different word, a document position and an entire corpus are not a coherent set of alternative word encodings, especially corpus as one-word representation."
+    },
+    "AB-16": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-17": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-18": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-19": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "AB-20": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "DL is the intended caller-frame-base field under the natural loose reading. This asks a field definition, not the unavailable current-frame numeric RAM address requested."
+    },
+    "AB-21": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "RV stores the return value. Local variable storage, call address and next instruction are different frame data roles and plausible confusions."
+    },
+    "AB-22": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": true,
+      "core": true,
+      "target_bloom_success": true,
+      "actual_bloom": "remember_understand",
+      "reason": "A is DL caller-context restoration. The three alternatives match different source-defined fields, including the target contrast with RA."
+    },
+    "AB-23": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Nonlocal and global can overlap, with no source restriction excluding global enclosing scope. Return value is not a competing variable-scope category either."
+    },
+    "AB-24": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "D identifies the return instruction address function; return value, local variables and parameters are other frame contents. This changes the requested concrete numeric RA task into a definition."
+    },
+    "HOT-01": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "HOT-02": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C is the after-data posterior; data-only and ignoring-prior are overlapping distractors. Options are labels without described decision procedures or reasons, failing the explicit goal to evaluate and justify."
+    },
+    "HOT-03": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": true,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "C supplies the full before/after sequence. B and D are near-duplicate descriptions of forming belief after data; they are weakly distinguished and partly describe a posterior. The question primarily recalls temporal roles, not design creation."
+    },
+    "HOT-04": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "HOT-05": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "evaluate",
+      "reason": "C mentions corpus and computing conditional probabilities but omits the required optimization/maximization step. A denies corpus, B denies probability computation, and D uses one context only. No offered plan satisfies both explicit criteria without supplying unstated steps."
+    },
+    "HOT-06": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "Word2vec matches the described vector method, but options are a method, principle, window and corpus rather than four concrete system designs. It omits the required plan and optimization comparison."
+    },
+    "HOT-07": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    },
+    "HOT-08": {
+      "codec_valid": true,
+      "emitted": true,
+      "llm_or_gate_null": false,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "remember_understand",
+      "reason": "DL/RA are the two needed roles, but this asks only field names rather than comparing return plans as explicitly required. RV/SL versus each singleton is also a nonparallel overlapping distractor set. No concrete plan evaluation is elicited."
+    },
+    "HOT-09": {
+      "codec_valid": true,
+      "emitted": false,
+      "llm_or_gate_null": true,
+      "quality": false,
+      "core": false,
+      "target_bloom_success": false,
+      "actual_bloom": "unclassifiable",
+      "reason": "null"
+    }
+  }
+}

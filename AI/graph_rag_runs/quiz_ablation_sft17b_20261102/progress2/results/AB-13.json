@@ -1,0 +1,49 @@
+{
+  "id": "AB-13",
+  "chunk_id": "KG-C04",
+  "batch_seconds": 110.93341179899994,
+  "arm_order": [
+    "text",
+    "graph_auto",
+    "graph_reviewed",
+    "text_graph_auto"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. Ví dụ về từ\\nB. Dữ liệu từ văn bản\\nC. Dữ liệu từ bảng\\nD. Dữ liệu từ hình ảnh\\nE. Dữ liệu từ video\\nF. Dữ liệu từ âm thanh\\nG. Dữ liệu từ file\\nH. Dữ liệu từ máy tính\\nI. Dữ liệu từ mạng xã hội\\nJ. Dữ liệu từ website\\nK. Dữ liệu từ khoa học\\nL. Dữ liệu từ công nghệ\\nM. Dữ liệu từ thời gian\\nN. Dữ liệu từ không gian\\nO. Dữ liệu từ cảm xúc\\nP. Dữ liệu từ ngôn ngữ\\nQ. Dữ liệu từ văn bản\\nR. Dữ liệu từ hệ thống\\nS. Dữ liệu từ người dùng\\nT. Dữ liệu từ thiết bị\\nU. Dữ liệu từ bộ nhớ\\nV. Dữ liệu từ hệ thống\\nW. Dữ liệu từ hệ thống\\nX. Dữ liệu từ hệ số\"\n\n    ,\"answer\":\"Q\"\n\n    ,\"distractors\": [\"A\", \"B\", \"C\"]}",
+      "input_tokens": 291,
+      "new_tokens": 263,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "e4b63fa42abec0268ce08b4caf33aaa5d59af249c8ccf744504263e92e9dec1d",
+      "context_sha256": "39f9791dfc0b7fa27af4957111267198bacb9fe5a501a367250ca1a5229faa03"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. Xác suất\\nB. Tập lớn nhiều văn bản\\nC. Từ trong tập từvựng cốđịnh\\nD. Véctơ biểu diễn\\nE. Tất cả đều đúng\\nF. Không có đáp án đúng\\nG. Câu hỏi không đúng\\nH. Không có đáp án đúng\\nI. Không có đáp án đúng\\nJ. Không có đáp án đúng\\nK. Không có đáp án đúng\\nL. Không có đáp án đúng\\nM. Không có đáp án đúng\\nN. Không có đáp án đúng\\nO. Không có đáp án đúng\\nP. Không có đáp án đúng\\nQ. Không có đáp án đúng\\nR. Không có đáp án đúng\\nS. Không có đáp án đúng\\nT. Không có đáp án đúng\\nU. Không có đáp án đúng\\nV. Không có đáp án đúng\\nW. Không có đáp án dự\" , \"answer\":\"B\", \"distractors\":[\"A\", \"C\", \"D\"]}",
+      "input_tokens": 255,
+      "new_tokens": 232,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "1cb06aaf274aee58f2bcb849f535c2094754420ebc706d6922f70faf3aba2403",
+      "context_sha256": "49ec12a46e0a81e84d22d079736fde5a1169466d274678ff0a5c906eef8378d7"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. văn bản\\nB. số\\nC. từ\\nD. từ vựng\\nE. từ ngữ\\nF. từ vựng\\nG. từ ngữ\\nH. từ vựng\\nI. từ ngữ\\nJ. từ vựng\\nK. từ ngữ\\nL. từ vựng\\nM. từ ngữ\\nN. từ vựng\\nO. từ ngữ\\nP. từ vựng\\nQ. từ ngữ\\nR. từ vựng\\nS. từ ngữ\\nT. từ vựng\\nU. từ ngữ\\nV. từ vựng\\nW. từ ngữ\\nX. từ vựng\\nY. từ ngữ\\nZ. từ vựng\\nA. văn bản\\nB. số\\nC. từ\\nD. từ vựng\\nE. từ ngữ\\nF. từ vựng\\nG. từ ngữ\\nH. từ vựng\\nI. từ ngữ\\nJ. từ vựng\\nK. từ ngữ\\nL. từ vựng\\nM. từ ngữ\\nN. từ vựng\\nO. từ ngữ\\nP. từ vựng\\nQ. từ ngữ\\nR. từ vựng\\nS. từ ngữ\\nT. từ vựng\\nU. từ ngữ\\nV. từ vựng\\nW. từ ngữ\\nX. từ vựng\\nY. từ ngữ\\nZ. từ vựng\\nA.\",\"answer\":\"A\",\"distractors\":[\"B\",\"C\",\"D\"]}\n\n  \n  \r\n\n  ",
+      "input_tokens": 185,
+      "new_tokens": 354,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "ad3c8fd381f855cab5324241148d71275492dbac9a606d934325db5247daf07b",
+      "context_sha256": "f0e4bbacd6c60c98f9520c000a1da03d79184ccdd24403682fac2543efcb43cb"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\\n\\nA. Tập từvựng cốđịnh\\nB. Tập từvựng không cố định\\nC. Tập từvựng cốđịnh và không cố định\\nD. Tập từvựng cốđịnh hoặc không cố định\\nE. Tập từvựng cốđịnh\\nF. Tập từvựng không cố định\\nG. Tập từvựng cốđịnh\\nH. Tập từvựng cốđịnh\\nI. Tập từvựng cốđịnh\\nJ. Tập từvựng cốđịnh\\nK. Tập từvựng cốđịnh\\nL. Tập từvựng cốđịnh\\nM. Tập từvựng cốđịnh\\nN. Tập từvựng cốđịnh\\nO. Tập từvựng cốđịnh\\nP. Tập từvựng cốđịnh\\nQ. Tập từvựng cốđịnh\\nR. Tập từvựng cốđịnh\\nS. Tập từvựng cốđịnh\\nT. Tập từvựng cốđịnh\\nU. Tập từvựng cốđịnh\\nV. Tập từvựng cốđịnh\\nW. Tập từvựng cốđịnh\" \n,\"answer\":\"E\"\n,\"distractors\":[\"A\", \"B\", \"C\"]}",
+      "input_tokens": 432,
+      "new_tokens": 306,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "3b65e30158aaa82b4e7b94d95486391cf4a66170fd6888c2122f464c1cd5e95b",
+      "context_sha256": "2b5c52c032c6f2427ffff43610f4f38ce2c0279b348bed9a63dec963452bf271"
+    }
+  }
+}

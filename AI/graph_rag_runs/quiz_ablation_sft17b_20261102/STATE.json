@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "input_sha256": "7b90da2b09df61cc8dcbd55a89a18ada43f95ccb45ae2663fff03e72b7b08996",
+  "planned_outputs": 96,
+  "serving_changed": false,
+  "cloud_root": "/content/bkquiz_quiz_ablation_20261102",
+  "cloud_pid": 2442,
+  "stats_tests_passed": 3,
+  "last_completed_tasks": 24,
+  "last_completed_outputs": 96,
+  "source_groups_reviewed": 27,
+  "generation_complete": true,
+  "source_review_complete": true,
+  "evaluation_sha256": "06dc4168c1fe520c4cd78cebdae31cd915cf296ab73d9557b27e1f97741b52ec",
+  "raw_output_archive_sha256": "e1912d1030f780dd2fca20f32cc9c83530aa1ed8d0cdb89909d828e1210656ad"
+}

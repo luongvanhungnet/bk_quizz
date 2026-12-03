@@ -1,0 +1,134 @@
+[
+  {
+    "id": "AB-01",
+    "raw": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}"
+  },
+  {
+    "id": "AB-02",
+    "raw": "{\"question\":\"Trong định lý Bayes, P(D|theta) là gì?\",\"answer\":\"xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"xác suất hậu nghiệm của theta khi đã quan sát được tập dữ liệu D\",\"xác suất tiên nghiệm của biến theta\"]}"
+  },
+  {
+    "id": "AB-03",
+    "raw": "{\"question\":\"Xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D được ký hiệu là gì?\",\"answer\":\"𝑃(𝜃|𝐷)\",\"distractors\":[\"𝑃(𝐷|𝜃)\",\"𝑃(𝐷)\",\"𝑃(𝜃)\"]}"
+  },
+  {
+    "id": "AB-04",
+    "raw": "{\"question\":\"Công thức tính giá trị số của P(theta|D) là gì?\",\"answer\":\"P(theta|D) = P(D|theta) * P(theta) / P(D)\",\"distractors\":[\"P(theta|D) = P(D|theta) + P(theta) / P(D)\",\"P(theta|D) = P(D|theta) * P(theta) * P(D)\",\"P(theta|D) = P(D|theta) / P(theta)\"]}"
+  },
+  {
+    "id": "AB-05",
+    "raw": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Biến quan sát được được biểu diễn bằng màu xám\"]}"
+  },
+  {
+    "id": "AB-06",
+    "raw": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}"
+  },
+  {
+    "id": "AB-07",
+    "raw": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất được mô tả như thế nào?\",\"answer\":\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mỗi cạnh đại diện cho màu sắc của biến\",\"Mỗi cạnh đại diện cho xác suất tiên nghiệm của biến\",\"Mỗi cạnh đại diện cho biến quan sát được\"]}"
+  },
+  {
+    "id": "AB-08",
+    "raw": "null"
+  },
+  {
+    "id": "AB-09",
+    "raw": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"tần suất xuất hiện của từ\",\"khả năng đồng nghĩa với từ khác\",\"vị trí từ trong câu\"]}"
+  },
+  {
+    "id": "AB-10",
+    "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển chuyên ngành.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một văn bản có nội dung liên quan.\"]}"
+  },
+  {
+    "id": "AB-11",
+    "raw": "{\"question\":\"Theo tài liệu, cách nào được sử dụng để xây dựng ý nghĩa của một từ?\",\"answer\":\"Dùng nhiều ngữ cảnh khác nhau của một từ\",\"distractors\":[\"Dựa vào từ điển\",\"Dựa vào ngữ âm\",\"Dựa vào hình ảnh\"]}"
+  },
+  {
+    "id": "AB-12",
+    "raw": "null"
+  },
+  {
+    "id": "AB-13",
+    "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"từ vựng\",\"từ đầu vào\"]}"
+  },
+  {
+    "id": "AB-14",
+    "raw": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện của từ ngữ bên ngoài khi có từ trung tâm\",\"distractors\":[\"tần suất xuất hiện của từ trong văn bản\",\"độ dài của vector biểu diễn từ\",\"tốc độ xử lý văn bản\"]}"
+  },
+  {
+    "id": "AB-15",
+    "raw": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn bằng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"một vị trí trong văn bản\",\"một từ ngữ khác\"]}"
+  },
+  {
+    "id": "AB-16",
+    "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn là bao nhiêu?\",\"answer\":\"Số chiều của các vector Word2vec được chọn là số lượng từ trong tập từ vựng.\",\"distractors\":[\"Số chiều bằng số từ trong câu\",\"Số chiều bằng số từ trong đoạn văn\",\"Số chiều bằng số từ trong văn bản\"]}"
+  },
+  {
+    "id": "AB-17",
+    "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được gọi lần đầu tiên\"]}"
+  },
+  {
+    "id": "AB-18",
+    "raw": "{\"question\":\"Bản hoạt động lưu loại địa chỉ nào trong cấu trúc được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Giá trị trả về của hàm\"]}"
+  },
+  {
+    "id": "AB-19",
+    "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động vì bản hoạt động chứa gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}"
+  },
+  {
+    "id": "AB-20",
+    "raw": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới được gọi là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}"
+  },
+  {
+    "id": "AB-21",
+    "raw": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}"
+  },
+  {
+    "id": "AB-22",
+    "raw": "{\"question\":\"Nhiệm vụ nào sau đây là nhiệm vụ của DL?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}"
+  },
+  {
+    "id": "AB-23",
+    "raw": "{\"question\":\"Loại biến nào được truy nhập thông qua SL?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến toàn cục\",\"biến cục bộ\",\"giá trị trả về\"]}"
+  },
+  {
+    "id": "AB-24",
+    "raw": "{\"question\":\"RA là gì trong ngữ cảnh của một lần gọi hàm hiện tại kết thúc?\",\"answer\":\"Lưu trữ địa chỉ của lệnh tiếp theo\",\"distractors\":[\"Lưu trữ giá trị trả về\",\"Lưu trữ biến cục bộ\",\"Lưu trữ tham số truyền vào\"]}"
+  },
+  {
+    "id": "HOT-01",
+    "raw": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Không thể xác định\"]}"
+  },
+  {
+    "id": "HOT-02",
+    "raw": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ dựa vào dữ liệu\"]}"
+  },
+  {
+    "id": "HOT-03",
+    "raw": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào diễn ra trước và bước nào diễn ra sau khi quan sát dữ liệu?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin.\",\"distractors\":[\"Quan sát dữ liệu trước, sau đó xác định niềm tin\",\"Cập nhật niềm tin trước khi quan sát dữ liệu\",\"Xác định niềm tin sau khi quan sát dữ liệu\"]}"
+  },
+  {
+    "id": "HOT-04",
+    "raw": "{\"question\":\"Trong quy trình học từ qua ngữ cảnh của Word2vec, điều gì tạo ra mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus)\",\"Tạo véctơ biểu diễn cho từng từ\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}"
+  },
+  {
+    "id": "HOT-05",
+    "raw": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm\",\"distractors\":[\"Chỉ sử dụng một ngữ cảnh cố định của từ để xác định ý nghĩa\",\"Tối ưu xác suất dựa trên các từ gần đó mà không sử dụng corpus\",\"Dựa vào ngữ nghĩa phân tán mà không tính xác suất\"]}"
+  },
+  {
+    "id": "HOT-06",
+    "raw": "{\"question\":\"Thiết kế nào sử dụng tập từ vựng cố định và gán vector cho mỗi từ trong tập này để biểu diễn từ dựa trên ngữ cảnh của nó?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Tập lớn nhiều văn bản\",\"Cửa sổ cố định\"]}"
+  },
+  {
+    "id": "HOT-07",
+    "raw": "{\"question\":\"Trong một chương trình con B được gọi từ chương trình con C, nhưng B nằm trong phạm vi từ vựng của A, thì liên kết giúp tìm frame của caller và liên kết giúp tìm frame của chương trình bao ngoài được xác định như thế nào?\",\"answer\":\"DL là liên kết giúp tìm frame của caller, SL là liên kết giúp tìm frame của chương trình bao ngoài.\",\"distractors\":[\"DL là liên kết giúp tìm frame của chương trình bao ngoài, SL là liên kết giúp tìm frame của caller\",\"DL và SL đều là liên kết giúp tìm frame của caller\",\"DL và SL đều là liên kết giúp tìm frame của chương trình bao ngoài\"]}"
+  },
+  {
+    "id": "HOT-08",
+    "raw": "{\"question\":\"Trong quá trình trở về sau lời gọi hàm, yếu tố nào đảm bảo cả việc khôi phục ngữ cảnh caller và tiếp tục đúng lệnh?\",\"answer\":\"DL/RA\",\"distractors\":[\"RV\",\"SL\",\"RV/SL\"]}"
+  },
+  {
+    "id": "HOT-09",
+    "raw": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"RA\",\"distractors\":[\"RV\",\"DL\",\"SL\"]}"
+  }
+]

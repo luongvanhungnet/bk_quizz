@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-06-explanation",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kiểm chứng câu hỏi và đáp án bằng nguồn. Giải thích ngắn kiến thức cụ thể và trích một đoạn nguyên văn. Trả JSON {\"supported\":true/false,\"explanation\":\"...\",\"evidence_quote\":\"...\",\"issues\":[...]}. Nếu sai hãy chỉ rõ."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nBản câu hỏi/đáp án:\n{\"question\":\"Khác biệt giữa mô hình biến ẩn và mô hình Bayes là gì theo nguồn?\", \"answer\":\"Mô hình biến ẩn là một PGM có ít nhất 1 biến ẩn, trong khi mô hình Bayes là một PGM có xác suất tiên nghiệm trên các tham số mô hình.\"}"
+    }
+  ],
+  "raw": "{\n  \"supported\": true,\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu. Đáp án đã nêu rõ sự khác biệt giữa mô hình biến ẩn và mô hình Bayes dựa trên định nghĩa trong tài liệu: mô hình biến ẩn là PGM có ít nhất một biến ẩn, trong khi mô hình Bayes là PGM có xác suất tiên nghiệm trên các tham số mô hình. Đây là hai khái niệm khác nhau nhưng đều liên quan đến PGM.\",\n  \"evidence_quote\": \"• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên các tham số mô hình.\",\n  \"issues\": []\n}",
+  "input_tokens": 388,
+  "new_tokens": 170,
+  "hit_token_cap": false,
+  "seconds": 19.012294654000016
+}

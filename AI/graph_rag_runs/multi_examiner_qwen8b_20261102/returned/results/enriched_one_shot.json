@@ -1,0 +1,134 @@
+[
+  {
+    "id": "AB-01",
+    "raw": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\",\"𝑃(𝐷)\"]}"
+  },
+  {
+    "id": "AB-02",
+    "raw": "{\"question\":\"Trong định lý Bayes, P(D|theta) là gì?\",\"answer\":\"xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"xác suất tiên nghiệm (Prior) của biến theta\",\"xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"xác suất hậu nghiệm của theta khi đã quan sát được tập dữ liệu D\"]}"
+  },
+  {
+    "id": "AB-03",
+    "raw": "{\"question\":\"Xác suất hậu nghiệm của theta sau khi đã quan sát dữ liệu D được ký hiệu là gì?\",\"answer\":\"𝑃(𝜃|𝐷)\",\"distractors\":[\"𝑃(𝐷|𝜃)\",\"𝑃(𝐷)\",\"𝑃(𝜃)\"]}"
+  },
+  {
+    "id": "AB-04",
+    "raw": "{\"question\":\"Câu nào sau đây mô tả đúng P(theta|D) trong định lý Bayes?\",\"answer\":\"xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D\",\"distractors\":[\"xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D\",\"xác suất tiên nghiệm của biến 𝜃\",\"xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\"]}"
+  },
+  {
+    "id": "AB-05",
+    "raw": "{\"question\":\"Ý nghĩa của một đỉnh trong mô hình đồ thị xác suất PGM là gì?\",\"answer\":\"Mỗi đỉnh đại diện cho một biến ngẫu nhiên.\",\"distractors\":[\"Biến ẩn được biểu diễn bằng màu trắng\",\"Biến quan sát được được biểu diễn bằng màu xám\",\"Mỗi cạnh đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến\"]}"
+  },
+  {
+    "id": "AB-06",
+    "raw": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}"
+  },
+  {
+    "id": "AB-07",
+    "raw": "{\"question\":\"Cạnh trong mô hình đồ thị xác suất đại diện cho điều gì?\",\"answer\":\"Mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"distractors\":[\"Mối quan hệ độc lập giữa hai biến\",\"Mối quan hệ xác suất giữa hai biến\",\"Mối quan hệ định hướng giữa hai biến\"]}"
+  },
+  {
+    "id": "AB-08",
+    "raw": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}"
+  },
+  {
+    "id": "AB-09",
+    "raw": "{\"question\":\"Yếu tố nào quyết định ý nghĩa của một từ theo ngữ nghĩa phân tán?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Cách phát âm của từ\",\"Khả năng dịch nghĩa của từ\",\"Tần suất xuất hiện của từ\"]}"
+  },
+  {
+    "id": "AB-10",
+    "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này là gì?\",\"answer\":\"Tập từ thuộc ngữ cảnh của một từ được xác định là các từ xuất hiện bên cạnh nó trong một cửa sổ có kích thước cố định.\",\"distractors\":[\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một đoạn văn dài.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một câu cụ thể.\",\"Tập từ thuộc ngữ cảnh được xác định là các từ xuất hiện cùng với nó trong một từ điển từ ngữ.\"]}"
+  },
+  {
+    "id": "AB-11",
+    "raw": "{\"question\":\"Theo tài liệu, ý nghĩa của một từ được xác định như thế nào?\",\"answer\":\"Bởi các từ thường xuất hiện gần nó\",\"distractors\":[\"Bởi các từ xuất hiện xa nó\",\"Bởi các từ không liên quan đến nó\",\"Bởi các từ có cùng nghĩa với nó\"]}"
+  },
+  {
+    "id": "AB-12",
+    "raw": "{\"question\":\"Cửa sổ ngữ cảnh trong mô hình CBOW có kích thước cố định là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"10\"]}"
+  },
+  {
+    "id": "AB-13",
+    "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"tập từ vựng cố định\",\"tập các cặp từ và ngữ cảnh\"]}"
+  },
+  {
+    "id": "AB-14",
+    "raw": "{\"question\":\"Đại lượng nào được Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ?\",\"answer\":\"xác suất xuất hiện\",\"distractors\":[\"tần suất từ\",\"độ dài vector\",\"tương đồng ngữ nghĩa\"]}"
+  },
+  {
+    "id": "AB-15",
+    "raw": "{\"question\":\"Mỗi từ trong tập từ vựng cố định của Word2vec được biểu diễn dưới dạng gì?\",\"answer\":\"véctơ\",\"distractors\":[\"tập lớn nhiều văn bản\",\"cặp từ và ngữ cảnh\",\"độ dài văn bản\"]}"
+  },
+  {
+    "id": "AB-16",
+    "raw": "{\"question\":\"Số chiều của các vector Word2vec được chọn trên trang này là bao nhiêu?\",\"answer\":\"100\",\"distractors\":[\"50\",\"200\",\"500\"]}"
+  },
+  {
+    "id": "AB-17",
+    "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con được thực thi lần đầu\",\"Khi chương trình con kết thúc\"]}"
+  },
+  {
+    "id": "AB-18",
+    "raw": "{\"question\":\"Bản hoạt động chứa loại địa chỉ nào liên quan đến chương trình con gọi tới?\",\"answer\":\"DL\",\"distractors\":[\"SL\",\"RA\",\"RV\"]}"
+  },
+  {
+    "id": "AB-19",
+    "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động được lưu trữ ở đâu?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}"
+  },
+  {
+    "id": "AB-20",
+    "raw": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}"
+  },
+  {
+    "id": "AB-21",
+    "raw": "{\"question\":\"Trường RV trong máy ngăn xếp lưu trữ loại dữ liệu nào?\",\"answer\":\"Giá trị trả về\",\"distractors\":[\"Lệnh tiếp theo\",\"Địa chỉ gọi\",\"Biến cục bộ\"]}"
+  },
+  {
+    "id": "AB-22",
+    "raw": "{\"question\":\"Nhiệm vụ của DL là gì?\",\"answer\":\"Hồi phục ngữ cảnh của chương trình gọi\",\"distractors\":[\"Tìm tới lệnh tiếp theo của caller\",\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Truy nhập các biến phi cục bộ\"]}"
+  },
+  {
+    "id": "AB-23",
+    "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập là gì?\",\"answer\":\"Biến phi cục bộ\",\"distractors\":[\"Giá trị trả về\",\"Lệnh tiếp theo\",\"Địa chỉ gọi hàm\"]}"
+  },
+  {
+    "id": "AB-24",
+    "raw": "{\"question\":\"RA là đại lượng được sử dụng để làm gì trong quá trình gọi hàm?\",\"answer\":\"Tìm tới lệnh tiếp theo của caller khi callee kết thúc\",\"distractors\":[\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Hồi phục ngữ cảnh của chương trình gọi\",\"Truy nhập các biến phi cục bộ\"]}"
+  },
+  {
+    "id": "HOT-01",
+    "raw": "{\"question\":\"Trong định lý Bayes, nếu hai giả thuyết có likelihood bằng nhau nhưng tiên nghiệm khác nhau, thì hậu nghiệm của chúng có thể bằng nhau không?\",\"answer\":\"Không\",\"distractors\":[\"Có\",\"Phụ thuộc vào dữ liệu\",\"Phụ thuộc vào prior\"]}"
+  },
+  {
+    "id": "HOT-02",
+    "raw": "{\"question\":\"Trong việc chọn giả thuyết sau khi quan sát dữ liệu theo tiêu chí sử dụng đúng thông tin Bayes, kế hoạch nào là phù hợp nhất?\",\"answer\":\"Kế hoạch dùng hậu nghiệm\",\"distractors\":[\"Kế hoạch chỉ nhìn tiên nghiệm\",\"Kế hoạch bỏ qua tiên nghiệm\",\"Kế hoạch chỉ nhìn likelihood\"]}"
+  },
+  {
+    "id": "HOT-03",
+    "raw": "{\"question\":\"Trong quy trình suy luận Bayes, bước nào sau đây mô tả đúng thứ tự các bước thực hiện?\",\"answer\":\"Phải có niềm tin trước dữ liệu, quan sát dữ liệu rồi cập nhật niềm tin\",\"distractors\":[\"Chỉ quan sát dữ liệu rồi mới xác định niềm tin\",\"Chỉ xác định niềm tin trước dữ liệu mà không quan sát\",\"Không cần niềm tin trước dữ liệu, chỉ quan sát dữ liệu\"]}"
+  },
+  {
+    "id": "HOT-04",
+    "raw": "{\"question\":\"Câu nào sau đây phản ánh đúng mâu thuẫn giữa mục tiêu và thao tác trong quy trình Word2vec?\",\"answer\":\"Dự định học từ qua ngữ cảnh nhưng chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản để biểu diễn từ\",\"Tạo véctơ biểu diễn cho mỗi từ trong tập từ vựng cố định\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}"
+  },
+  {
+    "id": "HOT-05",
+    "raw": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh bên cạnh từ trung tâm\",\"distractors\":[\"Dựa vào ngữ nghĩa phân tán để xác định ý nghĩa của từ\",\"Tạo véctơ biểu diễn cho từng từ trong tập từ vựng cố định\",\"Tính toán tần suất xuất hiện của từ trong văn bản\"]}"
+  },
+  {
+    "id": "HOT-06",
+    "raw": "{\"question\":\"Thiết kế nào sử dụng tập lớn nhiều văn bản và biểu diễn từ bằng véctơ để tinh chỉnh theo mục tiêu Word2vec?\",\"answer\":\"Word2vec\",\"distractors\":[\"Ngữ nghĩa phân tán\",\"Biểu diễn từ bằng ngữ cảnh\",\"Tập từ vựng cố định\"]}"
+  },
+  {
+    "id": "HOT-07",
+    "raw": "{\"question\":\"Trong một chương trình, chương trình con B nằm trong phạm vi từ vựng của A, nhưng B hiện được gọi từ C. Hãy xác định liên kết nào được sử dụng để tìm frame của caller và liên kết nào được sử dụng để tìm frame của chương trình bao ngoài.\",\"answer\":\"DL được sử dụng để tìm frame của caller và SL được sử dụng để tìm frame của chương trình bao ngoài.\",\"distractors\":[\"RV được sử dụng để tìm frame của caller và RA được sử dụng để tìm frame của chương trình bao ngoài.\",\"RA được sử dụng để tìm frame của caller và DL được sử dụng để tìm frame của chương trình bao ngoài.\",\"SL được sử dụng để tìm frame của caller và DL được sử dụng để tìm frame của chương trình bao ngoài.\"]}"
+  },
+  {
+    "id": "HOT-08",
+    "raw": "{\"question\":\"Trong quá trình trở về sau lời gọi hàm, yếu tố nào đảm bảo khôi phục ngữ cảnh caller và tiếp tục đúng lệnh?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"RA\",\"SL\"]}"
+  },
+  {
+    "id": "HOT-09",
+    "raw": "{\"question\":\"Thiết kế bản hoạt động nào hỗ trợ đồng thời trả về giá trị, khôi phục caller, tiếp tục lệnh và truy cập biến phi cục bộ?\",\"answer\":\"SL\",\"distractors\":[\"RV\",\"DL\",\"RA\"]}"
+  }
+]

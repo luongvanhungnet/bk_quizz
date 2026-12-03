@@ -1,0 +1,20 @@
+{
+  "base_model": "Qwen/Qwen3-1.7B",
+  "results_sha256": "3c019172862cf2c00c53e30c0b5a4265d32a93e3e20cca69a266854de1b7b063",
+  "registry_sha256": "e68b949acc19e4fc75f6028dc02a0000c836008af5e30a6a432035d70b657a98",
+  "artifacts": [
+    {
+      "variant_id": "base",
+      "model": "qwen3:1.7b",
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+    },
+    {
+      "variant_id": "cpt_it3170",
+      "model": "qwen3-it3170-cpt:1.7b",
+      "digest": "58367a7dbadf623e0fcb5d1326e7b1a9ae70f8b68cca816b1ac5975eb0d0f3fa"
+    }
+  ],
+  "scope": "same-prompt Ollama deployment check, not full pipeline reproduction",
+  "other_adapter_variants_executed": false,
+  "quality_improvement_demonstrated": false
+}

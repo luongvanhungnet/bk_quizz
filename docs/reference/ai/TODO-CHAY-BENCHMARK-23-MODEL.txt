@@ -1,0 +1,89 @@
+BKQUIZ — BÀN GIAO BENCHMARK 23 MODEL TRÊN COLAB
+================================================
+
+Mở phiên Codex mới tại D:\BKQuiz và yêu cầu tiếp tục từ tệp này.
+Đọc kỹ năng bkquiz-colab-research trước khi thao tác Colab. Dùng
+colab-notebook-bootstrap nếu phải dựng lại notebook hoặc runtime.
+
+1. MỤC TIÊU VÀ CẤU HÌNH
+
+- Hoàn tất đúng 23 mục trong manifest.json trên cùng 30 ca sinh quiz lấy từ
+  bản RAG của L4-5-clustering.pdf. Có 690 cặp model–ca, đủ dữ kiện cả 30 ca.
+- Dữ liệu đầy đủ nằm ở rag-service/evaluation/datasets/clustering-quiz-test.jsonl.
+  cases.jsonl là bản đầu vào chỉ chứa yêu cầu và nguồn. Dùng gold ở bước chấm.
+- Rubric tại docs/reference/ai/danh-gia-quiz-rag-clustering.md. Chấm độc lập
+  duy nhất đáp án, có căn cứ, nhiễu hợp lý. Mỗi tiêu chí được 0 hoặc 1 điểm.
+  Mỗi model tối đa 90 điểm. Ghi số quiz có đầu ra để chấm. Lược đồ và cơ chế
+  từ chối nằm ngoài phép chấm. Giữ phản hồi gốc và tình trạng kỹ thuật.
+- Phép đo đang chạy trên Colab CPU Intel Xeon 2,20 GHz, 2 luồng. Hai yêu cầu
+  cấp T4 và L4 gặp HTTP 503. Runner dùng llama.cpp b6500, lô 6, seed 42,
+  temperature 0 và tối đa 512 token mới. Giữ cùng điều kiện cho 23 model.
+  base và Distillation_v0 dùng chung trọng số nền, có hai lượt đo riêng.
+
+2. TRẠNG THÁI ĐÃ XÁC NHẬN
+
+- Thư mục làm việc local là tmp/clustering-benchmark-23-20261125. Đọc file
+  run-state.json và reconnected-status.json trong đó để kiểm tra hai mốc
+  gần nhất và số ca đã sao lưu. Gói ZIP khôi phục theo đường dẫn từ gốc repo.
+- Lúc 14h20 UTC ngày 25/11/2026, Colab MCP đọc được 24/690 ca đã ghi của base.
+  Tiến trình benchmark PID 8367 còn chạy và 22 tệp trọng số đã sẵn sàng.
+  Bốn lô mất 266,115 / 391,288 / 251,953 / 329,306 giây. Đây là số đo các
+  lô thực tế đang chạy, còn bảng điểm đầy đủ chưa làm xong.
+- Lô đầu lưu tại checkpoints/base-6.zip và đã đối chiếu SHA-256. Sáu ca đầu
+  có 7/18 điểm trong 266,115 giây sinh. Đây là điểm tạm thời của lô đầu.
+  Điểm và lý do từng ca nằm ở review/reviews.jsonl. So sánh chính dùng
+  phiếu mã hóa từ toàn bộ kết quả và rubric ở trên.
+- Tab Colab sau đó lại báo Allocating runtime khi thử lấy bản sao tiếp theo.
+  Cần xác minh trạng thái mới nhất trước khi khởi động bất kỳ lượt chạy nào.
+
+3. TODO KHÔI PHỤC VÀ THEO DÕI
+
+[ ] Mở Edge vào scratchpad benchmark hoặc dùng Additional connection options →
+    Manage sessions → bấm liên kết scratchpad đang hoạt động. Kết nối lại
+    đúng tab với Playwright và Colab MCP. Nếu Edge hiện Connect to Playwright,
+    người dùng cần chọn tab benchmark rồi bấm Allow/Connect.
+[ ] Dùng Colab MCP chạy status.py trong notebook đã nối lại. Kiểm tra thư mục
+    /content/bkquiz-clustering-benchmark-23, PID thực tế, log benchmark.log và
+    số tệp results/<model>/CLUST-*.json. Nhật ký có LOADED, BATCH và FINISHED.
+    PID 8367 và ID cell của phiên cũ chỉ là mốc tham chiếu. Sau khi mở lại tab,
+    lấy ID cell hiện tại trước khi thực thi.
+[ ] Nếu MCP mặc định chỉ có open_colab_browser_connection, dùng mcp_client.py
+    và edge_colab_proxy.py trong gói với bản SDK đã cài trên máy. Lệnh thử từ
+    PowerShell trên máy hiện tại như sau.
+
+    $sdk = 'C:/Users/hungw/AppData/Local/uv/cache/git-v0/checkouts/79ec5ff6492e82aa/b9ab389'
+    uvx --offline --python 3.13 --from $sdk python tmp/clustering-benchmark-23-20261125/mcp_client.py
+
+    Client đợi kết nối và có thể tạo colab-launch-url.local. Chỉ dùng URL đó
+    để mở kết nối Colab đã được phép. Giữ token cục bộ ngoài gói bằng chứng.
+    Qua client, gửi {"list":true} để xem tool. Dùng get_cells, add_code_cell
+    và run_code_cell với ID thật. Client hỗ trợ code_file và save để lưu đầu ra.
+[ ] Trong lúc PID benchmark còn hoạt động, theo dõi và sao lưu dần. Dùng
+    snapshot-batch-cell.py trên Colab cho từng model với offset 0, 6, 12, 18, 24.
+    Lưu kết quả MCP thành JSON và dùng save_checkpoint.py cục bộ để kiểm SHA-256
+    rồi lấy các bản ghi. Các phân đoạn gộp theo model và ID ca trong evidence/.
+    Ưu tiên lấy những ca base đã có trước khi sửa hoặc khởi động lại runtime.
+[ ] Nếu tiến trình đã dừng trên cùng backend, kiểm tra log và bảo toàn results/,
+    sau đó chạy lại runner trong cùng thư mục. benchmark.py tiếp tục các ca còn
+    thiếu. Nếu runtime đã mất, dùng Benchmark_23_Clustering.ipynb, prepare_bundle.py
+    và prepare_transfer.py để dựng lại. Đối chiếu manifest và băm trọng số,
+    phục hồi bản ghi đã xác minh. Tách điều kiện đo khi thiết bị hoặc cấu hình
+    thay đổi. Đối chiếu tốc độ trên tập số đo cùng điều kiện.
+
+4. TODO CHẤM, BÁO CÁO VÀ TRẢ RUNTIME
+
+[ ] Kiểm đủ 690 ID dự kiến, 30 ca mỗi mục. Ghi riêng số ca thực thi và số câu
+    chấm được. Giữ nguyên phản hồi gốc. Tạo phiếu mã hóa bằng review_benchmark.py.
+    Chấm ba cờ unique, grounded, distractors và ghi reason cho mỗi key có quiz.
+    Tổng hợp với --reviews và kiểm điểm tối đa 90, số câu đạt 3/3 cùng từng cột.
+[ ] Báo cáo theo từng model gồm thời gian nạp, thời gian sinh, tổng điểm và
+    điểm/giây. Công thức là tổng điểm chia cho tổng thời gian sinh. Đếm thời
+    gian tường mỗi lô một lần theo batch_id. Ghi rõ phạm vi CPU và số ca có điểm.
+[ ] Chạy export-evidence.py, tải ZIP bằng chứng về máy, kiểm kích thước,
+    SHA-256 và khả năng đọc. Sau khi đã giữ được kết quả và log, chạy cell cuối
+    release-runtime.py với cờ local_evidence_verified đã xác nhận. Mở Active
+    sessions để xác minh runtime benchmark đã được giải phóng.
+
+Gói bàn giao lưu code, notebook, manifest, rubric, dữ liệu và bằng chứng tại
+thời điểm bàn giao. Các trọng số dùng đường dẫn gốc trong local-weights.json.
+Trên máy này, prepare_transfer.py có thể dựng lại 17 phần của tệp CPT IT3170.

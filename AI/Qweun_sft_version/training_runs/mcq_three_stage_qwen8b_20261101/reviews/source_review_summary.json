@@ -1,0 +1,26 @@
+{
+  "control": {
+    "correct_quizzes": 14,
+    "core_correct_quizzes": 19,
+    "total": 30,
+    "host_missing_seed": 6,
+    "legacy_semantic_pass_including_host": 20,
+    "llm_refusal_assessed": false
+  },
+  "candidate": {
+    "correct_quizzes": 11,
+    "core_correct_quizzes": 14,
+    "total": 30,
+    "host_missing_seed": 6,
+    "legacy_semantic_pass_including_host": 17,
+    "llm_refusal_assessed": false
+  },
+  "accepted": {
+    "correct_quizzes": 11,
+    "core_correct_quizzes": 14,
+    "total": 30,
+    "host_missing_seed": 6,
+    "legacy_semantic_pass_including_host": 17,
+    "llm_refusal_assessed": false
+  }
+}

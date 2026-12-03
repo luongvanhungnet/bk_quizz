@@ -1,0 +1,30 @@
+{
+  "lr2e5-validation-step-25": {
+    "semantic_pass": 0,
+    "correct_quizzes": 0,
+    "core_correct_quizzes": 2,
+    "correct_refusals": 0,
+    "total": 20
+  },
+  "lr2e5-validation-step-50": {
+    "semantic_pass": 1,
+    "correct_quizzes": 1,
+    "core_correct_quizzes": 3,
+    "correct_refusals": 0,
+    "total": 20
+  },
+  "lr5e5-validation-step-25": {
+    "semantic_pass": 3,
+    "correct_quizzes": 3,
+    "core_correct_quizzes": 3,
+    "correct_refusals": 0,
+    "total": 20
+  },
+  "lr5e5-validation-step-50": {
+    "semantic_pass": 2,
+    "correct_quizzes": 2,
+    "core_correct_quizzes": 3,
+    "correct_refusals": 0,
+    "total": 20
+  }
+}

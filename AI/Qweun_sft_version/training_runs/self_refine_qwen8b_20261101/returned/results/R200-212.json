@@ -1,0 +1,99 @@
+{
+  "id": "R200-212",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+        "new_tokens": 41,
+        "input_tokens": 228,
+        "seconds": 4.8993490279999605,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"SL (static link): Sử dụng để truy nhập các biến phi cục bộ\"]}",
+        "new_tokens": 30,
+        "input_tokens": 362,
+        "seconds": 3.333374886999991,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "SL (static link): Sử dụng để truy nhập các biến phi cục bộ"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+        "new_tokens": 41,
+        "input_tokens": 374,
+        "seconds": 4.407553996999923,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+        "new_tokens": 41,
+        "input_tokens": 374,
+        "seconds": 4.407553996999923,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"PASS\",\"errors\":[],\"evidence\":[\"SL (static link): Sử dụng để truy nhập các biến phi cục bộ\"]}",
+        "new_tokens": 30,
+        "input_tokens": 362,
+        "seconds": 3.964359326000249,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "PASS",
+            "errors": [],
+            "evidence": [
+              "SL (static link): Sử dụng để truy nhập các biến phi cục bộ"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+        "new_tokens": 41,
+        "input_tokens": 374,
+        "seconds": 4.400143321000087,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+        "new_tokens": 41,
+        "input_tokens": 374,
+        "seconds": 4.400143321000087,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

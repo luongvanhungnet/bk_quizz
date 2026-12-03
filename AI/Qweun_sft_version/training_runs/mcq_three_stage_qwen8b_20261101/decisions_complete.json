@@ -1,0 +1,317 @@
+{
+  "R200-187--cfd08ced75a2": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "After observing data and after obtaining analysis results are overlapping distractors; answer itself follows the prior definition."
+  },
+  "R200-187--a90d5003d352": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Before conducting an experiment can also mean before observing data and is compatible with the key. Multiple defensible choices."
+  },
+  "R200-188--f6826b11a8fb": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source defines likelihood as observing D conditional on theta; alternatives reverse conditioning or confuse prior/posterior."
+  },
+  "R200-188--fc43147966bb": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source defines likelihood as observing D conditional on theta; alternatives reverse conditioning or confuse prior/posterior."
+  },
+  "R200-189--6070037c2403": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "The broad question asks what information the posterior considers: the prior is also used in Bayes inference. Prior and pre-data information overlap as distractors."
+  },
+  "R200-189--d5a8ff4659fd": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "The broad question asks what information the posterior considers: the prior is also used in Bayes inference. Prior and pre-data information overlap as distractors."
+  },
+  "R200-190--fe700fb3db8e": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source states every node represents a random variable; edge/dependency/prior alternatives do not describe every node."
+  },
+  "R200-190--924bb70c5702": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source states every node represents a random variable; edge/dependency/prior alternatives do not describe every node."
+  },
+  "R200-191--932eef19b670": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Observed/hidden is the source distinction. Conditional variable is not an exclusive alternative to a hidden variable; the other categories are vague and not a coherent classification."
+  },
+  "R200-191--932b1e2a7380": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Observed/hidden is the source distinction. Conditional variable is not an exclusive alternative to a hidden variable; the other categories are vague and not a coherent classification."
+  },
+  "R200-192--5999ed852553": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "LDA targets hidden topics in text per source; model names GMM/HMM/deep models are not parallel alternatives to objects being modelled."
+  },
+  "R200-192--47cfe2483823": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "LDA targets hidden topics in text per source; model names GMM/HMM/deep models are not parallel alternatives to objects being modelled."
+  },
+  "R200-193--132eea844f88": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source defines MLE as maximizing likelihood of data. Prior hypothesis probability, empirical count, and predictive accuracy are distinct competing notions."
+  },
+  "R200-194--8129d078afed": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly identifies MAP as a point estimate. Other distributions are distinct wrong quantities; stem names two possibilities but does not disclose which is correct."
+  },
+  "R200-194--8347098c606c": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly identifies MAP as a point estimate. Other distributions are distinct wrong quantities; stem names two possibilities but does not disclose which is correct."
+  },
+  "R200-197--ad2ded3f7951": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Vocabulary size is explicitly the one-hot length; sentence/paragraph/text counts are incorrect sizes and distinct levels, despite possible coincidental numeric equality."
+  },
+  "R200-197--22349c3f4aeb": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "One distractor repeats the correct vocabulary-size answer with only the final period removed. Two semantically correct choices."
+  },
+  "R200-198--bcff18b06873": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly states hotel/motel one-hot vectors are orthogonal with similarity zero; alternatives are different values or undefined."
+  },
+  "R200-198--3c688f778e6a": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly states hotel/motel one-hot vectors are orthogonal with similarity zero; alternatives are different values or undefined."
+  },
+  "R200-199--62908108dd9b": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "Source supports neighboring-word meaning, but popularity and frequency are near-equivalent distractors without a distinguishing scope."
+  },
+  "R200-199--392f91276090": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Far-away words, shared roots and part of speech are distinct plausible linguistic confusions; none is the neighboring-word definition."
+  },
+  "R200-200--77531b875b4a": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Fixed-window neighbors are the definition. Document endpoints or unrelated same-sentence words do not define the contextual set. Interpret alternatives as proposed definitions rather than accidental token membership."
+  },
+  "R200-200--b669908d2ac4": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Words before and after are both parts of the actual context; same-sentence words can be neighbors. Distractors overlap the correct context and each other."
+  },
+  "R200-201--3d673f3432eb": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source lists word embeddings as an alias. Matrix/sequence/format are distinct representational concepts."
+  },
+  "R200-201--93e7b851b82f": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Word representations and plural Word embeddings are both explicit source aliases of the correct key. Three defensible answers."
+  },
+  "R200-202--7e8ac08713bd": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "Correct conditional probability is in source. Frequency and distribution ratio are insufficiently distinguished competing distractors."
+  },
+  "R200-202--c2c2576df98c": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source maximizes the conditional occurrence probability. Corpus counts, vector dimension and generic semantic similarity are distinct alternative objectives."
+  },
+  "R200-203--e144c295e579": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns two vectors to each word, one for each role; one/three/none are distinct counts. Mentioning two roles does not itself state the number of vectors."
+  },
+  "R200-203--becfc4e8ec56": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns two vectors to each word, one for each role; one/three/none are distinct counts. Mentioning two roles does not itself state the number of vectors."
+  },
+  "R200-204--2b3c25dce75d": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Surrounding word and context word are synonyms; vocabulary word includes the correct central word. Choices are not mutually exclusive."
+  },
+  "R200-207--a8c5189e940c": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "First invocation is also an activation, so that option is a true subset of the key; the stem does not ask for the general rule or say only first invocation."
+  },
+  "R200-208--c9646ada085d": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "Source says multiple activation records are possible. Only one and only one unique/at most one are redundant distractors."
+  },
+  "R200-208--9e49f3be1ab2": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "Source says multiple activation records are possible. Only one and only one unique/at most one are redundant distractors."
+  },
+  "R200-209--e94f612a8ec8": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns return value to RV. Alternatives describe nearby RA, DL and SL roles; these are distinct plausible field-function confusions."
+  },
+  "R200-209--20a9850b5101": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "Return value is supported, but address accessing caller is vague and can overlap the next-instruction address in caller. The two address distractors do not clearly separate roles."
+  },
+  "R200-210--5ea42ea047ae": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns caller-context restoration to DL; RV, RA and SL functions are distinct wrong alternatives."
+  },
+  "R200-210--7ffab07d7987": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns caller-context restoration to DL; RV, RA and SL functions are distinct wrong alternatives."
+  },
+  "R200-211--51b2f015fffe": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns next caller instruction to RA. Returned value, nonlocal variable, and callee address are distinct nearby frame/program concepts; same interpretation as old source rubric."
+  },
+  "R200-211--d1685fa8a58b": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source assigns next caller instruction to RA. Returned value, nonlocal variable, and callee address are distinct nearby frame/program concepts; same interpretation as old source rubric."
+  },
+  "R200-212--32830b339392": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Global variables are nonlocal to a subprogram, so global versus nonlocal are overlapping scopes. Dynamic variable is an unclear classification."
+  },
+  "R200-212--28fccf19c69f": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Global is a subset of nonlocal. Dynamic static variable is not a coherent exclusive variable category."
+  },
+  "R200-213--2819a3409b9e": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly identifies current frame for locals. Static-link route, parent frame, and presumed global frame are distinct wrong scope/storage proposals."
+  },
+  "R200-213--3608c2affee9": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "Frame of the scope containing the variable can be the current frame for a local, hence also correct. Parent-variable frame is not a well-defined alternative."
+  },
+  "R200-214--42eebbd715c1": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly fixes the return-value offset at zero. Other numeric offsets are distinct wrong positions."
+  },
+  "R200-214--6b438861af1b": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "Source explicitly fixes the return-value offset at zero. Other numeric offsets are distinct wrong positions."
+  }
+}

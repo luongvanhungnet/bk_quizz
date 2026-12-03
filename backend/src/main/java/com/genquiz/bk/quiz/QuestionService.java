@@ -532,17 +532,9 @@ public class QuestionService {
         if (request.points() == null || request.points().signum() <= 0) {
             throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_CONTENT, "Điểm câu hỏi phải lớn hơn 0");
         }
-        if (request.type() == QuestionType.FILL_BLANK) {
-            if (!optionValues.isEmpty() || answerValues.isEmpty()) {
-                throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_CONTENT,
-                        "Câu điền khuyết không có lựa chọn và phải có ít nhất một đáp án");
-            }
-            Set<String> normalized = new LinkedHashSet<>();
-            answerValues.forEach(answer -> normalized.add(AcceptedAnswer.normalize(answer)));
-            if (normalized.contains("") || normalized.size() != answerValues.size()) {
-                throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_CONTENT, "Đáp án điền khuyết bị trống hoặc trùng");
-            }
-            return;
+        if (request.type() != QuestionType.SINGLE_CHOICE) {
+            throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_CONTENT,
+                    "Chỉ hỗ trợ trắc nghiệm 4 lựa chọn với đúng một đáp án đúng");
         }
         if (optionValues.size() != 4 || !answerValues.isEmpty()) {
             throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_CONTENT,

@@ -1,0 +1,41 @@
+﻿{
+    "BaseModel":  "Qwen/Qwen3-1.7B",
+    "Registry":  "D:\\BKQuiz\\rag-service\\scripts\\..\\..\\AI\\qwen3_17b_versions\\registry.json",
+    "TimestampUtc":  "2026-11-11T16:07:37.9486570Z",
+    "Parallel":  true,
+    "Prompt":  "Chỉ trả về JSON dạng {\"questions\": [...]}. Tạo một câu hỏi trắc nghiệm SINGLE_CHOICE bằng tiếng Việt, đúng 4 lựa chọn, chỉ một đáp án đúng và có giải thích dựa trên đoạn nguồn dưới đây. Không thêm kiến thức ngoài đoạn nguồn.\nĐoạn nguồn: PostgreSQL là hệ quản trị cơ sở dữ liệu quan hệ. Redis thường được dùng làm bộ nhớ đệm. Qdrant lưu trữ vector để phục vụ tìm kiếm tương đồng.\nMỗi câu gồm type, prompt, options (mỗi phần tử có text và correct), explanation.\n",
+    "MaxTokens":  512,
+    "ContextSize":  2048,
+    "Seed":  42,
+    "Temperature":  0.1,
+    "Results":  [
+                    {
+                        "Endpoint":  "http://127.0.0.1:11434",
+                        "Model":  "qwen3:1.7b",
+                        "OllamaVersion":  "0.40.0",
+                        "Success":  true,
+                        "Seconds":  32.434,
+                        "Tokens":  141,
+                        "TokensPerSecond":  13.09,
+                        "JsonValid":  true,
+                        "DoneReason":  "stop",
+                        "LoadSeconds":  18.091,
+                        "Answer":  "{\"questions\": [{\"type\": \"SINGLE_CHOICE\", \"prompt\": \"Hệ quản trị cơ sở dữ liệu nào sau đây được dùng để lưu trữ dữ liệu dạng vector để phục vụ tìm kiếm tương đồng?\", \"options\": [{\"text\": \"PostgreSQL\", \"correct\": false}, {\"text\": \"Redis\", \"correct\": false}, {\"text\": \"Qdrant\", \"correct\": true}, {\"text\": \"MongoDB\", \"correct\": false}], \"explanation\": \"Qdrant là một hệ quản trị cơ sở dữ liệu quan hệ hỗ trợ lưu trữ dữ liệu dạng vector, được sử dụng để phục vụ các bài toán tìm kiếm tương đồng.\"}]}",
+                        "Error":  null
+                    },
+                    {
+                        "Endpoint":  "http://127.0.0.1:11435",
+                        "Model":  "qwen3-it3170-cpt:1.7b",
+                        "OllamaVersion":  "0.40.0",
+                        "Success":  true,
+                        "Seconds":  32.395,
+                        "Tokens":  104,
+                        "TokensPerSecond":  11.67,
+                        "JsonValid":  true,
+                        "DoneReason":  "stop",
+                        "LoadSeconds":  18.028,
+                        "Answer":  "{\"questions\": [{\"type\": \"SINGLE_CHOICE\", \"prompt\": \"Hệ quản trị cơ sở dữ liệu quan hệ nào được mô tả đúng nhất?\", \"options\": [{\"text\": \"PostgreSQL\", \"correct\": true}, {\"text\": \"MySQL\", \"correct\": false}, {\"text\": \"SQLite\", \"correct\": false}, {\"text\": \"Oracle\", \"correct\": false}], \"explanation\": \"PostgreSQL là hệ quản trị cơ sở dữ liệu quan hệ.\"}]}",
+                        "Error":  null
+                    }
+                ]
+}

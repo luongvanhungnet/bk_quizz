@@ -1,0 +1,306 @@
+{
+  "id": "AB-08",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+      "input_tokens": 1996,
+      "new_tokens": 40,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.281642954000063,
+      "prompt_sha256": "9a6045b132c7a74fcfbb44d6fd7e3c9a9bc21f7174af392b4b4bd7961ca1266c"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là:\",\"answer\":\"27\",\"distractors\":[\"15\",\"20\",\"30\"]}",
+      "input_tokens": 300,
+      "new_tokens": 41,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 4.695443621999971,
+      "prompt_sha256": "e99c1462989ee74f7d483e796679895574d6adeaa67a21cd5dfeb9fee43b1c64"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"số đỉnh\",\"mạng PGM\",\"bệnh viện\"],\"operation\":\"đếm số nút trong mạng PGM được mô tả trên trang\"}",
+      "input_tokens": 150,
+      "new_tokens": 35,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.8801465349999944,
+      "prompt_sha256": "781d49a3a7005a654cb16320c210d68cc91cecc5f1d3ce1ec4e56f8891743441"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C02-R01\",\"KG-C02-R03\",\"KG-C02-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1946,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.88599376600007,
+      "prompt_sha256": "317d11b0050705a7d1cc0654c1854d3b60cf3c340e98642c38484cb505c9b102"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"9\"]}",
+      "input_tokens": 2104,
+      "new_tokens": 40,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.663538198999959,
+      "prompt_sha256": "d8dbb591c29f868f84536da8433deafc6523bcbc3555c10640ab1bb8bcccb055"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[],\"scope_ok\":false,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Nguồn không cung cấp thông tin cụ thể về số đỉnh của mạng PGM bệnh viện. Không đủ dữ kiện để xác định chính xác số đỉnh.\"}",
+      "input_tokens": 567,
+      "new_tokens": 64,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 7.467927196000005,
+      "prompt_sha256": "63205c090df1a0f3502eb60e22aa0d7ce4f73cc139139babf8438d36c1d7b7d2"
+    },
+    "revision": {
+      "raw": "null",
+      "input_tokens": 2284,
+      "new_tokens": 2,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 4.095555354000112,
+      "prompt_sha256": "2a5b62f4e46682caa9cd94762434ebfcfc79262ab3cdd3724f1ad1a1817e3d34"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[],\"scope_ok\":false,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Không có đủ dữ kiện để xác định số đỉnh của mạng PGM bệnh viện. Tài liệu chỉ mô tả tổng quát về PGM nhưng không đưa ra hình ảnh hoặc thông tin cụ thể về mạng PGM bệnh viện.\"}",
+      "input_tokens": 516,
+      "new_tokens": 79,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.877188563999994,
+      "prompt_sha256": "9f7bc813dd01f0e83af048be86ed426fef57321ddbffa32580e1bbfdf223e122"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.499644021157948
+          },
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2828586636227838
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.25246251447034074
+          },
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.10522803088983662
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.13399862668285487
+          },
+          {
+            "id": "EXT-BAYES-P009-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 9,
+            "text": "9 feature vector is called the vocabulary, so the dimension of x is equal to the size of the vocabulary. Having chosen our feature vector, we now want to build a genera tive model. So, we have to model p(x|y). But if we have, say, a vocabulary of 50000 words, then x ∈ { 0, 1}50000 (x is a 50000-dimensional vector of 0’s and 1’s), and if we were to model x explicitly with a multinomial distribution over the 2 50000 possible outcomes, then we’d end up with a (2 50000 −1)-dimensional parameter vector. This is clearly too many parameters. To model ",
+            "text_sha256": "217e371fbf89b5c094c8a6c91a7bae16248f14568ab8af867fa59f109f6f44d3",
+            "retrieval_score": 0.11755683710266275
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R01",
+          "KG-C02-R04",
+          "KG-C02-R03",
+          "KG-C02-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P009-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "ad36100044ff2198a38edb85e98bce6f957ec837a23f841f4a6479f4d994f411"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.496095110164514
+          },
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.0604916328491899
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.04992162334488725
+          },
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.049304924359329004
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.13399862668285487
+          },
+          {
+            "id": "EXT-BAYES-P009-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 9,
+            "text": "9 feature vector is called the vocabulary, so the dimension of x is equal to the size of the vocabulary. Having chosen our feature vector, we now want to build a genera tive model. So, we have to model p(x|y). But if we have, say, a vocabulary of 50000 words, then x ∈ { 0, 1}50000 (x is a 50000-dimensional vector of 0’s and 1’s), and if we were to model x explicitly with a multinomial distribution over the 2 50000 possible outcomes, then we’d end up with a (2 50000 −1)-dimensional parameter vector. This is clearly too many parameters. To model ",
+            "text_sha256": "217e371fbf89b5c094c8a6c91a7bae16248f14568ab8af867fa59f109f6f44d3",
+            "retrieval_score": 0.11755683710266275
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "số đỉnh mạng PGM bệnh viện Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R01",
+          "KG-C02-R04",
+          "KG-C02-R03",
+          "KG-C02-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P009-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "2434088ca2739bb43a82521afa1064af1672a1d8cc50fe72bc24fcba12e4684d"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là:\",\"answer\":\"27\",\"distractors\":[\"15\",\"20\",\"30\"]}",
+    "enriched_one_shot": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+    "multi_candidate": "null",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Số đỉnh của mạng PGM bệnh viện được trình bày trên trang này là bao nhiêu?\",\"answer\":\"5\",\"distractors\":[\"3\",\"7\",\"9\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[],\"scope_ok\":false,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"Không có đủ dữ kiện để xác định số đỉnh của mạng PGM bệnh viện. Tài liệu chỉ mô tả tổng quát về PGM nhưng không đưa ra hình ảnh hoặc thông tin cụ thể về mạng PGM bệnh viện.\"}",
+  "model_calls": 8
+}

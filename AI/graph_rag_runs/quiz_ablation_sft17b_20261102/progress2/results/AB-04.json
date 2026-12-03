@@ -1,0 +1,49 @@
+{
+  "id": "AB-04",
+  "chunk_id": "KG-C01",
+  "batch_seconds": 110.93767075099993,
+  "arm_order": [
+    "text",
+    "graph_auto",
+    "text_graph_auto",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Tính giá trị số của P(D|θ) cho một θ cụ thể trong bài toán trên trang này.\" ,\"answer\":\"0.5467891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234567891234\",\"distractors\":[\"0.5467891234567891234567891234567891234567891234",
+      "input_tokens": 295,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 418 (char 417)",
+      "prompt_sha256": "42ff3e41fd7b2b71ae5bf080c4a45dc0180c5361681543c05e2b7f0adf541d8f",
+      "context_sha256": "f130029de79a4f2047e9a6902ecc056f2e9a62ce928c92c7d42c7b025fa032cc"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Tính giá trị số của P(θ|D) cho một θ cụ thể trong bài toán trên trang này. Hãy chọn phương án đúng nhất. A. 0.15 B. 0.2 C. 0.3 D. 0.4 E. 0.5 F. 0.6 G. 0.7 H. 0.8 I. 0.9 J. 0.95 K. 0.99 L. 0.999 M. 0.9999 N. 0.99999 O. 0.999999 P. 0.9999999 Q. 0.99999999 R. 0.999999999 S. 0.9999999999 T. 0.99999999999 U. 0.999999999999 V. 0.9999999999999 W. 0.99999999999999 X. 0.999999999999999 Y. 0.9999999999999999 Z. 0.99999999999999999999999999999999999999999999999999999999999999999999999",
+      "input_tokens": 279,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "543af227004f2b7b0bf4c04f3e4e6a970a244887a999c869a8f2a722bd6ed47f",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, giá trị của P(θ|D) được tính bằng công thức nào?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\"]}",
+      "input_tokens": 456,
+      "new_tokens": 122,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...(D|θ) * P(θ) / P(D)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "193baf0f427ab54e912a9fec435b36fb452cc73250775df41d86cbede11acd30",
+      "context_sha256": "58112810f5ecb3fa3650956f49061a3cd7dc13bcf50278e88e7bd6e01aaf02aa"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Tính giá trị số của P(θ|D) cho một θ cụ thể trong bài toán trên trang này. Hãy chọn phương án đúng nhất. A. 0.15 B. 0.2 C. 0.3 D. 0.4 E. 0.5 F. 0.6 G. 0.7 H. 0.8 I. 0.9 J. 0.95 K. 0.99 L. 0.999 M. 0.9999 N. 0.99999 O. 0.999999 P. 0.9999999 Q. 0.99999999 R. 0.999999999 S. 0.9999999999 T. 0.99999999999 U. 0.999999999999 V. 0.9999999999999 W. 0.99999999999999 X. 0.999999999999999 Y. 0.9999999999999999 Z. 0.99999999999999999999999999999999999999999999999999999999999999999999999",
+      "input_tokens": 279,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "543af227004f2b7b0bf4c04f3e4e6a970a244887a999c869a8f2a722bd6ed47f",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    }
+  }
+}

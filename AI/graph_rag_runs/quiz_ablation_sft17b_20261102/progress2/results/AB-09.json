@@ -1,0 +1,49 @@
+{
+  "id": "AB-09",
+  "chunk_id": "KG-C03",
+  "batch_seconds": 25.963363109999932,
+  "arm_order": [
+    "graph_auto",
+    "text_graph_auto",
+    "text",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "graph_auto": {
+      "raw": "{\"question\":\"Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Cửa sổ\",\"distractors\":[\"Từ\",\"Từ\",\"Từ\"]}",
+      "input_tokens": 207,
+      "new_tokens": 42,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Yếu tố ...'Từ', 'Từ', 'Từ']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "158a83f2c0ffc0b4ae16157dc16cf643c81605955f7ba4f08de32fe0f5223a17",
+      "context_sha256": "801e55b89d15d0ea394db66d7d04ee5b9a70b9cf8d75029ec252873c7755509d"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo tài liệu, yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Các từ xung quanh nó\",\"Các từ xung quanh nó\",\"Các từ xung quanh nó\"]}",
+      "input_tokens": 358,
+      "new_tokens": 69,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...c từ xung quanh nó']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "cce9aab7d166ff93f759e6ec539c0c725260f74f54570600f88cdb176ca6fd9f",
+      "context_sha256": "020713588014bda98077a6f48997f39bc14b80716510038904f51ffe652fa11a"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo tài liệu, yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Các từ thường xuất hiện gần nó\",\"distractors\":[\"Các từ thường xuất hiện gần nó\",\"Các từ thường xuất hiện gần nó\",\"Các từ thường xuất hiện gần nó\"]}",
+      "input_tokens": 261,
+      "new_tokens": 69,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...ất hiện gần nó']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "d7afad68f487e270c23feff27132052fbfcf75955c0f732a03913f955d00a6c2",
+      "context_sha256": "0a24f00fc86242f035e64660d244597f85ae6deb0b51e2a49c65faf1cf352de3"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Yếu tố quyết định ý nghĩa một từ theo ngữ nghĩa phân tán là gì?\",\"answer\":\"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" ,\"distractors\":[\"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" , \"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" , \"Từ ngữ gần nhất với từ đó được dùng trong một cụm từ.\" ]}",
+      "input_tokens": 147,
+      "new_tokens": 100,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Yếu tố ...ong một cụm từ.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "6f22f1edfa396e76cbcbd9745b2f8cf6427b43c82c4ddfc3200c1545653118e9",
+      "context_sha256": "263307702064123b8b7bf4054a5b556bd096cef943ea995afcd8168b061157f2"
+    }
+  }
+}

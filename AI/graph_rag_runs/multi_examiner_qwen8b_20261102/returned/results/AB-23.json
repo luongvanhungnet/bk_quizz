@@ -1,0 +1,228 @@
+{
+  "id": "AB-23",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập là gì?\",\"answer\":\"Biến phi cục bộ\",\"distractors\":[\"Giá trị trả về\",\"Lệnh tiếp theo\",\"Địa chỉ gọi hàm\"]}",
+      "input_tokens": 1297,
+      "new_tokens": 49,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.873266177000005,
+      "prompt_sha256": "a5346efbdd8346c963cc970ea6db7ccc3411b430516dbcccb0e1a7a393f74b0d"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập là gì?\",\"answer\":\"Biến phi cục bộ\",\"distractors\":[\"Biến cục bộ\",\"Biến toàn cục\",\"Biến tĩnh\"]}",
+      "input_tokens": 233,
+      "new_tokens": 44,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 4.873461130000123,
+      "prompt_sha256": "c73114a33af60a2346d4372c44e35c836bfaf801985002b6c4adf68684c69136"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"biến toàn cục\",\"biến cục bộ\"],\"operation\":\"nhận diện khái niệm\"}",
+      "input_tokens": 140,
+      "new_tokens": 23,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 2.5915819229999215,
+      "prompt_sha256": "4b68d3372c70368c49aa2144594dd825f4783a51c779273d5c06987c8dd5e461"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C06-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"đặt tình huống liên quan đến khái niệm biến phi cục bộ và vai trò của SL trong việc truy nhập\"}",
+      "input_tokens": 1233,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 7.304284392999989,
+      "prompt_sha256": "aca8387279112c3af8e0f385eff7b5e4607d85da26685730b31f7a6d93b66205"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Loại biến nào được truy nhập thông qua SL?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến toàn cục\",\"biến cục bộ\",\"giá trị trả về\"]}",
+      "input_tokens": 1389,
+      "new_tokens": 45,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.498361791999969,
+      "prompt_sha256": "00c5fb1d04df119c6a52046dfcc8a55fd18965db05f8fb1e8b708d004dec0cb8"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án B đúng vì SL (static link) được sử dụng để truy nhập các biến phi cục bộ theo nguồn. Các đáp án khác không liên quan trực tiếp đến chức năng của SL.\"}",
+      "input_tokens": 502,
+      "new_tokens": 76,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.406605820000095,
+      "prompt_sha256": "049ed3c9f995f87a6eeb4f4eaa75acbe3dcc2fef7a39072d7f3265e35558094e"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R04",
+            "subject": "SL",
+            "object": "Biến phi cục bộ",
+            "predicate": "SL là đại lượng sử dụng để truy nhập các biến phi cục bộ",
+            "text": "SL | SL là đại lượng sử dụng để truy nhập các biến phi cục bộ | Biến phi cục bộ",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5362362129796275
+          },
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.08828360862334504
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Loại biến mà SL hỗ trợ truy nhập. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R04",
+          "KG-C06-R03"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "aa4766e645450cea1193f80e3faaa9ff802f474a73c06e8157a7d5f943ebe93e"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C06-R04",
+            "subject": "SL",
+            "object": "Biến phi cục bộ",
+            "predicate": "SL là đại lượng sử dụng để truy nhập các biến phi cục bộ",
+            "text": "SL | SL là đại lượng sử dụng để truy nhập các biến phi cục bộ | Biến phi cục bộ",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "SL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6319604375261474
+          },
+          {
+            "id": "KG-C06-R03",
+            "subject": "RA",
+            "object": "Lệnh tiếp theo",
+            "predicate": "RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc",
+            "text": "RA | RA là đại lượng sử dụng để tìm tới lệnh tiếp theo của caller khi callee kết thúc | Lệnh tiếp theo",
+            "course": "IT3323",
+            "chunk_id": "KG-C06",
+            "source_pdf_page": 290,
+            "quote": "RA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.06242593832518644
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "biến toàn cục biến cục bộ activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C06-R04",
+          "KG-C06-R03"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "d95ef8ea0a8c03f31a68d9dbb006e407fb5219886b894d09507dc172e9eddf87"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập là gì?\",\"answer\":\"Biến phi cục bộ\",\"distractors\":[\"Biến cục bộ\",\"Biến toàn cục\",\"Biến tĩnh\"]}",
+    "enriched_one_shot": "{\"question\":\"Loại biến mà SL hỗ trợ truy nhập là gì?\",\"answer\":\"Biến phi cục bộ\",\"distractors\":[\"Giá trị trả về\",\"Lệnh tiếp theo\",\"Địa chỉ gọi hàm\"]}",
+    "multi_candidate": "{\"question\":\"Loại biến nào được truy nhập thông qua SL?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến toàn cục\",\"biến cục bộ\",\"giá trị trả về\"]}",
+    "multi_accepted": "{\"question\":\"Loại biến nào được truy nhập thông qua SL?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến toàn cục\",\"biến cục bộ\",\"giá trị trả về\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Loại biến nào được truy nhập thông qua SL?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến toàn cục\",\"biến cục bộ\",\"giá trị trả về\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án B đúng vì SL (static link) được sử dụng để truy nhập các biến phi cục bộ theo nguồn. Các đáp án khác không liên quan trực tiếp đến chức năng của SL.\"}",
+  "model_calls": 6
+}

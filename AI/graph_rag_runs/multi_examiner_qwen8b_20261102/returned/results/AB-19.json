@@ -1,0 +1,306 @@
+{
+  "id": "AB-19",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động được lưu trữ ở đâu?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+      "input_tokens": 1826,
+      "new_tokens": 85,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.633623713999896,
+      "prompt_sha256": "651aa1b46ba7d24d41f38c110b5cb3a6242ea4659a224f5565bff8f6a7cb47b6"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Khả năng một chương trình con có nhiều bản hoạt động theo trang này được gọi là gì?\",\"answer\":\"Máy ngăn xếp\",\"distractors\":[\"Bản hoạt động\",\"Giá trị trả về của hàm\",\"Địa chỉ cơ sở của bản hoạt động\"]}",
+      "input_tokens": 310,
+      "new_tokens": 63,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.081092193999893,
+      "prompt_sha256": "b7da6f1ca745fa8cf0fae9789966b5d386ca335f300854540049fc62c44e1ea6"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"chương trình con\",\"bản hoạt động theo trang\"],\"operation\":\"phân tích khái niệm\"}",
+      "input_tokens": 147,
+      "new_tokens": 27,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.021121416999904,
+      "prompt_sha256": "810987e0023adcf36ac377219155b11a8ba9bde76809be7ead1400104d176bb0"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C05-R02\",\"KG-C05-R04\",\"EXT-RUNTIME-P022-00000\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1765,
+      "new_tokens": 62,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 9.19704036600001,
+      "prompt_sha256": "150df55bc80e0f9bc19f7c7c73d12cfb0683bd95132a6a000ea30b52e8d3792f"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động vì bản hoạt động chứa gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+      "input_tokens": 1930,
+      "new_tokens": 86,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.956921219999913,
+      "prompt_sha256": "bbd5ff0d09bb0177ebfbec9c62c437a8b58cbe4f670b67daf2cbdc5c6956edd8"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\",\"C\",\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Các lựa chọn A, C, D đều là thông tin được lưu trong bản hoạt động và liên quan trực tiếp đến việc chương trình con có thể có nhiều bản hoạt động. Tuy nhiên, câu hỏi không rõ ràng về mục đích yêu cầu chọn thông tin nào dẫn đến việc có nhiều bản hoạt động. Do đó, cần làm rõ hơn mục tiêu câu hỏi để xác định chính xác lựa chọn đúng.\"}",
+      "input_tokens": 619,
+      "new_tokens": 122,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 13.35213510099993,
+      "prompt_sha256": "2382838b2d273ebb77640a26659dd774a704f19419f8b32677dcc391ea960c66"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động vì bản hoạt động chứa gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+      "input_tokens": 2216,
+      "new_tokens": 86,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 12.765425304000019,
+      "prompt_sha256": "f6db63b4249b08dabfe2ef20af862527ca8db2a59fe511ff431c3b2dd102cc85"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\",\"C\",\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Các lựa chọn A, C, D đều là thông tin được lưu trong bản hoạt động và liên quan trực tiếp đến việc chương trình con có thể có nhiều bản hoạt động. Tuy nhiên, câu hỏi không rõ ràng về mục đích yêu cầu chọn thông tin nào dẫn đến việc có nhiều bản hoạt động. Do đó, cần làm rõ hơn mục tiêu câu hỏi để xác định chính xác lựa chọn đúng.\"}",
+      "input_tokens": 619,
+      "new_tokens": 122,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 13.386442922000015,
+      "prompt_sha256": "2382838b2d273ebb77640a26659dd774a704f19419f8b32677dcc391ea960c66"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6660694638456501
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6660694638456501
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4276909634368643
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.20594533636993323
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Khả năng một chương trình con có nhiều bản hoạt động theo trang này. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "b2f81d79551a3f8e41f03f18b6e5f5d235de7873413b3fe63daa05e229a1594b"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6248543822612563
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6248543822612563
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.488546619597646
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.23524906183874433
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "chương trình con bản hoạt động theo trang activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "9fab096ff1e01cd97ccf535c14f976dddc929df4b6bf81ce0f504db110bd5077"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Khả năng một chương trình con có nhiều bản hoạt động theo trang này được gọi là gì?\",\"answer\":\"Máy ngăn xếp\",\"distractors\":[\"Bản hoạt động\",\"Giá trị trả về của hàm\",\"Địa chỉ cơ sở của bản hoạt động\"]}",
+    "enriched_one_shot": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động được lưu trữ ở đâu?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+    "multi_candidate": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động vì bản hoạt động chứa gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động vì bản hoạt động chứa gì?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\",\"C\",\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Các lựa chọn A, C, D đều là thông tin được lưu trong bản hoạt động và liên quan trực tiếp đến việc chương trình con có thể có nhiều bản hoạt động. Tuy nhiên, câu hỏi không rõ ràng về mục đích yêu cầu chọn thông tin nào dẫn đến việc có nhiều bản hoạt động. Do đó, cần làm rõ hơn mục tiêu câu hỏi để xác định chính xác lựa chọn đúng.\"}",
+  "model_calls": 8
+}

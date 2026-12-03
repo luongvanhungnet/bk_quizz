@@ -1,0 +1,82 @@
+{
+  "Distillation_v0": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\n  \"status\": \"ok\",\n  \"question\": \"Tạo một câu hỏi L1 (nhận biết một kiến thức quan trọng), dựa vào đoạn văn được cung cấp.\",\n  \"answer\": \"Hàm len() trong Python trả về phần tử của đối tượng.\",\n  \"distractors\": [\n    \"Hàm sum() trong Python trả về tổng các phần tử.\",\n    \"Hàm sorted() trong Python trả về một danh sách sắp xếp.\",\n    \"Hàm len() trong Python trả về tổng các phần tử.\"\n  ],\n  \"explanation\": \"Đoạn văn nêu rõ rằng hàm len() trong Python trả về phần tử của đối tượng. Câu hỏi yêu cầu nhận biết kiến thức này, nên đáp án đúng là hàm len(). Các nhiễu khác là các hàm khác trong Python, nhưng không phải hàm len().\",\n  \"evidence\": \"Trong Python, h?m len() tr? v? s? ph?n t? c?a ??i t??ng.\"\n}",
+    "usage": {
+      "completion_tokens": 223,
+      "prompt_tokens": 309,
+      "total_tokens": 532
+    }
+  },
+  "Distillation_v1": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\"status\":\"ok\",\"question\":\"Tạo một câu hỏi L1 (nhận biết một kiến thức quan trọng), dựa vào đoạn tài liệu được cung cấp.\",\"answer\":\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng.\",\"distractors\":[\"H?m sum() tr? v? t?ng c?c ph?n t? s?\",\"H?m sorted() tr? v? m?t danh s?ch ?? s?p x?p\",\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng\"],\"explanation\":\"Câu hỏi L1 yêu cầu nhận biết một kiến thức quan trọng, dựa vào đoạn tài liệu được cung cấp. Trong đoạn tài liệu, h?m len() được mô tả là tr? v? s? ph?n t? c?a ??i t??ng. Câu hỏi L1 cần phải đúng với nội dung tài liệu, không cần thêm thông tin ngoài tài liệu.\",\"evidence\":\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng.\"}",
+    "usage": {
+      "completion_tokens": 250,
+      "prompt_tokens": 309,
+      "total_tokens": 559
+    }
+  },
+  "Distillation_v2": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\"status\":\"ok\",\"question\":\"Tạo một câu hỏi L1 (nhận biết một kiến thức quan trọng), dựa vào đoạn tài liệu sau: Trong Python, hàm len() trả giá trị phần tử của đối tượng. Hàm sum() trả tổng các phần tử, còn sorted() trả một danh sách sắp xếp.\",\"answer\":\"sorted() trả một danh sách sắp xếp\",\"distractors\":[\"len() trả giá trị phần tử của đối tượng\",\"sum() trả tổng các phần tử\",\"sorted() trả một danh sách sắp xếp\"],\"explanation\":\"Câu hỏi yêu cầu nhận biết một kiến thức quan trọng từ đoạn tài liệu. Câu trả lời đúng là 'sorted() trả một danh sách sắp xếp' vì đoạn tài liệu nêu rõ rằng sorted() trả một danh sách sắp xếp. Các nhiễu khác là các thông tin không chính xác hoặc không liên quan đến câu hỏi.\",\"evidence\":\"Trong Python, hàm len() trả giá trị phần tử của đối tượng. Hàm sum() trả tổng các phần tử, còn sorted() trả một danh sách sắp xếp.\"}",
+    "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 309,
+      "total_tokens": 538
+    }
+  },
+  "Distillation_v3": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\"status\":\"ok\",\"question\":\"H?m nào sau ?i tr? v? t?ng c?c ph?n t? s? trong một danh s?ch?\",\"answer\":\"sum()\",\"distractors\":[\"len()\",\"sorted()\",\"list()\"],\"explanation\":\"H?m sum() tr? v? t?ng c?c ph?n t? s? trong một danh s?ch.\",\"evidence\":\"sum() tr? v? t?ng c?c ph?n t? s?, c?n sorted() tr? v? m?t danh s?ch ?? s?p x?p.\"}",
+    "usage": {
+      "completion_tokens": 134,
+      "prompt_tokens": 309,
+      "total_tokens": 443
+    }
+  },
+  "Distillation_v4": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\"status\":\"ok\",\"question\":\"Tạo một câu hỏi L1 (nhận biết một kiến thức quan trọng), dựa vào đoạn tài liệu được cung cấp.\",\"answer\":\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng.\",\"distractors\":[\"H?m sum() tr? v? t?ng c?c ph?n t? s?\", \"H?m sorted() tr? v? m?t danh s?ch ?? s?p x?p.\",\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng. (trích đoạn nguyên văn liên tục từ tài liệu)\"],\"explanation\":\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng. (trích đoạn nguyên văn liên tục từ tài liệu).\",\"evidence\":\"Trong Python, h?m len() tr? v? s? ph?n t? c?a ??i t??ng. H?m sum() tr? v? t?ng c?c ph?n t? s?, c?n sorted() tr? v? m?t danh s?ch ?? s?p x?p.\"}",
+    "usage": {
+      "completion_tokens": 263,
+      "prompt_tokens": 309,
+      "total_tokens": 572
+    }
+  },
+  "Distillation_v5": {
+    "http": 200,
+    "status": null,
+    "raw": "{\"status\":\"ok\",\"question\":\"H?m nào sau ?i? c?n tr? v? t?ng c?c ph?n t? s??\"},{\"answer\":\"sum()\"},{\"distractors\":[\"len()\",\"sorted()\",\"list()\"],\"explanation\":\"Trong Python, h?m sum() tr? v? t?ng c?c ph?n t? s?, c?n sorted() tr? v? m?t danh s?ch ?? s?p x?p.\",\"len() tr? v? s? ph?n t? c?a ??i t??ng.\",\"list() tr? v? m?t danh s?ch ?? s?p x?p.\"],\"evidence\":\"Trong Python, h?m sum() tr? v? t?ng c?c ph?n t? s?, c?n sorted() tr? v? m?t danh s?ch ?? s?p x?p.\"}",
+    "usage": {
+      "completion_tokens": 197,
+      "prompt_tokens": 309,
+      "total_tokens": 506
+    }
+  },
+  "Distillation_v6": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\"status\":\"ok\",\"question\":\"H?m nào sau ?i tr? v? t?ng c?c ph?n t? s? trong Python?\",\"answer\":\"sum()\",\"distractors\":[\"len()\",\"sorted()\",\"len() tr? v? s? ph?n t? c?a ??i t??ng\"],\"explanation\":\"H?m sum() tr? v? t?ng c?c ph?n t? s?, c?n sorted() tr? v? m?t danh s?ch ?? s?p x?p.\",\"evidence\":\"Trong Python, h?m len() tr? v? s? ph?n t? c?a ??i t??ng. H?m sum() tr? v? t?ng c?c ph?n t? s?, c?n sorted() tr? v? m?t danh s?ch ?? s?p x?p.\"}",
+    "usage": {
+      "completion_tokens": 193,
+      "prompt_tokens": 309,
+      "total_tokens": 502
+    }
+  },
+  "Distillation_v7": {
+    "http": 200,
+    "status": "ok",
+    "raw": "{\"status\":\"ok\",\"question\":\"T?o m?t c?u L1 (nh?n bi?t m?t d? ki?n quan tr?ng), ch? d?a v?o ?o?n t?i li?u ???c c?p.\",\"answer\":\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng.\",\"distractors\":[\"H?m sum() tr? v? t?ng c?c ph?n t? s?\", \"H?m sorted() tr? v? m?t danh s?ch ?? s?p x?p.\",\"H?m len() tr? v? s? ph?n t? c?a ??i t??ng.\"],\"explanation\":\"C?u L1 nh?n bi?t d? ki?n quan tr?ng: H?m len() tr? v? s? ph?n t? c?a ??i t??ng.\",\"evidence\":\"Trong Python, h?m len() tr? v? s? ph?n t? c?a ??i t??ng.\"}",
+    "usage": {
+      "completion_tokens": 238,
+      "prompt_tokens": 309,
+      "total_tokens": 547
+    }
+  }
+}

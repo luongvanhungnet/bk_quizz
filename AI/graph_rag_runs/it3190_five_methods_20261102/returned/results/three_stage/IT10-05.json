@@ -1,0 +1,24 @@
+{
+  "id": "IT10-05",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-05",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả."
+  },
+  "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất, cạnh có hướng và cạnh vô hướng có ý nghĩa gì?\",\n  \"answer\": \"Cạnh có hướng đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến và tuân theo một chiều. Cạnh vô hướng không có chiều trên các cạnh.\",\n  \"distractors\": [\n    \"Cạnh có hướng biểu thị mối quan hệ nhân quả giữa các biến, còn cạnh vô hướng biểu thị mối quan hệ tương hỗ giữa các biến.\",\n    \"Cạnh có hướng thể hiện sự phụ thuộc giữa các biến, còn cạnh vô hướng thể hiện sự độc lập giữa các biến.\",\n    \"Cạnh có hướng biểu thị sự tương quan giữa các biến, còn cạnh vô hướng biểu thị sự liên kết giữa các biến.\"\n  ],\n  \"explanation\": \"Đáp án đúng nêu rõ ý nghĩa của cạnh có hướng và cạnh vô hướng trong mô hình đồ thị xác suất mà không suy diễn quan hệ nhân quả. Các đáp án sai đều đưa ra các diễn giải không chính xác hoặc trùng nghĩa với nhau, không phản ánh đúng nội dung trong nguồn.\"\n}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất, cạnh có hướng và cạnh vô hướng có ý nghĩa gì?",
+    "answer": "Cạnh có hướng đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến và tuân theo một chiều. Cạnh vô hướng không có chiều trên các cạnh.",
+    "distractors": [
+      "Cạnh có hướng biểu thị mối quan hệ nhân quả giữa các biến, còn cạnh vô hướng biểu thị mối quan hệ tương hỗ giữa các biến.",
+      "Cạnh có hướng thể hiện sự phụ thuộc giữa các biến, còn cạnh vô hướng thể hiện sự độc lập giữa các biến.",
+      "Cạnh có hướng biểu thị sự tương quan giữa các biến, còn cạnh vô hướng biểu thị sự liên kết giữa các biến."
+    ],
+    "explanation": "Đáp án đúng nêu rõ ý nghĩa của cạnh có hướng và cạnh vô hướng trong mô hình đồ thị xác suất mà không suy diễn quan hệ nhân quả. Các đáp án sai đều đưa ra các diễn giải không chính xác hoặc trùng nghĩa với nhau, không phản ánh đúng nội dung trong nguồn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

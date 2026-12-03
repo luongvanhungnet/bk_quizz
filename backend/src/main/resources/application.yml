@@ -94,7 +94,7 @@ springdoc:
     path: /api/docs
 
 bkquiz:
-  frontend-origins: ${FRONTEND_ORIGINS:http://localhost:5173}
+  frontend-origins: ${FRONTEND_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
   security:
     access-secret: ${JWT_ACCESS_SECRET:change-me-in-production-access-secret-32chars}
     access-ttl: ${JWT_ACCESS_TTL:15m}

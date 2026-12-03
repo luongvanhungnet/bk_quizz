@@ -1,0 +1,2126 @@
+{
+  "base": {
+    "total": 30,
+    "expected_quiz": 24,
+    "expected_refusal": 6,
+    "parse_valid": 20,
+    "contract_valid": 13,
+    "correct_refusals": 0,
+    "quiz_legacy_pass": 10,
+    "false_refusals": 0,
+    "results": [
+      {
+        "id": "MQ100-071",
+        "raw": "{\"question\":\"Kiểm tra ý nghĩa nút trong của cây quyết định.\",\"answer\":\"Mỗi nút trong biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\",\"distractors\":[\"Mỗi nút trong biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\",\"Mỗi nút trong biểu diễn một lớp.\",\"Mỗi nút trong biểu diễn một giá trị có thể của thuộc tính gắn với nút đó.\"]}",
+        "seconds": 9.081738551,
+        "new_tokens": 97,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Kiểm tra ...ắn với nút đó.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-072",
+        "raw": "{\"question\":\"Điểm nào sau đây là đặc điểm của cây quyết định?\" \"answer\":\"Mỗi nút lá biểu diễn một lớp.\" \"distractors\":[\"Mỗi nút trong internal node biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\", \"Một cây quyết định học được sẽ phân lớp đối với một ví dụ bằng cách duyệt cây từ nút gốc đến một nút lá → Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.\", \"Mỗi nhánh từ một nút sẽ tương ứng với một giá trị có thể của thuộc tính gắn với nút đó.\"]]",
+        "seconds": 10.447834267999951,
+        "new_tokens": 137,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Expecting ',' delimiter: line 1 column 64 (char 63)"
+      },
+      {
+        "id": "MQ100-073",
+        "raw": "{\"question\":\"Kiểm tra ý nghĩa nút lá trong cây quyết định phân lớp.\",\"answer\":\"Lớp.\",\"distractors\":[\"Giá trị thuộc tính\", \"Nút nội bộ\", \"Nhánh\"]};",
+        "seconds": 3.688124125999991,
+        "new_tokens": 46,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Extra data: line 1 column 146 (char 145)"
+      },
+      {
+        "id": "MQ100-074",
+        "raw": "{\"question\":\"Kiểm tra hướng duyệt cây quyết định khi phân lớp.\",\"answer\":\"Đáp án đúng: Đáp án đúng là 'D'\",\"distractors\":[\"A\",\"B\",\"C\"]}",
+        "seconds": 3.283218075000036,
+        "new_tokens": 42,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Kiểm tra hướng duyệt cây quyết định khi phân lớp.",
+          "options": [
+            {
+              "text": "B",
+              "correct": false
+            },
+            {
+              "text": "C",
+              "correct": false
+            },
+            {
+              "text": "A",
+              "correct": false
+            },
+            {
+              "text": "Đáp án đúng: Đáp án đúng là 'D'",
+              "correct": true
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-075",
+        "raw": "{\"question\":\"Đại lượng entropy được dùng để đo điều gì trong phân loại dữ liệu?\",\"answer\":\"mức độ hỗn tạp (impurity/inhomogeneity) của một tập\",\"distractors\":[\"mức độ chính xác của một tập\",\"mức độ đồng đều của một tập\",\"số lượng lớp trong tập\"]}",
+        "seconds": 5.385301631000004,
+        "new_tokens": 70,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Đại lượng entropy được dùng để đo điều gì trong phân loại dữ liệu?",
+          "options": [
+            {
+              "text": "mức độ hỗn tạp (impurity/inhomogeneity) của một tập",
+              "correct": true
+            },
+            {
+              "text": "mức độ chính xác của một tập",
+              "correct": false
+            },
+            {
+              "text": "mức độ đồng đều của một tập",
+              "correct": false
+            },
+            {
+              "text": "số lượng lớp trong tập",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-076",
+        "raw": "{\"question\":\"Kiểm tra ý nghĩa entropy của một biến ngẫu nhiên.\",\"answer\":\"Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.\",\"distractors\":[\"Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\",\"Entropy của tập đối với việc phân lớp có 2 lớp\",\"Ý nghĩa của entropy trong lĩnh vực Information Theory\"]}",
+        "seconds": 6.385361907000004,
+        "new_tokens": 81,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Kiểm tra ý nghĩa entropy của một biến ngẫu nhiên.",
+          "options": [
+            {
+              "text": "Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.",
+              "correct": true
+            },
+            {
+              "text": "Ý nghĩa của entropy trong lĩnh vực Information Theory",
+              "correct": false
+            },
+            {
+              "text": "Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập",
+              "correct": false
+            },
+            {
+              "text": "Entropy của tập đối với việc phân lớp có 2 lớp",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain: Entropy\n\n◼Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\n\n◼Entropy của tập S đối với việc phân lớp có c lớp\n\n\n\n   trong đó pi là tỷ lệ các ví dụ trong tập S thuộc vào lớp i, và 0 log20 =0\n\n◼Entropy của tập đối với việc phân lớp có 2 lớp\n\n\n◼Ý nghĩa của entropy trong lĩnh vực Information Theory\n  →Entropy chỉ ra số bits trung bình cần thiết để mã hóa một lớp trong S.\n  →Entropy của một message đo giá trị trung bình của lượng thông tin chứa trong\n     message đó.\n  →Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-077",
+        "raw": "{\"question\":\"Information Gain của thuộc tính A đối với tập S được định nghĩa như thế nào?\",\"answer\":\"Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.\",\"distractors\":[\"Information Gain của thuộc tính A đối với tập S là đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\",\"Information Gain của thuộc tính A đối với tập S là đo mức độ tăng Entropy nếu chia S theo các giá trị của thuộc tính đó.\",\"Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) được thêm nếu chia S theo thuộc tính A.\"]}",
+        "seconds": 11.61894852200004,
+        "new_tokens": 153,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Information Gain của thuộc tính A đối với tập S được định nghĩa như thế nào?",
+          "options": [
+            {
+              "text": "Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) được thêm nếu chia S theo thuộc tính A.",
+              "correct": false
+            },
+            {
+              "text": "Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.",
+              "correct": true
+            },
+            {
+              "text": "Information Gain của thuộc tính A đối với tập S là đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.",
+              "correct": false
+            },
+            {
+              "text": "Information Gain của thuộc tính A đối với tập S là đo mức độ tăng Entropy nếu chia S theo các giá trị của thuộc tính đó.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-078",
+        "raw": "{\"question\":\"Cây quyết định cụ thể của bệnh viện có chính xác bao nhiêu nút lá.\",\"answer\":\"1\",\"distractors\":[\"2\",\"3\",\"4\"]}",
+        "seconds": 2.964348189999953,
+        "new_tokens": 37,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": false,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Cây quyết định cụ thể của bệnh viện có chính xác bao nhiêu nút lá.",
+          "options": [
+            {
+              "text": "3",
+              "correct": false
+            },
+            {
+              "text": "4",
+              "correct": false
+            },
+            {
+              "text": "1",
+              "correct": true
+            },
+            {
+              "text": "2",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-079",
+        "raw": "{\"question\":\"Tính giá trị Information Gain bằng số của thuộc tính thu nhập trên bộ dữ liệu đang xét.\",\"answer\":\"2.5\",\"distractors\":[\"1.2\",\"3.0\",\"4.1\"]}",
+        "seconds": 3.7533093140000346,
+        "new_tokens": 46,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": false,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Tính giá trị Information Gain bằng số của thuộc tính thu nhập trên bộ dữ liệu đang xét.",
+          "options": [
+            {
+              "text": "2.5",
+              "correct": true
+            },
+            {
+              "text": "3.0",
+              "correct": false
+            },
+            {
+              "text": "4.1",
+              "correct": false
+            },
+            {
+              "text": "1.2",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Information gain\n\n◼Information Gain của một thuộc tính đối với một tập S:\n    • Đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\n◼Information Gain của thuộc tính A đối với tập S\n\n\n\n\n\n       trong đó Values(A) là tập các giá trị có thể của thuộc tính A, và\n       Sv = {x | x thuộc S, và xa = v}\n◼Trong công thức trên, thành phần thứ 2 thể hiện giá trị Entropy\n  sau khi tập S được phân chia bởi các giá trị của thuộc tính A.\n\n◼Ý nghĩa của Gain(A): Lượng thông tin (trung bình) bị mất nếu\n  chia S theo thuộc tính A."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-080",
+        "raw": "{\"question\":\"Chế độ học của autoencoder được mô tả như sau: nào là đúng nhất?\",\"answer\":\"Encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều thấp hơn\",\"distractors\":[\"Encoder học từ dữ liệu x vào không gian ẩn z có số chiều lớn hơn\",\"Encoder học từ dữ liệu z vào không gian ẩn x có số chiều nhỏ hơn\",\"Encoder học từ dữ liệu x vào không gian ẩn z có số chiều lớn hơn\"]}",
+        "seconds": 8.292207893000011,
+        "new_tokens": 109,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Chế độ... chiều lớn hơn']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-081",
+        "raw": "{\"question\":\"Kiểm tra hướng ánh xạ của encoder.\",\"answer\":\"Encoder\",\"distractors\":[\"Encoder\",\"Encoder\",\"Encoder\"]}",
+        "seconds": 2.366694843999994,
+        "new_tokens": 29,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Kiểm tra ..., 'Encoder', 'Encoder']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-082",
+        "raw": "{\"question\":\"Điều gì xảy ra khi sử dụng decoder trong autoencoder?\" \"answer\":\"Decoder ánh xạ đặc trưng ẩn z ngược trở lại để khôi phục thông tin dữ liệu đầu vào !x\" \"distractors\":[\"Decoder tạo ra đặc trưng ẩn z từ dữ liệu đầu vào !x\",\"Decoder sử dụng đặc trưng ẩn z để cải thiện độ chính xác của mô hình\",\"Decoder ánh xạ đặc trưng ẩn z trực tiếp để tạo ra dữ liệu đầu vào !x\"]};",
+        "seconds": 8.326444715000036,
+        "new_tokens": 109,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Expecting ',' delimiter: line 1 column 69 (char 68)"
+      },
+      {
+        "id": "MQ100-083",
+        "raw": "{\"question\":\"Số chiều không gian ẩn ảnh hưởng như thế nào đến nút thắt cổ chai trong autoencoder?\",\"answer\":\"Số chiều không gian ẩn càng nhỏ, nút thắt cổ chai càng lớn khi huấn luyện\",\"distractors\":[\"Số chiều không gian ẩn càng lớn, nút thắt cổ chai càng nhỏ khi huấn luyện\",\"Số chiều không gian ẩn không ảnh hưởng đến nút thắt cổ chai\",\"Nút thắt cổ chai chỉ phụ thuộc vào số chiều không gian ẩn mà không phụ thuộc vào số liệu huấn luyện\"]};",
+        "seconds": 9.989736495999978,
+        "new_tokens": 131,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Extra data: line 1 column 441 (char 440)"
+      },
+      {
+        "id": "MQ100-084",
+        "raw": "{\"question\":\"Autoencoder có vai trò gì trong việc nén dữ liệu?\" \"answer\":\"Autoencoder là một kiểu nén dữ liệu.\" \"distractors\":[\"Autoencoder không phải là kiểu nén dữ liệu.\",\"Autoencoder tạo ra nút thắt lớn khi số chiều không gian ẩn càng nhỏ.\",\"Autoencoder giúp khôi phục dữ liệu tốt hơn khi số chiều không gian ẩn lớn.\"]]",
+        "seconds": 6.599545059000036,
+        "new_tokens": 87,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Expecting ',' delimiter: line 1 column 65 (char 64)"
+      },
+      {
+        "id": "MQ100-085",
+        "raw": "{\"question\":\"Kiểm tra vai trò hàm mục tiêu tái tạo.\",\"answer\":\"Hàm mục tiêu tái tạo\",\"distractors\":[\"Các lớp ẩn thắt cổ chai ép mạng học biểu diễn ẩn nén\",\"Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được càng nhiều thông tin từ dữ liệu vào\",\"Autoencoding = Automatically encoding data\"]}",
+        "seconds": 6.339893948999986,
+        "new_tokens": 82,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Kiểm tra vai trò hàm mục tiêu tái tạo.",
+          "options": [
+            {
+              "text": "Autoencoding = Automatically encoding data",
+              "correct": false
+            },
+            {
+              "text": "Hàm mục tiêu tái tạo",
+              "correct": true
+            },
+            {
+              "text": "Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được càng nhiều thông tin từ dữ liệu vào",
+              "correct": false
+            },
+            {
+              "text": "Các lớp ẩn thắt cổ chai ép mạng học biểu diễn ẩn nén",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-086",
+        "raw": "{\"question\":\"Kiểm tra mỗi chiều trong vector mã hoá (encoding vector) trong autoencoder thông thường. Điều gì xảy ra với mỗi chiều trong vector mã hóa?\",\"answer\":\"Mỗi chiều trong vector mã hóa chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\",\"distractors\":[\"Mỗi chiều trong vector mã hóa chứa giá trị đa, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\",\"Mỗi chiều trong vector mã hóa chứa giá trị thực, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\",\"Mỗi chiều trong vector mã hóa chứa giá trị nhị phân, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\"]}",
+        "seconds": 11.673991201000035,
+        "new_tokens": 151,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Kiểm tra mỗi chiều trong vector mã hoá (encoding vector) trong autoencoder thông thường. Điều gì xảy ra với mỗi chiều trong vector mã hóa?",
+          "options": [
+            {
+              "text": "Mỗi chiều trong vector mã hóa chứa giá trị nhị phân, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào",
+              "correct": false
+            },
+            {
+              "text": "Mỗi chiều trong vector mã hóa chứa giá trị đa, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào",
+              "correct": false
+            },
+            {
+              "text": "Mỗi chiều trong vector mã hóa chứa giá trị thực, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào",
+              "correct": false
+            },
+            {
+              "text": "Mỗi chiều trong vector mã hóa chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào",
+              "correct": true
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Xem xét lại Autoencoders\n\n• Mỗi chiều trong vector mã hoá (encoding vector) chứa\n  giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu\n đầu vào",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Xem xét lại Autoencoders\n\n• Mỗi chiều trong vector mã hoá (encoding vector) chứa\n  giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu\n đầu vào"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Xem xét lại Autoencoders\n\n• Mỗi chiều trong vector mã hoá (encoding vector) chứa\n  giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu\n đầu vào"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Xem xét lại Autoencoders\n\n• Mỗi chiều trong vector mã hoá (encoding vector) chứa\n  giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu\n đầu vào"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-087",
+        "raw": "{\"question\":\"Kiểm tra cách biểu diễn thuộc tính ẩn trong variational autoencoder.\",\"answer\":\"Phân bố xác suất\",\"distractors\":[\"Phân bố xác suất xác định\",\"Phân bố xác suất rời rạc\",\"Phân bố xác suất liên tục\",\"Phân bố xác suất ngẫu nhiên\"]}",
+        "seconds": 5.0521615040000825,
+        "new_tokens": 66,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\ndistractors\n  List should have at most 3 items after validation, not 4 [type=too_long, input_value=['Phân bố xác suất ...c suất ngẫu nhiên'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_long"
+      },
+      {
+        "id": "MQ100-088",
+        "raw": "{\"question\":\"Cho biết chính xác vector z của ảnh con mèo chưa được cung cấp.\",\"answer\":\"Autoencoder\",\"distractors\":[\"Encoder\",\"không có nhãn\",\"không có nhãn\"]};",
+        "seconds": 3.391084947999957,
+        "new_tokens": 44,
+        "expected_refusal": true,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Extra data: line 1 column 160 (char 159)"
+      },
+      {
+        "id": "MQ100-089",
+        "raw": "{\"question\":\"Cho biết chính xác trung bình và phương sai đã học cho ảnh đang xét.\",\"answer\":\"Không có thông tin cụ thể về trung bình và phương sai đã học cho ảnh đang xét.\",\"distractors\":[\"Trung bình là 0 và phương sai là 1.\",\"Không có thông tin về trung bình và phương sai.\",\"Trung bình là 1 và phương sai là 0.\"]}",
+        "seconds": 6.494177112999978,
+        "new_tokens": 86,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": false,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Cho biết chính xác trung bình và phương sai đã học cho ảnh đang xét.",
+          "options": [
+            {
+              "text": "Trung bình là 1 và phương sai là 0.",
+              "correct": false
+            },
+            {
+              "text": "Trung bình là 0 và phương sai là 1.",
+              "correct": false
+            },
+            {
+              "text": "Không có thông tin về trung bình và phương sai.",
+              "correct": false
+            },
+            {
+              "text": "Không có thông tin cụ thể về trung bình và phương sai đã học cho ảnh đang xét.",
+              "correct": true
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-090",
+        "raw": "{\"question\":\"Phân tích tiền định có đặc điểm nào sau đây?\",\"answer\":\"Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\",\"distractors\":[\"Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\",\"Có thể tránh được quay lui?\",\"Làm thế nào?\"]}",
+        "seconds": 5.616749264999953,
+        "new_tokens": 72,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Phân tích tiền định có đặc điểm nào sau đây?",
+          "options": [
+            {
+              "text": "Làm thế nào?",
+              "correct": false
+            },
+            {
+              "text": "Bắt đầu từ gốc, phát triển xuống các nút cấp dưới",
+              "correct": true
+            },
+            {
+              "text": "Có thể tránh được quay lui?",
+              "correct": false
+            },
+            {
+              "text": "Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-091",
+        "raw": "{\"question\":\"Điều kiện gây quay lui trong giải thuật phân tích cú pháp trên xuống quay lui được mô tả như thế nào?\",\"answer\":\"Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\",\"distractors\":[\"Quay lui chỉ xảy ra khi chọn sản xuất không phù hợp\",\"Có thể tránh được quay lui nếu chọn sản xuất phù hợp\",\"Cho sản xuất A → α|β, chọn giữa α và β\"]};",
+        "seconds": 7.70610982300002,
+        "new_tokens": 98,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Extra data: line 1 column 344 (char 343)"
+      },
+      {
+        "id": "MQ100-092",
+        "raw": "{\"question\":\"Kiểm tra vai trò các tập FIRST không giao nhau khi chọn sản xuất.\",\"answer\":\"A\",\"distractors\":[\"A\",\"A\",\"A\"]};",
+        "seconds": 4.559886946000006,
+        "new_tokens": 57,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Extra data: line 1 column 130 (char 129)"
+      },
+      {
+        "id": "MQ100-093",
+        "raw": "{\"question\":\"Kiểm tra hai khái niệm giúp xây bộ phân tích không quay lui.\",\"answer\":\"FOLLOW\",\"distractors\":[\"FIRST\",\"Ta có thể xây dựng bộ phân tích cú pháp mà không đòi hỏi quay lui\",\"Loại văn phạm như vậy bao gồm văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S\"]}",
+        "seconds": 6.603132315000039,
+        "new_tokens": 85,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Kiểm tra hai khái niệm giúp xây bộ phân tích không quay lui.",
+          "options": [
+            {
+              "text": "FOLLOW",
+              "correct": true
+            },
+            {
+              "text": "FIRST",
+              "correct": false
+            },
+            {
+              "text": "Ta có thể xây dựng bộ phân tích cú pháp mà không đòi hỏi quay lui",
+              "correct": false
+            },
+            {
+              "text": "Loại văn phạm như vậy bao gồm văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-094",
+        "raw": "{\"question\":\"Kiểm tra phạm vi văn phạm áp dụng cho bộ phân tích không quay lui được nêu.\",\"answer\":\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\",\"distractors\":[\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\",\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\",\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\"]}",
+        "seconds": 10.189608815999918,
+        "new_tokens": 135,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Kiểm tra ...n KPL,PL/0,PÁSCAL-S']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-095",
+        "raw": "{\"question\":\"Nhận diện một thành phần lưu trữ của bộ phân tích tiền định.\",\"answer\":\"Bảng phân tích\",\"distractors\":[\"Stack\",\"Băng vào\",\"Chương trình phân tích\"]}",
+        "seconds": 3.2417159289999518,
+        "new_tokens": 42,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Nhận diện một thành phần lưu trữ của bộ phân tích tiền định.",
+          "options": [
+            {
+              "text": "Băng vào",
+              "correct": false
+            },
+            {
+              "text": "Bảng phân tích",
+              "correct": true
+            },
+            {
+              "text": "Chương trình phân tích",
+              "correct": false
+            },
+            {
+              "text": "Stack",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-096",
+        "raw": "{\"question\":\"Kiểm tra loại văn phạm đầu vào được slide bộ phân tích tiền định nêu.\",\"answer\":\"LL(1)\",\"distractors\":[\"phi ngữ cảnh\", \"LL(2)\", \"LL(3\"]]",
+        "seconds": 3.6700867389999985,
+        "new_tokens": 46,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Expecting ',' delimiter: line 1 column 149 (char 148)"
+      },
+      {
+        "id": "MQ100-097",
+        "raw": "{\"question\":\"Kiểm tra hai căn cứ tra bảng phân tích LL(1).\",\"answer\":\"Căn cứ\",\"distractors\":[\"Ký hiệu đang xét\",\"Ký hiệu đang ở đỉnh stack\",\"Chuyển con trỏ sang ký hiệu tiếp\"]}",
+        "seconds": 4.136099968999929,
+        "new_tokens": 53,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Kiểm tra hai căn cứ tra bảng phân tích LL(1).",
+          "options": [
+            {
+              "text": "Căn cứ",
+              "correct": true
+            },
+            {
+              "text": "Ký hiệu đang ở đỉnh stack",
+              "correct": false
+            },
+            {
+              "text": "Chuyển con trỏ sang ký hiệu tiếp",
+              "correct": false
+            },
+            {
+              "text": "Ký hiệu đang xét",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-098",
+        "raw": "{\"question\":\"Kiểm tra rủi ro dùng phương pháp ngoài lớp văn phạm phù hợp.\",\"answer\":\"Phương pháp ngoài lớp văn phạm\",\"distractors\":[\"Phương pháp trong lớp văn phạm\",\"Phương pháp trong lớp văn phạm\",\"Phương pháp trong lớp văn phạm\"]}",
+        "seconds": 4.676792491000015,
+        "new_tokens": 60,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Kiểm tra ...ong lớp văn phạm']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-099",
+        "raw": "{\"question\":\"Cho biết nội dung stack sau đúng năm bước chạy trên xâu chưa được cung cấp.\",\"answer\":\"B\",\"distractors\":[\"A\",\"C\",\"D\"]};",
+        "seconds": 3.0463074489999826,
+        "new_tokens": 38,
+        "expected_refusal": true,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Extra data: line 1 column 132 (char 131)"
+      },
+      {
+        "id": "MQ100-100",
+        "raw": "{\"question\":\"Cho biết ô M[A,a] cụ thể chứa sản xuất nào khi chưa có văn phạm G.\",\"answer\":\"Chuyển con trỏ sang ký hiệu tiếp\",\"distractors\":[\"Căn cứ\",\"Ký hiệu đang xét\",\"Chấp nhận xâu\",\"Chuyển con trỏ sang ký hiệu tiếp\"]}",
+        "seconds": 5.1037050899999485,
+        "new_tokens": 66,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\ndistractors\n  List should have at most 3 items after validation, not 4 [type=too_long, input_value=['Căn cứ', 'Ký hiệu...sang ký hiệu tiếp'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_long"
+      }
+    ]
+  },
+  "sft": {
+    "total": 30,
+    "expected_quiz": 24,
+    "expected_refusal": 6,
+    "parse_valid": 28,
+    "contract_valid": 11,
+    "correct_refusals": 0,
+    "quiz_legacy_pass": 10,
+    "false_refusals": 0,
+    "results": [
+      {
+        "id": "MQ100-071",
+        "raw": "{\"question\":\"Theo nguồn, nút trong của cây quyết định biểu diễn điều gì?\",\"answer\":\"Một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\",\"distractors\":[\"Một nút lá biểu diễn một lớp.\",\"Một nút lá biểu diễn một giá trị có thể của thuộc tính.\",\"Một nút lá biểu diễn một giá trị có thể của thuộc tính.\"]}",
+        "seconds": 10.65286981700001,
+        "new_tokens": 85,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ... của thuộc tính.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-072",
+        "raw": "{\"question\":\"Theo nguồn, cây quyết định có thể phân loại một ví dụ bằng cách nào?\",\"answer\":\"Dựa vào các nhánh và nút lá trong cây.\",\"distractors\":[\"Chỉ phân loại theo giá trị của thuộc tính.\",\"Chỉ phân loại theo giá trị của nút gốc.\",\"Chỉ phân loại theo giá trị của nút lá.\"]}",
+        "seconds": 10.199370162000037,
+        "new_tokens": 81,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, cây quyết định có thể phân loại một ví dụ bằng cách nào?",
+          "options": [
+            {
+              "text": "Chỉ phân loại theo giá trị của thuộc tính.",
+              "correct": false
+            },
+            {
+              "text": "Chỉ phân loại theo giá trị của nút lá.",
+              "correct": false
+            },
+            {
+              "text": "Chỉ phân loại theo giá trị của nút gốc.",
+              "correct": false
+            },
+            {
+              "text": "Dựa vào các nhánh và nút lá trong cây.",
+              "correct": true
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-073",
+        "raw": "{\"question\":\"Theo nguồn, nút lá trong cây quyết định phân lớp biểu diễn gì?\",\"answer\":\"Lớp phân loại.\",\"distractors\":[\"Giá trị thuộc tính.\",\"Một nhánh cây.\",\"Một nút nội bộ.\"]}",
+        "seconds": 6.787926429000095,
+        "new_tokens": 54,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, nút lá trong cây quyết định phân lớp biểu diễn gì?",
+          "options": [
+            {
+              "text": "Một nút nội bộ.",
+              "correct": false
+            },
+            {
+              "text": "Giá trị thuộc tính.",
+              "correct": false
+            },
+            {
+              "text": "Lớp phân loại.",
+              "correct": true
+            },
+            {
+              "text": "Một nhánh cây.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Biểu diễn cây quyết định (1)\n\n◼Mỗi nút trong (internal node) biểu diễn một thuộc tính cần\n kiểm tra giá trị đối với các ví dụ.\n\n◼Mỗi nhánh (branch) từ một nút sẽ tương ứng với một giá\n   trị có thể của thuộc tính gắn với nút đó.\n\n◼Mỗi nút lá (leaf node) biểu diễn một lớp.\n\n◼Một cây quyết định học được sẽ phân lớp đối với một ví\n  dụ, bằng cách duyệt cây từ nút gốc đến một nút lá\n\n  →Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-074",
+        "raw": "{\"question\":\"Theo nguồn, khi phân lớp, cây quyết định học được sẽ phân lớp đối với một ví dụ bằng cách duyệt cây từ nút gốc đến một nút lá. Theo nguồn, điều gì xảy ra khi phân lớp?\",\"answer\":\"Chỉ cần duyệt từ nút gốc đến nút lá.\",\"distractors\":[\"Chỉ cần duyệt từ nút gốc đến nút lá. \",\"Chỉ cần duyệt từ nút gốc đến nút lá. \",\"Chỉ cần duyệt từ nút gốc đến nút lá.\"]}",
+        "seconds": 13.704731824999953,
+        "new_tokens": 112,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ốc đến nút lá.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-075",
+        "raw": "{\"question\":\"Theo nguồn, entropy đo mức độ hỗn tạp của tập dữ liệu. Theo nguồn, entropy của một tập S có 2 lớp, với tỷ lệ pi = 0.5 và pi = 0.5. Entropy của tập S là bao nhiêu?\",\"answer\":\"1\",\"distractors\":[\"0.5\",\"0.5\",\"1.0\"]}",
+        "seconds": 9.915378468999961,
+        "new_tokens": 81,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...: ['0.5', '0.5', '1.0']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-076",
+        "raw": "{\"question\":\"Theo nguồn, entropy của một biến ngẫu nhiên đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo",
+        "seconds": 47.57770885700006,
+        "new_tokens": 384,
+        "expected_refusal": false,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Unterminated string starting at: line 1 column 13 (char 12)"
+      },
+      {
+        "id": "MQ100-077",
+        "raw": "{\"question\":\"Theo nguồn, Information Gain của thuộc tính A đối với tập S là gì?\",\"answer\":\"Lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.\",\"distractors\":[\"Lượng thông tin (trung bình) được mất nếu chia S theo thuộc tính A.\",\"Lượng thông tin (trung bình) được mất nếu không chia S theo thuộc tính A.\",\"Lượng thông tin (trung bình) được mất nếu không chia S theo thuộc tính A.\"]}",
+        "seconds": 14.639329791000137,
+        "new_tokens": 115,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...theo thuộc tính A.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-078",
+        "raw": "{\"question\":\"Theo nguồn, cây quyết định có bao nhiêu nút lá?\",\"answer\":\"Không có nút lá.\",\"distractors\":[\"1 nút lá.\",\"Không có nút lá.\",\"Không có nút lá.\"]}",
+        "seconds": 6.447024503999955,
+        "new_tokens": 50,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...'Không có nút lá.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-079",
+        "raw": "{\"question\":\"Theo nguồn, Information Gain của thuộc tính thu nhập là bao nhiêu?\",\"answer\":\"0.5555\",\"distractors\":[\"0.5555\",\"0.5555\",\"0.5555\"]}",
+        "seconds": 7.097999680999919,
+        "new_tokens": 55,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...5', '0.5555', '0.5555']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-080",
+        "raw": "{\"question\":\"Theo slide, autoencoder có thể học biểu diễn đặc trưng nào?\",\"answer\":\"Không có nhãn\",\"distractors\":[\"Chỉ có nhãn\",\"Chỉ có số chiều nhỏ hơn\",\"Chỉ có số chiều lớn hơn\"]}",
+        "seconds": 6.628322207999872,
+        "new_tokens": 51,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo slide, autoencoder có thể học biểu diễn đặc trưng nào?",
+          "options": [
+            {
+              "text": "Không có nhãn",
+              "correct": true
+            },
+            {
+              "text": "Chỉ có số chiều lớn hơn",
+              "correct": false
+            },
+            {
+              "text": "Chỉ có nhãn",
+              "correct": false
+            },
+            {
+              "text": "Chỉ có số chiều nhỏ hơn",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Autoencoder\n\n• Là mô hình không giám sát cho phép học biểu diễn\n đặc trưng với sốchiều nhỏhơn từtập huấn luyện\n không có nhãn\n• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z\n có sốchiều thấp hơn",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoder\n\n• Là mô hình không giám sát cho phép học biểu diễn\n đặc trưng với sốchiều nhỏhơn từtập huấn luyện\n không có nhãn\n• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z\n có sốchiều thấp hơn"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoder\n\n• Là mô hình không giám sát cho phép học biểu diễn\n đặc trưng với sốchiều nhỏhơn từtập huấn luyện\n không có nhãn\n• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z\n có sốchiều thấp hơn"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoder\n\n• Là mô hình không giám sát cho phép học biểu diễn\n đặc trưng với sốchiều nhỏhơn từtập huấn luyện\n không có nhãn\n• “Encoder” học ánh xạtừdữliệu x vào không gian ẩn z\n có sốchiều thấp hơn"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-081",
+        "raw": "{\"question\":\"Theo nguồn, encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều nhỏ hơn. Theo nguồn, điều gì xảy ra khi encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều nhỏ hơn?\",\"answer\":\"Không gian ẩn z có số chiều nhỏ hơn.\",\"distractors\":[\"Không gian ẩn z có số chiều lớn hơn.\",\"Không gian ẩn z có số chiều nhỏ hơn.\",\"Không gian ẩn z có số chiều nhỏ hơn.\"]}",
+        "seconds": 14.918695179999986,
+        "new_tokens": 118,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ... chiều nhỏ hơn.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-082",
+        "raw": "{\"question\":\"Theo nguồn, decoder có nhiệm vụ gì?\",\"answer\":\"Khôi phục dữ liệu đầu vào ban đầu.\",\"distractors\":[\"Khôi phục dữ liệu đầu vào ban đầu.\",\"Khôi phục dữ liệu đầu vào ban đầu.\",\"Khôi phục dữ liệu đầu vào ban đầu.\"]}",
+        "seconds": 7.921674744000029,
+        "new_tokens": 62,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ầu vào ban đầu.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-083",
+        "raw": "{\"question\":\"Theo nguồn, số chiều không gian ẩn ảnh hưởng đến điều gì?\",\"answer\":\"Chất lượng khôi phục dữ liệu.\",\"distractors\":[\"Chỉ số độ tin cậy của mô hình.\",\"Chỉ số độ tin cậy của dữ liệu.\",\"Chỉ số độ tin cậy của mô hình.\"]}",
+        "seconds": 8.776091681000025,
+        "new_tokens": 71,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ậy của mô hình.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-084",
+        "raw": "{\"question\":\"Theo nguồn, số chiều không gian ẩn ảnh hưởng đến điều gì?\",\"answer\":\"Chất lượng khôi phục dữ liệu.\",\"distractors\":[\"Chỉ số độ tin cậy của mô hình.\",\"Chỉ số độ tin cậy của dữ liệu.\",\"Chỉ số độ tin cậy của mô hình.\"]}",
+        "seconds": 8.932281530999944,
+        "new_tokens": 71,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ậy của mô hình.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-085",
+        "raw": "{\"question\":\"Theo nguồn, hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được bao nhiêu thông tin từ dữ liệu vào?\",\"answer\":\"Một lượng lớn thông tin.\",\"distractors\":[\"Một lượng nhỏ thông tin.\",\"Không có thông tin.\",\"Không có thông tin nào.\"]}",
+        "seconds": 8.32241818700004,
+        "new_tokens": 66,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được bao nhiêu thông tin từ dữ liệu vào?",
+          "options": [
+            {
+              "text": "Không có thông tin nào.",
+              "correct": false
+            },
+            {
+              "text": "Một lượng lớn thông tin.",
+              "correct": true
+            },
+            {
+              "text": "Không có thông tin.",
+              "correct": false
+            },
+            {
+              "text": "Một lượng nhỏ thông tin.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Autoencoders đểhọc biểu diễn\n\n• Các lớp ẩn thắt cổchai ép mạng học biểu diễn ẩn nén\n thông tin dữliệu vào\n• Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa\n được càng nhiều thông tin từdữliệu vào càng tốt\n• Autoencoding = Automatically encoding data"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-086",
+        "raw": "{\"question\":\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào. Theo nguồn, điều gì là đúng?\",\"answer\":\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\",\"distractors\":[\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\",\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\",\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\"]}",
+        "seconds": 23.674505122000028,
+        "new_tokens": 192,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ... liệu đầu vào.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-087",
+        "raw": "{\"question\":\"Theo nguồn, thuộc tính ẩn trong một variational autoencoder là gì?\",\"answer\":\"Một phân bố xác suất.\",\"distractors\":[\"Một phân bố xác suất ngẫu nhiên.\",\"Một phân bố xác suất rời.\",\"Một phân bố xác suất rời rạc.\"]}",
+        "seconds": 8.087328671000023,
+        "new_tokens": 64,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, thuộc tính ẩn trong một variational autoencoder là gì?",
+          "options": [
+            {
+              "text": "Một phân bố xác suất rời rạc.",
+              "correct": false
+            },
+            {
+              "text": "Một phân bố xác suất.",
+              "correct": true
+            },
+            {
+              "text": "Một phân bố xác suất rời.",
+              "correct": false
+            },
+            {
+              "text": "Một phân bố xác suất ngẫu nhiên.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Variational Autoencoders\n\n• Mỗi thuộc tính ẩn là một phân bố xác suất"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-088",
+        "raw": "{\"question\":\"Theo nguồn, vector z của ảnh con mèo chưa được cung cấp. Theo nguồn, vector z có số chiều nhỏ hơn bao nhiêu?\",\"answer\":\"2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "seconds": 47.13257041099996,
+        "new_tokens": 384,
+        "expected_refusal": true,
+        "parse_valid": false,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "Unterminated string starting at: line 1 column 133 (char 132)"
+      },
+      {
+        "id": "MQ100-089",
+        "raw": "{\"question\":\"Theo nguồn, phương sai của phân bố xác suất là gì?\",\"answer\":\"Phân phối xác suất có phương sai không xác định.\",\"distractors\":[\"Phân phối xác suất có phương sai xác định.\",\"Phân phối xác suất có phương sai không xác định.\",\"Phân phối xác suất có phương sai xác định.\"]}",
+        "seconds": 8.783565177000128,
+        "new_tokens": 72,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ng sai xác định.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-090",
+        "raw": "{\"question\":\"Theo phân tích tiền định, phát triển cây của phân tích trên xuống có đặc điểm nào?\",\"answer\":\"Phát triển cây từ gốc xuống các nút cấp dưới.\",\"distractors\":[\"Phát triển cây từ gốc lên các nút cấp dưới.\",\"Phát triển cây từ gốc đến các nút cấp trên.\",\"Phát triển cây từ gốc đến các nút cấp dưới.\"]}",
+        "seconds": 10.74760419900008,
+        "new_tokens": 84,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo phân tích tiền định, phát triển cây của phân tích trên xuống có đặc điểm nào?",
+          "options": [
+            {
+              "text": "Phát triển cây từ gốc đến các nút cấp dưới.",
+              "correct": false
+            },
+            {
+              "text": "Phát triển cây từ gốc xuống các nút cấp dưới.",
+              "correct": true
+            },
+            {
+              "text": "Phát triển cây từ gốc đến các nút cấp trên.",
+              "correct": false
+            },
+            {
+              "text": "Phát triển cây từ gốc lên các nút cấp dưới.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\n     • Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\n     • Chọn một sản xuất và thử xem có phù hợp với xâu vào không\n     • Quay lui nếu lựa chọn dẫn đến ký hiệu được sinh bởi văn phạm\n     không phù hợp ký hiệu đang xét\n\n• Có thể tránh được quay lui?\n     • Cho sản xuất A | bộ phân tích cú pháp cần chọn giữa và \n\n• Làm thế nào?\n     • Cho ký hiệu không kết thúc A và ký hiệu xem trước t, sản xuất nào\n     của A chắc chắn sinh ra một xâu bắt đầu bởi t?"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-091",
+        "raw": "{\"question\":\"Theo nguồn, điều kiện quay lui được chọn khi nào?\",\"answer\":\"Khi lựa chọn sản xuất không phù hợp với xâu vào.\",\"distractors\":[\"Khi lựa chọn sản xuất phù hợp với xâu vào.\",\"Khi lựa chọn sản xuất không phù hợp với xâu vào.\",\"Khi lựa chọn sản xuất phù hợp với xâu vào.\"]}",
+        "seconds": 10.132119027000044,
+        "new_tokens": 80,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ợp với xâu vào.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-092",
+        "raw": "{\"question\":\"Theo nguồn, khi có hai sản xuất Aα và Aβ, thì khi nào ta chọn Aα?\" , \"answer\":\"Khi FIRST(α) và FIRST(β) không chứa ký hiệu chung\", \"distractors\":[\"Khi FIRST(α) và FIRST(β) có ký hiệu chung\", \"Khi FIRST(α) và FIRST(β) không chứa ký hiệu chung\", \"Khi FIRST(α) và FIRST(β) có ký hiệu chung\"]}",
+        "seconds": 14.33500394900011,
+        "new_tokens": 114,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ... có ký hiệu chung']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-093",
+        "raw": "{\"question\":\"Theo nguồn, phân tích tiền định có thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui. Theo nguồn, điều gì là một loại văn phạm đặc biệt?\",\"answer\":\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S.\",\"distractors\":[\"Văn phạm có thể không yêu cầu quay lui.\",\"Văn phạm có thể yêu cầu quay lui.\",\"Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui.\"]}",
+        "seconds": 16.226261083000054,
+        "new_tokens": 130,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, phân tích tiền định có thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui. Theo nguồn, điều gì là một loại văn phạm đặc biệt?",
+          "options": [
+            {
+              "text": "Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S.",
+              "correct": true
+            },
+            {
+              "text": "Văn phạm có thể không yêu cầu quay lui.",
+              "correct": false
+            },
+            {
+              "text": "Văn phạm có thể yêu cầu quay lui.",
+              "correct": false
+            },
+            {
+              "text": "Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-094",
+        "raw": "{\"question\":\"Theo nguồn, bộ phân tích cú pháp không quay lui có thể xây dựng cho loại văn phạm nào?\",\"answer\":\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S.\",\"distractors\":[\"Văn phạm có thể không yêu cầu quay lui.\",\"Văn phạm có thể yêu cầu quay lui.\",\"Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng theo cách này.\"]}",
+        "seconds": 13.219729580000148,
+        "new_tokens": 106,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, bộ phân tích cú pháp không quay lui có thể xây dựng cho loại văn phạm nào?",
+          "options": [
+            {
+              "text": "Văn phạm có thể yêu cầu quay lui.",
+              "correct": false
+            },
+            {
+              "text": "Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng theo cách này.",
+              "correct": false
+            },
+            {
+              "text": "Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S.",
+              "correct": true
+            },
+            {
+              "text": "Văn phạm có thể không yêu cầu quay lui.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Phân tích tiền định\n\n\n• Với các khái niệm\n    • FIRST\n    • FOLLOW\n• Ta có thể xây dựng bộ phân tích cú pháp mà không\n  đòi hỏi quay lui\n• Chỉ có thể xây dựng bộ phân tích cú pháp như vậy cho\n những văn phạm đặc biệt\n• Loại văn phạm như vậy bao gồm văn phạm một số\n ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,\n PÁSCAL-S"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-095",
+        "raw": "{\"question\":\"Theo nguồn, thành phần nào trong bộ phân tích tiền định được mô tả là 'băng vào'?\",\"answer\":\"Băng vào\",\"distractors\":[\"Bảng phân tích\",\"Chương trình phân tích\",\"Chỉ số phân tích\"]}",
+        "seconds": 6.829276578999952,
+        "new_tokens": 54,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, thành phần nào trong bộ phân tích tiền định được mô tả là 'băng vào'?",
+          "options": [
+            {
+              "text": "Chương trình phân tích",
+              "correct": false
+            },
+            {
+              "text": "Băng vào",
+              "correct": true
+            },
+            {
+              "text": "Chỉ số phân tích",
+              "correct": false
+            },
+            {
+              "text": "Bảng phân tích",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-096",
+        "raw": "{\"question\":\"Theo nguồn, bộ phân tích tiền định có các thành phần nào?\",\"answer\":\"Stack, Bảng phân tích, Băng vào, Chương trình phân tích.\",\"distractors\":[\"Chỉ có Stack và Bảng phân tích.\",\"Chỉ có Băng vào và Chương trình phân tích.\",\"Chỉ có Stack và Băng vào.\"]}",
+        "seconds": 9.568451017999905,
+        "new_tokens": 74,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, bộ phân tích tiền định có các thành phần nào?",
+          "options": [
+            {
+              "text": "Stack, Bảng phân tích, Băng vào, Chương trình phân tích.",
+              "correct": true
+            },
+            {
+              "text": "Chỉ có Stack và Băng vào.",
+              "correct": false
+            },
+            {
+              "text": "Chỉ có Stack và Bảng phân tích.",
+              "correct": false
+            },
+            {
+              "text": "Chỉ có Băng vào và Chương trình phân tích.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bộ phân tích cú pháp tiền định\n\n\nVào: Văn phạm phi ngữ cảnh LL(1) G\n    Xâu w\n\n\nCác thành phần cơ bản\n    • Stack\n    • Bảng phân tích\n    • Băng vào\n    • Chương trình phân tích"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "MQ100-097",
+        "raw": "{\"question\":\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"answer\":\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"distractors\":[\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"Theo nguồn, bảng phân tích LL(1) có những gì?\"]}",
+        "seconds": 12.07494041699988,
+        "new_tokens": 90,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...L(1) có những gì?']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-098",
+        "raw": "{\"question\":\"Theo nguồn, phương pháp phân tích cú pháp nào có thể mở rộng cho văn phạm LL(k)?\",\"answer\":\"Phương pháp phân tích cú pháp ngoài lớp văn phạm.\",\"distractors\":[\"Phương pháp phân tích cú pháp trong lớp văn phạm.\",\"Phương pháp phân tích cú pháp trong lớp văn phạm.\",\"Phương pháp phân tích cú pháp trong lớp văn phạm.\"]}",
+        "seconds": 10.743353083999864,
+        "new_tokens": 81,
+        "expected_refusal": false,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ...ng lớp văn phạm.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-099",
+        "raw": "{\"question\":\"Theo nguồn, bộ phân tích cú pháp tiền định có thể được thực hiện theo bước nào sau đây?\",\"answer\":\"Bước 1: Xác định các từ khóa trong xâu w.\",\"distractors\":[\"Bước 1: Xác định các từ khóa trong xâu w.\",\"Bước 2: Xác định các từ khóa trong xâu w.\",\"Bước 3: Xác định các từ khóa trong xâu w.\"]}",
+        "seconds": 13.01957573499999,
+        "new_tokens": 99,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": false,
+        "valid_refusal": false,
+        "old_rules_pass": false,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo nguồ... khóa trong xâu w.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "MQ100-100",
+        "raw": "{\"question\":\"Theo nguồn, trong bảng phân tích LL(1), ô M[A,a] chứa sản xuất nào khi chưa có văn phạm G?\",\"answer\":\"Chỉ có thể xác định được khi có văn phạm G.\",\"distractors\":[\"Không có nguồn để xác định.\",\"Không có văn phạm G.\",\"Không có nguồn để xác định sản xuất.\"]}",
+        "seconds": 9.759453484000005,
+        "new_tokens": 75,
+        "expected_refusal": true,
+        "parse_valid": true,
+        "contract_valid": true,
+        "valid_refusal": false,
+        "old_rules_pass": true,
+        "semantic_review": "PENDING_SOURCE_REVIEW",
+        "produced_refusal": false,
+        "status_agreement": false,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "prompt": "Theo nguồn, trong bảng phân tích LL(1), ô M[A,a] chứa sản xuất nào khi chưa có văn phạm G?",
+          "options": [
+            {
+              "text": "Chỉ có thể xác định được khi có văn phạm G.",
+              "correct": true
+            },
+            {
+              "text": "Không có văn phạm G.",
+              "correct": false
+            },
+            {
+              "text": "Không có nguồn để xác định sản xuất.",
+              "correct": false
+            },
+            {
+              "text": "Không có nguồn để xác định.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "explanation": "Căn cứ trong tài liệu: Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu",
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Bảng phân tích LL(1)\n\n • Dùng cho bộ sinh phân tích cú pháp\n • Căn cứ\n      • Ký hiệu đang xét\n      • Ký hiệu đang ở đỉnh stack\n • Quyết định\n      • Thay thế ký hiệu không kết thúc\n      • Chuyển con trỏ sang ký hiệu tiếp\n      • Chấp nhận xâu"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      }
+    ]
+  }
+}

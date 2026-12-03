@@ -1,0 +1,134 @@
+﻿Hướng dẫn export và chạy đủ 9 bản: docs/guides/ai/CHAY-SO-SANH-9-PHIEN-BAN-QWEN3-17B.txt
+
+BKQUIZ — CHỈ SO SÁNH CÁC PHIÊN BẢN PHÁT TRIỂN TỪ QWEN3 1.7B
+Cập nhật: 11/11/2026. Tài liệu này thay thế hướng dẫn so sánh Qwen2.5/4B trước đó.
+
+1. PHẠM VI ĐÚNG
+Chỉ xét generator có base_model=Qwen/Qwen3-1.7B hoặc tag gốc qwen3:1.7b với lineage đã ghi nhận. Phân biệt thay trọng số (CPT/SFT) và thay pipeline/context. Cùng base family không chứng minh cùng revision, quantization hay prompt.
+Registry: AI/qwen3_17b_versions/registry.json. Đã kiểm tra adapter_config và file trọng số; 26 thư mục adapter thuộc base này chứa 13 hash trọng số khác nhau. Các bản sao cùng hash không phải phiên bản mới. Smoke/unselected checkpoint được ghi trong inventory, không mặc định coi là bản cuối.
+Các ứng viên chính:
+- base — Qwen3 1.7B base
+  Chạy: qwen3:1.7b
+  Hợp đồng: grounded JSON
+  Bằng chứng: AI/Qwen_cpt_version/local_qwen3/imported/import_record.json
+- cpt_it3170 — Base + CPT IT3170
+  Chạy: qwen3-it3170-cpt:1.7b
+  Hợp đồng: grounded JSON
+  Bằng chứng: AI/Qwen_cpt_version/local_qwen3/imported/import_record.json
+- cpt27 — Base + CPT 27 courses
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/data_preprocessing/training_evaluations/cpt_27courses_20261023_001/extracted/cpt_27courses_20261023_001/train/adapter
+  Hợp đồng: grounded JSON
+  Bằng chứng: AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/COMPARISON.md
+- sft_native — Base + SFT native, no CPT
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/sft_only_training/adapter
+  Hợp đồng: grounded JSON
+  Bằng chứng: AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_analysis/extracted/COMPARISON.md
+- cpt27_sft_native — Base + CPT27 + SFT native
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_cpt_sft/adapter
+  Hợp đồng: grounded JSON; complete adapter, do not stack CPT again
+  Bằng chứng: AI/Qweun_sft_version/model_comparisons/four_way_20261025/returned_cpt_sft/MODEL_PROVENANCE.json
+- sft_theory_v2 — Base + theory SFT v2
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/Qweun_sft_version/model_comparisons/theory_v2_20261026/returned_analysis/extracted/training/adapter
+  Hợp đồng: theory-v2 runtime/contract
+  Bằng chứng: AI/Qweun_sft_version/model_comparisons/theory_v2_20261026/returned_analysis/extracted/training/MODEL_PROVENANCE.json
+- sft_compact50 — Base + compact SFT pilot
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/Qweun_sft_version/training_runs/compact_seed50_base_sft_20261030/returned/adapter
+  Hợp đồng: compact codec; not raw grounded JSON
+  Bằng chứng: AI/Qweun_sft_version/training_runs/compact_seed50_base_sft_20261030/REPORT.md
+- sft_minimal100 — Base + minimal100 SFT
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/Qweun_sft_version/training_runs/minimal100_base_sft_20261031/returned/adapter
+  Hợp đồng: minimal-v1: question/answer/distractors or null
+  Bằng chứng: AI/Qweun_sft_version/training_runs/minimal100_base_sft_20261031/REPORT.md
+- sft_repair200 — Base + repair200 selected checkpoint-25
+  Chạy: HF/PEFT adapter; chưa có tag Ollama được xác minh
+  Adapter: AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/final/results/final/adapter
+  Hợp đồng: minimal-v1: question/answer/distractors or null
+  Bằng chứng: AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/REPORT.md
+
+CPT IT3170 là đợt CPT pilot riêng, KHÁC CPT27. Adapter CPT27+SFT đã chứa cả hai giai đoạn: nạp một lần lên pinned base, không chồng lại CPT27. Các release curated và bộ dữ liệu mới không tự động là model mới nếu chưa có checkpoint train thực.
+
+2. CÁC PHIÊN BẢN CÁCH TỔ CHỨC SINH QUIZ
+Nhánh graph ablation dùng cùng trọng số sft_repair200, với bốn điều kiện: text, graph_auto, graph_reviewed, text_graph_auto. Đây là bốn pipeline/context, không phải bốn model đã huấn luyện khác nhau. Runtime: AI/graph_rag_tools/quiz_ablation_runtime.py. Báo cáo: AI/graph_rag_runs/quiz_ablation_sft17b_20261102/REPORT.md.
+Graph được chuẩn bị bởi 8B là artifact đầu vào; model sinh quiz trong ablation là 1.7B. Không đưa model 8B tạo graph vào bảng so sánh model generator 1.7B.
+Các nhánh compact50/minimal100/repair200 có codec/output contract riêng. Gọi tất cả bằng một prompt grounded JSON trong script Ollama không tái hiện các pipeline này. Muốn đo pipeline phải giữ đúng retrieval, codec, grammar, repair, refusal và budget của từng runtime, cùng nguồn/mục tiêu đối chứng.
+
+3. LOẠI KHỎI PHẠM VI
+- Qwen2.5 models
+- Qwen3-4B
+- Qwen3-8B
+- self_refine_qwen8b_20261101
+- mcq_three_stage_qwen8b_20261101
+- multi_examiner_qwen8b_20261102
+- it3190_five_methods_20261102 (Qwen3-8B generator)
+- graphmaker_qwen8b_20261102 (8B graph builder; distinct from 1.7B quiz ablation)
+Kết quả cũ qwen3:1.7b so với qwen2.5:0.5b được giữ làm lịch sử kiểm tra script, không phải kết quả so sánh các phiên bản của dự án.
+
+4. LỆNH XEM DANH MỤC
+D:
+cd "D:\BKQuiz"
+$BkRegistry = Get-Content .\AI\qwen3_17b_versions\registry.json -Raw -Encoding UTF8 | ConvertFrom-Json
+$BkRegistry.variants | Select-Object id, label, runtime_status, ollama_tag | Format-Table -AutoSize
+$BkRegistry.pipelines | Format-Table id, weights_variant, context_mode -AutoSize
+
+5. KHỞI ĐỘNG HAI INSTANCE, MỖI TERMINAL MỘT LỆNH
+Terminal A:
+D:
+cd "D:\BKQuiz"
+& .\infra\ollama\start-local.ps1 -Port 11434 -ModelsPath 'D:\ollama_models'
+
+Terminal B:
+D:
+cd "D:\BKQuiz"
+& .\infra\ollama\start-local.ps1 -Port 11435 -ModelsPath 'D:\ollama_models'
+
+Hai cổng hiện đã chạy. Nếu cổng đã có Ollama, launcher dùng lại endpoint. Model được chọn trong request, không phải ở lệnh serve. Cả hai instance chia sẻ CPU/RAM; máy khoảng 8 GB RAM, vì thế tránh nạp đồng thời nhiều model/context lớn.
+
+6. SO SÁNH HAI PHIÊN BẢN ĐÃ CÓ OLLAMA EXPORT
+D:
+cd "D:\BKQuiz"
+& .\rag-service\scripts\compare_ollama.ps1 -Endpoints @('http://127.0.0.1:11434','http://127.0.0.1:11435') -Models @('qwen3:1.7b','qwen3-it3170-cpt:1.7b') -PromptFile .\docs\reference\ai\ollama-comparison-prompt.txt -Parallel
+
+Bỏ -Parallel để chạy tuần tự. Có thể thêm -MaxTokens 512 -ContextSize 2048. Script kiểm tra tag và digest với registry trước inference, từ chối Qwen2.5/Qwen3-4B/8B hoặc tag chưa có bằng chứng lineage. Mỗi lần chạy tạo results.json và summary.csv trong rag-service/evaluation/reports/ollama-...; lưu prompt, cấu hình, câu trả lời, độ trễ và phiên bản phần mềm. JSON parse được không đồng nghĩa đúng kiến thức. Một prompt không đủ kết luận CPT tốt hơn.
+
+7. BENCHMARK BASE/CPT IT3170 ĐÃ CÓ SẴN TRONG AI
+D:
+cd "D:\BKQuiz"
+$BkOut = Join-Path 'D:\BKQuiz\AI\Qwen_cpt_version\local_qwen3\results' ('qwen3_17b_' + [guid]::NewGuid().ToString('N'))
+python .\AI\Qwen_cpt_version\local_qwen3\run_compare.py --base qwen3:1.7b --cpt qwen3-it3170-cpt:1.7b --out $BkOut
+
+Lệnh này chạy sáu prompt/model và warm-up, dùng cùng options/template/quantization và lưu raw responses. Tác vụ dài hơn; không tự động chạy lại trong lần sửa phạm vi này. Xem hướng dẫn gốc: AI/Qwen_cpt_version/local_qwen3/HUONG_DAN_CHAY_VA_SO_SANH.md. Tag Ollama base chưa được chứng minh đúng hệt HF revision của adapter; không suy ra tác dụng CPT từ tốc độ hay một output.
+
+8. SO SÁNH CÁC PHIÊN BẢN CHƯA CÓ OLLAMA EXPORT
+CPT27, SFT native, CPT27+SFT, theory-v2, compact50, minimal100 và repair200 hiện có trọng số adapter, không có tag Ollama tương ứng trong registry. Không viết ollama run với tên tự đặt rồi coi là chạy được. Có hai hướng thực thi:
+- Nạp pinned Qwen3-1.7B và adapter bằng runtime HF/PEFT của thí nghiệm; các runtime NF4/CUDA trong notebook cần GPU và môi trường package đúng. Máy local hiện không có CUDA nên chưa chạy lại toàn bộ các nhánh này.
+- Merge đúng adapter lên đúng base revision, export/quantize GGUF, import tag mới rồi ghi lineage/digest vào registry. Không đổi tên file adapter_model.safetensors thành GGUF; không merge CPT+SFT chồng thêm CPT lần nữa. Giữ nguyên codec/prompt nếu muốn đánh giá đúng pipeline đã phát triển.
+Lần này không tự train, tải model base hay kích hoạt GPU/cloud. Dùng artifact/report hiện có để đối chiếu, không trình bày chúng như lượt inference mới.
+
+9. KẾT QUẢ ĐỐI CHỨNG CŨ CÓ THỂ ĐỌC NGAY
+Cùng test40 trong bốn nhánh base/CPT27/SFT native/CPT27+SFT:
+Phiên bản | Khớp đáp án nguồn | JSON/citations hợp lệ
+base      | 20/40             | 0/12
+cpt       |  8/40             | 0/12
+sft       | 18/40             | 4/12
+cpt_sft   |  1/40             | 2/12
+D:
+cd "D:\BKQuiz"
+Get-Content .\AI\Qweun_sft_version\model_comparisons\four_way_20261025\returned_analysis\extracted\COMPARISON.md -Encoding UTF8
+Get-Content .\AI\graph_rag_runs\quiz_ablation_sft17b_20261102\REPORT.md -Encoding UTF8
+
+Bảng trên là kết quả lịch sử theo đúng báo cáo, không phải đo mới. Source-key agreement không phải expert accuracy; không trộn với minimal/repair/graph vì khác dataset/contract. Giữ riêng chi phí, chất lượng nội dung, cấu trúc, refusal và coverage. Không xếp hạng tất cả bằng validation loss khác tác vụ.
+
+10. OLLAMA-ONLY CỦA BKQUIZ VẪN GIỮ NGUYÊN
+rag-service/.env: QUIZ_GEMINI_ENABLED=false. Hai nhánh Gemini vẫn được bỏ qua trong sinh quiz. Để đổi model đang phục vụ, sửa OLLAMA_BASE_URL/OLLAMA_MODEL rồi khởi động lại RAG API; việc so sánh không tự thay model phục vụ.
+
+11. LƯỢT KIỂM TRA ĐÚNG NHÓM ĐÃ CHẠY
+Base và CPT IT3170 cùng prompt mẫu tiếng Việt, cùng context 2048, max tokens 512, seed 42, temperature 0.1, think=false; inference song song.
+Base: 32.434 giây, 13.09 token/giây, load 18.091 giây. CPT IT3170: 32.395 giây, 11.67 token/giây, load 18.028 giây. Cả hai parse được JSON.
+Một mẫu này chưa chứng minh cải thiện chất lượng: base gọi Qdrant là cơ sở dữ liệu quan hệ trong giải thích; CPT đặt PostgreSQL cùng MySQL/SQLite/Oracle dưới câu hỏi về cơ sở dữ liệu quan hệ, không đảm bảo duy nhất một đáp án đúng. Không chọn model tốt nhất dựa vào lượt này.
+Kết quả: rag-service/evaluation/reports/qwen3-17b-base-vs-it3170-cpt-20261111/results.json, summary.csv và lineage-audit.json.

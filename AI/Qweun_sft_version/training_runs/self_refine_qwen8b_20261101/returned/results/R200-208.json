@@ -1,0 +1,105 @@
+{
+  "id": "R200-208",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+        "new_tokens": 41,
+        "input_tokens": 292,
+        "seconds": 5.083284082999853,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntốc/chương trình chính) khi chúng được kích hoạt\\n Lưu giá trị tham số\\n Lưu giá trị biến cục bộ\\n Lưu các thông tin khác\\no Giá trị trả về của hàm – RV\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\ngọi tới (caller) – DL\\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\nbao ngoài – SL\\n Một chương trình con có thể có nhiều bản hoạt động\"]}",
+        "new_tokens": 200,
+        "input_tokens": 427,
+        "seconds": 20.91068734999999,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntốc/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+        "new_tokens": 41,
+        "input_tokens": 618,
+        "seconds": 5.5200974499998665,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+        "new_tokens": 41,
+        "input_tokens": 618,
+        "seconds": 5.5200974499998665,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không có căn cứ từ tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntốc/chương trình chính) khi chúng được kích hoạt\\n Lưu giá trị tham số\\n Lưu giá trị biến cục bộ\\n Lưu các thông tin khác\\no Giá trị trả về của hàm – RV\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\ngọi tới (caller) – DL\\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\nbao ngoài – SL\\n Một chương trình con có thể có nhiều bản hoạt động\"]}",
+        "new_tokens": 200,
+        "input_tokens": 427,
+        "seconds": 21.142983178000122,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không có căn cứ từ tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntốc/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+        "new_tokens": 41,
+        "input_tokens": 618,
+        "seconds": 5.179709980000098,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+        "new_tokens": 41,
+        "input_tokens": 618,
+        "seconds": 5.179709980000098,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

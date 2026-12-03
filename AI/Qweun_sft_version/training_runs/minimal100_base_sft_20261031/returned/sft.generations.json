@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MQ100-071",
+    "raw": "{\"question\":\"Theo nguồn, nút trong của cây quyết định biểu diễn điều gì?\",\"answer\":\"Một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\",\"distractors\":[\"Một nút lá biểu diễn một lớp.\",\"Một nút lá biểu diễn một giá trị có thể của thuộc tính.\",\"Một nút lá biểu diễn một giá trị có thể của thuộc tính.\"]}",
+    "seconds": 10.65286981700001,
+    "new_tokens": 85
+  },
+  {
+    "id": "MQ100-072",
+    "raw": "{\"question\":\"Theo nguồn, cây quyết định có thể phân loại một ví dụ bằng cách nào?\",\"answer\":\"Dựa vào các nhánh và nút lá trong cây.\",\"distractors\":[\"Chỉ phân loại theo giá trị của thuộc tính.\",\"Chỉ phân loại theo giá trị của nút gốc.\",\"Chỉ phân loại theo giá trị của nút lá.\"]}",
+    "seconds": 10.199370162000037,
+    "new_tokens": 81
+  },
+  {
+    "id": "MQ100-073",
+    "raw": "{\"question\":\"Theo nguồn, nút lá trong cây quyết định phân lớp biểu diễn gì?\",\"answer\":\"Lớp phân loại.\",\"distractors\":[\"Giá trị thuộc tính.\",\"Một nhánh cây.\",\"Một nút nội bộ.\"]}",
+    "seconds": 6.787926429000095,
+    "new_tokens": 54
+  },
+  {
+    "id": "MQ100-074",
+    "raw": "{\"question\":\"Theo nguồn, khi phân lớp, cây quyết định học được sẽ phân lớp đối với một ví dụ bằng cách duyệt cây từ nút gốc đến một nút lá. Theo nguồn, điều gì xảy ra khi phân lớp?\",\"answer\":\"Chỉ cần duyệt từ nút gốc đến nút lá.\",\"distractors\":[\"Chỉ cần duyệt từ nút gốc đến nút lá. \",\"Chỉ cần duyệt từ nút gốc đến nút lá. \",\"Chỉ cần duyệt từ nút gốc đến nút lá.\"]}",
+    "seconds": 13.704731824999953,
+    "new_tokens": 112
+  },
+  {
+    "id": "MQ100-075",
+    "raw": "{\"question\":\"Theo nguồn, entropy đo mức độ hỗn tạp của tập dữ liệu. Theo nguồn, entropy của một tập S có 2 lớp, với tỷ lệ pi = 0.5 và pi = 0.5. Entropy của tập S là bao nhiêu?\",\"answer\":\"1\",\"distractors\":[\"0.5\",\"0.5\",\"1.0\"]}",
+    "seconds": 9.915378468999961,
+    "new_tokens": 81
+  },
+  {
+    "id": "MQ100-076",
+    "raw": "{\"question\":\"Theo nguồn, entropy của một biến ngẫu nhiên đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo nguồn, entropy của một biến ngẫu nhiên x đo mức độ không đoán được x. Theo",
+    "seconds": 47.57770885700006,
+    "new_tokens": 384
+  },
+  {
+    "id": "MQ100-077",
+    "raw": "{\"question\":\"Theo nguồn, Information Gain của thuộc tính A đối với tập S là gì?\",\"answer\":\"Lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.\",\"distractors\":[\"Lượng thông tin (trung bình) được mất nếu chia S theo thuộc tính A.\",\"Lượng thông tin (trung bình) được mất nếu không chia S theo thuộc tính A.\",\"Lượng thông tin (trung bình) được mất nếu không chia S theo thuộc tính A.\"]}",
+    "seconds": 14.639329791000137,
+    "new_tokens": 115
+  },
+  {
+    "id": "MQ100-078",
+    "raw": "{\"question\":\"Theo nguồn, cây quyết định có bao nhiêu nút lá?\",\"answer\":\"Không có nút lá.\",\"distractors\":[\"1 nút lá.\",\"Không có nút lá.\",\"Không có nút lá.\"]}",
+    "seconds": 6.447024503999955,
+    "new_tokens": 50
+  },
+  {
+    "id": "MQ100-079",
+    "raw": "{\"question\":\"Theo nguồn, Information Gain của thuộc tính thu nhập là bao nhiêu?\",\"answer\":\"0.5555\",\"distractors\":[\"0.5555\",\"0.5555\",\"0.5555\"]}",
+    "seconds": 7.097999680999919,
+    "new_tokens": 55
+  },
+  {
+    "id": "MQ100-080",
+    "raw": "{\"question\":\"Theo slide, autoencoder có thể học biểu diễn đặc trưng nào?\",\"answer\":\"Không có nhãn\",\"distractors\":[\"Chỉ có nhãn\",\"Chỉ có số chiều nhỏ hơn\",\"Chỉ có số chiều lớn hơn\"]}",
+    "seconds": 6.628322207999872,
+    "new_tokens": 51
+  },
+  {
+    "id": "MQ100-081",
+    "raw": "{\"question\":\"Theo nguồn, encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều nhỏ hơn. Theo nguồn, điều gì xảy ra khi encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều nhỏ hơn?\",\"answer\":\"Không gian ẩn z có số chiều nhỏ hơn.\",\"distractors\":[\"Không gian ẩn z có số chiều lớn hơn.\",\"Không gian ẩn z có số chiều nhỏ hơn.\",\"Không gian ẩn z có số chiều nhỏ hơn.\"]}",
+    "seconds": 14.918695179999986,
+    "new_tokens": 118
+  },
+  {
+    "id": "MQ100-082",
+    "raw": "{\"question\":\"Theo nguồn, decoder có nhiệm vụ gì?\",\"answer\":\"Khôi phục dữ liệu đầu vào ban đầu.\",\"distractors\":[\"Khôi phục dữ liệu đầu vào ban đầu.\",\"Khôi phục dữ liệu đầu vào ban đầu.\",\"Khôi phục dữ liệu đầu vào ban đầu.\"]}",
+    "seconds": 7.921674744000029,
+    "new_tokens": 62
+  },
+  {
+    "id": "MQ100-083",
+    "raw": "{\"question\":\"Theo nguồn, số chiều không gian ẩn ảnh hưởng đến điều gì?\",\"answer\":\"Chất lượng khôi phục dữ liệu.\",\"distractors\":[\"Chỉ số độ tin cậy của mô hình.\",\"Chỉ số độ tin cậy của dữ liệu.\",\"Chỉ số độ tin cậy của mô hình.\"]}",
+    "seconds": 8.776091681000025,
+    "new_tokens": 71
+  },
+  {
+    "id": "MQ100-084",
+    "raw": "{\"question\":\"Theo nguồn, số chiều không gian ẩn ảnh hưởng đến điều gì?\",\"answer\":\"Chất lượng khôi phục dữ liệu.\",\"distractors\":[\"Chỉ số độ tin cậy của mô hình.\",\"Chỉ số độ tin cậy của dữ liệu.\",\"Chỉ số độ tin cậy của mô hình.\"]}",
+    "seconds": 8.932281530999944,
+    "new_tokens": 71
+  },
+  {
+    "id": "MQ100-085",
+    "raw": "{\"question\":\"Theo nguồn, hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được bao nhiêu thông tin từ dữ liệu vào?\",\"answer\":\"Một lượng lớn thông tin.\",\"distractors\":[\"Một lượng nhỏ thông tin.\",\"Không có thông tin.\",\"Không có thông tin nào.\"]}",
+    "seconds": 8.32241818700004,
+    "new_tokens": 66
+  },
+  {
+    "id": "MQ100-086",
+    "raw": "{\"question\":\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào. Theo nguồn, điều gì là đúng?\",\"answer\":\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\",\"distractors\":[\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\",\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\",\"Theo nguồn, mỗi chiều trong vector mã hóa (encoding vector) chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào.\"]}",
+    "seconds": 23.674505122000028,
+    "new_tokens": 192
+  },
+  {
+    "id": "MQ100-087",
+    "raw": "{\"question\":\"Theo nguồn, thuộc tính ẩn trong một variational autoencoder là gì?\",\"answer\":\"Một phân bố xác suất.\",\"distractors\":[\"Một phân bố xác suất ngẫu nhiên.\",\"Một phân bố xác suất rời.\",\"Một phân bố xác suất rời rạc.\"]}",
+    "seconds": 8.087328671000023,
+    "new_tokens": 64
+  },
+  {
+    "id": "MQ100-088",
+    "raw": "{\"question\":\"Theo nguồn, vector z của ảnh con mèo chưa được cung cấp. Theo nguồn, vector z có số chiều nhỏ hơn bao nhiêu?\",\"answer\":\"2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "seconds": 47.13257041099996,
+    "new_tokens": 384
+  },
+  {
+    "id": "MQ100-089",
+    "raw": "{\"question\":\"Theo nguồn, phương sai của phân bố xác suất là gì?\",\"answer\":\"Phân phối xác suất có phương sai không xác định.\",\"distractors\":[\"Phân phối xác suất có phương sai xác định.\",\"Phân phối xác suất có phương sai không xác định.\",\"Phân phối xác suất có phương sai xác định.\"]}",
+    "seconds": 8.783565177000128,
+    "new_tokens": 72
+  },
+  {
+    "id": "MQ100-090",
+    "raw": "{\"question\":\"Theo phân tích tiền định, phát triển cây của phân tích trên xuống có đặc điểm nào?\",\"answer\":\"Phát triển cây từ gốc xuống các nút cấp dưới.\",\"distractors\":[\"Phát triển cây từ gốc lên các nút cấp dưới.\",\"Phát triển cây từ gốc đến các nút cấp trên.\",\"Phát triển cây từ gốc đến các nút cấp dưới.\"]}",
+    "seconds": 10.74760419900008,
+    "new_tokens": 84
+  },
+  {
+    "id": "MQ100-091",
+    "raw": "{\"question\":\"Theo nguồn, điều kiện quay lui được chọn khi nào?\",\"answer\":\"Khi lựa chọn sản xuất không phù hợp với xâu vào.\",\"distractors\":[\"Khi lựa chọn sản xuất phù hợp với xâu vào.\",\"Khi lựa chọn sản xuất không phù hợp với xâu vào.\",\"Khi lựa chọn sản xuất phù hợp với xâu vào.\"]}",
+    "seconds": 10.132119027000044,
+    "new_tokens": 80
+  },
+  {
+    "id": "MQ100-092",
+    "raw": "{\"question\":\"Theo nguồn, khi có hai sản xuất Aα và Aβ, thì khi nào ta chọn Aα?\" , \"answer\":\"Khi FIRST(α) và FIRST(β) không chứa ký hiệu chung\", \"distractors\":[\"Khi FIRST(α) và FIRST(β) có ký hiệu chung\", \"Khi FIRST(α) và FIRST(β) không chứa ký hiệu chung\", \"Khi FIRST(α) và FIRST(β) có ký hiệu chung\"]}",
+    "seconds": 14.33500394900011,
+    "new_tokens": 114
+  },
+  {
+    "id": "MQ100-093",
+    "raw": "{\"question\":\"Theo nguồn, phân tích tiền định có thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui. Theo nguồn, điều gì là một loại văn phạm đặc biệt?\",\"answer\":\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S.\",\"distractors\":[\"Văn phạm có thể không yêu cầu quay lui.\",\"Văn phạm có thể yêu cầu quay lui.\",\"Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng bộ phân tích cú pháp mà không yêu cầu quay lui.\"]}",
+    "seconds": 16.226261083000054,
+    "new_tokens": 130
+  },
+  {
+    "id": "MQ100-094",
+    "raw": "{\"question\":\"Theo nguồn, bộ phân tích cú pháp không quay lui có thể xây dựng cho loại văn phạm nào?\",\"answer\":\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S.\",\"distractors\":[\"Văn phạm có thể không yêu cầu quay lui.\",\"Văn phạm có thể yêu cầu quay lui.\",\"Văn phạm có thể không yêu cầu quay lui, nhưng không thể xây dựng theo cách này.\"]}",
+    "seconds": 13.219729580000148,
+    "new_tokens": 106
+  },
+  {
+    "id": "MQ100-095",
+    "raw": "{\"question\":\"Theo nguồn, thành phần nào trong bộ phân tích tiền định được mô tả là 'băng vào'?\",\"answer\":\"Băng vào\",\"distractors\":[\"Bảng phân tích\",\"Chương trình phân tích\",\"Chỉ số phân tích\"]}",
+    "seconds": 6.829276578999952,
+    "new_tokens": 54
+  },
+  {
+    "id": "MQ100-096",
+    "raw": "{\"question\":\"Theo nguồn, bộ phân tích tiền định có các thành phần nào?\",\"answer\":\"Stack, Bảng phân tích, Băng vào, Chương trình phân tích.\",\"distractors\":[\"Chỉ có Stack và Bảng phân tích.\",\"Chỉ có Băng vào và Chương trình phân tích.\",\"Chỉ có Stack và Băng vào.\"]}",
+    "seconds": 9.568451017999905,
+    "new_tokens": 74
+  },
+  {
+    "id": "MQ100-097",
+    "raw": "{\"question\":\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"answer\":\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"distractors\":[\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"Theo nguồn, bảng phân tích LL(1) có những gì?\",\"Theo nguồn, bảng phân tích LL(1) có những gì?\"]}",
+    "seconds": 12.07494041699988,
+    "new_tokens": 90
+  },
+  {
+    "id": "MQ100-098",
+    "raw": "{\"question\":\"Theo nguồn, phương pháp phân tích cú pháp nào có thể mở rộng cho văn phạm LL(k)?\",\"answer\":\"Phương pháp phân tích cú pháp ngoài lớp văn phạm.\",\"distractors\":[\"Phương pháp phân tích cú pháp trong lớp văn phạm.\",\"Phương pháp phân tích cú pháp trong lớp văn phạm.\",\"Phương pháp phân tích cú pháp trong lớp văn phạm.\"]}",
+    "seconds": 10.743353083999864,
+    "new_tokens": 81
+  },
+  {
+    "id": "MQ100-099",
+    "raw": "{\"question\":\"Theo nguồn, bộ phân tích cú pháp tiền định có thể được thực hiện theo bước nào sau đây?\",\"answer\":\"Bước 1: Xác định các từ khóa trong xâu w.\",\"distractors\":[\"Bước 1: Xác định các từ khóa trong xâu w.\",\"Bước 2: Xác định các từ khóa trong xâu w.\",\"Bước 3: Xác định các từ khóa trong xâu w.\"]}",
+    "seconds": 13.01957573499999,
+    "new_tokens": 99
+  },
+  {
+    "id": "MQ100-100",
+    "raw": "{\"question\":\"Theo nguồn, trong bảng phân tích LL(1), ô M[A,a] chứa sản xuất nào khi chưa có văn phạm G?\",\"answer\":\"Chỉ có thể xác định được khi có văn phạm G.\",\"distractors\":[\"Không có nguồn để xác định.\",\"Không có văn phạm G.\",\"Không có nguồn để xác định sản xuất.\"]}",
+    "seconds": 9.759453484000005,
+    "new_tokens": 75
+  }
+]

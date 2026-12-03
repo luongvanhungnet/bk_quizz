@@ -1,0 +1,49 @@
+{
+  "id": "AB-06",
+  "chunk_id": "KG-C02",
+  "batch_seconds": 32.32088688600004,
+  "arm_order": [
+    "text",
+    "graph_auto",
+    "text_graph_auto",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Theo sơ đồ PGM, màu trắng biểu thị điều gì?\",\"answer\":\"Biến ẩn\",\"distractors\":[\"Biến quan sát được\",\"Biến quan sát được\",\"Biến quan sát được\"]}",
+      "input_tokens": 286,
+      "new_tokens": 51,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo sơ đ...n quan sát được']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "a294da3ed5202b13095cf4f043db86f81205e0fc194852b8eb43146bf08f6523",
+      "context_sha256": "6545dbaaaee29dc0dd6ddd818de1f1f65bef29227ff2449909730789ef66b17d"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo mô hình PGM, màu trắng biểu thị điều gì?\",\"answer\":\"Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" ,\"distractors\":[\"Có thể là biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.\" , \"Có thể là biến quan sát được được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" , \"Có thể là biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" ]}",
+      "input_tokens": 266,
+      "new_tokens": 118,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "2217980782461fb42f2df3f737cb02d3d5ed7bb97a27c5c346d943a5dd84a71f",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo mô hình PGM, màu trắng biểu diễn gì?\",\"answer\":\"Biến ẩn\",\"distractors\":[\"Biến quan sát được\",\"Màu xám\",\"Màu trắng\"]}",
+      "input_tokens": 441,
+      "new_tokens": 47,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "557ec873a4265638541ab1e2a3877e760b6c15038d6e8ad02f47700ab99aa3ea",
+      "context_sha256": "d4ee7dd7f63bc00dc278f9599cb5b41ba90a13c5921d9ad6279c4d3ff480aaab"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Theo mô hình PGM, màu trắng biểu thị điều gì?\",\"answer\":\"Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" ,\"distractors\":[\"Có thể là biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.\" , \"Có thể là biến quan sát được được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" , \"Có thể là biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.\" ]}",
+      "input_tokens": 266,
+      "new_tokens": 118,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "2217980782461fb42f2df3f737cb02d3d5ed7bb97a27c5c346d943a5dd84a71f",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    }
+  }
+}

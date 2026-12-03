@@ -1,0 +1,39 @@
+{
+  "status": "completed_pilot",
+  "train": {
+    "train_runtime": 391.3589,
+    "train_samples_per_second": 0.307,
+    "train_steps_per_second": 0.077,
+    "total_flos": 545125224499200.0,
+    "train_loss": 1.5355134904384613,
+    "epoch": 3.0
+  },
+  "initial_validation": {
+    "initial_validation_loss": 3.8273367881774902,
+    "initial_validation_model_preparation_time": 0.0048,
+    "initial_validation_runtime": 5.0909,
+    "initial_validation_samples_per_second": 0.982,
+    "initial_validation_steps_per_second": 0.982
+  },
+  "validation": {
+    "validation_loss": 1.3355672359466553,
+    "validation_model_preparation_time": 0.0048,
+    "validation_runtime": 5.4353,
+    "validation_samples_per_second": 0.92,
+    "validation_steps_per_second": 0.92,
+    "epoch": 3.0
+  },
+  "test": {
+    "test_loss": 1.1064531803131104,
+    "test_model_preparation_time": 0.0048,
+    "test_runtime": 4.5171,
+    "test_samples_per_second": 1.107,
+    "test_steps_per_second": 1.107,
+    "epoch": 3.0
+  },
+  "global_step": 30,
+  "best_checkpoint": "/content/bkquiz_compact_pilot_20261030/results/checkpoints/checkpoint-30",
+  "semantic_improvement_measured": false,
+  "training_variant": "fresh_base_plus_compact_SFT",
+  "test_used_for_selection": false
+}

@@ -1,0 +1,199 @@
+{
+  "id": "R200-187",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"explanation\":\"Xác suất tiên nghiệm phản ánh tri thức trước khi quan sát dữ liệu, như được nêu trong định lý Bayes.\",\"evidence\":[\"Định lý Bayes\\n𝑃𝐷𝜃𝑃𝜃\\n𝑃𝜃𝐷=\\n𝑃𝐷\\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\\nliệu.\\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\\ntập dữliệu D.\\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\\nđược tập dữliệu D khi biết trước biến 𝜃\\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\\ntập dữliệu D\\n• Cách tiếp cận Bayesian dựa trên thông sốnày.\"],\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã có kết quả phân tích.\"]}",
+      "seconds": 30.156757962999563,
+      "new_tokens": 262,
+      "input_tokens": 373,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\"}",
+      "seconds": 2.817341358000249,
+      "new_tokens": 24,
+      "input_tokens": 330,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi liên quan trực tiếp đến khái niệm xác suất tiên nghiệm trong định lý Bayes.\",\"evidence\":[\"• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\\n• Sự không chắc chắn của chúng ta về𝜃 trước khi quan sát dữ liệu.\"],\"reason\":\"Nguồn cung cấp thông tin rõ ràng về thời điểm xác suất tiên nghiệm được áp dụng.\"}",
+      "seconds": 11.74945435699965,
+      "new_tokens": 102,
+      "input_tokens": 432,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Trước khi thực hiện thí nghiệm\",\"Khi đang quan sát dữ liệu\",\"Sau khi thu thập dữ liệu\"]}",
+      "seconds": 3.991375385000083,
+      "new_tokens": 31,
+      "input_tokens": 466,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng phản ánh đúng thời điểm xác suất tiên nghiệm được xác định, đồng thời các lựa chọn khác có thể được hiểu là thời điểm khác nhau trong quá trình thu thập và phân tích dữ liệu.\"}",
+      "seconds": 10.024103395000111,
+      "new_tokens": 87,
+      "input_tokens": 569,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Sau khi quan sát dữ liệu.\", \"Trong quá trình quan sát dữ liệu.\", \"Khi đã có kết quả phân tích.\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?",
+    "options": [
+      {
+        "text": "Khi đã có kết quả phân tích.",
+        "correct": false
+      },
+      {
+        "text": "Trước khi quan sát dữ liệu.",
+        "correct": true
+      },
+      {
+        "text": "Sau khi quan sát dữ liệu.",
+        "correct": false
+      },
+      {
+        "text": "Trong quá trình quan sát dữ liệu.",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Xác suất tiên nghiệm phản ánh tri thức trước khi quan sát dữ liệu, như được nêu trong định lý Bayes.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày."
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày."
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày."
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi liên quan trực tiếp đến khái niệm xác suất tiên nghiệm trong định lý Bayes.",
+    "evidence": [
+      "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sự không chắc chắn của chúng ta về𝜃 trước khi quan sát dữ liệu."
+    ],
+    "reason": "Nguồn cung cấp thông tin rõ ràng về thời điểm xác suất tiên nghiệm được áp dụng."
+  },
+  "backend_evidence": [
+    "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+  ],
+  "candidate_raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Trước khi thực hiện thí nghiệm\", \"Khi đang quan sát dữ liệu\", \"Sau khi thu thập dữ liệu\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?",
+    "options": [
+      {
+        "text": "Sau khi thu thập dữ liệu",
+        "correct": false
+      },
+      {
+        "text": "Trước khi quan sát dữ liệu.",
+        "correct": true
+      },
+      {
+        "text": "Trước khi thực hiện thí nghiệm",
+        "correct": false
+      },
+      {
+        "text": "Khi đang quan sát dữ liệu",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi liên quan trực tiếp đến khái niệm xác suất tiên nghiệm trong định lý Bayes.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng phản ánh đúng thời điểm xác suất tiên nghiệm được xác định, đồng thời các lựa chọn khác có thể được hiểu là thời điểm khác nhau trong quá trình thu thập và phân tích dữ liệu."
+  },
+  "accepted_raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Trước khi thực hiện thí nghiệm\", \"Khi đang quan sát dữ liệu\", \"Sau khi thu thập dữ liệu\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?",
+    "options": [
+      {
+        "text": "Sau khi thu thập dữ liệu",
+        "correct": false
+      },
+      {
+        "text": "Trước khi quan sát dữ liệu.",
+        "correct": true
+      },
+      {
+        "text": "Trước khi thực hiện thí nghiệm",
+        "correct": false
+      },
+      {
+        "text": "Khi đang quan sát dữ liệu",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi liên quan trực tiếp đến khái niệm xác suất tiên nghiệm trong định lý Bayes.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu."
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

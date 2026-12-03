@@ -1,0 +1,3 @@
+{
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án đúng (đáp án 4) trùng nghĩa với câu hỏi, không thể phân biệt được với các đáp án khác dựa trên nội dung nguồn.\",\n    \"Câu hỏi yêu cầu 'nhận biết' (nhớ một sự kiện/định nghĩa), nhưng đáp án đúng không thể phân biệt được với các distractor nếu không có sự khác biệt rõ ràng về nghĩa.\"\n  ],\n  \"suggestion\": \"Cần điều chỉnh đáp án để đảm bảo chỉ có một lựa chọn đúng với nghĩa chính xác, và các distractor sai nhưng hợp lý, không trùng nghĩa với đáp án đúng.\"\n}\n```"
+}

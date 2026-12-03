@@ -1,0 +1,288 @@
+{
+  "id": "AB-01",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Đại lượng nào trong định lý Bayes mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}",
+      "input_tokens": 309,
+      "new_tokens": 55,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.775614524000048,
+      "prompt_sha256": "e3595083f7ae027f22bd988ebf1fd4b7dee9c632804260d5c32b7b143ca01f21"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\",\"𝑃(𝐷)\"]}",
+      "input_tokens": 2050,
+      "new_tokens": 50,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.348783426000011,
+      "prompt_sha256": "eaede2b97424356b87eb4fc4c5af49c0d5a3f182b4959c596ee1fe5288833814"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"đại lượng Bayes\",\"tri thức về theta\",\"trước khi quan sát dữ liệu\"],\"operation\":\"nhận diện khái niệm\"}",
+      "input_tokens": 150,
+      "new_tokens": 33,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.7752208249999626,
+      "prompt_sha256": "f477537b3b5e9c1309e39e290137417a2d4c3bf09a5622771824529d39f9be7f"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C01-R01\",\"KG-C01-R02\",\"KG-C01-R03\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1997,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.740630323999994,
+      "prompt_sha256": "69969ef9f36c4ce6a563ce9fd1faa82bad5f1b544bfa34b700774901cd8bb33d"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}",
+      "input_tokens": 2155,
+      "new_tokens": 50,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.549447682999983,
+      "prompt_sha256": "6b76598f53196d60c295ba971b9ce270a1a74d7d27b3d68029ffcbd96083dee6"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là C: 𝑃(𝜃) vì đây là xác suất tiên nghiệm của biến 𝜃, mô tả tri thức về theta trước khi quan sát dữ liệu. Các đáp án khác không đáp ứng yêu cầu của câu hỏi.\"}",
+      "input_tokens": 585,
+      "new_tokens": 86,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.727247627999986,
+      "prompt_sha256": "1e3410a65e39b791484acd527fa9d5bbe56b98d6f37064ec08be623453b36321"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5896645119166252
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.41418423586986786
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.40389225855971717
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2677068213701328
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P013-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 13,
+            "text": "13 2.2 Event models for text classiﬁcation To close oﬀ our discussion of generative learning algorithm s, let’s talk about one more model that is speciﬁcally for text classiﬁcation. W hile Naive Bayes as we’ve presented it will work well for many classiﬁcation p roblems, for text classiﬁcation, there is a related model that does even bette r. In the speciﬁc context of text classiﬁcation, Naive Bayes as p resented uses the what’s called the multi-variate Bernoulli event model . In this model, we assumed that the way an email is generated is that",
+            "text_sha256": "b7ebb37b456cb9db2e1db2e8dd75693f9f9884357a3e6d3ad5a3b0422e246625",
+            "retrieval_score": 0.10194746200131254
+          },
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.09611470882883452
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R03",
+          "KG-C01-R04",
+          "KG-C01-R02",
+          "KG-C01-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P013-00000",
+          "EXT-BAYES-P002-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "c3ef1d02791fb6926e0510bd7666c30cbe7fb341deb3a8be6a3a12b30ebc2619"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C01-R03",
+            "subject": "𝑃(𝐷|𝜃)",
+            "object": "xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷|𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5345708240290856
+          },
+          {
+            "id": "KG-C01-R04",
+            "subject": "𝑃(𝜃|𝐷)",
+            "object": "xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃|𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.37223601286941393
+          },
+          {
+            "id": "KG-C01-R02",
+            "subject": "𝑃(𝐷)",
+            "object": "xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝐷) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3246267908783764
+          },
+          {
+            "id": "KG-C01-R01",
+            "subject": "𝑃(𝜃)",
+            "object": "xác suất tiên nghiệm",
+            "predicate": "Là một đại lượng được mô tả trực tiếp trong định lý Bayes.",
+            "text": "𝑃(𝜃) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+            "course": "IT3190",
+            "chunk_id": "KG-C01",
+            "source_pdf_page": 274,
+            "quote": "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.18654676422583302
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P013-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 13,
+            "text": "13 2.2 Event models for text classiﬁcation To close oﬀ our discussion of generative learning algorithm s, let’s talk about one more model that is speciﬁcally for text classiﬁcation. W hile Naive Bayes as we’ve presented it will work well for many classiﬁcation p roblems, for text classiﬁcation, there is a related model that does even bette r. In the speciﬁc context of text classiﬁcation, Naive Bayes as p resented uses the what’s called the multi-variate Bernoulli event model . In this model, we assumed that the way an email is generated is that",
+            "text_sha256": "b7ebb37b456cb9db2e1db2e8dd75693f9f9884357a3e6d3ad5a3b0422e246625",
+            "retrieval_score": 0.12377901719518239
+          },
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.11669720818239777
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "đại lượng Bayes tri thức về theta trước khi quan sát dữ liệu Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C01-R03",
+          "KG-C01-R04",
+          "KG-C01-R02",
+          "KG-C01-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P013-00000",
+          "EXT-BAYES-P002-01300"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "1ffe8972458553fa89e8be49a0533e7d1fef4d36913faac1fd8646b6dafc411d"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Đại lượng nào trong định lý Bayes mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}",
+    "enriched_one_shot": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\",\"𝑃(𝐷)\"]}",
+    "multi_candidate": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}",
+    "multi_accepted": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Đại lượng nào mô tả tri thức về theta trước khi quan sát dữ liệu?\",\"answer\":\"𝑃(𝜃)\",\"distractors\":[\"𝑃(𝐷)\",\"𝑃(𝐷|𝜃)\",\"𝑃(𝜃|𝐷)\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là C: 𝑃(𝜃) vì đây là xác suất tiên nghiệm của biến 𝜃, mô tả tri thức về theta trước khi quan sát dữ liệu. Các đáp án khác không đáp ứng yêu cầu của câu hỏi.\"}",
+  "model_calls": 6
+}

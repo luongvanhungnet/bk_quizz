@@ -1,0 +1,24 @@
+{
+  "id": "IT10-04",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-04",
+    "source_id": "KG-C01",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+  },
+  "raw": "{\n  \"question\": \"Theo thời điểm quan sát dữ liệu, tiên nghiệm và hậu nghiệm được phân biệt như thế nào?\",\n  \"answer\": \"Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến sau khi đã quan sát được dữ liệu.\",\n  \"distractors\": [\n    \"Tiên nghiệm là xác suất của biến sau khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến trước khi quan sát dữ liệu.\",\n    \"Tiên nghiệm là xác suất của biến dựa trên thông tin bên ngoài, trong khi hậu nghiệm là xác suất của biến dựa trên thông tin nội bộ.\",\n    \"Tiên nghiệm là xác suất của biến dựa trên dữ liệu thực nghiệm, trong khi hậu nghiệm là xác suất của biến dựa trên lý thuyết.\"\n  ],\n  \"explanation\": \"Đáp án đúng phản ánh chính xác khái niệm tiên nghiệm (xác suất trước khi quan sát dữ liệu) và hậu nghiệm (xác suất sau khi quan sát dữ liệu) như được nêu trong nguồn. Các đáp án sai đều không đúng về thời điểm quan sát dữ liệu hoặc không phản ánh đúng bản chất của tiên nghiệm và hậu nghiệm.\"\n}",
+  "quiz": {
+    "question": "Theo thời điểm quan sát dữ liệu, tiên nghiệm và hậu nghiệm được phân biệt như thế nào?",
+    "answer": "Tiên nghiệm là xác suất của biến trước khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến sau khi đã quan sát được dữ liệu.",
+    "distractors": [
+      "Tiên nghiệm là xác suất của biến sau khi quan sát dữ liệu, trong khi hậu nghiệm là xác suất của biến trước khi quan sát dữ liệu.",
+      "Tiên nghiệm là xác suất của biến dựa trên thông tin bên ngoài, trong khi hậu nghiệm là xác suất của biến dựa trên thông tin nội bộ.",
+      "Tiên nghiệm là xác suất của biến dựa trên dữ liệu thực nghiệm, trong khi hậu nghiệm là xác suất của biến dựa trên lý thuyết."
+    ],
+    "explanation": "Đáp án đúng phản ánh chính xác khái niệm tiên nghiệm (xác suất trước khi quan sát dữ liệu) và hậu nghiệm (xác suất sau khi quan sát dữ liệu) như được nêu trong nguồn. Các đáp án sai đều không đúng về thời điểm quan sát dữ liệu hoặc không phản ánh đúng bản chất của tiên nghiệm và hậu nghiệm."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

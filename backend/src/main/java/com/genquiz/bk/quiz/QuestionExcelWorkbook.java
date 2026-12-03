@@ -131,9 +131,9 @@ final class QuestionExcelWorkbook {
         rejectFormulaCells(row, rowIndex, errors);
         String typeText = text(row, 0, formatter);
         QuestionType type = enumValue(QuestionType.class, typeText);
-        if (type == null) {
+        if (type != QuestionType.SINGLE_CHOICE) {
             errors.add(error("QUESTION_TYPE_INVALID", cell(rowIndex, 0),
-                    "Hàng " + (rowIndex + 1) + " – Loại câu hỏi: Chỉ chấp nhận SINGLE_CHOICE, MULTIPLE_SELECT hoặc FILL_BLANK."));
+                    "Hàng " + (rowIndex + 1) + " – Loại câu hỏi: Chỉ chấp nhận SINGLE_CHOICE."));
         }
         String prompt = text(row, 1, formatter);
         if (prompt.isBlank()) {
@@ -347,9 +347,9 @@ final class QuestionExcelWorkbook {
         String[][] values = {
                 {"Mục", "Quy tắc", "Ví dụ"},
                 {"Sheet nhập", "Chỉ nhập dữ liệu trong sheet CauHoi. Không đổi tên hoặc xóa cột.", ""},
-                {"Loại câu hỏi", "SINGLE_CHOICE, MULTIPLE_SELECT hoặc FILL_BLANK", "SINGLE_CHOICE"},
-                {"Đáp án đúng", "Số thứ tự 1-4; nhiều đáp án cách nhau bằng dấu phẩy", "1,3"},
-                {"Đáp án chấp nhận", "Chỉ dùng cho FILL_BLANK; cách nhau bằng dấu |", "Hà Nội|Ha Noi"},
+                {"Loại câu hỏi", "SINGLE_CHOICE", "SINGLE_CHOICE"},
+                {"Đáp án đúng", "Một số thứ tự 1-4 (đúng một đáp án)", "1"},
+                {"Đáp án chấp nhận", "Để trống", ""},
                 {"Điểm", "Số dương, tối đa 2 chữ số thập phân", "1.5"},
                 {"Mức độ tư duy", "L1, L2, L3, L4 hoặc L5", "L3"},
                 {"Công thức", "Hỗ trợ Markdown/LaTeX; giữ nguyên dấu gạch chéo", "$E=mc^2$"},
@@ -395,13 +395,11 @@ final class QuestionExcelWorkbook {
 
     private static List<List<Object>> exampleRows() {
         return List.of(
-                List.of("SINGLE_CHOICE", "Thủ đô của Việt Nam là gì?", "Hà Nội", "Huế", "Đà Nẵng", "TP.HCM", "1", "", "Hà Nội là thủ đô của Việt Nam.", 1, "L1"),
-                List.of("MULTIPLE_SELECT", "Chọn các số nguyên tố.", "2", "3", "4", "6", "1,2", "", "2 và 3 là số nguyên tố.", 1.5, "L2"),
-                List.of("FILL_BLANK", "Công thức năng lượng nổi tiếng là ____.", "", "", "", "", "", "$E=mc^2$|E=mc^2", "Công thức tương đối tính của Einstein.", 2, "L3"));
+                List.of("SINGLE_CHOICE", "Thủ đô của Việt Nam là gì?", "Hà Nội", "Huế", "Đà Nẵng", "TP.HCM", "1", "", "Hà Nội là thủ đô của Việt Nam.", 1, "L1"));
     }
 
     private static void buildCatalog(XSSFWorkbook workbook, Sheet sheet) {
-        String[] types = {"SINGLE_CHOICE", "MULTIPLE_SELECT", "FILL_BLANK"};
+        String[] types = {"SINGLE_CHOICE"};
         for (int index = 0; index < types.length; index++) sheet.createRow(index).createCell(0).setCellValue(types[index]);
         String[] levels = {"L1", "L2", "L3", "L4", "L5"};
         for (int index = 0; index < levels.length; index++) {
@@ -411,7 +409,7 @@ final class QuestionExcelWorkbook {
         }
         var typeName = workbook.createName();
         typeName.setNameName("QuestionTypes");
-        typeName.setRefersToFormula("'DanhMuc'!$A$1:$A$3");
+        typeName.setRefersToFormula("'DanhMuc'!$A$1:$A$1");
         var levelName = workbook.createName();
         levelName.setNameName("CognitiveLevels");
         levelName.setRefersToFormula("'DanhMuc'!$B$1:$B$5");

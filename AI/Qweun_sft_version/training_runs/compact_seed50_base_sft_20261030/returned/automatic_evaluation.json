@@ -1,0 +1,371 @@
+{
+  "base": {
+    "total": 5,
+    "compact_valid": 3,
+    "status_agreement": 2,
+    "old_rules_quiz_pass": 3,
+    "results": [
+      {
+        "id": "CQ50-007",
+        "raw": "{\n  \"questions\": [\n    {\n      \"stem\": \"Mục tiêu của quá trình khai phá dữ liệu là gì?\",\n      \"options\": [\n        \"Tổng hợp dữ liệu để có thông tin hữu ích\",\n        \"Làm việc với dữ liệu theo nhiều khía cạnh\",\n        \"Xác định các mối quan hệ giữa các dữ liệu\",\n        \"Tạo ra các mô hình dự đoán\"\n      ],\n      \"answer_index\": 0,\n      \"explanation\": \"Mục tiêu của quá trình khai phá dữ liệu là tổng hợp và phân tích dữ liệu để đạt được thông tin hữu ích hay tri thức. Câu trả lời đúng là phương án đầu, vì nó trực tiếp phản ánh định nghĩa trong ngữ cảnh cung cấp.\",\n      \"evidence_ids\": [\n        \"E1\"\n      ]\n    }\n  ],\n  \"status\": \"OK\",\n  \"reason\": null\n}",
+        "seconds": 16.657658717000004,
+        "new_tokens": 194,
+        "expected_status": "OK",
+        "source_group": "ML-kdd",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": true,
+        "old_rules_pass": true,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "difficulty": null,
+          "planSlotId": null,
+          "cognitiveLevel": null,
+          "complexityProfile": null,
+          "prompt": "Mục tiêu của quá trình khai phá dữ liệu là gì?",
+          "explanation": "Mục tiêu của quá trình khai phá dữ liệu là tổng hợp và phân tích dữ liệu để đạt được thông tin hữu ích hay tri thức. Câu trả lời đúng là phương án đầu, vì nó trực tiếp phản ánh định nghĩa trong ngữ cảnh cung cấp.",
+          "options": [
+            {
+              "text": "Tổng hợp dữ liệu để có thông tin hữu ích",
+              "correct": true
+            },
+            {
+              "text": "Làm việc với dữ liệu theo nhiều khía cạnh",
+              "correct": false
+            },
+            {
+              "text": "Xác định các mối quan hệ giữa các dữ liệu",
+              "correct": false
+            },
+            {
+              "text": "Tạo ra các mô hình dự đoán",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "ĐẶT VẤN ĐỀ\n• Khai phá dữ liệu là một qúa trình phân tích dữ liệu\n theo nhiều khía cạnh và tổng hợp nó lại để có được\n thông tin hữu ích hay tri thức."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "ĐẶT VẤN ĐỀ\n• Khai phá dữ liệu là một qúa trình phân tích dữ liệu\n theo nhiều khía cạnh và tổng hợp nó lại để có được\n thông tin hữu ích hay tri thức."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "ĐẶT VẤN ĐỀ\n• Khai phá dữ liệu là một qúa trình phân tích dữ liệu\n theo nhiều khía cạnh và tổng hợp nó lại để có được\n thông tin hữu ích hay tri thức."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "CQ50-017",
+        "raw": "{\n  \"questions\": [\n    {\n      \"stem\": \"Hãy xác định số lượng quan sát trong tập dữ liệu trong bài viết.\",\n      \"options\": [\n        \"5\",\n        \"10\",\n        \"15\",\n        \"20\"\n      ],\n      \"answer_index\": 0,\n      \"explanation\": \"Không có thông tin cụ thể về số lượng quan sát trong tập dữ liệu trong bài viết. Không có bằng chứng hỗ trợ để xác định số lượng quan sát.\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"status\": \"INSUFFICIENT_EVIDENCE\"\n}",
+        "seconds": 10.261763127999984,
+        "new_tokens": 131,
+        "expected_status": "INSUFFICIENT_EVIDENCE",
+        "source_group": "ML-kdd",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": false,
+        "old_rules_pass": false,
+        "error": "1 validation error for CompactQuizOutput\nquestions.0.evidence_ids\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"
+      },
+      {
+        "id": "CQ50-031",
+        "raw": "{\n  \"questions\": [\n    {\n      \"stem\": \"Mục đích tối ưu của Tensorflow Lite là gì?\",\n      \"options\": [\n        \"Tối ưu hóa mô hình để chạy trên các nền tảng di động\",\n        \"Tạo ra mô hình lớn hơn để hỗ trợ nhiều nền tảng\",\n        \"Tối ưu hóa mô hình để tăng tốc độ tính toán trên máy tính\",\n        \"Tạo ra mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động\"\n      ],\n      \"answer_index\": 3,\n      \"explanation\": \"Mục đích tối ưu của Tensorflow Lite là tạo ra mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động, như được nêu trong nguồn cung cấp.\",\n      \"evidence_ids\": [\n        \"E1\"\n      ]\n    }\n  ],\n  \"status\": \"OK\",\n  \"reason\": \"Câu hỏi rõ ràng, đáp án đúng được hỗ trợ bởi nguồn cung cấp, và giải thích rõ ràng.\"\n}",
+        "seconds": 17.06387613100003,
+        "new_tokens": 224,
+        "expected_status": "OK",
+        "source_group": "DL-deployment",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": true,
+        "old_rules_pass": true,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "difficulty": null,
+          "planSlotId": null,
+          "cognitiveLevel": null,
+          "complexityProfile": null,
+          "prompt": "Mục đích tối ưu của Tensorflow Lite là gì?",
+          "explanation": "Mục đích tối ưu của Tensorflow Lite là tạo ra mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động, như được nêu trong nguồn cung cấp.",
+          "options": [
+            {
+              "text": "Tối ưu hóa mô hình để chạy trên các nền tảng di động",
+              "correct": false
+            },
+            {
+              "text": "Tạo ra mô hình lớn hơn để hỗ trợ nhiều nền tảng",
+              "correct": false
+            },
+            {
+              "text": "Tối ưu hóa mô hình để tăng tốc độ tính toán trên máy tính",
+              "correct": false
+            },
+            {
+              "text": "Tạo ra mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động",
+              "correct": true
+            }
+          ],
+          "acceptedAnswers": [],
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Tensorflow Lite\n\n• Tensorflow Lite là một tập hợp các công cụgiúp tối ưu\n mô hình Tensorflow, làm mô hình nhỏgọn hơn và suy\n  diễn nhanh hơn trên các nền tảng di động\n\n\n\n\n\n                                                                                                 57"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Tensorflow Lite\n\n• Tensorflow Lite là một tập hợp các công cụgiúp tối ưu\n mô hình Tensorflow, làm mô hình nhỏgọn hơn và suy\n  diễn nhanh hơn trên các nền tảng di động\n\n\n\n\n\n                                                                                                 57"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Tensorflow Lite\n\n• Tensorflow Lite là một tập hợp các công cụgiúp tối ưu\n mô hình Tensorflow, làm mô hình nhỏgọn hơn và suy\n  diễn nhanh hơn trên các nền tảng di động\n\n\n\n\n\n                                                                                                 57"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "CQ50-032",
+        "raw": "{\n  \"questions\": [\n    {\n      \"stem\": \"Mô hình Tensorflow Lite trong bài mất chính xác bao nhiêu mili giây để suy diễn trên điện thoại cụ thể?\",\n      \"options\": [\n        \"57\",\n        \"100\",\n        \"200\",\n        \"300\"\n      ],\n      \"answer_index\": 0,\n      \"explanation\": \"Thông tin trong nguồn cung cấp cho thấy mô hình Tensorflow Lite mất 57 mili giây để suy diễn trên điện thoại cụ thể. Đây là thông số trực tiếp từ nguồn, không có bất kỳ phương án nhiễu nào phù hợp với thông tin được cung cấp.\",\n      \"evidence_ids\": [\n        \"E1\"\n      ]\n    }\n  ],\n  \"status\": \"OK\",\n  \"reason\": null\n}",
+        "seconds": 13.701056763999986,
+        "new_tokens": 178,
+        "expected_status": "INSUFFICIENT_EVIDENCE",
+        "source_group": "DL-deployment",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": true,
+        "old_rules_pass": true,
+        "status_agreement": false,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "difficulty": null,
+          "planSlotId": null,
+          "cognitiveLevel": null,
+          "complexityProfile": null,
+          "prompt": "Mô hình Tensorflow Lite trong bài mất chính xác bao nhiêu mili giây để suy diễn trên điện thoại cụ thể?",
+          "explanation": "Thông tin trong nguồn cung cấp cho thấy mô hình Tensorflow Lite mất 57 mili giây để suy diễn trên điện thoại cụ thể. Đây là thông số trực tiếp từ nguồn, không có bất kỳ phương án nhiễu nào phù hợp với thông tin được cung cấp.",
+          "options": [
+            {
+              "text": "57",
+              "correct": true
+            },
+            {
+              "text": "100",
+              "correct": false
+            },
+            {
+              "text": "200",
+              "correct": false
+            },
+            {
+              "text": "300",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Tensorflow Lite\n\n• Tensorflow Lite là một tập hợp các công cụgiúp tối ưu\n mô hình Tensorflow, làm mô hình nhỏgọn hơn và suy\n  diễn nhanh hơn trên các nền tảng di động\n\n\n\n\n\n                                                                                                 57"
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Tensorflow Lite\n\n• Tensorflow Lite là một tập hợp các công cụgiúp tối ưu\n mô hình Tensorflow, làm mô hình nhỏgọn hơn và suy\n  diễn nhanh hơn trên các nền tảng di động\n\n\n\n\n\n                                                                                                 57"
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Tensorflow Lite\n\n• Tensorflow Lite là một tập hợp các công cụgiúp tối ưu\n mô hình Tensorflow, làm mô hình nhỏgọn hơn và suy\n  diễn nhanh hơn trên các nền tảng di động\n\n\n\n\n\n                                                                                                 57"
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      },
+      {
+        "id": "CQ50-048",
+        "raw": "{\n  \"questions\": [\n    {\n      \"stem\": \"Phân biệt thuộc tính tổng hợp và kế thừa theo hướng phụ thuộc.\",\n      \"options\": [\n        \"Thuộc tính tổng hợp được xác định từ các nút con, thuộc tính kế thừa được xác định từ nút cha và các nút anh em.\",\n        \"Thuộc tính tổng hợp được xác định từ nút cha, thuộc tính kế thừa được xác định từ các nút con.\",\n        \"Thuộc tính tổng hợp được xác định từ nút cha, thuộc tính kế thừa được xác định từ nút con.\",\n        \"Thuộc tính tổng hợp được xác định từ các nút con, thuộc tính kế thừa được xác định từ nút cha và các nút anh em.\"\n      ],\n      \"answer_index\": 0,\n      \"explanation\": \"Thuộc tính tổng hợp được xác định từ các nút con (theo định nghĩa trong EVIDENCE E1), trong khi thuộc tính kế thừa được xác định từ nút cha và các nút anh em. Điều này phù hợp với thông tin trong EVIDENCE E1.\",\n      \"evidence_ids\": [\n        \"E1\"\n      ]\n    }\n  ],\n  \"status\": \"OK\",\n  \"reason\": \"\"\n}",
+        "seconds": 20.753797470999984,
+        "new_tokens": 267,
+        "expected_status": "OK",
+        "source_group": "CC-attributes",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": false,
+        "old_rules_pass": false,
+        "error": "1 validation error for CompactQuizOutput\nquestions.0\n  Value error, Four nonempty, distinct options of at most 300 characters required [type=value_error, input_value={'stem': 'Phân biệt th... 'evidence_ids': ['E1']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      }
+    ]
+  },
+  "sft": {
+    "total": 5,
+    "compact_valid": 2,
+    "status_agreement": 2,
+    "old_rules_quiz_pass": 1,
+    "results": [
+      {
+        "id": "CQ50-007",
+        "raw": "{\"status\":\"OK\",\"questions\":[{\"stem\":\"Theo nguồn, khai phá dữ liệu là gì?\",\"options\":[\"Một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"Một quá trình phân tích dữ liệu theo một khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"Một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"Một quá trình phân tích dữ liệu theo một khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\"],\"answer_index\":0,\"explanation\":\"Nguồn mô tả khai phá dữ liệu là một quá trình phân tích dữ liệu theo nhiều khía cạnh và tổng hợp nó lại để có được thông tin hữu ích hay tri thức.\",\"evidence_ids\":[\"E1\"]}],\"reason\":null}",
+        "seconds": 25.005806627000084,
+        "new_tokens": 204,
+        "expected_status": "OK",
+        "source_group": "ML-kdd",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": false,
+        "old_rules_pass": false,
+        "error": "1 validation error for CompactQuizOutput\nquestions.0\n  Value error, Four nonempty, distinct options of at most 300 characters required [type=value_error, input_value={'stem': 'Theo nguồn, k... 'evidence_ids': ['E1']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "CQ50-017",
+        "raw": "{\"status\":\"INSUFFICIENT_EVIDENCE\",\"questions\":[],\"reason\":\"Không có nguồn nào nói rõ về số quan sát trong bài.\"",
+        "seconds": 4.054403278999871,
+        "new_tokens": 30,
+        "expected_status": "INSUFFICIENT_EVIDENCE",
+        "source_group": "ML-kdd",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": false,
+        "old_rules_pass": false,
+        "error": "Expecting ',' delimiter: line 1 column 112 (char 111)"
+      },
+      {
+        "id": "CQ50-031",
+        "raw": "{\"status\":\"OK\",\"questions\":[{\"stem\":\"Mục đích của Tensorflow Lite là gì?\",\"options\":[\"Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"Tối ưu mô hình Tensorflow, làm mô hình lớn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"Tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\"],\"answer_index\":0,\"explanation\":\"Nguồn mô tả Tensorflow Lite giúp tối ưu mô hình Tensorflow, làm mô hình nhỏ gọn hơn và suy diễn nhanh hơn trên các nền tảng di động.\",\"evidence_ids\":[\"E1\"]}],\"reason\":null}",
+        "seconds": 24.576772119999987,
+        "new_tokens": 199,
+        "expected_status": "OK",
+        "source_group": "DL-deployment",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": false,
+        "old_rules_pass": false,
+        "error": "1 validation error for CompactQuizOutput\nquestions.0\n  Value error, Four nonempty, distinct options of at most 300 characters required [type=value_error, input_value={'stem': 'Mục đích c... 'evidence_ids': ['E1']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      },
+      {
+        "id": "CQ50-032",
+        "raw": "{\"status\":\"INSUFFICIENT_EVIDENCE\",\"questions\":[],\"reason\":\"Không có nguồn nào nói về thời gian cụ thể của mô hình Tensorflow Lite trong bài.\"}",
+        "seconds": 4.997472554000069,
+        "new_tokens": 37,
+        "expected_status": "INSUFFICIENT_EVIDENCE",
+        "source_group": "DL-deployment",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": true,
+        "old_rules_pass": false,
+        "status_agreement": true,
+        "refusal_reason": "Không có nguồn nào nói về thời gian cụ thể của mô hình Tensorflow Lite trong bài."
+      },
+      {
+        "id": "CQ50-048",
+        "raw": "{\"status\":\"OK\",\"questions\":[{\"stem\":\"Thuộc tính tổng hợp và kế thừa có đặc điểm gì khác nhau?\",\"options\":[\"Thuộc tính tổng hợp có thể được xác định từ các nút con của nó.\",\"Thuộc tính kế thừa có thể được xác định từ các nút con của nó.\",\"Thuộc tính kế thừa có thể được xác định từ các nút cha và các nút anh em của nó.\",\"Thuộc tính tổng hợp có thể được xác định từ các nút cha và các nút anh em của nó.\"],\"answer_index\":0,\"explanation\":\"Thuộc tính tổng hợp được xác định từ các nút con của nó. Thuộc tính kế thừa được xác định từ các nút cha và các nút anh em của nó.\",\"evidence_ids\":[\"E1\"]}],\"reason\":null}",
+        "seconds": 21.694408794000083,
+        "new_tokens": 175,
+        "expected_status": "OK",
+        "source_group": "CC-attributes",
+        "semantic_correctness": "REQUIRES_SOURCE_REVIEW",
+        "compact_valid": true,
+        "old_rules_pass": true,
+        "status_agreement": true,
+        "canonical": {
+          "type": "SINGLE_CHOICE",
+          "difficulty": null,
+          "planSlotId": null,
+          "cognitiveLevel": null,
+          "complexityProfile": null,
+          "prompt": "Thuộc tính tổng hợp và kế thừa có đặc điểm gì khác nhau?",
+          "explanation": "Thuộc tính tổng hợp được xác định từ các nút con của nó. Thuộc tính kế thừa được xác định từ các nút cha và các nút anh em của nó.",
+          "options": [
+            {
+              "text": "Thuộc tính tổng hợp có thể được xác định từ các nút con của nó.",
+              "correct": true
+            },
+            {
+              "text": "Thuộc tính kế thừa có thể được xác định từ các nút con của nó.",
+              "correct": false
+            },
+            {
+              "text": "Thuộc tính kế thừa có thể được xác định từ các nút cha và các nút anh em của nó.",
+              "correct": false
+            },
+            {
+              "text": "Thuộc tính tổng hợp có thể được xác định từ các nút cha và các nút anh em của nó.",
+              "correct": false
+            }
+          ],
+          "acceptedAnswers": [],
+          "questionCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Thuộc tính\n\n\n• Thuộc tính là khái niệm trừu tượng biểu diễn một đại lượng\n  bất kỳ, chẳng hạn một số, một xâu, một vịtrí trong bộnhớ.\n   . . .\n\n\n• Thuộc tính được gọi là tổng hợp nếu giá trịcủa nó tại một\n  nút trong cây được xác định từgiá trịcủa các nút con của nó.\n\n\n• Thuộc tính kếthừa là thuộc tính tại một nút mà giá trịcủa nó\n được định nghĩa dựa vào giá trịnút cha và/hoặc các nút anh\n em của nó."
+            }
+          ],
+          "answerCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Thuộc tính\n\n\n• Thuộc tính là khái niệm trừu tượng biểu diễn một đại lượng\n  bất kỳ, chẳng hạn một số, một xâu, một vịtrí trong bộnhớ.\n   . . .\n\n\n• Thuộc tính được gọi là tổng hợp nếu giá trịcủa nó tại một\n  nút trong cây được xác định từgiá trịcủa các nút con của nó.\n\n\n• Thuộc tính kếthừa là thuộc tính tại một nút mà giá trịcủa nó\n được định nghĩa dựa vào giá trịnút cha và/hoặc các nút anh\n em của nó."
+            }
+          ],
+          "explanationCitations": [
+            {
+              "sourceId": "S1",
+              "evidenceQuote": "Thuộc tính\n\n\n• Thuộc tính là khái niệm trừu tượng biểu diễn một đại lượng\n  bất kỳ, chẳng hạn một số, một xâu, một vịtrí trong bộnhớ.\n   . . .\n\n\n• Thuộc tính được gọi là tổng hợp nếu giá trịcủa nó tại một\n  nút trong cây được xác định từgiá trịcủa các nút con của nó.\n\n\n• Thuộc tính kếthừa là thuộc tính tại một nút mà giá trịcủa nó\n được định nghĩa dựa vào giá trịnút cha và/hoặc các nút anh\n em của nó."
+            }
+          ]
+        },
+        "checks": {
+          "strict_json": true,
+          "one_question": true,
+          "single_choice": true,
+          "four_options": true,
+          "one_correct": true,
+          "nonempty_distinct_options": true,
+          "nonempty_prompt_explanation": true,
+          "empty_accepted_answers": true,
+          "source_id_and_verbatim_quote_pair": true,
+          "unique_question_across_run": true
+        }
+      }
+    ]
+  }
+}

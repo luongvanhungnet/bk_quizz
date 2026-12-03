@@ -1,0 +1,27 @@
+{
+  "files": {
+    "analysis_plan.json": "429fbb89fe99b2a1011b769771d5298b5c79cd7f32e95952fda7cde9b6b979af",
+    "colab_bootstrap.py": "9ecf8b719158942a2e1fc41980587b8150f00d704e1795938db30f99abaa06a1",
+    "constrained.py": "7abca64f329f127c1b93ff59908ac5e2bb9514748390463a04e3708869ae28d6",
+    "contexts.json": "0005fddf02f9a8de4876457373f552693a2fa904c06b387d26b2c3dc606bd122",
+    "minimal_codec.py": "f8399b278a58b784b34e187451308f20a5778b93e3b8ee2edbb8b82fb5f9662b",
+    "quiz_ablation_runtime.py": "2160acba4af95041f05ac4dffa16781863d166981f3e89983004159d56bb41de",
+    "requirements.txt": "2626f256f2ec581fb677eb114d620590e323e6a6d439de8d8e2f5d60aa373665",
+    "sources.json": "c1c039fb31dbc9166200b4c3b082bd86d4be5ea49c1e86793730dc779fd03ad4",
+    "tasks.json": "8c5cc62a52fa9df5f5754bb19c4d8e46cdc11e3ee258141be35fb2b4e99811eb",
+    "adapter/adapter_config.json": "d6d90c7881e80d8ce06a173ec1bbdff3886aedf76132f52eeb03fa5c9a2f7c2f",
+    "adapter/adapter_model.safetensors": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+    "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "tokenizer/chat_template.jinja": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer/tokenizer.json": "67cc0080ffd7555f723f423c27cfef314e1ad9d335c8b79f465c5faba1ed478b",
+    "tokenizer/tokenizer_config.json": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0",
+    "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "private_reference_sha256": "cd52157a5f8da8ff65f09fc6a601c2e1f22f3ce64daa5b5d31e2e5baabc2f71a",
+  "graph_source_manifest_sha256": "b5bbb6de3a23cc7cf6de2b356ceffb83a0802369ed4990af888e197a9900b7b4",
+  "graph_raw_sha256": "c63169c51923b59a61af796476c3ebb4d105b9610be72d459377948bad07b1e3",
+  "graph_review_sha256": "4c2bd1e142028006d86e9f4437a6b3536271724a73c561fb356a42cff029ec29",
+  "graph_reviewed_sha256": "96321977560822b2d43408b0bd1fb0518e629e2aaa7acc71854814f05b280e56"
+}

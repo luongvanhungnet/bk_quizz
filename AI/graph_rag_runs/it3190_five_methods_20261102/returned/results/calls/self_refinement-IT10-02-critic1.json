@@ -1,0 +1,18 @@
+{
+  "key": "self_refinement-IT10-02-critic1",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ (thứ tự lựa chọn đã xáo, không cho key):\n{\"question\": \"Trong định lý Bayes, P(D|θ) được gọi là gì?\", \"choices\": [\"xác suất hậu nghiệm\", \"xác suất tiên nghiệm\", \"xác suất tổng quát\", \"xác suất likelihood\"], \"explanation\": \"Trong định lý Bayes, P(D|θ) được gọi là xác suất likelihood, thể hiện xác suất để quan sát được tập dữ liệu D khi biết trước biến θ.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'xác suất likelihood' không phải là lựa chọn đúng theo nội dung nguồn. Nguồn xác định P(D|θ) là 'xác suất likelihood', nhưng trong lựa chọn, 'xác suất likelihood' lại là một đáp án, không phải là đáp án đúng (đáp án đúng là 'xác suất likelihood' nhưng nó lại được liệt kê như một lựa chọn, không phải là đáp án đúng).\",\n    \"Đáp án đúng theo nội dung nguồn là 'xác suất likelihood', nhưng trong lựa chọn, 'xác suất likelihood' lại được liệt kê như một lựa chọn, không phải là đáp án đúng. Điều này gây nhầm lẫn.\"\n  ],\n  \"suggestion\": \"Đáp án đúng là 'xác suất likelihood', nhưng trong lựa chọn, 'xác suất likelihood' lại được liệt kê như một lựa chọn, không phải là đáp án đúng. Cần sửa lại để 'xác suất likelihood' là đáp án đúng, và các lựa chọn khác phải là các khái niệm sai nhưng hợp lý, ví dụ: 'xác suất tiên nghiệm', 'xác suất hậu nghiệm', 'xác suất tổng quát'.\"\n}\n```",
+  "input_tokens": 451,
+  "new_tokens": 267,
+  "hit_token_cap": false,
+  "seconds": 31.0096021249999
+}

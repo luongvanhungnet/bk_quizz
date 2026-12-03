@@ -1,0 +1,110 @@
+{
+  "id": "R200-205",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"distractors\":[\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\",\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\"]}",
+        "new_tokens": 131,
+        "input_tokens": 196,
+        "seconds": 13.847638318000008,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác: Đáp án trùng với nội dung tài liệu nhưng không phải là câu trả lời đúng cho câu hỏi. Câu hỏi hỏi về vector embedding của từ 'mèo' trong mô hình chưa cung cấp, nhưng đáp án lại là một khái niệm tổng quát về word vectors.\",\"Ba đáp án nhiễu không hợp lý: Không có sự khác biệt rõ ràng giữa các lựa chọn, không có đáp án nhiễu hợp lý dựa trên nội dung tài liệu.\"],\"evidence\":[\"• Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự\",\"• Word vectors còn được gọi là word embeddings hay word representations\"]}",
+        "new_tokens": 178,
+        "input_tokens": 422,
+        "seconds": 19.577538056000094,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác: Đáp án trùng với nội dung tài liệu nhưng không phải là câu trả lời đúng cho câu hỏi. Câu hỏi hỏi về vector embedding của từ 'mèo' trong mô hình chưa cung cấp, nhưng đáp án lại là một khái niệm tổng quát về word vectors.",
+              "Ba đáp án nhiễu không hợp lý: Không có sự khác biệt rõ ràng giữa các lựa chọn, không có đáp án nhiễu hợp lý dựa trên nội dung tài liệu."
+            ],
+            "evidence": [
+              "• Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự",
+              "• Word vectors còn được gọi là word embeddings hay word representations"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\",\"distractors\":[\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\"]}",
+        "new_tokens": 131,
+        "input_tokens": 585,
+        "seconds": 14.330934627000033,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\",\"distractors\":[\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\"]}",
+        "new_tokens": 131,
+        "input_tokens": 585,
+        "seconds": 14.330934627000033,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Không đúng mục tiêu\",\"Đáp án có căn cứ\",\"Chỉ một lựa chọn đúng về nghĩa\",\"Ba đáp án nhiễu hợp lý\"],\"evidence\":[\"\\\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\\\"\",\"\\\"Word vectors còn được gọi là word embeddings hay word representations\\\"\",\"\\\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\\\"\"]}",
+        "new_tokens": 128,
+        "input_tokens": 422,
+        "seconds": 13.979095935000032,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Không đúng mục tiêu",
+              "Đáp án có căn cứ",
+              "Chỉ một lựa chọn đúng về nghĩa",
+              "Ba đáp án nhiễu hợp lý"
+            ],
+            "evidence": [
+              "\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\"",
+              "\"Word vectors còn được gọi là word embeddings hay word representations\"",
+              "\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\""
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\",\"distractors\":[\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\"]}",
+        "new_tokens": 131,
+        "input_tokens": 540,
+        "seconds": 14.301135767000005,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\",\"distractors\":[\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\"]}",
+        "new_tokens": 131,
+        "input_tokens": 540,
+        "seconds": 14.301135767000005,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

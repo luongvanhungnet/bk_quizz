@@ -15,8 +15,10 @@ def settings(tmp_path) -> Settings:
     return Settings(
         app_name="BKQuiz RAG Service",
         app_env="test",
+        vector_store_backend="faiss",
         gemini_api_key="",
         gemini_model="test-model",
+        quiz_gemini_enabled=True,
         spring_boot_internal_api_key="test-internal-key",
         gemini_retry_initial_delay_seconds=0,
         database_url=f"sqlite:///{(tmp_path / 'rag.db').as_posix()}",

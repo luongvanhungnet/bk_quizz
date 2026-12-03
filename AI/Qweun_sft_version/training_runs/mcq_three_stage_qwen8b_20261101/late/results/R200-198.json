@@ -1,0 +1,199 @@
+{
+  "id": "R200-198",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"explanation\":\"Hai từ 'hotel' và 'motel' được coi là khác nhau trong biểu diễn one-hot, do đó độ tương đồng giữa chúng bằng 0 vì chúng trực giao.\",\"evidence\":[\"Vấn đềcủa biểu diễn one-hot\\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\\nhiển thịcác kết quảcủa “Hanoi motel”\\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\\nbằng 0!\"],\"distractors\":[\"0.5\",\"1\",\"-1\"]}",
+      "seconds": 17.292990867999833,
+      "new_tokens": 153,
+      "input_tokens": 315,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\"}",
+      "seconds": 4.138824783999553,
+      "new_tokens": 29,
+      "input_tokens": 272,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được kiểm chứng từ nguồn.\",\"evidence\":[\"• Nhưng hai từ này biểu diễn trực giao, độtương đồng bằng 0!\"],\"reason\":\"Nguồn trực tiếp khẳng định độ tương đồng giữa hai vector one-hot là 0.\"}",
+      "seconds": 8.341396097999677,
+      "new_tokens": 75,
+      "input_tokens": 379,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"0.5\", \"1\", \"Không xác định\"]}",
+      "seconds": 2.6744982079999318,
+      "new_tokens": 18,
+      "input_tokens": 385,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án 0 được xác nhận từ nguồn, các lựa chọn khác hợp lý nhưng không đúng.\"}",
+      "seconds": 7.4148655409999265,
+      "new_tokens": 63,
+      "input_tokens": 466,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\", \"answer\": \"0.\", \"distractors\": [\"0.5\", \"1\", \"-1\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?",
+    "options": [
+      {
+        "text": "-1",
+        "correct": false
+      },
+      {
+        "text": "0.5",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "0.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Hai từ 'hotel' và 'motel' được coi là khác nhau trong biểu diễn one-hot, do đó độ tương đồng giữa chúng bằng 0 vì chúng trực giao.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Vấn đềcủa biểu diễn one-hot\n\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\n  hiển thịcác kết quảcủa “Hanoi motel”\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Vấn đềcủa biểu diễn one-hot\n\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\n  hiển thịcác kết quảcủa “Hanoi motel”\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Vấn đềcủa biểu diễn one-hot\n\n• Người dùng tìm kiếm “Hanoi hotel”, ta cũng sẽmuốn\n  hiển thịcác kết quảcủa “Hanoi motel”\n• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được kiểm chứng từ nguồn.",
+    "evidence": [
+      "• Nhưng hai từ này biểu diễn trực giao, độtương đồng bằng 0!"
+    ],
+    "reason": "Nguồn trực tiếp khẳng định độ tương đồng giữa hai vector one-hot là 0."
+  },
+  "backend_evidence": [
+    "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+  ],
+  "candidate_raw": "{\"question\": \"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\", \"answer\": \"0.\", \"distractors\": [\"0.5\", \"1\", \"Không xác định\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?",
+    "options": [
+      {
+        "text": "Không xác định",
+        "correct": false
+      },
+      {
+        "text": "0.5",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "0.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được kiểm chứng từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án 0 được xác nhận từ nguồn, các lựa chọn khác hợp lý nhưng không đúng."
+  },
+  "accepted_raw": "{\"question\": \"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\", \"answer\": \"0.\", \"distractors\": [\"0.5\", \"1\", \"Không xác định\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?",
+    "options": [
+      {
+        "text": "Không xác định",
+        "correct": false
+      },
+      {
+        "text": "0.5",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "0.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được kiểm chứng từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Nhưng hai từnày biểu diễn trực giao, độtương đồng\n bằng 0!"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

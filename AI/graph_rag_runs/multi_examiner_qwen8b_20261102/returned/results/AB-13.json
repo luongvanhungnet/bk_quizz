@@ -1,0 +1,228 @@
+{
+  "id": "AB-13",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"tập từ vựng cố định\",\"tập các cặp từ và ngữ cảnh\"]}",
+      "input_tokens": 1571,
+      "new_tokens": 61,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 8.610550614999966,
+      "prompt_sha256": "395cf765178e629f5be21edd3f5d7c97a3bdd8537190069db2b75c4d0f702bb9"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này là gì?\",\"answer\":\"Tập hợp nhiều văn bản (corpus)\",\"distractors\":[\"Một từ đơn lẻ\",\"Một bảng biểu\",\"Một hình ảnh\"]}",
+      "input_tokens": 306,
+      "new_tokens": 60,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.574900682000134,
+      "prompt_sha256": "364800930d1479d7440ec7d2640a330baf73b0a9ed46167dd492b464e32ecdf9"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"từ\",\"từ vựng\",\"dữ liệu đầu vào\",\"từ đầu vào\"],\"operation\":\"nhận diện thuật ngữ\"}",
+      "input_tokens": 149,
+      "new_tokens": 32,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.518052914000009,
+      "prompt_sha256": "ded1182a6875bea37342bcef483f274e3b32c8eea7bf9378ad2a24a90d56d633"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C04-R02\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1499,
+      "new_tokens": 39,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 6.100641714999938,
+      "prompt_sha256": "ac8485786a58bfea986f33d260804e64699d689012602fc1059ec31fd6e4001e"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"từ vựng\",\"từ đầu vào\"]}",
+      "input_tokens": 1639,
+      "new_tokens": 54,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.944625354999971,
+      "prompt_sha256": "178fd0e8a39391bc11291383e4e62302206b1384137085cceaac57b514bcf8e5"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là C vì trong tài liệu đã nêu rõ rằng Word2vec sử dụng 'một tập lớn nhiều văn bản (corpus)' làm đầu vào để học. Các đáp án khác không chính xác vì không phản ánh đúng nội dung của tài liệu.\"}",
+      "input_tokens": 586,
+      "new_tokens": 90,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.99267442900009,
+      "prompt_sha256": "1b0fe5b14cc56be640e16cd54014d959b7abe381d6f7c38c280b7e6a55f65f31"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.377124912880803
+          },
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.26112403504802584
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.13227739507124692
+          },
+          {
+            "id": "EXT-W2V-P006-00650",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 6,
+            "text": "m each word in a vec- tor. For each special task (Named Entity Recognition, Part-of-Speech tagging, etc. ) they train not only the model’s parameters but also the vectors and achieve great performance, while computing good word vectors! Other interesting reading would be [Bengio et al., 2003]. This model relies on a very important hypothesis in linguistics, distributional similarity, the idea that similar words have similar context. In this class, we will present a simpler, more recent, probabilistic method by [Mikolov et al., 2013] : word2vec.",
+            "text_sha256": "5118cc35ac3e553cce57c5ea09be5f55243d84b0e81ea28d3d34809f202b46a9",
+            "retrieval_score": 0.11844774245319264
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này. word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R02",
+          "KG-C04-R04"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P011-00000",
+          "EXT-W2V-P006-00650"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "5e29650dc55542f6954a6a715e5b6160923e7bf09a01c8c8b45363e95f7a5ba8"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.23449705963957898
+          },
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.1667822402875889
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.13539487771652273
+          },
+          {
+            "id": "EXT-W2V-P009-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+            "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41",
+            "retrieval_score": 0.1315868018961011
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "từ từ vựng dữ liệu đầu vào từ đầu vào word2vec corpus word vector context conditional probability",
+        "graph_pool": 2,
+        "graph_ids": [
+          "KG-C04-R02",
+          "KG-C04-R04"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-W2V-P011-00000",
+          "EXT-W2V-P009-01950"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "467dc3237f12965032666a810dc2bcc16394ee8a521419e2279991a815d9ea71"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này là gì?\",\"answer\":\"Tập hợp nhiều văn bản (corpus)\",\"distractors\":[\"Một từ đơn lẻ\",\"Một bảng biểu\",\"Một hình ảnh\"]}",
+    "enriched_one_shot": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"tập từ vựng cố định\",\"tập các cặp từ và ngữ cảnh\"]}",
+    "multi_candidate": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"từ vựng\",\"từ đầu vào\"]}",
+    "multi_accepted": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"từ vựng\",\"từ đầu vào\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"véctơ biểu diễn\",\"từ vựng\",\"từ đầu vào\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là C vì trong tài liệu đã nêu rõ rằng Word2vec sử dụng 'một tập lớn nhiều văn bản (corpus)' làm đầu vào để học. Các đáp án khác không chính xác vì không phản ánh đúng nội dung của tài liệu.\"}",
+  "model_calls": 6
+}

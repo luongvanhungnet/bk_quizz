@@ -1,0 +1,199 @@
+{
+  "id": "R200-191",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"explanation\":\"Màu trắng trong PGM biểu diễn biến ẩn vì theo slide, màu xám biểu diễn biến quan sát được, trong khi màu trắng biểu diễn biến ẩn. Điều này cho thấy sự phân biệt giữa các loại biến trong mô hình đồ thị xác suất.\",\"evidence\":[\"Các loại mô hình\\n• Mô hình đồthịxác suất (PGM)\\n• Mỗi đỉnh đại diện cho\\nmột biến ngẫu nhiên,\\nmàu xám biểu diễn\\nbiến quan sát được,\\nmàu trắng biểu diễn biến ẩn\"],\"distractors\":[\"Biến quan sát được\",\"Biến xác định\",\"Biến có điều kiện\"]}",
+      "seconds": 18.419296470000518,
+      "new_tokens": 165,
+      "input_tokens": 361,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\"}",
+      "seconds": 2.5314868469995417,
+      "new_tokens": 20,
+      "input_tokens": 318,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án\",\"evidence\":[\"màu trắng biểu diễn biến ẩn\"],\"reason\":\"Nguồn trực tiếp xác nhận màu trắng biểu diễn biến ẩn.\"}",
+      "seconds": 7.290899159000219,
+      "new_tokens": 60,
+      "input_tokens": 416,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Biến quan sát được\",\"Biến có điều kiện\",\"Biến tiên nghiệm\"]}",
+      "seconds": 2.987032060999809,
+      "new_tokens": 24,
+      "input_tokens": 409,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Câu hỏi phù hợp với nội dung nguồn, đáp án đúng được hỗ trợ bởi bằng chứng, các lựa chọn nhiễu hợp lý và không tiết lộ đáp án.\"}",
+      "seconds": 9.359310296999865,
+      "new_tokens": 76,
+      "input_tokens": 501,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến xác định\", \"Biến có điều kiện\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo slide, màu trắng trong PGM biểu diễn loại biến nào?",
+    "options": [
+      {
+        "text": "Biến ẩn.",
+        "correct": true
+      },
+      {
+        "text": "Biến xác định",
+        "correct": false
+      },
+      {
+        "text": "Biến có điều kiện",
+        "correct": false
+      },
+      {
+        "text": "Biến quan sát được",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Màu trắng trong PGM biểu diễn biến ẩn vì theo slide, màu xám biểu diễn biến quan sát được, trong khi màu trắng biểu diễn biến ẩn. Điều này cho thấy sự phân biệt giữa các loại biến trong mô hình đồ thị xác suất.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "evidence": [
+      "màu trắng biểu diễn biến ẩn"
+    ],
+    "reason": "Nguồn trực tiếp xác nhận màu trắng biểu diễn biến ẩn."
+  },
+  "backend_evidence": [
+    "màu trắng biểu diễn biến ẩn"
+  ],
+  "candidate_raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến có điều kiện\", \"Biến tiên nghiệm\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo slide, màu trắng trong PGM biểu diễn loại biến nào?",
+    "options": [
+      {
+        "text": "Biến ẩn.",
+        "correct": true
+      },
+      {
+        "text": "Biến có điều kiện",
+        "correct": false
+      },
+      {
+        "text": "Biến tiên nghiệm",
+        "correct": false
+      },
+      {
+        "text": "Biến quan sát được",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "màu trắng biểu diễn biến ẩn"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Câu hỏi phù hợp với nội dung nguồn, đáp án đúng được hỗ trợ bởi bằng chứng, các lựa chọn nhiễu hợp lý và không tiết lộ đáp án."
+  },
+  "accepted_raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến có điều kiện\", \"Biến tiên nghiệm\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo slide, màu trắng trong PGM biểu diễn loại biến nào?",
+    "options": [
+      {
+        "text": "Biến ẩn.",
+        "correct": true
+      },
+      {
+        "text": "Biến có điều kiện",
+        "correct": false
+      },
+      {
+        "text": "Biến tiên nghiệm",
+        "correct": false
+      },
+      {
+        "text": "Biến quan sát được",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "màu trắng biểu diễn biến ẩn"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

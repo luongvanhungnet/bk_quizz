@@ -1,0 +1,24 @@
+{
+  "id": "IT10-01",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-01",
+    "source_id": "KG-C01",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện ý nghĩa xác suất tiên nghiệm P(theta)."
+  },
+  "raw": "{\n  \"question\": \"Xác suất tiên nghiệm P(theta) là gì?\",\n  \"answer\": \"Xác suất tiên nghiệm P(theta) là sự không chắc chắn của chúng ta về biến theta trước khi quan sát dữ liệu.\",\n  \"distractors\": [\n    \"Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D khi biết theta.\",\n    \"Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D mà không biết theta.\",\n    \"Xác suất tiên nghiệm P(theta) là xác suất hậu nghiệm của theta sau khi quan sát dữ liệu.\"\n  ],\n  \"explanation\": \"Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu KG-C01, IT3190, trang PDF 274. Trong tài liệu, xác suất tiên nghiệm P(theta) được định nghĩa là 'sự không chắc chắn của chúng ta về theta trước khi quan sát dữ liệu', phù hợp với câu trả lời được cung cấp. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như likelihood, xác suất quan sát dữ liệu không biết theta, và xác suất hậu nghiệm.\"\n}",
+  "quiz": {
+    "question": "Xác suất tiên nghiệm P(theta) là gì?",
+    "answer": "Xác suất tiên nghiệm P(theta) là sự không chắc chắn của chúng ta về biến theta trước khi quan sát dữ liệu.",
+    "distractors": [
+      "Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D khi biết theta.",
+      "Xác suất tiên nghiệm P(theta) là xác suất để quan sát được tập dữ liệu D mà không biết theta.",
+      "Xác suất tiên nghiệm P(theta) là xác suất hậu nghiệm của theta sau khi quan sát dữ liệu."
+    ],
+    "explanation": "Câu hỏi và đáp án được hỗ trợ bởi nguồn tài liệu KG-C01, IT3190, trang PDF 274. Trong tài liệu, xác suất tiên nghiệm P(theta) được định nghĩa là 'sự không chắc chắn của chúng ta về theta trước khi quan sát dữ liệu', phù hợp với câu trả lời được cung cấp. Các đáp án sai được xây dựng dựa trên các khái niệm liên quan nhưng không chính xác như likelihood, xác suất quan sát dữ liệu không biết theta, và xác suất hậu nghiệm."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

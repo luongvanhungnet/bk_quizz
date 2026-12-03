@@ -1,0 +1,18 @@
+{
+  "key": "self_refinement-IT10-08-critic2",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn.\nMức: Vận dụng. Vận dụng: dùng điều kiện/khái niệm cho tình huống mới.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nMCQ (thứ tự lựa chọn đã xáo, không cho key):\n{\"question\": \"Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, điều này cho thấy điều gì về mô hình?\", \"choices\": [\"Mô hình là một mô hình có hướng\", \"Mô hình là một mô hình Bayes\", \"Mô hình là một mô hình không có biến ẩn\", \"Mô hình có ít nhất một biến ẩn\"], \"explanation\": \"Đỉnh màu trắng biểu diễn biến ẩn, do đó mô hình có ít nhất một biến ẩn, tức là mô hình biến ẩn.\"}"
+    }
+  ],
+  "raw": "{\"pass\":false,\"issues\":[\"Câu trả lời 'Mô hình là một mô hình Bayes' không đúng. Mô hình Bayes là một loại mô hình PGM có xác suất tiên nghiệm trên các tham số mô hình, không phải do có biến ẩn.\",\"Câu trả lời 'Mô hình là một mô hình có hướng' không đúng. Không có thông tin về hướng của cạnh trong câu hỏi.\",\"Câu trả lời 'Mô hình là một mô hình không có biến ẩn' sai vì đỉnh màu trắng biểu thị biến ẩn, do đó mô hình có biến ẩn.\"],\"suggestion\":\"Đáp án đúng là 'Mô hình có ít nhất một biến ẩn'. Các lựa chọn khác không phù hợp với thông tin trong câu hỏi.\"}",
+  "input_tokens": 510,
+  "new_tokens": 163,
+  "hit_token_cap": false,
+  "seconds": 19.384918634000087
+}

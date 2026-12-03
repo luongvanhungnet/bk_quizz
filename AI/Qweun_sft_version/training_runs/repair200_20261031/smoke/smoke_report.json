@@ -1,0 +1,56 @@
+{
+  "exact": 8,
+  "correct_null": 4,
+  "total": 8,
+  "heldout": false,
+  "checks": [
+    {
+      "id": "MQ100-001",
+      "exact": true,
+      "null_expected": false,
+      "null_correct": false
+    },
+    {
+      "id": "MQ100-002",
+      "exact": true,
+      "null_expected": false,
+      "null_correct": false
+    },
+    {
+      "id": "MQ100-003",
+      "exact": true,
+      "null_expected": false,
+      "null_correct": false
+    },
+    {
+      "id": "MQ100-004",
+      "exact": true,
+      "null_expected": false,
+      "null_correct": false
+    },
+    {
+      "id": "MQ100-016",
+      "exact": true,
+      "null_expected": true,
+      "null_correct": true
+    },
+    {
+      "id": "MQ100-017",
+      "exact": true,
+      "null_expected": true,
+      "null_correct": true
+    },
+    {
+      "id": "MQ100-032",
+      "exact": true,
+      "null_expected": true,
+      "null_correct": true
+    },
+    {
+      "id": "MQ100-033",
+      "exact": true,
+      "null_expected": true,
+      "null_correct": true
+    }
+  ]
+}

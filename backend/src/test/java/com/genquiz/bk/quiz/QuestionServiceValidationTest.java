@@ -41,13 +41,13 @@ class QuestionServiceValidationTest {
     }
 
     @Test
-    void acceptsGeneratedBatchWithExactCounts() {
+    void rejectsGeneratedBatchWithUnsupportedTypes() {
         var single = request(QuestionType.SINGLE_CHOICE,
                 List.of(option("A", true), option("B", false), option("C", false), option("D", false)), List.of());
         var fill = new QuizDtos.QuestionRequest(QuestionType.FILL_BLANK, "Điền đáp án", "Giải thích",
                 BigDecimal.ONE, Difficulty.MEDIUM, null, List.of(), List.of("Đáp án"));
 
-        assertDoesNotThrow(() -> QuestionService.validateGeneratedBatch(
+        assertThrows(ResponseStatusException.class, () -> QuestionService.validateGeneratedBatch(
                 List.of(single, fill), new QuizDtos.QuestionCounts(1, 0, 1)));
     }
 
@@ -83,6 +83,16 @@ class QuestionServiceValidationTest {
                 List.of());
 
         assertThrows(ResponseStatusException.class, () -> QuestionService.validate(request));
+    }
+
+    @Test
+    void rejectsMultipleCorrectAnswersEvenWithFourOptions() {
+        assertThrows(ResponseStatusException.class, () -> QuestionService.validate(request(
+                QuestionType.SINGLE_CHOICE,
+                List.of(option("A", true), option("B", true), option("C", false), option("D", false)), List.of())));
+        assertThrows(ResponseStatusException.class, () -> QuestionService.validate(request(
+                QuestionType.MULTIPLE_SELECT,
+                List.of(option("A", true), option("B", true), option("C", false), option("D", false)), List.of())));
     }
 
     private static QuizDtos.QuestionRequest request(QuestionType type, List<QuizDtos.OptionRequest> options,

@@ -1,0 +1,24 @@
+{
+  "id": "IT10-08",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-08",
+    "source_id": "KG-C02",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn."
+  },
+  "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), màu sắc nào được dùng để biểu diễn biến ẩn?\",\n  \"answer\": \"Màu trắng\",\n  \"distractors\": [\"Màu xanh\", \"Màu đỏ\", \"Màu vàng\"],\n  \"explanation\": \"Theo nguồn, màu trắng được dùng để biểu diễn biến ẩn trong mô hình đồ thị xác suất.\"\n}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất (PGM), màu sắc nào được dùng để biểu diễn biến ẩn?",
+    "answer": "Màu trắng",
+    "distractors": [
+      "Màu xanh",
+      "Màu đỏ",
+      "Màu vàng"
+    ],
+    "explanation": "Theo nguồn, màu trắng được dùng để biểu diễn biến ẩn trong mô hình đồ thị xác suất."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

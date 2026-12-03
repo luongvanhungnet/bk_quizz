@@ -1,0 +1,306 @@
+{
+  "id": "AB-18",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+      "input_tokens": 312,
+      "new_tokens": 86,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.47363429699999,
+      "prompt_sha256": "ccc366b1e03584c1c5b5c4580b5fec463327f62198e6575f7efc1041390430d3"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Bản hoạt động chứa loại địa chỉ nào liên quan đến chương trình con gọi tới?\",\"answer\":\"DL\",\"distractors\":[\"SL\",\"RA\",\"RV\"]}",
+      "input_tokens": 1827,
+      "new_tokens": 38,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.722198490999972,
+      "prompt_sha256": "cb55f64a742225f4c9b97e6728288b7f913809cbb7606610e10cd70312cb9060"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"địa chỉ\",\"cấu trúc bản hoạt động\",\"lưu\"],\"operation\":\"xác định thông tin được lưu trữ trong cấu trúc bản hoạt động\"}",
+      "input_tokens": 149,
+      "new_tokens": 35,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.90813791100004,
+      "prompt_sha256": "b4ca12037ea318598a8dcbb337f8a2d318b3b519a4c7858ec2ed0ee64ecb1160"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C05-R02\",\"KG-C05-R04\",\"KG-C05-R03\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"đặt tình huống yêu cầu xác định các loại địa chỉ được lưu trong cấu trúc bản hoạt động dựa trên thông tin từ slide\"}",
+      "input_tokens": 1776,
+      "new_tokens": 73,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 10.297720092999953,
+      "prompt_sha256": "01b7e12f1ab58d9227c4c1b34d1cfc5c5f3afda7c9f5cadd4787071c156b045f"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Bản hoạt động lưu loại địa chỉ nào trong cấu trúc được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Giá trị trả về của hàm\"]}",
+      "input_tokens": 1952,
+      "new_tokens": 87,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 11.993518975999905,
+      "prompt_sha256": "452c53fae46d5d4158904ed7f5b8673a3d19521d985269096e1bfe73ab2ce6fc"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Câu hỏi yêu cầu xác định loại địa chỉ được lưu trong cấu trúc bản hoạt động. Dựa trên nguồn, địa chỉ lệnh quay về khi kết thúc chương trình con (RA) được liệt kê là một trong những thông tin lưu trong bản hoạt động. Các lựa chọn khác như giá trị trả về của hàm (RV), địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (DL), và địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài (SL) cũng được liệt kê nhưng không phải là địa chỉ lệnh quay về. Do đó, đáp án đúng là A.\"}",
+      "input_tokens": 622,
+      "new_tokens": 162,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 17.476898490000167,
+      "prompt_sha256": "6a9c5de5ce2537a6b2d7e5f313d5d402c554aba48b740a33bb011c02b14d87de"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Bản hoạt động lưu loại địa chỉ nào trong cấu trúc được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Giá trị trả về của hàm\"]}",
+      "input_tokens": 2279,
+      "new_tokens": 87,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 13.143130172000156,
+      "prompt_sha256": "8f28a99a3b8c10434774aa17fe1185b0cbe5d9579ffa5dbf90ddcac217294194"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Câu hỏi yêu cầu xác định loại địa chỉ được lưu trong cấu trúc bản hoạt động. Dựa trên nguồn, địa chỉ lệnh quay về khi kết thúc chương trình con (RA) được liệt kê là một trong những thông tin lưu trong bản hoạt động. Các lựa chọn khác như giá trị trả về của hàm (RV), địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (DL), và địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài (SL) cũng được liệt kê nhưng không phải là địa chỉ lệnh quay về. Do đó, đáp án đúng là A.\"}",
+      "input_tokens": 622,
+      "new_tokens": 162,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 17.461234584000067,
+      "prompt_sha256": "6a9c5de5ce2537a6b2d7e5f313d5d402c554aba48b740a33bb011c02b14d87de"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5988780617945806
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5988780617945806
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4370265617498788
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2629820335511175
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "0b33af79d664b02218bb9794148e3fdbbb190cd6d83c2b51e7a19e492b37613b"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5988780617945806
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5988780617945806
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4370265617498788
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2629820335511175
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "địa chỉ cấu trúc bản hoạt động lưu activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "0b33af79d664b02218bb9794148e3fdbbb190cd6d83c2b51e7a19e492b37613b"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Giá trị trả về của hàm\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\"]}",
+    "enriched_one_shot": "{\"question\":\"Bản hoạt động chứa loại địa chỉ nào liên quan đến chương trình con gọi tới?\",\"answer\":\"DL\",\"distractors\":[\"SL\",\"RA\",\"RV\"]}",
+    "multi_candidate": "{\"question\":\"Bản hoạt động lưu loại địa chỉ nào trong cấu trúc được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Giá trị trả về của hàm\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Bản hoạt động lưu loại địa chỉ nào trong cấu trúc được liệt kê trên trang này?\",\"answer\":\"Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới\",\"distractors\":[\"Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài\",\"Địa chỉ lệnh quay về khi kết thúc chương trình con\",\"Giá trị trả về của hàm\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Câu hỏi yêu cầu xác định loại địa chỉ được lưu trong cấu trúc bản hoạt động. Dựa trên nguồn, địa chỉ lệnh quay về khi kết thúc chương trình con (RA) được liệt kê là một trong những thông tin lưu trong bản hoạt động. Các lựa chọn khác như giá trị trả về của hàm (RV), địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (DL), và địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài (SL) cũng được liệt kê nhưng không phải là địa chỉ lệnh quay về. Do đó, đáp án đúng là A.\"}",
+  "model_calls": 8
+}

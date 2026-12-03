@@ -1,0 +1,49 @@
+{
+  "id": "AB-19",
+  "chunk_id": "KG-C05",
+  "batch_seconds": 36.25879504599993,
+  "arm_order": [
+    "graph_auto",
+    "text",
+    "text_graph_auto",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "graph_auto": {
+      "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động theo trang này không?\",\"answer\":\"Không, vì mỗi chương trình con có một bản hoạt động duy nhất.\",\"distractors\":[\"Có, vì mỗi chương trình con có thể có nhiều bản hoạt động theo trang này.\" ,\"Không, vì mỗi chương trình con có một bản hoạt động duy nhất.\" ,\"Có, vì mỗi chương trình con có thể có nhiều bản hoạt động theo trang này.\"]}",
+      "input_tokens": 263,
+      "new_tokens": 106,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Một chư...ng theo trang này.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "fafecfcdd49fe5063c302e8455f665d107d6183b8ce916acb8788b298e29f3ca",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo tài liệu, khả năng một chương trình con có nhiều bản hoạt động theo trang này là đúng hay sai?\",\"answer\":\"Sai\",\"distractors\":[\"Đúng\",\"Sai\",\"Sai\"]}",
+      "input_tokens": 287,
+      "new_tokens": 49,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...'Đúng', 'Sai', 'Sai']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "ccb4d22648c7b9df2caf9f81602a482c9e70d719df6fe9a4c7afd7ed21f69c82",
+      "context_sha256": "1ac8a86e20819cff272b6e0f6a0d7c6eb8ed17b4517fbc946782bd65d84fdecf"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động. Trong đó, bản hoạt động nào chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới?\",\"answer\":\"Bản hoạt động chứa giá trị trả về của hàm.\",\"distractors\":[\"Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. (Sai)\",\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. (Sai)\",\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. (Sai)\"]}",
+      "input_tokens": 438,
+      "new_tokens": 136,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "b69b8eb0b7d1472d5039fd1855efbd039d5f0f1325572b68de5bec323d6a8a21",
+      "context_sha256": "951cb830bc2249c5e35e3c1d21959994b545ef38f634e4fc628aa37acec673db"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Một chương trình con có thể có nhiều bản hoạt động theo trang này không?\",\"answer\":\"Không, vì mỗi chương trình con có một bản hoạt động duy nhất.\",\"distractors\":[\"Có, vì mỗi chương trình con có thể có nhiều bản hoạt động theo trang này.\" ,\"Không, vì mỗi chương trình con có một bản hoạt động duy nhất.\" ,\"Có, vì mỗi chương trình con có thể có nhiều bản hoạt động theo trang này.\"]}",
+      "input_tokens": 263,
+      "new_tokens": 106,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Một chư...ng theo trang này.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "fafecfcdd49fe5063c302e8455f665d107d6183b8ce916acb8788b298e29f3ca",
+      "context_sha256": "18336ac4bce6209c415ea8ae6f1bd8a61f676a641872778d5202908e5484ea78"
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "R200-190",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"explanation\":\"Đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên, như được mô tả trong phần 'Các loại mô hình' với nội dung: 'Mỗi đỉnh đại diện cho một biến ngẫu nhiên'\",\"evidence\":[\"Các loại mô hình\\n• Mô hình đồthịxác suất (PGM)\\n• Mỗi đỉnh đại diện cho\\nmột biến ngẫu nhiên,\\nmàu xám biểu diễn\\nbiến quan sát được,\\nmàu trắng biểu diễn biến ẩn\"],\"distractors\":[\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Một cạnh trong đồ thị có hướng hoặc vô hướng\",\"Một tham số mô hình có xác suất tiên nghiệm\"]}",
+      "seconds": 20.30273289700017,
+      "new_tokens": 179,
+      "input_tokens": 363,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\"}",
+      "seconds": 2.4264882090001265,
+      "new_tokens": 20,
+      "input_tokens": 320,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.\",\"evidence\":[\"• Mỗi đỉnh đại diện cho một biến ngẫu nhiên,\"],\"reason\":\"Nguồn trực tiếp xác nhận rằng mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.\"}",
+      "seconds": 9.107281469999634,
+      "new_tokens": 75,
+      "input_tokens": 418,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"Một cạnh trong mô hình đồ thị\",\"Một xác suất tiên nghiệm trên các tham số mô hình\"]}",
+      "seconds": 5.09070790900023,
+      "new_tokens": 44,
+      "input_tokens": 417,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng được xác nhận từ nguồn, các lựa chọn nhiễu có thể đúng trong một số điều kiện nhưng không phải là ý nghĩa chính của câu hỏi.\"}",
+      "seconds": 9.30890133899993,
+      "new_tokens": 76,
+      "input_tokens": 531,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong đồ thị có hướng hoặc vô hướng\", \"Một tham số mô hình có xác suất tiên nghiệm\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?",
+    "options": [
+      {
+        "text": "Một cạnh trong đồ thị có hướng hoặc vô hướng",
+        "correct": false
+      },
+      {
+        "text": "Một mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+        "correct": false
+      },
+      {
+        "text": "Một tham số mô hình có xác suất tiên nghiệm",
+        "correct": false
+      },
+      {
+        "text": "Một biến ngẫu nhiên.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên, như được mô tả trong phần 'Các loại mô hình' với nội dung: 'Mỗi đỉnh đại diện cho một biến ngẫu nhiên'",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "evidence": [
+      "• Mỗi đỉnh đại diện cho một biến ngẫu nhiên,"
+    ],
+    "reason": "Nguồn trực tiếp xác nhận rằng mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên."
+  },
+  "backend_evidence": [
+    "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+  ],
+  "candidate_raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong mô hình đồ thị\", \"Một xác suất tiên nghiệm trên các tham số mô hình\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?",
+    "options": [
+      {
+        "text": "Một cạnh trong mô hình đồ thị",
+        "correct": false
+      },
+      {
+        "text": "Một mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+        "correct": false
+      },
+      {
+        "text": "Một xác suất tiên nghiệm trên các tham số mô hình",
+        "correct": false
+      },
+      {
+        "text": "Một biến ngẫu nhiên.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng được xác nhận từ nguồn, các lựa chọn nhiễu có thể đúng trong một số điều kiện nhưng không phải là ý nghĩa chính của câu hỏi."
+  },
+  "accepted_raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong mô hình đồ thị\", \"Một xác suất tiên nghiệm trên các tham số mô hình\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?",
+    "options": [
+      {
+        "text": "Một cạnh trong mô hình đồ thị",
+        "correct": false
+      },
+      {
+        "text": "Một mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+        "correct": false
+      },
+      {
+        "text": "Một xác suất tiên nghiệm trên các tham số mô hình",
+        "correct": false
+      },
+      {
+        "text": "Một biến ngẫu nhiên.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

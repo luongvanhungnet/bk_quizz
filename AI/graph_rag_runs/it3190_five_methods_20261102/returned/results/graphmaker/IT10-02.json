@@ -1,0 +1,24 @@
+{
+  "id": "IT10-02",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-02",
+    "source_id": "KG-C01",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện ý nghĩa likelihood P(D|theta)."
+  },
+  "raw": "{\"question\":\"Trong định lý Bayes, P(D|𝜃) được gọi là gì?\",\"answer\":\"xác suất (likelihood)\",\"distractors\":[\"xác suất tiên nghiệm\",\"xác suất hậu nghiệm\",\"xác suất tổng quát\"],\"explanation\":\"Theo nguồn, P(D|𝜃) được gọi là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃.\"}",
+  "quiz": {
+    "question": "Trong định lý Bayes, P(D|𝜃) được gọi là gì?",
+    "answer": "xác suất (likelihood)",
+    "distractors": [
+      "xác suất tiên nghiệm",
+      "xác suất hậu nghiệm",
+      "xác suất tổng quát"
+    ],
+    "explanation": "Theo nguồn, P(D|𝜃) được gọi là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

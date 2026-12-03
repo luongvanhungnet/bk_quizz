@@ -85,18 +85,18 @@ def build_quiz_providers(
     gemini_service: Any | None,
 ) -> list[QuizLLMProvider]:
     providers: list[QuizLLMProvider] = []
-    if gemini_service is not None:
+    if settings.quiz_gemini_enabled and gemini_service is not None:
         providers.append(GeminiApiKeyProvider(gemini_service, settings.gemini_model))
-    elif settings.llm_fallback_enabled:
+    elif settings.quiz_gemini_enabled and settings.llm_fallback_enabled:
         providers.append(UnavailableQuizLLMProvider(
             name="gemini_api_key",
             model=settings.gemini_model,
             error_code="GEMINI_API_NOT_CONFIGURED",
             message="Gemini API key chưa được cấu hình.",
         ))
-    if settings.llm_fallback_enabled and settings.gemini_oauth_enabled:
+    if settings.quiz_gemini_enabled and settings.llm_fallback_enabled and settings.gemini_oauth_enabled:
         providers.append(GeminiOAuthProvider(settings))
-    if settings.llm_fallback_enabled and settings.ollama_enabled:
+    if settings.ollama_enabled and (settings.llm_fallback_enabled or not settings.quiz_gemini_enabled):
         providers.append(OllamaQwenProvider(settings))
     return providers
 
@@ -160,7 +160,7 @@ def create_app(
                         resolved_settings.gemini_model,
                     )
                 ]
-                if injected_service is not None
+                if injected_service is not None and resolved_settings.quiz_gemini_enabled
                 else build_quiz_providers(
                     resolved_settings,
                     application.state.gemini_service,

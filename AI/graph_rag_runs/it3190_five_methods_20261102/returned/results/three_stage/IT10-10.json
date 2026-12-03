@@ -1,0 +1,24 @@
+{
+  "id": "IT10-10",
+  "method": "three_stage",
+  "task": {
+    "id": "IT10-10",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L5",
+    "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+  },
+  "raw": "{\n  \"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, cần thực hiện điều gì để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes?\",\n  \"answer\": \"Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.\",\n  \"distractors\": [\n    \"Chuyển PGM thành mô hình vô hướng và thêm prior cho các biến quan sát\",\n    \"Thay đổi hướng của các cạnh trong PGM và thêm prior cho các biến ẩn\",\n    \"Thay đổi prior cho các biến quan sát và giữ nguyên cấu trúc PGM\"\n  ],\n  \"explanation\": \"Câu trả lời đúng yêu cầu thêm biến ẩn (để đáp ứng mô hình biến ẩn) và xác định prior tham số (để đáp ứng mô hình Bayes). Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện, hoặc thay đổi yếu tố không liên quan như hướng cạnh, prior cho biến quan sát, hoặc cấu trúc PGM.\"\n}",
+  "quiz": {
+    "question": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, cần thực hiện điều gì để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes?",
+    "answer": "Thêm ít nhất một biến ẩn và xác định prior tham số cho các tham số mô hình.",
+    "distractors": [
+      "Chuyển PGM thành mô hình vô hướng và thêm prior cho các biến quan sát",
+      "Thay đổi hướng của các cạnh trong PGM và thêm prior cho các biến ẩn",
+      "Thay đổi prior cho các biến quan sát và giữ nguyên cấu trúc PGM"
+    ],
+    "explanation": "Câu trả lời đúng yêu cầu thêm biến ẩn (để đáp ứng mô hình biến ẩn) và xác định prior tham số (để đáp ứng mô hình Bayes). Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện, hoặc thay đổi yếu tố không liên quan như hướng cạnh, prior cho biến quan sát, hoặc cấu trúc PGM."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

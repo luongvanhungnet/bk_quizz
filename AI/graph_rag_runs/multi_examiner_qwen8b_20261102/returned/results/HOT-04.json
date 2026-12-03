@@ -1,0 +1,276 @@
+{
+  "id": "HOT-04",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Trong quy trình Word2vec, điều nào sau đây phản ánh mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus) để học biểu diễn từ\",\"Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó\",\"Biểu diễn từ bằng ngữ cảnh của nó thông qua các từ thường xuất hiện gần nó\"]}",
+      "input_tokens": 526,
+      "new_tokens": 117,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 12.878392793000103,
+      "prompt_sha256": "bfd3c432d1ad9da9fb75a385df469da75e4318360bf858c72a0d3de4a55ac256"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Câu nào sau đây phản ánh đúng mâu thuẫn giữa mục tiêu và thao tác trong quy trình Word2vec?\",\"answer\":\"Dự định học từ qua ngữ cảnh nhưng chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản để biểu diễn từ\",\"Tạo véctơ biểu diễn cho mỗi từ trong tập từ vựng cố định\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}",
+      "input_tokens": 2017,
+      "new_tokens": 118,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 15.457001982999827,
+      "prompt_sha256": "5b9aefaf6d139a7cecd2a86e53adeb0b39f9360dd0e4d5dd475f32ec7638234f"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"Word2vec\",\"quy trình học từ qua ngữ cảnh\",\"từ trung tâm\",\"từ ngữ cảnh\",\"xác suất\",\"corpus\",\"mâu thuẫn\",\"mục tiêu tối ưu\",\"thao tác nhận thức\"],\"operation\":\"phân tích mâu thuẫn giữa mục tiêu và thao tác trong quy trình học từ qua ngữ cảnh\"}",
+      "input_tokens": 212,
+      "new_tokens": 77,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 8.274238013000058,
+      "prompt_sha256": "c940d68a2da01a0ce48444ca5cc1f29701991a67145928eac55362b4613dd87e"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C03-R01\",\"KG-C04-R04\",\"EXT-W2V-P011-00000\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"tạo câu hỏi chẩn đoán lỗi dựa trên quan hệ giữa corpus, ngữ cảnh và mục tiêu tối ưu trong quy trình học từ qua ngữ cảnh\"}",
+      "input_tokens": 2027,
+      "new_tokens": 84,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 11.940794914000207,
+      "prompt_sha256": "a5b0caff47485f6f460fe421fe6a7c5fd95319e6e0758474d81abaa1d84ef9ed"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Trong quy trình học từ qua ngữ cảnh của Word2vec, điều gì tạo ra mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus)\",\"Tạo véctơ biểu diễn cho từng từ\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}",
+      "input_tokens": 2214,
+      "new_tokens": 104,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 14.595582091999859,
+      "prompt_sha256": "5584d169e3e29e05035580891c01b572faf3fb101c645ab1fdb4a0645b65c4a9"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"không phân tích quan hệ giữa mục tiêu và thao tác, chỉ liệt kê thao tác. Cần chỉ ra mâu thuẫn giữa việc giữ từng từ tách rời (không kết hợp ngữ cảnh) và mục tiêu học từ qua ngữ cảnh\"}",
+      "input_tokens": 891,
+      "new_tokens": 87,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 10.198572505999891,
+      "prompt_sha256": "31e7ab19c8010484355b40bafe451c5893dce8e3a972e1783ea774d3fa9875b4"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Trong quy trình học từ qua ngữ cảnh của Word2vec, điều gì tạo ra mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus)\",\"Tạo véctơ biểu diễn cho từng từ\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}",
+      "input_tokens": 2486,
+      "new_tokens": 104,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 15.74610140499999,
+      "prompt_sha256": "8f56b759620a935af0de4a63343caf16d6e535a04c2cc51ad8ff98869d14fa7e"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"không phân tích quan hệ giữa mục tiêu và thao tác, chỉ liệt kê thao tác. Cần chỉ ra mâu thuẫn giữa việc giữ từng từ tách rời (không kết hợp ngữ cảnh) và mục tiêu học từ qua ngữ cảnh\"}",
+      "input_tokens": 891,
+      "new_tokens": 87,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 10.139450550999754,
+      "prompt_sha256": "31e7ab19c8010484355b40bafe451c5893dce8e3a972e1783ea774d3fa9875b4"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5495957783671446
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.21305794492821747
+          },
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.1838749431533749
+          }
+        ],
+        "bloom_search": {
+          "id": "analyze",
+          "operation": "Phân rã một tình huống, chỉ ra quan hệ hoặc mâu thuẫn giữa các thành phần. Phải cần phân tích quan hệ; chỉ nhớ thuật ngữ, thế số hay thêm động từ phân tích không đạt.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.22055436733117506
+          },
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.13493364234528327
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Phân tích một quy trình Word2vec có mâu thuẫn giữa mục tiêu và thao tác: dự định học từ qua ngữ cảnh nhưng chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm. Tạo câu hỏi chẩn đoán lỗi dựa vào quan hệ corpus, ngữ cảnh và mục tiêu tối ưu; không chỉ hỏi Word2vec là gì. word2vec corpus word vector context conditional probability",
+        "graph_pool": 3,
+        "graph_ids": [
+          "KG-C03-R01",
+          "KG-C04-R02",
+          "KG-C04-R04"
+        ],
+        "bloom_id": "analyze",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P011-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "11d3ea3cd358188a45caa4e1cea2cc2419a4a61d14a12f102e2a596a7b73d161"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5495957783671446
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.21305794492821747
+          },
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.1838749431533749
+          }
+        ],
+        "bloom_search": {
+          "id": "analyze",
+          "operation": "Phân rã một tình huống, chỉ ra quan hệ hoặc mâu thuẫn giữa các thành phần. Phải cần phân tích quan hệ; chỉ nhớ thuật ngữ, thế số hay thêm động từ phân tích không đạt.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.22055436733117506
+          },
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.13493364234528327
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Phân tích một quy trình Word2vec có mâu thuẫn giữa mục tiêu và thao tác: dự định học từ qua ngữ cảnh nhưng chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm. Tạo câu hỏi chẩn đoán lỗi dựa vào quan hệ corpus, ngữ cảnh và mục tiêu tối ưu; không chỉ hỏi Word2vec là gì. word2vec corpus word vector context conditional probability",
+        "graph_pool": 3,
+        "graph_ids": [
+          "KG-C03-R01",
+          "KG-C04-R02",
+          "KG-C04-R04"
+        ],
+        "bloom_id": "analyze",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P011-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "11d3ea3cd358188a45caa4e1cea2cc2419a4a61d14a12f102e2a596a7b73d161"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Trong quy trình Word2vec, điều nào sau đây phản ánh mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus) để học biểu diễn từ\",\"Dùng nhiều ngữ cảnh khác nhau của một từ để xây dựng ý nghĩa của nó\",\"Biểu diễn từ bằng ngữ cảnh của nó thông qua các từ thường xuất hiện gần nó\"]}",
+    "enriched_one_shot": "{\"question\":\"Câu nào sau đây phản ánh đúng mâu thuẫn giữa mục tiêu và thao tác trong quy trình Word2vec?\",\"answer\":\"Dự định học từ qua ngữ cảnh nhưng chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản để biểu diễn từ\",\"Tạo véctơ biểu diễn cho mỗi từ trong tập từ vựng cố định\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}",
+    "multi_candidate": "{\"question\":\"Trong quy trình học từ qua ngữ cảnh của Word2vec, điều gì tạo ra mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus)\",\"Tạo véctơ biểu diễn cho từng từ\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Trong quy trình học từ qua ngữ cảnh của Word2vec, điều gì tạo ra mâu thuẫn giữa mục tiêu và thao tác?\",\"answer\":\"Chỉ giữ từng từ tách rời và giảm xác suất của từ ngữ cảnh khi biết từ trung tâm\",\"distractors\":[\"Sử dụng tập lớn nhiều văn bản (corpus)\",\"Tạo véctơ biểu diễn cho từng từ\",\"Tính xác suất xuất hiện của từ ngữ cảnh khi có từ trung tâm\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"A\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":false,\"feedback\":\"không phân tích quan hệ giữa mục tiêu và thao tác, chỉ liệt kê thao tác. Cần chỉ ra mâu thuẫn giữa việc giữ từng từ tách rời (không kết hợp ngữ cảnh) và mục tiêu học từ qua ngữ cảnh\"}",
+  "model_calls": 8
+}

@@ -1,0 +1,24 @@
+{
+  "id": "IT10-07",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-07",
+    "source_id": "KG-C01",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi."
+  },
+  "raw": "{\n  \"question\": \"Một công ty nhận được mẫu dữ liệu mới cho thấy 70% người dùng thích sản phẩm A. Dựa trên định lý Bayes, xác suất mà người dùng thích sản phẩm A sau khi quan sát dữ liệu này thuộc khái niệm nào?\",\n  \"answer\": \"Probability\",\n  \"distractors\": [\n    \"Prior\",\n    \"Likelihood\",\n    \"Posterior\"\n  ],\n  \"explanation\": \"Probability là xác suất thực tế của một sự kiện (người dùng thích sản phẩm A) sau khi quan sát dữ liệu, không phải xác suất hậu nghiệm của tham số (𝜃) trong mô hình Bayes.\"\n}",
+  "quiz": {
+    "question": "Một công ty nhận được mẫu dữ liệu mới cho thấy 70% người dùng thích sản phẩm A. Dựa trên định lý Bayes, xác suất mà người dùng thích sản phẩm A sau khi quan sát dữ liệu này thuộc khái niệm nào?",
+    "answer": "Probability",
+    "distractors": [
+      "Prior",
+      "Likelihood",
+      "Posterior"
+    ],
+    "explanation": "Probability là xác suất thực tế của một sự kiện (người dùng thích sản phẩm A) sau khi quan sát dữ liệu, không phải xác suất hậu nghiệm của tham số (𝜃) trong mô hình Bayes."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

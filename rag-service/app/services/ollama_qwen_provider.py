@@ -20,6 +20,11 @@ from app.services.quiz_llm_provider import (
     QuizLLMResult,
 )
 from app.services.structured_schema import provider_json_schema
+from app.services.compact_quiz import (
+    COMPACT_INSTRUCTION, CompactQuizEnvelope, compact_schema, evidence_cards,
+    expand_compact_question,
+)
+from app.services.quiz_context_quality import has_quiz_content
 
 LOGGER = logging.getLogger("uvicorn.error")
 QWEN_QUIZ_SUFFIX = """
@@ -178,6 +183,10 @@ class OllamaQwenProvider:
         accepted_slots: set[str] = set()
         usage_total = TokenUsage(0, 0, 0)
         attempts = self._max_retries + 1
+        evidence: dict[str, tuple[str, str]] | None = None
+        compact_message = part.message
+        if command.source_texts:
+            evidence, compact_message = self._compact_evidence_context(command, part)
         for attempt in range(attempts):
             missing_slots = tuple(
                 slot for slot in part.plan_slot_ids if slot not in accepted_slots
@@ -189,7 +198,7 @@ class OllamaQwenProvider:
             )
             if missing_count <= 0:
                 break
-            message = part.message
+            message = compact_message
             if part.plan_slots and missing_slots:
                 selected_plans = [
                     slot
@@ -222,9 +231,11 @@ class OllamaQwenProvider:
                     )
                 )
             body = await self._request(
-                message=self._compact_message(message),
-                system_instruction=command.system_instruction + "\n" + QWEN_QUIZ_SUFFIX,
-                schema=command.response_schema,
+                message=message if evidence is not None else self._compact_message(message),
+                system_instruction=(COMPACT_INSTRUCTION if evidence is not None else
+                                    command.system_instruction + "\n" + QWEN_QUIZ_SUFFIX),
+                schema=(compact_schema(missing_count, list(evidence), missing_slots)
+                        if evidence is not None else command.response_schema),
                 allowed_plan_slot_ids=missing_slots,
                 expected_questions=missing_count,
             )
@@ -234,7 +245,8 @@ class OllamaQwenProvider:
                 usage_total.output_tokens + usage.output_tokens,
                 usage_total.total_tokens + usage.total_tokens,
             )
-            candidates = self._extract_candidates(body)
+            candidates = (self._extract_compact_candidates(body, evidence)
+                          if evidence is not None else self._extract_candidates(body))
             rejected_slots = 0
             rejected_citations = 0
             rejected_duplicates = 0
@@ -388,9 +400,10 @@ class OllamaQwenProvider:
         allowed_plan_slot_ids: tuple[str, ...],
         expected_questions: int,
     ) -> dict[str, Any]:
-        output_schema = provider_json_schema(schema)
+        output_schema = (schema if isinstance(schema, dict) else provider_json_schema(schema))
         questions_schema = output_schema["properties"]["questions"]
-        questions_schema["minItems"] = expected_questions
+        if not isinstance(schema, dict):
+            questions_schema["minItems"] = expected_questions
         questions_schema["maxItems"] = expected_questions
         question_schema = questions_schema["items"]
         if allowed_plan_slot_ids:
@@ -398,7 +411,8 @@ class OllamaQwenProvider:
                 "type": "string",
                 "enum": list(allowed_plan_slot_ids),
             }
-        self._limit_quiz_schema(question_schema)
+        if not isinstance(schema, dict):
+            self._limit_quiz_schema(question_schema)
         payload = {
             "model": self.model,
             "messages": [
@@ -479,6 +493,49 @@ class OllamaQwenProvider:
                     for candidate in summary.get("anyOf", []):
                         if candidate.get("type") == "string":
                             candidate["maxLength"] = 300
+
+    @staticmethod
+    def _extract_compact_candidates(
+        body: dict[str, Any], evidence: dict[str, tuple[str, str]],
+    ) -> list[GroundedQuizQuestionOutput]:
+        try:
+            output = CompactQuizEnvelope.model_validate_json(body["message"]["content"])
+        except (KeyError, TypeError, ValueError):
+            return []
+        if output.status == "INSUFFICIENT_EVIDENCE":
+            raise LLMProviderError(
+                LLMErrorCategory.INVALID_REQUEST,
+                "Nguồn chưa đủ thông tin để tạo quiz. Vui lòng bổ sung nội dung hoặc hình/công thức.",
+                fallback_eligible=False, code="RAG_DOCUMENT_TEXT_INSUFFICIENT",
+            )
+        valid = []
+        for question in output.questions:
+            try:
+                valid.append(expand_compact_question(question, evidence))
+            except ValueError:
+                continue
+        return valid
+
+    def _compact_evidence_context(
+        self, command: QuizLLMCommand, part: QuizLLMPart,
+    ) -> tuple[dict[str, tuple[str, str]], str]:
+        match = re.search(r"focusSourceIds=(\[[^\r\n]*\])", part.message)
+        focused = set(json.loads(match.group(1))) if match else set(command.source_texts)
+        texts = {key: text for key, text in command.source_texts.items()
+                 if key in focused and has_quiz_content(text)
+                 and (not command.allowed_source_ids or key in command.allowed_source_ids)}
+        evidence, context = evidence_cards(texts, max(1000, self._context_size))
+        if not evidence:
+            raise LLMProviderError(
+                LLMErrorCategory.INVALID_REQUEST, "Nguồn chưa đủ nội dung để sinh quiz.",
+                fallback_eligible=False, code="RAG_DOCUMENT_TEXT_INSUFFICIENT",
+            )
+        start, end = part.message.find("<context>"), part.message.rfind("</context>")
+        if start >= 0 and end > start:
+            message = part.message[:start] + "<context>\n" + context + "\n" + part.message[end:]
+        else:
+            message = part.message + "\n<context>\n" + context + "\n</context>"
+        return evidence, message
 
     @staticmethod
     def _extract_candidates(body: dict[str, Any]) -> list[GroundedQuizQuestionOutput]:

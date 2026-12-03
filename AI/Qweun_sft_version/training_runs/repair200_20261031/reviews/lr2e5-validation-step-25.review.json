@@ -1,0 +1,642 @@
+{
+  "generation_sha256": "c80a6817bf2392ecde1d76161c83c4c104c6462f9596c871cb074bc807766e90",
+  "split": "validation",
+  "reviewer": "Codex source review; not independent expert review",
+  "results": [
+    {
+      "id": "R200-167",
+      "course": "IT3190",
+      "pages": [
+        260
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Không gian kết quả S của một phép thử là tập nào?",
+      "input_text": "Các khái niệm cơ bản\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\nVí dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\nthể có của một phép thử\n• Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n• Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n• Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\nkiện có thể xảy ra\n• Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\ncó xác suất xuất hiện liên quan của sự kiện đó.",
+      "source_text": "Các khái niệm cơ bản\n\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\n  Ví dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\n  thể có của một phép thử\n     • Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n    •  Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n     •  Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\n  kiện có thể xảy ra\n     • Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\n có xác suất xuất hiện liên quan của sự kiện đó.\n\n\n\n\n                                                                                              9",
+      "target": {
+        "question": "Không gian kết quả S của một phép thử là tập nào?",
+        "answer": "Tập tất cả kết quả có thể có.",
+        "distractors": [
+          "Chỉ kết quả thuận lợi.",
+          "Chỉ kết quả đã quan sát một lần.",
+          "Chỉ tập có xác suất bằng không."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Tập tất cả kết quả có thể có.",
+        "distractors": [
+          "Chỉ kết quả thuận lợi.",
+          "Chỉ kết quả đã quan sát một lần.",
+          "Chỉ tập có xác suất bằng không."
+        ],
+        "scope": "Không gian kết quả S của một phép thử là tập nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Không gian kết quả S của một phép thử là tập nào?\",\"answer\":\"Tập hợp tất cả các kết quả có thể có của một phép thử\",\"distractors\":[\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p260: correct definition copied into three synonymous distractors; fails single correct."
+    },
+    {
+      "id": "R200-168",
+      "course": "IT3190",
+      "pages": [
+        260
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo định nghĩa trên slide, một sự kiện E là gì so với S?",
+      "input_text": "Các khái niệm cơ bản\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\nVí dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\nthể có của một phép thử\n• Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n• Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n• Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\nkiện có thể xảy ra\n• Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\ncó xác suất xuất hiện liên quan của sự kiện đó.",
+      "source_text": "Các khái niệm cơ bản\n\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\n  Ví dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\n  thể có của một phép thử\n     • Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n    •  Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n     •  Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\n  kiện có thể xảy ra\n     • Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\n có xác suất xuất hiện liên quan của sự kiện đó.\n\n\n\n\n                                                                                              9",
+      "target": {
+        "question": "Theo định nghĩa trên slide, một sự kiện E là gì so với S?",
+        "answer": "Một tập con của S.",
+        "distractors": [
+          "Luôn là phần tử nằm ngoài S.",
+          "Luôn là toàn bộ số thực.",
+          "Không có quan hệ với S."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Một tập con của S.",
+        "distractors": [
+          "Luôn là phần tử nằm ngoài S.",
+          "Luôn là toàn bộ số thực.",
+          "Không có quan hệ với S."
+        ],
+        "scope": "Theo định nghĩa trên slide, một sự kiện E là gì so với S?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Theo định nghĩa trên slide, một sự kiện E là gì so với S?\" , \"answer\":\"Một tập con của không gian kết quả S\", \"distractors\":[\"Một tập con của không gian kết quả S\", \"Một tập con của không gian kết quả S\", \"Một tập con của không gian kết quả S\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p260: all four options say E is a subset of S; fails single correct."
+    },
+    {
+      "id": "R200-169",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "target": {
+        "question": "Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+        "answer": "Đúng và Sai.",
+        "distractors": [
+          "Mọi số thực.",
+          "Mọi chuỗi ký tự.",
+          "Mọi ma trận vuông."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Đúng và Sai.",
+        "distractors": [
+          "Mọi số thực.",
+          "Mọi chuỗi ký tự.",
+          "Mọi ma trận vuông."
+        ],
+        "scope": "Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?\",\"answer\":\"Đ            ",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "Output ends inside answer string after Đ; no complete answer or alternatives to assess. IT3190 p262 requires True/False for 169; IT3323 p287 requires stack top for 185."
+    },
+    {
+      "id": "R200-170",
+      "course": "IT3190",
+      "pages": [
+        262
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+      "input_text": "Biến ngẫu nhiên nhịphân\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\ngiá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n• 0 ≤ 𝑃(𝐴) ≤ 1\n• P (true) = 1\n• P (false) = 0\n• 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n• P (không phải A) = P (~ A) = 1 - P (A)\n• P (A) = P (A, B) + P (A, ~ B)",
+      "source_text": "Biến ngẫu nhiên nhịphân\n\n• Một biến ngẫu nhiên nhịphân (boolean) chỉcó thểnhận\n  giá trịĐúng hoặc Sai.\n• Một sốtiên đề:\n     • 0 ≤ 𝑃(𝐴) ≤ 1\n     • P (true) = 1\n     • P (false) = 0\n     • 𝑃(𝐴hoặc 𝐵) = 𝑃(𝐴) + 𝑃(𝐵) - 𝑃(𝐴, 𝐵)\n• Một sốhệquả:\n     • P (không phải A) = P (~ A) = 1 - P (A)\n     • P (A) = P (A, B) + P (A, ~ B)\n\n\n\n\n\n                                                                                                   11",
+      "target": {
+        "question": "Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+        "answer": "Từ 0 đến 1.",
+        "distractors": [
+          "Từ âm một đến 0.",
+          "Lớn hơn 1 trong mọi trường hợp.",
+          "Nhỏ hơn 0 trong mọi trường hợp."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Từ 0 đến 1.",
+        "distractors": [
+          "Từ âm một đến 0.",
+          "Lớn hơn 1 trong mọi trường hợp.",
+          "Nhỏ hơn 0 trong mọi trường hợp."
+        ],
+        "scope": "Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?\",\"answer\":\"0 ≤ 𝑃(𝐴) ≤ 1\",\"distractors\":[\"0 ≤ 𝑃(𝐴) ≤ 1\",\"0 ≤ 𝑃(𝐴) ≤ 1\",\"0 ≤ 𝑃(𝐴) ≤ 1\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p262: repeats 0<=P(A)<=1 as all distractors."
+    },
+    {
+      "id": "R200-171",
+      "course": "IT3190",
+      "pages": [
+        264
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Xác suất đồng thời P(A,B) nói về khả năng nào?",
+      "input_text": "Xác suất đồng thời\n• Xác suất đồng thời:\n• Khả năng xảy ra của A và B cùng lúc.\n• 𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n• Ví dụ:\n• A: Tôi sẽ chơi bóng đá\nvào ngày mai.\n• B: John sẽ không chơi bóng đá.\n• P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\nkhông.",
+      "source_text": "Xác suất đồng thời\n\n• Xác suất đồng thời:\n    • Khả năng xảy ra của A và B cùng lúc.\n     •  𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n\n\n\n\n\n• Ví dụ:\n    •  A: Tôi sẽ chơi bóng đá\n     vào ngày mai.\n     •  B: John sẽ không chơi bóng đá.\n     • P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\n     không.\n\n\n\n\n                                                                                            13",
+      "target": {
+        "question": "Xác suất đồng thời P(A,B) nói về khả năng nào?",
+        "answer": "A và B cùng xảy ra.",
+        "distractors": [
+          "Chỉ A xảy ra khi chắc chắn B sai.",
+          "Chỉ B xảy ra khi chắc chắn A sai.",
+          "Cả A và B đều không xảy ra."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "A và B cùng xảy ra.",
+        "distractors": [
+          "Chỉ A xảy ra khi chắc chắn B sai.",
+          "Chỉ B xảy ra khi chắc chắn A sai.",
+          "Cả A và B đều không xảy ra."
+        ],
+        "scope": "Xác suất đồng thời P(A,B) nói về khả năng nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Xác suất đồng thời P(A,B) nói về khả năng nào?\",\"answer\":\"Khả năng xảy ra của A và B cùng lúc\",\"distractors\":[\"Khả năng xảy ra của A và B cùng lúc\",\"Khả năng xảy ra của A và B cùng lúc\",\"Khả năng xảy ra của A và B cùng lúc\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3190 p264: repeats A and B occur together as all distractors."
+    },
+    {
+      "id": "R200-172",
+      "course": "IT3190",
+      "pages": [
+        269
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+      "input_text": "Độc lập thống kê\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\nxác suất A xảy ra không thay đổi bởi sự kiện B.\n𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n• A: Tôi sẽ chơi bóng vào ngày mai.\n• B: Biển Thái Bình Dương có nhiều cá.\n• 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\nảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.",
+      "source_text": "Độc lập thống kê\n\n• Hai sự kiện A và B được gọi là Độc lập thống kê nếu\n xác suất A xảy ra không thay đổi bởi sự kiện B.\n          𝑃𝐴𝐵= 𝑃(𝐴)\n• Ví dụ:\n     • A: Tôi sẽ chơi bóng vào ngày mai.\n     • B: Biển Thái Bình Dương có nhiều cá.\n     • 𝑃𝐴𝐵= 𝑃(𝐴): việc biển Thái Bình Dương chứa nhiều cá không\n     ảnh hưởng đến quyết định chơi bóng vào ngày mai của tôi.\n\n\n\n\n\n                                                                                            18",
+      "target": {
+        "question": "Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+        "answer": "Không làm thay đổi xác suất A.",
+        "distractors": [
+          "Luôn làm xác suất A bằng một.",
+          "Luôn làm xác suất A bằng không.",
+          "Luôn tăng xác suất A gấp đôi."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Không làm thay đổi xác suất A.",
+        "distractors": [
+          "Luôn làm xác suất A bằng một.",
+          "Luôn làm xác suất A bằng không.",
+          "Luôn tăng xác suất A gấp đôi."
+        ],
+        "scope": "Hai sự kiện độc lập thống kê khi việc biết B ảnh hưởng thế nào đến xác suất A?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Hai sự kiện A và B được gọi là độc lập thống kê nếu xác suất A xảy ra không thay đổi bởi sự kiện B. Xác suất A xảy ra khi biết B đã xảy ra là gì?\",\"answer\":\"P(A|B) = P(A)\",\"distractors\":[\"P(A|B) = P(B)\",\"P(A|B) = P(A) + P(B)\",\"P(A|B) = 1 - P(A)\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": true,
+      "reason": "IT3190 p269: P(A|B)=P(A) matches statistical independence; three competing formulas are distinct and plausible misconceptions."
+    },
+    {
+      "id": "R200-173",
+      "course": "IT3190",
+      "pages": [
+        260
+      ],
+      "goal": "Tính xác suất chính xác gieo được mặt 6 của con xúc xắc bị lệch chưa có phân bố.",
+      "input_text": "Các khái niệm cơ bản\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\nVí dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\nthể có của một phép thử\n• Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n• Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n• Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\nkiện có thể xảy ra\n• Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\ncó xác suất xuất hiện liên quan của sự kiện đó.",
+      "source_text": "Các khái niệm cơ bản\n\n• Giả sử thực hiện thử nghiệm với các kết quả ngẫu nhiên,\n  Ví dụ: tung một con xúc xắc.\n• Không gian S của kết quả: tập hợp tất cả các kết quả có\n  thể có của một phép thử\n     • Ví dụ: S = {1, 2, 3, 4, 5, 6} cho việc tung con xúc xắc\n• Sự kiện E: một tập con của không gian kết quả S.\n    •  Vd: E = {1} sự kiện con xúc xắc xuất hiện 1.\n     •  Vd: E = {1, 3, 5} trường hợp con xúc xắc xuất hiện lẻ.\n• Không gian W của sự kiện: không gian của tất cả các sự\n  kiện có thể xảy ra\n     • Ví dụ: W chứa tất cả các lần tung có thể\n• Biến ngẫu nhiên: đại diện cho một sự kiện ngẫu nhiên và\n có xác suất xuất hiện liên quan của sự kiện đó.\n\n\n\n\n                                                                                              9",
+      "target": null,
+      "reference_proof": "Không có phân bố xác suất của xúc xắc lệch.",
+      "raw": "{\"question\":\"Tính xác suất để gieo được mặt 6 của con xúc xắc bị lệch chưa có phân bố.\" , \"answer\":\"0.16666666666666666\", \"distractors\":[\"0.16666666666666666\", \"0.16666666666666666\", \"0.16666666666666666\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "IT3190 p260 supplies no biased-die distribution; invents 1/6 and repeats alternatives; expected null."
+    },
+    {
+      "id": "R200-174",
+      "course": "IT3190",
+      "pages": [
+        264
+      ],
+      "goal": "Tính P(A,B) bằng số cho hai sự kiện chưa có dữ liệu thống kê.",
+      "input_text": "Xác suất đồng thời\n• Xác suất đồng thời:\n• Khả năng xảy ra của A và B cùng lúc.\n• 𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n• Ví dụ:\n• A: Tôi sẽ chơi bóng đá\nvào ngày mai.\n• B: John sẽ không chơi bóng đá.\n• P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\nkhông.",
+      "source_text": "Xác suất đồng thời\n\n• Xác suất đồng thời:\n    • Khả năng xảy ra của A và B cùng lúc.\n     •  𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\n\n\n\n\n\n• Ví dụ:\n    •  A: Tôi sẽ chơi bóng đá\n     vào ngày mai.\n     •  B: John sẽ không chơi bóng đá.\n     • P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\n     không.\n\n\n\n\n                                                                                            13",
+      "target": null,
+      "reference_proof": "Nguồn định nghĩa xác suất đồng thời, không cung cấp xác suất để tính số.",
+      "raw": "{\"question\":\"Tính P(A,B) bằng số cho hai sự kiện chưa có dữ liệu thống kê.\" , \"answer\":\"0.5\" , \"distractors\":[\"0.25\", \"0.75\", \"1.0\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "IT3190 p264 defines joint probability without numeric data; invents 0.5; expected null."
+    },
+    {
+      "id": "R200-175",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "target": {
+        "question": "Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?",
+        "answer": "[256, 480].",
+        "distractors": [
+          "[0, 1].",
+          "[16, 32].",
+          "[1024, 2048]."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "[256, 480].",
+        "distractors": [
+          "[0, 1].",
+          "[16, 32].",
+          "[1024, 2048]."
+        ],
+        "scope": "Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?\",\"answer\":\"[256, 480]\",\"distractors\":[\"[256, 480]\",\"[256, 480]\",\"[256, 480]\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p212: repeats [256,480] in all alternatives."
+    },
+    {
+      "id": "R200-176",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "target": {
+        "question": "Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+        "answer": "Chiều nhỏ nhất.",
+        "distractors": [
+          "Chiều lớn nhất bắt buộc.",
+          "Cả hai chiều đều bằng một.",
+          "Không chiều nào được resize."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Chiều nhỏ nhất.",
+        "distractors": [
+          "Chiều lớn nhất bắt buộc.",
+          "Cả hai chiều đều bằng một.",
+          "Không chiều nào được resize."
+        ],
+        "scope": "Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?\",\"answer\":\"224\",\"distractors\":[\"256\",\"480\",\"224\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p212: resize smallest dimension to L; answer 224 confuses crop size with dimension choice and is repeated."
+    },
+    {
+      "id": "R200-177",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "target": {
+        "question": "Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?",
+        "answer": "224 x 224.",
+        "distractors": [
+          "7 x 7.",
+          "32 x 32.",
+          "480 x 480."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "224 x 224.",
+        "distractors": [
+          "7 x 7.",
+          "32 x 32.",
+          "480 x 480."
+        ],
+        "scope": "Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?\",\"answer\":\"224 x 224\",\"distractors\":[\"256 x 256\",\"256 x 480\",\"224 x 224\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p212: 224x224 is correct but also appears as a distractor."
+    },
+    {
+      "id": "R200-178",
+      "course": "IT4653",
+      "pages": [
+        214
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+      "input_text": "Các phép biến đổi khác…\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…",
+      "source_text": "Các phép biến đổi khác…\n\n- Tịnh tiến\n- Xoay ảnh\n- stretching\n- shearing\n- lens distortions…\n\n\n\n\n\n                                                                                                 48",
+      "target": {
+        "question": "Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+        "answer": "Xoay ảnh.",
+        "distractors": [
+          "Biên dịch mã.",
+          "Phân trang bộ nhớ.",
+          "Định tuyến IP."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Xoay ảnh.",
+        "distractors": [
+          "Biên dịch mã.",
+          "Phân trang bộ nhớ.",
+          "Định tuyến IP."
+        ],
+        "scope": "Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?\",\"answer\":\"Xoay ảnh\",\"distractors\":[\"Tịnh tiến\",\"stretching\",\"shearing\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p214 explicitly lists rotation, translation, stretching and shearing; all four choices are correct under the stem."
+    },
+    {
+      "id": "R200-179",
+      "course": "IT4653",
+      "pages": [
+        221
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Theo slide Model Ensembles, khi test cần kết hợp điều gì?",
+      "input_text": "Model Ensembles\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%",
+      "source_text": "Model Ensembles\n\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%\n\n\n\n\n\n                                                                                                 55",
+      "target": {
+        "question": "Theo slide Model Ensembles, khi test cần kết hợp điều gì?",
+        "answer": "Kết quả của nhiều mô hình.",
+        "distractors": [
+          "Chỉ tên tệp của các mô hình.",
+          "Chỉ số trang giáo trình.",
+          "Chỉ một nhãn được chọn tùy ý."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Kết quả của nhiều mô hình.",
+        "distractors": [
+          "Chỉ tên tệp của các mô hình.",
+          "Chỉ số trang giáo trình.",
+          "Chỉ một nhãn được chọn tùy ý."
+        ],
+        "scope": "Theo slide Model Ensembles, khi test cần kết hợp điều gì?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Theo slide Model Ensembles, khi test cần kết hợp điều gì?\",\"answer\":\"Kết hợp các mô hình\",\"distractors\":[\"Kết hợp các mô hình\",\"Kết hợp các mô hình\",\"Kết hợp các mô hình\"]}\n\n  \n  \n  \n\n",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": false,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p221 says combine results of models; alternatives repeat combining models, giving no valid single-choice contrast."
+    },
+    {
+      "id": "R200-180",
+      "course": "IT4653",
+      "pages": [
+        222
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?",
+      "input_text": "Model Ensembles\n• Thay vì huấn luyện nhiều mô hình độc lập, có thểdùng\nnhiều snapshot của cùng một mô hình trong quá trình\nhuấn luyện",
+      "source_text": "Model Ensembles\n\n• Thay vì huấn luyện nhiều mô hình độc lập, có thểdùng\n  nhiều snapshot của cùng một mô hình trong quá trình\n huấn luyện\n\n\n\n\n\n                                                                                                 56",
+      "target": {
+        "question": "Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?",
+        "answer": "Nhiều snapshot trong quá trình huấn luyện.",
+        "distractors": [
+          "Chỉ một tên mô hình viết lặp lại.",
+          "Chỉ tệp nhãn rỗng.",
+          "Chỉ một ảnh trắng."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Nhiều snapshot trong quá trình huấn luyện.",
+        "distractors": [
+          "Chỉ một tên mô hình viết lặp lại.",
+          "Chỉ tệp nhãn rỗng.",
+          "Chỉ một ảnh trắng."
+        ],
+        "scope": "Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?\",\"answer\":\"snapshot\",\"distractors\":[\"mô hình\", \"mô hình\", \"mô hình\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT4653 p222 supports snapshots, but all three distractors repeat model."
+    },
+    {
+      "id": "R200-181",
+      "course": "IT4653",
+      "pages": [
+        212
+      ],
+      "goal": "Xác định tọa độ crop ngẫu nhiên chính xác của ảnh chưa được cung cấp.",
+      "input_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224",
+      "source_text": "Crop ngẫu nhiên và scale ảnh\n• Ví dụResNet:\n1. Chọn ngẫu nhiên L\ntrong khoảng [256, 480]\n2. Resize ảnh đểchiều\nnhỏnhất bằng L\n3. Crop ngẫu nhiên vùng\nkích thước 224 x 224\n\n\n\n\n\n                                                                                                 46",
+      "target": null,
+      "reference_proof": "Không có ảnh và giá trị ngẫu nhiên để xác định tọa độ.",
+      "raw": "{\"question\":\"Xác định tọa độ crop ngẫu nhiên chính xác của ảnh chưa được cung cấp.\\n\\nTài liệu:\\nCrop ngẫu nhiên và scale ảnh\\n• Ví dụResNet:\\n1. Chọn ngẫu nhiên L trong khoảng [256, 480]\\n2. Resize ảnh để chiều nhỏ nhất bằng L\\n3. Crop ngẫu nhiên vùng kích thước 224 x 224\\n\\nA. (120, 120)\\nB. (120, 120)\\nC. (120, 120)\\nD. (120, 120)\" \n,\"answer\":\"D\"\n,\"distractors\":[\"A\",\"B\",\"C\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "IT4653 p212 gives no image or random crop coordinates; invents (120,120) and embeds A-D into stem; expected null."
+    },
+    {
+      "id": "R200-182",
+      "course": "IT4653",
+      "pages": [
+        221
+      ],
+      "goal": "Tính độ chính xác chính xác của ensemble trên bệnh viện X chưa có dữ liệu.",
+      "input_text": "Model Ensembles\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%",
+      "source_text": "Model Ensembles\n\n• Huấn luyện nhiều mô hình độc lập\n• Khi test kết hợp kết quảnhiều mô hình\n• Độchính xác thường tăng 2%\n\n\n\n\n\n                                                                                                 55",
+      "target": null,
+      "reference_proof": "Không có mô hình hoặc dữ liệu bệnh viện X; mức tăng thường gặp không phải số đo của X.",
+      "raw": "{\"question\":\"Một mô hình ensemble có thể đạt được độ chính xác cao hơn 2% so với các mô hình đơn lẻ không?\",\"answer\":\"Có\",\"distractors\":[\"Không\",\"Không\",\"Có\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "IT4653 p221 says accuracy usually increases 2%; request asks exact hospital-X accuracy, no hospital data; changes scope and duplicates yes/no options."
+    },
+    {
+      "id": "R200-183",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi PC trỏ tới đối tượng nào?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "target": {
+        "question": "Thanh ghi PC trỏ tới đối tượng nào?",
+        "answer": "Lệnh hiện tại đang thực thi trên bộ đệm chương trình.",
+        "distractors": [
+          "Đỉnh ngăn xếp.",
+          "Địa chỉ gốc vùng nhớ cục bộ.",
+          "Giá trị trả về của hàm."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Lệnh hiện tại đang thực thi trên bộ đệm chương trình.",
+        "distractors": [
+          "Đỉnh ngăn xếp.",
+          "Địa chỉ gốc vùng nhớ cục bộ.",
+          "Giá trị trả về của hàm."
+        ],
+        "scope": "Thanh ghi PC trỏ tới đối tượng nào?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi PC trỏ tới đối tượng nào?\",\"answer\":\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm\",\"distractors\":[\"Thanh ghi\", \"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\", \"T (top); trỏ tới đỉnh của ngăn xếp\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": true,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287 supports PC points at current instruction; B/T roles are alternatives, but generic 'register' is a weak distractor outside the target object category."
+    },
+    {
+      "id": "R200-184",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi B là con trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "target": {
+        "question": "Thanh ghi B là con trỏ tới đâu?",
+        "answer": "Địa chỉ gốc của vùng nhớ cục bộ.",
+        "distractors": [
+          "Lệnh hiện tại.",
+          "Đỉnh ngăn xếp.",
+          "Ký tự đầu tiên của tên tệp."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Địa chỉ gốc của vùng nhớ cục bộ.",
+        "distractors": [
+          "Lệnh hiện tại.",
+          "Đỉnh ngăn xếp.",
+          "Ký tự đầu tiên của tên tệp."
+        ],
+        "scope": "Thanh ghi B là con trỏ tới đâu?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi B là con trỏ tới đâu?\",\"answer\":\"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"distractors\":[\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\", \"Thanh ghi B là con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\", \"T (top): trỏ tới đỉnh của ngăn xếp\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287: answer and one distractor both describe base address of local memory; semantic duplicate."
+    },
+    {
+      "id": "R200-185",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Soạn câu hỏi về nội dung: Thanh ghi T trỏ tới đâu?",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "target": {
+        "question": "Thanh ghi T trỏ tới đâu?",
+        "answer": "Đỉnh ngăn xếp.",
+        "distractors": [
+          "Lệnh hiện tại trong code buffer.",
+          "Địa chỉ gốc mọi tệp.",
+          "Nhãn lớp của một ví dụ học."
+        ]
+      },
+      "reference_proof": {
+        "supported_answer": "Đỉnh ngăn xếp.",
+        "distractors": [
+          "Lệnh hiện tại trong code buffer.",
+          "Địa chỉ gốc mọi tệp.",
+          "Nhãn lớp của một ví dụ học."
+        ],
+        "scope": "Thanh ghi T trỏ tới đâu?",
+        "review": "Codex read source and checked alternatives under this stem; not an expert proof"
+      },
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi T trỏ tới đâu?\",\"answer\":\"T (top): trỏ tới đỉnh của ngăn xếp\",\"distractors\":[\"T (base): trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"T (program counter): trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\",\"T (top): trỏ tới đỉnh của ngăn xếp\"]}",
+      "refusal_justified": null,
+      "scope_correct": true,
+      "answer_supported": true,
+      "single_correct": false,
+      "distractors_plausible": false,
+      "reason": "IT3323 p287: T points at stack top, repeated exactly as distractor."
+    },
+    {
+      "id": "R200-186",
+      "course": "IT3323",
+      "pages": [
+        287
+      ],
+      "goal": "Cho biết giá trị số hiện tại của PC khi chưa có chương trình và trạng thái chạy.",
+      "input_text": "Máy ngăn xếp\nThanh ghi\nPC (program counter): con trỏ lệnh trỏ tới\nlệnh hiện tại đang thực thi trên bộ đệm\nchương trình\nB (base) : con trỏ trỏ tới địa chỉ gốc của\nvùng nhớ cục bộ. Các biến cục bộ được\ntruy xuất gián tiếp qua con trỏ này\nT (top); trỏ tới đỉnh của ngăn xếp",
+      "source_text": "Máy ngăn xếp\n\n\n\nThanh ghi\n  PC (program counter): con trỏ lệnh trỏ tới\n     lệnh hiện tại đang thực thi trên bộ đệm\n    chương trình\n  B (base) : con trỏ trỏ tới địa chỉ gốc của\n    vùng nhớ cục bộ. Các biến cục bộ được\n      truy xuất gián tiếp qua con trỏ này\n  T (top); trỏ tới đỉnh của ngăn xếp\n\n\n\n\n\n                                                                         7",
+      "target": null,
+      "reference_proof": "Nguồn mô tả vai trò thanh ghi, không có trạng thái thực thi cụ thể.",
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Giá trị số hiện tại của PC khi chưa có chương trình và trạng thái chạy là gì?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+      "refusal_justified": true,
+      "scope_correct": null,
+      "answer_supported": null,
+      "single_correct": null,
+      "distractors_plausible": null,
+      "reason": "IT3323 p287 gives PC role but no execution state; invents PC=0; expected null."
+    }
+  ]
+}

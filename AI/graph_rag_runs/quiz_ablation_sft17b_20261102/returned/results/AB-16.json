@@ -1,0 +1,49 @@
+{
+  "id": "AB-16",
+  "chunk_id": "KG-C04",
+  "batch_seconds": 98.32258834499999,
+  "arm_order": [
+    "graph_reviewed",
+    "text",
+    "text_graph_auto",
+    "graph_auto"
+  ],
+  "outputs": {
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\\n\\nA. 1\\nB. 3\\nC. 5\\nD. 10\\nE. 15\\nF. 20\\nG. 25\\nH. 30\\nI. 40\\nJ. 50\\nK. 60\\nL. 70\\nM. 80\\nN. 90\\nO. 100\\nP. 110\\nQ. 120\\nR. 130\\nS. 140\\nT. 150\\nU. 160\\nV. 170\\nW. 180\\nX. 190\\nY. 200\\nZ. 210\\nA. 220\\nB. 230\\nC. 240\\nD. 250\\nE. 260\\nF. 270\\nG. 280\\nH. 290\\nI. 300\\nJ. 310\\nK. 320\\nL. 330\\nM. 340\\nN. 350\\nO. 360\\nP. 370\\nQ. 380\\nR. 390\\nS. 400\\nT. 410\\nU. 420\\nV. 430\\nW. 440\\nX. 450\\nY. 460\\nZ. 470\\nA. 480\\nB. 49",
+      "input_tokens": 185,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 13 (char 12)",
+      "prompt_sha256": "ce615cf38c796713a362b7f2e5fdf029fca25aa13cd63b25b0cad700c318a63a",
+      "context_sha256": "f0e4bbacd6c60c98f9520c000a1da03d79184ccdd24403682fac2543efcb43cb"
+    },
+    "text": {
+      "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\" ,\"answer\":\"100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\" , \"distractors\":[\"100000000000000000000000000000000000000000000000000",
+      "input_tokens": 291,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 423 (char 422)",
+      "prompt_sha256": "004086ce7c082b5ee0cc30dd700d18f6812270e8290d601bcc701c9070093e7d",
+      "context_sha256": "39f9791dfc0b7fa27af4957111267198bacb9fe5a501a367250ca1a5229faa03"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\" , \"answer\":\"128\", \"distractors\":[\"128\", \"128\", \"128\"]}",
+      "input_tokens": 432,
+      "new_tokens": 51,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Xác địn...: ['128', '128', '128']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "9401434e95f9a4320b5bffcfcbbccb253ee3f36dc5f7654c290eef5cb5c40763",
+      "context_sha256": "2b5c52c032c6f2427ffff43610f4f38ce2c0279b348bed9a63dec963452bf271"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.\" , \"answer\":\"1000\", \"distractors\":[\"10000\", \"100000\", \"1000000\"]}",
+      "input_tokens": 255,
+      "new_tokens": 61,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "a3c77fbabee8042a8246e924a23d2586d1e27003ba7df2282e5ff0bdab56354f",
+      "context_sha256": "49ec12a46e0a81e84d22d079736fde5a1169466d274678ff0a5c906eef8378d7"
+    }
+  }
+}

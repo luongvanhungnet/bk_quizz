@@ -1,0 +1,18 @@
+{
+  "key": "self_refinement-IT10-06-critic1",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nMCQ (thứ tự lựa chọn đã xáo, không cho key):\n{\"question\": \"Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes so với mô hình biến ẩn?\", \"choices\": [\"Mô hình Bayes là một PGM có chiều trên các cạnh\", \"Mô hình Bayes có ít nhất 1 biến ẩn\", \"Mô hình Bayes không có biến ẩn\", \"Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình\"], \"explanation\": \"Theo nguồn, mô hình Bayes được xác định là một PGM có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.\"}"
+    }
+  ],
+  "raw": "{\"pass\":false,\"issues\":[\"Lựa chọn 'Mô hình Bayes là một PGM có chiều trên các cạnh' không được đề cập trong nguồn và không liên quan đến sự khác biệt giữa mô hình Bayes và mô hình biến ẩn.\",\"Lựa chọn 'Mô hình Bayes không có biến ẩn' sai vì mô hình Bayes có thể có biến ẩn, chỉ khác ở việc có xác suất tiên nghiệm trên các tham số mô hình.\"],\"suggestion\":\"Đáp án đúng là 'Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình'. Các lựa chọn khác không phản ánh đúng đặc điểm khác biệt giữa mô hình Bayes và mô hình biến ẩn theo nguồn.\"}",
+  "input_tokens": 501,
+  "new_tokens": 156,
+  "hit_token_cap": false,
+  "seconds": 17.709309150999843
+}

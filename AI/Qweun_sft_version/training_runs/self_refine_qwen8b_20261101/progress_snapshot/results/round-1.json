@@ -1,0 +1,62 @@
+[
+  {
+    "id": "R200-187",
+    "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}",
+        "new_tokens": 68,
+        "input_tokens": 479,
+        "seconds": 8.053992395000023,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-188",
+    "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 574,
+        "seconds": 7.327499142000079,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-189",
+    "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Cả xác suất tiên nghiệm của theta, xác suất của dữ liệu, và xác suất likelihood.\",\"distractors\":[\"Chỉ xác suất tiên nghiệm của theta\",\"Chỉ xác suất của dữ liệu\",\"Chỉ xác suất likelihood\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Cả xác suất tiên nghiệm của theta, xác suất của dữ liệu, và xác suất likelihood.\",\"distractors\":[\"Chỉ xác suất tiên nghiệm của theta\",\"Chỉ xác suất của dữ liệu\",\"Chỉ xác suất likelihood\"]}",
+        "new_tokens": 66,
+        "input_tokens": 588,
+        "seconds": 8.363906495000037,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-190",
+    "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 522,
+        "seconds": 6.01425048599981,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  }
+]

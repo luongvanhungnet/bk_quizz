@@ -1,0 +1,24 @@
+{
+  "id": "IT10-08",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-08",
+    "source_id": "KG-C02",
+    "level": "Vận dụng",
+    "cognitive": "L3",
+    "goal": "Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn."
+  },
+  "raw": "{\n  \"question\": \"Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, thì mô hình đó được gọi là gì?\",\n  \"answer\": \"Mô hình biến ẩn\",\n  \"distractors\": [\n    \"Mô hình đồ thị có hướng\",\n    \"Mô hình đồ thị vô hướng\",\n    \"Mô hình Bayes\"\n  ],\n  \"explanation\": \"Theo nguồn, mô hình biến ẩn là một PGM có ít nhất một biến ẩn, và biến ẩn được biểu diễn bằng màu trắng. Do đó, khi có đỉnh màu trắng, mô hình đó được gọi là mô hình biến ẩn.\"\n}",
+  "quiz": {
+    "question": "Trong một mô hình đồ thị xác suất (PGM), nếu có một đỉnh được đánh dấu màu trắng và các đỉnh khác được đánh dấu màu xám, thì mô hình đó được gọi là gì?",
+    "answer": "Mô hình biến ẩn",
+    "distractors": [
+      "Mô hình đồ thị có hướng",
+      "Mô hình đồ thị vô hướng",
+      "Mô hình Bayes"
+    ],
+    "explanation": "Theo nguồn, mô hình biến ẩn là một PGM có ít nhất một biến ẩn, và biến ẩn được biểu diễn bằng màu trắng. Do đó, khi có đỉnh màu trắng, mô hình đó được gọi là mô hình biến ẩn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

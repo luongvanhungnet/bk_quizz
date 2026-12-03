@@ -58,7 +58,6 @@ public class RateLimitFilter extends OncePerRequestFilter {
     private Policy policy(HttpServletRequest request) {
         String path = request.getRequestURI();
         if ("POST".equals(request.getMethod()) && path.equals("/api/auth/login")) return new Policy("login", 5, Duration.ofMinutes(15));
-        if ("POST".equals(request.getMethod()) && path.equals("/api/auth/register")) return new Policy("register", 3, Duration.ofHours(1));
         if ("POST".equals(request.getMethod()) && path.equals("/api/auth/verify-email/resend")) return new Policy("verification-resend", 3, Duration.ofMinutes(15));
         if (path.equals("/api/quizzes/generate") || path.contains("/chat/")) return new Policy("ai", 10, Duration.ofHours(1));
         return new Policy("general:" + request.getMethod() + ":" + normalizedPath(path),

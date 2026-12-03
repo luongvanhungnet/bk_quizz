@@ -1,0 +1,158 @@
+{
+  "id": "R200-194",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"explanation\":\"MAP là ước lượng điểm vì nó tìm một điểm h* tối đa hóa xác suất hậu nghiệm của h, không phải phân phối.\",\"evidence\":[\"Một sốcách suy diễn (2)\\n• ... MAP tìm một điểm, không phải phân phối →ước lượng điểm\\n• ...\"],\"distractors\":[\"Ước lượng phân phối tiên nghiệm\",\"Ước lượng phân phối dữ liệu\",\"Ước lượng phân phối đều\"]}",
+      "seconds": 13.459735737999836,
+      "new_tokens": 117,
+      "input_tokens": 424,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\"}",
+      "seconds": 3.0293387960000473,
+      "new_tokens": 22,
+      "input_tokens": 381,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án\",\"evidence\":[\"• MAP tìm một điểm, không phải phân phối →ước lượng điểm\"],\"reason\":\"Nội dung nguồn trực tiếp xác nhận rằng MAP là ước lượng điểm.\"}",
+      "seconds": 7.852770328000588,
+      "new_tokens": 68,
+      "input_tokens": 481,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Phân phối tiên nghiệm đầy đủ\",\"Phân phối dữ liệu đầy đủ\",\"Phân phối đều\"]}",
+      "seconds": 4.214961329999824,
+      "new_tokens": 27,
+      "input_tokens": 479,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án\"}",
+      "seconds": 6.653483997999501,
+      "new_tokens": 57,
+      "input_tokens": 575,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\", \"answer\": \"Ước lượng điểm.\", \"distractors\": [\"Ước lượng phân phối tiên nghiệm\", \"Ước lượng phân phối dữ liệu\", \"Ước lượng phân phối đều\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "evidence": [
+      "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+    ],
+    "reason": "Nội dung nguồn trực tiếp xác nhận rằng MAP là ước lượng điểm."
+  },
+  "backend_evidence": [
+    "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+  ],
+  "candidate_raw": "{\"question\": \"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\", \"answer\": \"Ước lượng điểm.\", \"distractors\": [\"Phân phối tiên nghiệm đầy đủ\", \"Phân phối dữ liệu đầy đủ\", \"Phân phối đều\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?",
+    "options": [
+      {
+        "text": "Phân phối tiên nghiệm đầy đủ",
+        "correct": false
+      },
+      {
+        "text": "Phân phối đều",
+        "correct": false
+      },
+      {
+        "text": "Phân phối dữ liệu đầy đủ",
+        "correct": false
+      },
+      {
+        "text": "Ước lượng điểm.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án"
+  },
+  "accepted_raw": "{\"question\": \"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\", \"answer\": \"Ước lượng điểm.\", \"distractors\": [\"Phân phối tiên nghiệm đầy đủ\", \"Phân phối dữ liệu đầy đủ\", \"Phân phối đều\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?",
+    "options": [
+      {
+        "text": "Phân phối tiên nghiệm đầy đủ",
+        "correct": false
+      },
+      {
+        "text": "Phân phối đều",
+        "correct": false
+      },
+      {
+        "text": "Phân phối dữ liệu đầy đủ",
+        "correct": false
+      },
+      {
+        "text": "Ước lượng điểm.",
+        "correct": true
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với nội dung nguồn và không tiết lộ đáp án",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• MAP tìm một điểm, không phải phân phối →ước lượng điểm"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

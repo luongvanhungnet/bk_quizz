@@ -1,0 +1,49 @@
+{
+  "id": "AB-03",
+  "chunk_id": "KG-C01",
+  "batch_seconds": 37.11823826199998,
+  "arm_order": [
+    "graph_reviewed",
+    "text_graph_auto",
+    "graph_auto",
+    "text"
+  ],
+  "outputs": {
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\"]}",
+      "input_tokens": 273,
+      "new_tokens": 123,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...(D|θ) * P(θ) / P(D)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "33287f2ff5fb09bfa63a41c7e6ef7312ce1e8c196b54118f4611e91fe722a629",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của 𝜃 sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ) = P(D|θ) * P(θ) / P(D)\",\"P(θ) = P(D|θ) * P(θ) / P(D)\",\"P(θ) = P(D|θ) * P(θ) / P(D)\"]}",
+      "input_tokens": 450,
+      "new_tokens": 119,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...(D|θ) * P(θ) / P(D)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "7eaa8bb7eae625ae2d62f3c9220399acc27948acd1ab58d6b6f1d42239cb94a9",
+      "context_sha256": "58112810f5ecb3fa3650956f49061a3cd7dc13bcf50278e88e7bd6e01aaf02aa"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"P(θ|D) = P(D|θ) * P(θ) / P(D)\"]}",
+      "input_tokens": 273,
+      "new_tokens": 123,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...(D|θ) * P(θ) / P(D)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "33287f2ff5fb09bfa63a41c7e6ef7312ce1e8c196b54118f4611e91fe722a629",
+      "context_sha256": "5b187e26d85e9bfd148424120aea5e17d82a2fc2c9498f4831ac75ff43791820"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo định lý Bayes, xác suất hậu nghiệm của theta sau khi quan sát dữ liệu D là gì?\",\"answer\":\"P(θ|D) = P(D|θ) * P(θ) / P(D)\",\"distractors\":[\"P(θ) = P(D|θ) * P(D) / P(θ)\",\"P(D) = P(θ) * P(D|θ) / P(θ)\",\"P(θ) = P(D|θ) * P(D) / P(θ)\"]}",
+      "input_tokens": 289,
+      "new_tokens": 117,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...(D|θ) * P(D) / P(θ)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "3e0d52f57a68400b104b05e6ab0f0afa47adc0d7ae5c3883fc2fae35c55a5791",
+      "context_sha256": "f130029de79a4f2047e9a6902ecc056f2e9a62ce928c92c7d42c7b025fa032cc"
+    }
+  }
+}

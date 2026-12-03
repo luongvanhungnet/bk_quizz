@@ -126,8 +126,8 @@ class UserChunkListResponse(BaseModel):
 
 class QuizQuestionCounts(BaseModel):
     singleChoice: int = Field(ge=0, le=100)
-    multipleSelect: int = Field(ge=0, le=100)
-    fillBlank: int = Field(ge=0, le=100)
+    multipleSelect: int = Field(default=0, ge=0, le=0)
+    fillBlank: int = Field(default=0, ge=0, le=0)
 
     @model_validator(mode="after")
     def validate_total(self) -> "QuizQuestionCounts":
@@ -157,7 +157,7 @@ class CognitiveConstraintPlan(BaseModel):
 
 class CognitiveQuestionPlan(BaseModel):
     planSlotId: str = Field(min_length=1, max_length=50)
-    questionType: Literal["SINGLE_CHOICE", "MULTIPLE_SELECT", "FILL_BLANK"]
+    questionType: Literal["SINGLE_CHOICE"]
     cognitiveLevel: Literal["L1", "L2", "L3", "L4", "L5"]
     constraint: CognitiveConstraintPlan
 

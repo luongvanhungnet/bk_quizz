@@ -1,0 +1,3 @@
+{
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án không chính xác: Thiết kế có biến ẩn nhưng không có prior tham số không phải là mô hình Bayes. Theo tài liệu, mô hình Bayes là PGM có prior tham số, do đó thiết kế có biến ẩn nhưng không có prior tham số không phải là mô hình Bayes.\",\n    \"Đáp án không phân biệt rõ giữa 'mô hình biến ẩn' và 'mô hình Bayes'. Mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn, không yêu cầu có prior tham số. Mô hình Bayes yêu cầu có prior tham số, không yêu cầu có biến ẩn.\"\n  ],\n  \"suggestion\": \"Đáp án đúng phải là: 'Thiết kế có biến ẩn nhưng không có prior tham số là mô hình biến ẩn không phải mô hình Bayes. Thiết kế có prior tham số nhưng tất cả biến được quan sát là mô hình Bayes.'\"\n}\n```"
+}

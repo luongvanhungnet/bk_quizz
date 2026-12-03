@@ -1,0 +1,24 @@
+{
+  "id": "IT10-05",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-05",
+    "source_id": "KG-C02",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả."
+  },
+  "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất, cạnh được dùng để biểu thị điều gì?\",\n  \"answer\": \"Mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\n  \"distractors\": [\n    \"Chiều của biến quan sát được và biến ẩn\",\n    \"Xác suất tiên nghiệm của các tham số mô hình\",\n    \"Mối quan hệ nhân quả giữa các biến\"\n  ],\n  \"explanation\": \"Cạnh trong mô hình đồ thị xác suất biểu thị mối quan hệ phụ thuộc có điều kiện giữa hai biến, không phải quan hệ nhân quả.\"\n}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất, cạnh được dùng để biểu thị điều gì?",
+    "answer": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+    "distractors": [
+      "Chiều của biến quan sát được và biến ẩn",
+      "Xác suất tiên nghiệm của các tham số mô hình",
+      "Mối quan hệ nhân quả giữa các biến"
+    ],
+    "explanation": "Cạnh trong mô hình đồ thị xác suất biểu thị mối quan hệ phụ thuộc có điều kiện giữa hai biến, không phải quan hệ nhân quả."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

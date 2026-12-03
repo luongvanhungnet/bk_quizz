@@ -1,0 +1,258 @@
+{
+  "id": "HOT-05",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh bên cạnh từ trung tâm\",\"distractors\":[\"Dựa vào ngữ nghĩa phân tán để xác định ý nghĩa của từ\",\"Tạo véctơ biểu diễn cho từng từ trong tập từ vựng cố định\",\"Tính toán tần suất xuất hiện của từ trong văn bản\"]}",
+      "input_tokens": 1994,
+      "new_tokens": 119,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 15.496698407000167,
+      "prompt_sha256": "c80ba68d4f2b97401941874c85a244b13d8f0b28040fa69bdf37114cde53a76e"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Trong các kế hoạch học biểu diễn từ sau, kế hoạch nào đáp ứng cả hai tiêu chí: giữ được thông tin ngữ cảnh của corpus và tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng độtương đồng của các véc-tơ biểu diễn c và o để tính xác suất xuất hiện o khi có c (hoặc ngược lại) và tinh chỉnh word véctơ để cực đại hóa xác suất này\",\"distractors\":[\"Dùng một tập lớn nhiều văn bản (corpus) và mỗi từ trong tập từ vựng cố định được biểu diễn bằng một véctơ\",\"Sử dụng một vị trí t trong văn bản, mỗi vị trí chứa từ trung tâm c và các từng ngữ cảnh bên ngoài o\",\"Tính xác suất xuất hiện o khi có c mà không tinh chỉnh word véctơ\"]}",
+      "input_tokens": 508,
+      "new_tokens": 182,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 19.257256186000177,
+      "prompt_sha256": "acd98a6bde29fd5b71770bc4b4e68f3f6f64efaf61713029863a3225d28cc601"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"kế hoạch học biểu diễn\",\"thông tin ngữ cảnh\",\"xác suất nguồn\",\"thao tác học\",\"đánh giá\"],\"operation\":\"so sánh và phân tích\"}",
+      "input_tokens": 194,
+      "new_tokens": 40,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 4.422981076999804,
+      "prompt_sha256": "c7868e263cbbfa36de8f20799c97944cda63c15b30bfd941338456f32bceb79b"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C04-R04\",\"KG-C03-R01\",\"KG-C04-R02\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"so sánh các phương pháp học biểu diễn từ dựa trên việc giữ thông tin ngữ cảnh và tối ưu xác suất nguồn\"}",
+      "input_tokens": 1937,
+      "new_tokens": 70,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 10.242529279999872,
+      "prompt_sha256": "006ed48e08f9fac9b62d774f53b2a1af081b901116a14f7952c2ab91a1f27d9b"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm\",\"distractors\":[\"Chỉ sử dụng một ngữ cảnh cố định của từ để xác định ý nghĩa\",\"Tối ưu xác suất dựa trên các từ gần đó mà không sử dụng corpus\",\"Dựa vào ngữ nghĩa phân tán mà không tính xác suất\"]}",
+      "input_tokens": 2110,
+      "new_tokens": 119,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 15.9260432760002,
+      "prompt_sha256": "d01ee7ca9572e1036aadec215665889218a6fa84b7db7c5f82ec693987a45ab2"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì nó vừa giữ được thông tin ngữ cảnh của corpus (sử dụng tập lớn nhiều văn bản) vừa tối ưu đúng xác suất (tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm). Các đáp án khác không đáp ứng đầy đủ cả hai tiêu chí.\"}",
+      "input_tokens": 884,
+      "new_tokens": 98,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 11.482028761999572,
+      "prompt_sha256": "d575baa4e42f8fdb2df344d91f0d1aa60869f070ccace22f4308476a629815e2"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.440231980666674
+          },
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.43926369847191654
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.08937100712541692
+          }
+        ],
+        "bloom_search": {
+          "id": "evaluate",
+          "operation": "So sánh lựa chọn theo tiêu chí được nêu rõ và chọn lập luận/kế hoạch phù hợp. Cần đánh giá ít nhất hai yếu tố hoặc nhận xét một lập luận; không chỉ chọn định nghĩa đúng.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P004-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 4,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 4 3.2 Window based Co-occurrence Matrix The same kind of logic applies here however, the matrix X stores co-occurrences of words thereby becoming an afﬁnity matrix. In this method we count the number of times each word appears inside a window of a particular size around the word of interest. We calculate this count for all the words in corpus. We display an example below. Let our corpus contain just three sentences and ",
+            "text_sha256": "d4ec18b67f11b88d9cff19a8c7749a2c7c867a3fb13d625dc2c45b4bc313873a",
+            "retrieval_score": 0.1553315608760711
+          },
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.15415455046814036
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Đánh giá các kế hoạch học biểu diễn từ theo hai tiêu chí đồng thời: giữ được thông tin ngữ cảnh của corpus và tối ưu đúng xác suất được nguồn nêu. Các phương án phải khác nhau về thao tác học, không chỉ khác nhãn; yêu cầu chọn kế hoạch đáp ứng cả hai tiêu chí. word2vec corpus word vector context conditional probability",
+        "graph_pool": 3,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C03-R01",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "evaluate",
+        "domain_ids": [
+          "EXT-W2V-P004-00000",
+          "EXT-W2V-P011-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "2b3ce73034e1772f76a6690d0b12d4307f21a9f159deaf24dbc4572a9c987920"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C04-R04",
+            "subject": "Word2vec",
+            "object": "véctơ biểu diễn",
+            "predicate": "Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản. | véctơ biểu diễn",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.5279550906567732
+          },
+          {
+            "id": "KG-C03-R01",
+            "subject": "Ngữ nghĩa phân tán",
+            "object": "Từ",
+            "predicate": "Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó.",
+            "text": "Ngữ nghĩa phân tán | Ngữ nghĩa phân tán xác định ý nghĩa của từ thông qua các từ khác xuất hiện gần nó. | Từ",
+            "course": "IT4653",
+            "chunk_id": "KG-C03",
+            "source_pdf_page": 480,
+            "quote": "Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.2818811718091786
+          },
+          {
+            "id": "KG-C04-R02",
+            "subject": "Word2vec",
+            "object": "tập lớn nhiều văn bản",
+            "predicate": "Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào.",
+            "text": "Word2vec | Phương pháp Word2vec sử dụng tập lớn nhiều văn bản như một thành phần đầu vào. | tập lớn nhiều văn bản",
+            "course": "IT4653",
+            "chunk_id": "KG-C04",
+            "source_pdf_page": 483,
+            "quote": "Sửdụng một tập lớn nhiều văn bản (corpus)",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.0945518746949149
+          }
+        ],
+        "bloom_search": {
+          "id": "evaluate",
+          "operation": "So sánh lựa chọn theo tiêu chí được nêu rõ và chọn lập luận/kế hoạch phù hợp. Cần đánh giá ít nhất hai yếu tố hoặc nhận xét một lập luận; không chỉ chọn định nghĩa đúng.",
+          "knowledge_types": [
+            "conceptual",
+            "procedural"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-W2V-P011-00000",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 11,
+            "text": "cs224n : natural language processing with deep learning lecture notes : part i word vectors i: introduction , svd and word2vec 11 • gradients • update rules Mikolov et al. present Negative Sampling in Distributed Representations of Words and Phrases and their Compo - sitionality . While negative sampling is based on the Skip-Gram model, it is in fact optimizing a different objective. Consider a pair (w, c) of word and context. Did this pair come from the training data? Let’s denote by P(D = 1|w, c) the probability that (w, c) came from the corp",
+            "text_sha256": "1f56d95abd95bce8fb546f20aee3058cb3764cbc5b26c9e62a0646354bc13966",
+            "retrieval_score": 0.13539487771652273
+          },
+          {
+            "id": "EXT-W2V-P009-01950",
+            "course": "IT4653",
+            "url": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes01-wordvecs1.pdf",
+            "pdf_page": 9,
+            "text": "probability vector generated to match the true prob- abilities which is y(c−m), . . . ,y(c−1), y(c+1), . . . ,y(c+m), the one hot vectors of the actual output. As in CBOW, we need to generate an objective function for us to evaluate the model. A key difference here is that we invoke a Naive Bayes assumption to break out the probabilities. If you have not seen this before, then simply put, it is a strong (naive) conditional",
+            "text_sha256": "959267add4284fb58e8e70165996fd8f6b392222642edf49f8f453b855c6aa41",
+            "retrieval_score": 0.1315868018961011
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "kế hoạch học biểu diễn thông tin ngữ cảnh xác suất nguồn thao tác học đánh giá word2vec corpus word vector context conditional probability",
+        "graph_pool": 3,
+        "graph_ids": [
+          "KG-C04-R04",
+          "KG-C03-R01",
+          "KG-C04-R02"
+        ],
+        "bloom_id": "evaluate",
+        "domain_ids": [
+          "EXT-W2V-P011-00000",
+          "EXT-W2V-P009-01950"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "645bbb9d524240e3547935ea0641d5774c1242af7ec5cd31b6bd757c46b2eaa1"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Trong các kế hoạch học biểu diễn từ sau, kế hoạch nào đáp ứng cả hai tiêu chí: giữ được thông tin ngữ cảnh của corpus và tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng độtương đồng của các véc-tơ biểu diễn c và o để tính xác suất xuất hiện o khi có c (hoặc ngược lại) và tinh chỉnh word véctơ để cực đại hóa xác suất này\",\"distractors\":[\"Dùng một tập lớn nhiều văn bản (corpus) và mỗi từ trong tập từ vựng cố định được biểu diễn bằng một véctơ\",\"Sử dụng một vị trí t trong văn bản, mỗi vị trí chứa từ trung tâm c và các từng ngữ cảnh bên ngoài o\",\"Tính xác suất xuất hiện o khi có c mà không tinh chỉnh word véctơ\"]}",
+    "enriched_one_shot": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh bên cạnh từ trung tâm\",\"distractors\":[\"Dựa vào ngữ nghĩa phân tán để xác định ý nghĩa của từ\",\"Tạo véctơ biểu diễn cho từng từ trong tập từ vựng cố định\",\"Tính toán tần suất xuất hiện của từ trong văn bản\"]}",
+    "multi_candidate": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm\",\"distractors\":[\"Chỉ sử dụng một ngữ cảnh cố định của từ để xác định ý nghĩa\",\"Tối ưu xác suất dựa trên các từ gần đó mà không sử dụng corpus\",\"Dựa vào ngữ nghĩa phân tán mà không tính xác suất\"]}",
+    "multi_accepted": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm\",\"distractors\":[\"Chỉ sử dụng một ngữ cảnh cố định của từ để xác định ý nghĩa\",\"Tối ưu xác suất dựa trên các từ gần đó mà không sử dụng corpus\",\"Dựa vào ngữ nghĩa phân tán mà không tính xác suất\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Kế hoạch học biểu diễn từ nào dưới đây vừa giữ được thông tin ngữ cảnh của corpus vừa tối ưu đúng xác suất được nguồn nêu?\",\"answer\":\"Sử dụng tập lớn nhiều văn bản (corpus) và tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm\",\"distractors\":[\"Chỉ sử dụng một ngữ cảnh cố định của từ để xác định ý nghĩa\",\"Tối ưu xác suất dựa trên các từ gần đó mà không sử dụng corpus\",\"Dựa vào ngữ nghĩa phân tán mà không tính xác suất\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"C\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án C đúng vì nó vừa giữ được thông tin ngữ cảnh của corpus (sử dụng tập lớn nhiều văn bản) vừa tối ưu đúng xác suất (tính xác suất xuất hiện của các từ ngữ cảnh khi có từ trung tâm). Các đáp án khác không đáp ứng đầy đủ cả hai tiêu chí.\"}",
+  "model_calls": 6
+}

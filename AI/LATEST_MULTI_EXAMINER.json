@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "run": "D:\\BKQuiz\\AI\\graph_rag_runs\\multi_examiner_qwen8b_20261102",
+  "report": "D:\\BKQuiz\\AI\\graph_rag_runs\\multi_examiner_qwen8b_20261102\\REPORT.md",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "legacy_quality": {
+    "direct_source": 15,
+    "enriched_one_shot": 8,
+    "multi_candidate": 9,
+    "multi_accepted": 8
+  },
+  "denominator": 18,
+  "hots_target_success": {
+    "direct_source": 1,
+    "enriched_one_shot": 0,
+    "multi_candidate": 0,
+    "multi_accepted": 0
+  },
+  "hots_denominator": 6,
+  "model_calls": 224,
+  "runtime_released": true,
+  "improvement_demonstrated": false,
+  "expert_verified": false,
+  "serving_changed": false
+}

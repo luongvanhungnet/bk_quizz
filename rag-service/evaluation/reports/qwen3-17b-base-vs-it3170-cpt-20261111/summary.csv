@@ -1,0 +1,3 @@
+﻿"Endpoint","Model","OllamaVersion","Success","Seconds","TokensPerSecond","JsonValid","DoneReason","Error"
+"http://127.0.0.1:11434","qwen3:1.7b","0.40.0","True","32.434","13.09","True","stop",
+"http://127.0.0.1:11435","qwen3-it3170-cpt:1.7b","0.40.0","True","32.395","11.67","True","stop",

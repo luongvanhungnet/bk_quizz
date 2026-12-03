@@ -1,0 +1,17 @@
+{
+  "request_id": "adapter-probe-v1",
+  "variant": "sft_repair200",
+  "contract": "minimal-v1",
+  "max_new_tokens": 256,
+  "research_only": true,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Chỉ dựa vào tài liệu để tạo một câu trắc nghiệm có một đáp án đúng và ba đáp án sai rõ ràng. Trả JSON {\"question\":\"...\",\"answer\":\"...\",\"distractors\":[\"...\",\"...\",\"...\"]}; nếu thiếu dữ kiện cho yêu cầu thì trả null. Không thêm văn bản."
+    },
+    {
+      "role": "user",
+      "content": "Tài liệu: Redis thường được dùng làm bộ nhớ đệm. PostgreSQL là hệ quản trị cơ sở dữ liệu quan hệ. Qdrant lưu trữ vector để phục vụ tìm kiếm tương đồng.\nYêu cầu: Hỏi hệ thống nào dùng để lưu trữ vector."
+    }
+  ]
+}

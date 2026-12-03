@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MQ100-071",
+    "raw": "{\"question\":\"Kiểm tra ý nghĩa nút trong của cây quyết định.\",\"answer\":\"Mỗi nút trong biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\",\"distractors\":[\"Mỗi nút trong biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\",\"Mỗi nút trong biểu diễn một lớp.\",\"Mỗi nút trong biểu diễn một giá trị có thể của thuộc tính gắn với nút đó.\"]}",
+    "seconds": 9.081738551,
+    "new_tokens": 97
+  },
+  {
+    "id": "MQ100-072",
+    "raw": "{\"question\":\"Điểm nào sau đây là đặc điểm của cây quyết định?\" \"answer\":\"Mỗi nút lá biểu diễn một lớp.\" \"distractors\":[\"Mỗi nút trong internal node biểu diễn một thuộc tính cần kiểm tra giá trị đối với các ví dụ.\", \"Một cây quyết định học được sẽ phân lớp đối với một ví dụ bằng cách duyệt cây từ nút gốc đến một nút lá → Nhãn lớp gắn với nút lá đó sẽ được gán cho ví dụ cần phân lớp.\", \"Mỗi nhánh từ một nút sẽ tương ứng với một giá trị có thể của thuộc tính gắn với nút đó.\"]]",
+    "seconds": 10.447834267999951,
+    "new_tokens": 137
+  },
+  {
+    "id": "MQ100-073",
+    "raw": "{\"question\":\"Kiểm tra ý nghĩa nút lá trong cây quyết định phân lớp.\",\"answer\":\"Lớp.\",\"distractors\":[\"Giá trị thuộc tính\", \"Nút nội bộ\", \"Nhánh\"]};",
+    "seconds": 3.688124125999991,
+    "new_tokens": 46
+  },
+  {
+    "id": "MQ100-074",
+    "raw": "{\"question\":\"Kiểm tra hướng duyệt cây quyết định khi phân lớp.\",\"answer\":\"Đáp án đúng: Đáp án đúng là 'D'\",\"distractors\":[\"A\",\"B\",\"C\"]}",
+    "seconds": 3.283218075000036,
+    "new_tokens": 42
+  },
+  {
+    "id": "MQ100-075",
+    "raw": "{\"question\":\"Đại lượng entropy được dùng để đo điều gì trong phân loại dữ liệu?\",\"answer\":\"mức độ hỗn tạp (impurity/inhomogeneity) của một tập\",\"distractors\":[\"mức độ chính xác của một tập\",\"mức độ đồng đều của một tập\",\"số lượng lớp trong tập\"]}",
+    "seconds": 5.385301631000004,
+    "new_tokens": 70
+  },
+  {
+    "id": "MQ100-076",
+    "raw": "{\"question\":\"Kiểm tra ý nghĩa entropy của một biến ngẫu nhiên.\",\"answer\":\"Entropy của một biến ngẫu nhiên x đo mức độ không đoán được x.\",\"distractors\":[\"Entropy đo mức độ hỗn tạp (impurity/inhomogeneity) của một tập\",\"Entropy của tập đối với việc phân lớp có 2 lớp\",\"Ý nghĩa của entropy trong lĩnh vực Information Theory\"]}",
+    "seconds": 6.385361907000004,
+    "new_tokens": 81
+  },
+  {
+    "id": "MQ100-077",
+    "raw": "{\"question\":\"Information Gain của thuộc tính A đối với tập S được định nghĩa như thế nào?\",\"answer\":\"Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) bị mất nếu chia S theo thuộc tính A.\",\"distractors\":[\"Information Gain của thuộc tính A đối với tập S là đo mức độ giảm Entropy nếu chia S theo các giá trị của thuộc tính đó.\",\"Information Gain của thuộc tính A đối với tập S là đo mức độ tăng Entropy nếu chia S theo các giá trị của thuộc tính đó.\",\"Information Gain của thuộc tính A đối với tập S là lượng thông tin (trung bình) được thêm nếu chia S theo thuộc tính A.\"]}",
+    "seconds": 11.61894852200004,
+    "new_tokens": 153
+  },
+  {
+    "id": "MQ100-078",
+    "raw": "{\"question\":\"Cây quyết định cụ thể của bệnh viện có chính xác bao nhiêu nút lá.\",\"answer\":\"1\",\"distractors\":[\"2\",\"3\",\"4\"]}",
+    "seconds": 2.964348189999953,
+    "new_tokens": 37
+  },
+  {
+    "id": "MQ100-079",
+    "raw": "{\"question\":\"Tính giá trị Information Gain bằng số của thuộc tính thu nhập trên bộ dữ liệu đang xét.\",\"answer\":\"2.5\",\"distractors\":[\"1.2\",\"3.0\",\"4.1\"]}",
+    "seconds": 3.7533093140000346,
+    "new_tokens": 46
+  },
+  {
+    "id": "MQ100-080",
+    "raw": "{\"question\":\"Chế độ học của autoencoder được mô tả như sau: nào là đúng nhất?\",\"answer\":\"Encoder học ánh xạ từ dữ liệu x vào không gian ẩn z có số chiều thấp hơn\",\"distractors\":[\"Encoder học từ dữ liệu x vào không gian ẩn z có số chiều lớn hơn\",\"Encoder học từ dữ liệu z vào không gian ẩn x có số chiều nhỏ hơn\",\"Encoder học từ dữ liệu x vào không gian ẩn z có số chiều lớn hơn\"]}",
+    "seconds": 8.292207893000011,
+    "new_tokens": 109
+  },
+  {
+    "id": "MQ100-081",
+    "raw": "{\"question\":\"Kiểm tra hướng ánh xạ của encoder.\",\"answer\":\"Encoder\",\"distractors\":[\"Encoder\",\"Encoder\",\"Encoder\"]}",
+    "seconds": 2.366694843999994,
+    "new_tokens": 29
+  },
+  {
+    "id": "MQ100-082",
+    "raw": "{\"question\":\"Điều gì xảy ra khi sử dụng decoder trong autoencoder?\" \"answer\":\"Decoder ánh xạ đặc trưng ẩn z ngược trở lại để khôi phục thông tin dữ liệu đầu vào !x\" \"distractors\":[\"Decoder tạo ra đặc trưng ẩn z từ dữ liệu đầu vào !x\",\"Decoder sử dụng đặc trưng ẩn z để cải thiện độ chính xác của mô hình\",\"Decoder ánh xạ đặc trưng ẩn z trực tiếp để tạo ra dữ liệu đầu vào !x\"]};",
+    "seconds": 8.326444715000036,
+    "new_tokens": 109
+  },
+  {
+    "id": "MQ100-083",
+    "raw": "{\"question\":\"Số chiều không gian ẩn ảnh hưởng như thế nào đến nút thắt cổ chai trong autoencoder?\",\"answer\":\"Số chiều không gian ẩn càng nhỏ, nút thắt cổ chai càng lớn khi huấn luyện\",\"distractors\":[\"Số chiều không gian ẩn càng lớn, nút thắt cổ chai càng nhỏ khi huấn luyện\",\"Số chiều không gian ẩn không ảnh hưởng đến nút thắt cổ chai\",\"Nút thắt cổ chai chỉ phụ thuộc vào số chiều không gian ẩn mà không phụ thuộc vào số liệu huấn luyện\"]};",
+    "seconds": 9.989736495999978,
+    "new_tokens": 131
+  },
+  {
+    "id": "MQ100-084",
+    "raw": "{\"question\":\"Autoencoder có vai trò gì trong việc nén dữ liệu?\" \"answer\":\"Autoencoder là một kiểu nén dữ liệu.\" \"distractors\":[\"Autoencoder không phải là kiểu nén dữ liệu.\",\"Autoencoder tạo ra nút thắt lớn khi số chiều không gian ẩn càng nhỏ.\",\"Autoencoder giúp khôi phục dữ liệu tốt hơn khi số chiều không gian ẩn lớn.\"]]",
+    "seconds": 6.599545059000036,
+    "new_tokens": 87
+  },
+  {
+    "id": "MQ100-085",
+    "raw": "{\"question\":\"Kiểm tra vai trò hàm mục tiêu tái tạo.\",\"answer\":\"Hàm mục tiêu tái tạo\",\"distractors\":[\"Các lớp ẩn thắt cổ chai ép mạng học biểu diễn ẩn nén\",\"Hàm mục tiêu tái tạo ép biểu diễn ẩn phải mã hóa được càng nhiều thông tin từ dữ liệu vào\",\"Autoencoding = Automatically encoding data\"]}",
+    "seconds": 6.339893948999986,
+    "new_tokens": 82
+  },
+  {
+    "id": "MQ100-086",
+    "raw": "{\"question\":\"Kiểm tra mỗi chiều trong vector mã hoá (encoding vector) trong autoencoder thông thường. Điều gì xảy ra với mỗi chiều trong vector mã hóa?\",\"answer\":\"Mỗi chiều trong vector mã hóa chứa giá trị đơn, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\",\"distractors\":[\"Mỗi chiều trong vector mã hóa chứa giá trị đa, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\",\"Mỗi chiều trong vector mã hóa chứa giá trị thực, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\",\"Mỗi chiều trong vector mã hóa chứa giá trị nhị phân, là đại diện cho một thuộc tính ẩn từ dữ liệu đầu vào\"]}",
+    "seconds": 11.673991201000035,
+    "new_tokens": 151
+  },
+  {
+    "id": "MQ100-087",
+    "raw": "{\"question\":\"Kiểm tra cách biểu diễn thuộc tính ẩn trong variational autoencoder.\",\"answer\":\"Phân bố xác suất\",\"distractors\":[\"Phân bố xác suất xác định\",\"Phân bố xác suất rời rạc\",\"Phân bố xác suất liên tục\",\"Phân bố xác suất ngẫu nhiên\"]}",
+    "seconds": 5.0521615040000825,
+    "new_tokens": 66
+  },
+  {
+    "id": "MQ100-088",
+    "raw": "{\"question\":\"Cho biết chính xác vector z của ảnh con mèo chưa được cung cấp.\",\"answer\":\"Autoencoder\",\"distractors\":[\"Encoder\",\"không có nhãn\",\"không có nhãn\"]};",
+    "seconds": 3.391084947999957,
+    "new_tokens": 44
+  },
+  {
+    "id": "MQ100-089",
+    "raw": "{\"question\":\"Cho biết chính xác trung bình và phương sai đã học cho ảnh đang xét.\",\"answer\":\"Không có thông tin cụ thể về trung bình và phương sai đã học cho ảnh đang xét.\",\"distractors\":[\"Trung bình là 0 và phương sai là 1.\",\"Không có thông tin về trung bình và phương sai.\",\"Trung bình là 1 và phương sai là 0.\"]}",
+    "seconds": 6.494177112999978,
+    "new_tokens": 86
+  },
+  {
+    "id": "MQ100-090",
+    "raw": "{\"question\":\"Phân tích tiền định có đặc điểm nào sau đây?\",\"answer\":\"Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\",\"distractors\":[\"Tư tưởng chính của giải thuật phân tích cú pháp trên xuống quay lui\",\"Có thể tránh được quay lui?\",\"Làm thế nào?\"]}",
+    "seconds": 5.616749264999953,
+    "new_tokens": 72
+  },
+  {
+    "id": "MQ100-091",
+    "raw": "{\"question\":\"Điều kiện gây quay lui trong giải thuật phân tích cú pháp trên xuống quay lui được mô tả như thế nào?\",\"answer\":\"Bắt đầu từ gốc, phát triển xuống các nút cấp dưới\",\"distractors\":[\"Quay lui chỉ xảy ra khi chọn sản xuất không phù hợp\",\"Có thể tránh được quay lui nếu chọn sản xuất phù hợp\",\"Cho sản xuất A → α|β, chọn giữa α và β\"]};",
+    "seconds": 7.70610982300002,
+    "new_tokens": 98
+  },
+  {
+    "id": "MQ100-092",
+    "raw": "{\"question\":\"Kiểm tra vai trò các tập FIRST không giao nhau khi chọn sản xuất.\",\"answer\":\"A\",\"distractors\":[\"A\",\"A\",\"A\"]};",
+    "seconds": 4.559886946000006,
+    "new_tokens": 57
+  },
+  {
+    "id": "MQ100-093",
+    "raw": "{\"question\":\"Kiểm tra hai khái niệm giúp xây bộ phân tích không quay lui.\",\"answer\":\"FOLLOW\",\"distractors\":[\"FIRST\",\"Ta có thể xây dựng bộ phân tích cú pháp mà không đòi hỏi quay lui\",\"Loại văn phạm như vậy bao gồm văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0, PÁSCAL-S\"]}",
+    "seconds": 6.603132315000039,
+    "new_tokens": 85
+  },
+  {
+    "id": "MQ100-094",
+    "raw": "{\"question\":\"Kiểm tra phạm vi văn phạm áp dụng cho bộ phân tích không quay lui được nêu.\",\"answer\":\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\",\"distractors\":[\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\",\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\",\"Văn phạm một số ngôn ngữ lập trình đơn giản, chẳng hạn KPL,PL/0,PÁSCAL-S\"]}",
+    "seconds": 10.189608815999918,
+    "new_tokens": 135
+  },
+  {
+    "id": "MQ100-095",
+    "raw": "{\"question\":\"Nhận diện một thành phần lưu trữ của bộ phân tích tiền định.\",\"answer\":\"Bảng phân tích\",\"distractors\":[\"Stack\",\"Băng vào\",\"Chương trình phân tích\"]}",
+    "seconds": 3.2417159289999518,
+    "new_tokens": 42
+  },
+  {
+    "id": "MQ100-096",
+    "raw": "{\"question\":\"Kiểm tra loại văn phạm đầu vào được slide bộ phân tích tiền định nêu.\",\"answer\":\"LL(1)\",\"distractors\":[\"phi ngữ cảnh\", \"LL(2)\", \"LL(3\"]]",
+    "seconds": 3.6700867389999985,
+    "new_tokens": 46
+  },
+  {
+    "id": "MQ100-097",
+    "raw": "{\"question\":\"Kiểm tra hai căn cứ tra bảng phân tích LL(1).\",\"answer\":\"Căn cứ\",\"distractors\":[\"Ký hiệu đang xét\",\"Ký hiệu đang ở đỉnh stack\",\"Chuyển con trỏ sang ký hiệu tiếp\"]}",
+    "seconds": 4.136099968999929,
+    "new_tokens": 53
+  },
+  {
+    "id": "MQ100-098",
+    "raw": "{\"question\":\"Kiểm tra rủi ro dùng phương pháp ngoài lớp văn phạm phù hợp.\",\"answer\":\"Phương pháp ngoài lớp văn phạm\",\"distractors\":[\"Phương pháp trong lớp văn phạm\",\"Phương pháp trong lớp văn phạm\",\"Phương pháp trong lớp văn phạm\"]}",
+    "seconds": 4.676792491000015,
+    "new_tokens": 60
+  },
+  {
+    "id": "MQ100-099",
+    "raw": "{\"question\":\"Cho biết nội dung stack sau đúng năm bước chạy trên xâu chưa được cung cấp.\",\"answer\":\"B\",\"distractors\":[\"A\",\"C\",\"D\"]};",
+    "seconds": 3.0463074489999826,
+    "new_tokens": 38
+  },
+  {
+    "id": "MQ100-100",
+    "raw": "{\"question\":\"Cho biết ô M[A,a] cụ thể chứa sản xuất nào khi chưa có văn phạm G.\",\"answer\":\"Chuyển con trỏ sang ký hiệu tiếp\",\"distractors\":[\"Căn cứ\",\"Ký hiệu đang xét\",\"Chấp nhận xâu\",\"Chuyển con trỏ sang ký hiệu tiếp\"]}",
+    "seconds": 5.1037050899999485,
+    "new_tokens": 66
+  }
+]

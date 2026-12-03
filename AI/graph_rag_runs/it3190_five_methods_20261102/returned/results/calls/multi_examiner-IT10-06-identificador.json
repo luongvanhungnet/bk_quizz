@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-06-identificador",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Vai trò Identificador: xác định khái niệm, thao tác tư duy và tiêu chí câu hỏi theo nguồn và Bloom. JSON {\"concepts\":[...],\"operation\":\"...\",\"criteria\":[...]}. Không sinh câu hỏi."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27"
+    }
+  ],
+  "raw": "{\n  \"concepts\": [\n    \"Mô hình đồ thị xác suất (PGM)\",\n    \"Biến ngẫu nhiên\",\n    \"Biến quan sát được\",\n    \"Biến ẩn\",\n    \"Mối quan hệ phụ thuộc có điều kiện\",\n    \"Mô hình đồ thị có hướng\",\n    \"Mô hình đồ thị vô hướng\",\n    \"Mô hình biến ẩn\",\n    \"Mô hình Bayes\",\n    \"Xác suất tiên nghiệm\"\n  ],\n  \"operation\": \"Phân biệt\",\n  \"criteria\": [\n    \"Khái niệm về biến ẩn và xác suất tiên nghiệm\",\n    \"Cách mô hình hóa mối quan hệ giữa các biến\",\n    \"Sự khác biệt trong cách xác định tham số mô hình\",\n    \"Ứng dụng và đặc điểm của từng loại mô hình\"\n  ]\n}",
+  "input_tokens": 301,
+  "new_tokens": 182,
+  "hit_token_cap": false,
+  "seconds": 20.09688936600014
+}

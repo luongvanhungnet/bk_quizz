@@ -1,0 +1,17 @@
+{
+  "local_control_tests_passed": 5,
+  "frozen_input_hashes_verified": true,
+  "raw_result_sha256": "418dd4742be20088fb36763d3479bf0d1a63c1801aca1cc502dba076c1920de9",
+  "raw_zip_integrity": true,
+  "output_variant_hashes_verified": true,
+  "csv_rows": 132,
+  "source_review_groups": 92,
+  "domain_pdf_hashes_verified": true,
+  "model_calls": 224,
+  "all_role_calls": 33,
+  "token_cap_hits": 0,
+  "runtime_released": true,
+  "no_active_sessions_verified": true,
+  "expert_verified": false,
+  "serving_changed": false
+}

@@ -1,0 +1,109 @@
+{
+  "id": "R200-215",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+        "new_tokens": 89,
+        "input_tokens": 288,
+        "seconds": 10.175144494000051,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Không đáp ứng mục tiêu: Câu hỏi không yêu cầu tính địa chỉ RAM dựa trên thông tin về bản hoạt động (activation record/stack frame) như trong tài liệu.\",\"Đáp án không có căn cứ: Đáp án không được hỗ trợ bởi thông tin trong tài liệu.\",\"Ba đáp án nhiễu không hợp lý: Các địa chỉ RAM cụ thể không được đề cập trong tài liệu và không có cơ sở để đưa ra.\",\"Không có thông tin thiếu: Câu hỏi không thiếu dữ kiện, nhưng không phù hợp với mục tiêu được yêu cầu.\"],\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntục/chương trình chính) khi chúng được kích hoạt\\n Lưu giá trị tham số\\n Lưu giá trị biến cục bộ\\n Lưu các thông tin khác\\no Giá trị trả về của hàm – RV\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\ngọi tới (caller) – DL\\no Địa址 lệnh quay về khi kết thúc chương trình con – RA\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\nbao ngoài – SL\\n Một chương trình con có thể có nhiều bản hoạt động\"]}",
+        "new_tokens": 296,
+        "input_tokens": 475,
+        "seconds": 32.473139214000184,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Không đáp ứng mục tiêu: Câu hỏi không yêu cầu tính địa chỉ RAM dựa trên thông tin về bản hoạt động (activation record/stack frame) như trong tài liệu.",
+              "Đáp án không có căn cứ: Đáp án không được hỗ trợ bởi thông tin trong tài liệu.",
+              "Ba đáp án nhiễu không hợp lý: Các địa chỉ RAM cụ thể không được đề cập trong tài liệu và không có cơ sở để đưa ra.",
+              "Không có thông tin thiếu: Câu hỏi không thiếu dữ kiện, nhưng không phù hợp với mục tiêu được yêu cầu."
+            ],
+            "evidence": [
+              "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntục/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa址 lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+        "new_tokens": 89,
+        "input_tokens": 767,
+        "seconds": 10.315188927000236,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+        "new_tokens": 89,
+        "input_tokens": 767,
+        "seconds": 10.315188927000236,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Không đáp ứng mục tiêu: Câu hỏi không yêu cầu tính địa chỉ RAM dựa trên thông tin về bản hoạt động (activation record/stack frame) như trong tài liệu.\",\"Đáp án không có căn cứ: Đáp án không được hỗ trợ bởi thông tin trong tài liệu.\",\"Ba đáp án nhiễu không hợp lý: Các địa chỉ RAM cụ thể không được đề cập trong tài liệu và không có cơ sở để đưa ra.\",\"Không có thông tin thiếu: Câu hỏi không thiếu dữ kiện, nhưng không phù hợp với mục tiêu được yêu cầu.\"],\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntục/chương trình chính) khi chúng được kích hoạt\\n Lưu giá trị tham số\\n Lưu giá trị biến cục bộ\\n Lưu các thông tin khác\\no Giá trị trả về của hàm – RV\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\ngọi tới (caller) – DL\\no Địa址 lệnh quay về khi kết thúc chương trình con – RA\\no Địa chỉ cơ sở của bản hoạt động của chương trình con\\nbao ngoài – SL\\n Một chương trình con có thể có nhiều bản hoạt động\"]}",
+        "new_tokens": 296,
+        "input_tokens": 475,
+        "seconds": 31.015674093000143,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Không đáp ứng mục tiêu: Câu hỏi không yêu cầu tính địa chỉ RAM dựa trên thông tin về bản hoạt động (activation record/stack frame) như trong tài liệu.",
+              "Đáp án không có căn cứ: Đáp án không được hỗ trợ bởi thông tin trong tài liệu.",
+              "Ba đáp án nhiễu không hợp lý: Các địa chỉ RAM cụ thể không được đề cập trong tài liệu và không có cơ sở để đưa ra.",
+              "Không có thông tin thiếu: Câu hỏi không thiếu dữ kiện, nhưng không phù hợp với mục tiêu được yêu cầu."
+            ],
+            "evidence": [
+              "Máy ngăn xếp\n Bản hoạt động (activation record/stack frame)\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\ntục/chương trình chính) khi chúng được kích hoạt\n Lưu giá trị tham số\n Lưu giá trị biến cục bộ\n Lưu các thông tin khác\no Giá trị trả về của hàm – RV\no Địa chỉ cơ sở của bản hoạt động của chương trình con\ngọi tới (caller) – DL\no Địa址 lệnh quay về khi kết thúc chương trình con – RA\no Địa chỉ cơ sở của bản hoạt động của chương trình con\nbao ngoài – SL\n Một chương trình con có thể có nhiều bản hoạt động"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+        "new_tokens": 89,
+        "input_tokens": 767,
+        "seconds": 10.090243220000048,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+        "new_tokens": 89,
+        "input_tokens": 767,
+        "seconds": 10.090243220000048,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

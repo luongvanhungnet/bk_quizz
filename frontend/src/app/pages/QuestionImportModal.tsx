@@ -76,9 +76,9 @@ export function QuestionImportModal({
           <h4 className="font-bold">Định dạng file</h4>
           <ul className="mt-2 list-inside list-disc space-y-1">
             <li>Chỉ dùng file <b>.xlsx</b>, tối đa 5 MB và sheet <b>CauHoi</b>.</li>
-            <li>Loại câu hỏi: SINGLE_CHOICE, MULTIPLE_SELECT hoặc FILL_BLANK.</li>
-            <li>Đáp án đúng nhập số 1–4; nhiều đáp án cách nhau bằng dấu phẩy.</li>
-            <li>Đáp án điền khuyết cách nhau bằng dấu <b>|</b>.</li>
+            <li>Loại câu hỏi: SINGLE_CHOICE — đúng 4 lựa chọn và 1 đáp án đúng.</li>
+            <li>Đáp án đúng nhập duy nhất một số từ 1–4.</li>
+            <li>Để trống cột đáp án chấp nhận.</li>
             <li>Mức độ tư duy nhận L1–L5; tổng Quiz không vượt quá {MAX_QUESTIONS_PER_QUIZ} câu.</li>
             <li>Nếu một dòng sai, hệ thống không lưu bất kỳ dòng nào.</li>
           </ul>
@@ -97,8 +97,6 @@ export function QuestionImportModal({
               </thead>
               <tbody className="divide-y">
                 <tr><td className="p-2 font-semibold">SINGLE_CHOICE</td><td className="p-2">Thủ đô của Việt Nam là gì?</td><td className="p-2">4 lựa chọn</td><td className="p-2">1</td><td className="p-2">1</td><td className="p-2">L1</td></tr>
-                <tr><td className="p-2 font-semibold">MULTIPLE_SELECT</td><td className="p-2">Chọn các số nguyên tố.</td><td className="p-2">4 lựa chọn</td><td className="p-2">1,2</td><td className="p-2">1.5</td><td className="p-2">L2</td></tr>
-                <tr><td className="p-2 font-semibold">FILL_BLANK</td><td className="p-2">Công thức năng lượng là ____.</td><td className="p-2">Để trống</td><td className="p-2">$E=mc^2$|E=mc^2</td><td className="p-2">2</td><td className="p-2">L3</td></tr>
               </tbody>
             </table>
           </div>

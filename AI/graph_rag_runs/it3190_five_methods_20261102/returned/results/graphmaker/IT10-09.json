@@ -1,0 +1,24 @@
+{
+  "id": "IT10-09",
+  "method": "graphmaker",
+  "task": {
+    "id": "IT10-09",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L4",
+    "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+  },
+  "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), yếu tố nào được sử dụng để phân biệt giữa biến quan sát được và biến ẩn?\",\n  \"answer\": \"Màu sắc biểu diễn\",\n  \"distractors\": [\n    \"Loại cạnh trong mô hình\",\n    \"Độ phức tạp của mô hình\",\n    \"Số lượng tham số trong mô hình\"\n  ],\n  \"explanation\": \"Theo nguồn, màu xám biểu diễn biến quan sát được và màu trắng biểu diễn biến ẩn, do đó yếu tố phân biệt là màu sắc biểu diễn.\"\n}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất (PGM), yếu tố nào được sử dụng để phân biệt giữa biến quan sát được và biến ẩn?",
+    "answer": "Màu sắc biểu diễn",
+    "distractors": [
+      "Loại cạnh trong mô hình",
+      "Độ phức tạp của mô hình",
+      "Số lượng tham số trong mô hình"
+    ],
+    "explanation": "Theo nguồn, màu xám biểu diễn biến quan sát được và màu trắng biểu diễn biến ẩn, do đó yếu tố phân biệt là màu sắc biểu diễn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

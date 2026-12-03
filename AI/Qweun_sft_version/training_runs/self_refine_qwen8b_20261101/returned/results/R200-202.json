@@ -1,0 +1,105 @@
+{
+  "id": "R200-202",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+        "new_tokens": 49,
+        "input_tokens": 294,
+        "seconds": 5.4313971710000715,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Tinh chỉnh word véctơ để cực đại hóa xác suất này\"]}",
+        "new_tokens": 45,
+        "input_tokens": 439,
+        "seconds": 5.826937347000012,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Tinh chỉnh word véctơ để cực đại hóa xác suất này"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+        "new_tokens": 49,
+        "input_tokens": 468,
+        "seconds": 5.537502748999941,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+        "new_tokens": 49,
+        "input_tokens": 468,
+        "seconds": 5.537502748999941,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• Tinh chỉnh word véctơ để cực đại hóa xác suất này\"]}",
+        "new_tokens": 45,
+        "input_tokens": 439,
+        "seconds": 5.4767044239999905,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• Tinh chỉnh word véctơ để cực đại hóa xác suất này"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+        "new_tokens": 49,
+        "input_tokens": 468,
+        "seconds": 5.594547480000074,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+        "new_tokens": 49,
+        "input_tokens": 468,
+        "seconds": 5.594547480000074,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

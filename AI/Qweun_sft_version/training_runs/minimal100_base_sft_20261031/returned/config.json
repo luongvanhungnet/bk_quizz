@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "seed": 42,
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "pilot_samples": 50,
+  "test_for_selection": false,
+  "cpt_weights_loaded": false,
+  "human_verified": false,
+  "expert_verified": false,
+  "generation_grammar": false,
+  "dataset_sha256": "f731ff0a9a035a28ac8096e5b506a4e064ad1cba0516512367f72eb2c97eb993",
+  "runtime_sha256": "9e0d75a34f6dc2bee00c571a115fcbcc80808e2b18ead78b694a8cffd867bf6a",
+  "max_new_tokens": 384,
+  "contract": "minimal-v1"
+}

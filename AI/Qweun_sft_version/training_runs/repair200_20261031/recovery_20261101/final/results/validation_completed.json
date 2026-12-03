@@ -1,0 +1,21 @@
+{
+  "status": "corrected_validation_awaiting_source_review",
+  "candidates": {
+    "results/lr2e5/checkpoint-50/adapter_model.safetensors": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+    "results/lr2e5/checkpoint-25/adapter_model.safetensors": "a0fc23c97a55fbd195b7061bc19f55db60697ee41eb9d4bfd0088ba33608351d",
+    "results/lr5e5/checkpoint-50/adapter_model.safetensors": "c7a08930b6a63dc9ee1d9fef164db8d4c2313fea2aeff228fb80b3394d907a8e",
+    "results/lr5e5/checkpoint-25/adapter_model.safetensors": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1"
+  },
+  "recovery": true,
+  "validation_files": {
+    "results/decode_config.json": "3f75f27f4d9d3ec7d919536c7e5ebed5251e53a41857a456e62c8f6a073d936d",
+    "results/lr2e5/reuse-step-50.json": "23e9bafa396f62e9716f8d9b2c7537a7f9ca65078b0239dbc1539b1ba0eefe58",
+    "results/lr2e5/validation-step-25.json": "445ff18e1560bbb8b32c008df93fcdd8e28df6422d8a3e261b013613621e5350",
+    "results/lr2e5/reuse-step-25.json": "d80e584d4e603b09abec084e05a63f6fc3aa7c4847aa62e57bbe76b8e45874bd",
+    "results/lr2e5/validation-step-50.json": "0cf867065728a08d2504cc874e6e6547d702b8dce78346e3a278589ac15768fe",
+    "results/lr5e5/validation-step-25.json": "8ef713ddd076ea01173a8440b8b2d82578c902a1b9de31f8f5ba0fc5a19ed38b",
+    "results/lr5e5/validation-step-50.json": "58ea86464592be9023d39144668c144f8800980ee7485a23d12a6b06fa5c0c15"
+  },
+  "test_executed": false,
+  "parent_validation_sha256": "8fab34c4199a4e2c4fd26b00ec7c9827b076f4af03497fcefd760bc184de2e94"
+}

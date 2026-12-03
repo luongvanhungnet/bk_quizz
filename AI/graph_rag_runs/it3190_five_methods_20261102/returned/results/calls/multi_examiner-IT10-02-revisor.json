@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-02-revisor",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Nhận diện ý nghĩa likelihood P(D|theta).\nMức: Nhận biết. Nhận biết: nhớ một sự kiện/định nghĩa.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ:\n{\"question\": \"Trong định lý Bayes, P(D|θ) được gọi là gì và có ý nghĩa như thế nào?\", \"choices\": [\"xác suất hậu nghiệm\", \"xác suất tiên nghiệm\", \"xác suất tổng quát\", \"likelihood\"], \"explanation\": \"P(D|θ) là likelihood, thể hiện xác suất để quan sát được dữ liệu D khi biết trước giá trị của tham số θ.\"}"
+    }
+  ],
+  "raw": "{\"pass\":false,\"issues\":[\"xác suất tổng quát\" không được đề cập trong nguồn và không hợp lý như distractor\",\"xác suất tiên nghiệm\" là P(𝜃), không phải P(D|𝜃)\"],\"suggestion\":\"Đáp án đúng là 'likelihood'. Các distractor cần phản ánh các khái niệm liên quan nhưng sai, ví dụ: 'xác suất tiên nghiệm' (đúng cho P(𝜃)), 'xác suất hậu nghiệm' (đúng cho P(𝜃|D)), và 'xác suất tổng quát' (không chính xác và không hợp lý).\"}",
+  "input_tokens": 435,
+  "new_tokens": 131,
+  "hit_token_cap": false,
+  "seconds": 14.875803123999958
+}

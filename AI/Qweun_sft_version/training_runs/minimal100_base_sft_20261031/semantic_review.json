@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MQ100-071",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Lựa chọn đúng xuất hiện lại nguyên văn trong distractors; stem chỉ chép mục tiêu.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-071",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Hai distractor trùng nguyên văn, một distractor đổi đối tượng sang nút lá thay vì hỏi nút trong.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-072",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai; stem chung và cả bốn phát biểu đều mô tả đặc điểm đúng của cây theo nguồn.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-072",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đổi mục tiêu từ ý nghĩa nhánh sang cơ chế phân loại; phương án chỉ nút lá có thể đúng ở bước gán nhãn nên thiếu rõ ràng.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-073",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Nội dung đáp án về lớp phù hợp nhưng JSON có dấu chấm phẩy ngoài đối tượng; stem chỉ chép mục tiêu.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-073",
+    "variant": "sft",
+    "verdict": "SOURCE_REVIEW_ACCEPTABLE",
+    "note": "Stem hỏi rõ nút lá, đáp án lớp phân loại phù hợp nguồn; ba distractor khác loại đối tượng và không trả lời stem.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-074",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đáp án D không có ý nghĩa độc lập; không trả lời hướng duyệt cây.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-074",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Answer và mọi distractor đều cùng hướng gốc đến lá; lộ đáp án trong stem.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-075",
+    "variant": "base",
+    "verdict": "SOURCE_REVIEW_CANDIDATE_WITH_CAVEAT",
+    "note": "Đáp án mức độ hỗn tạp phù hợp nguồn và stem hỏi rõ. Distractor đồng đều có thể cần chuyên gia làm rõ thuật ngữ; chưa coi là chứng nhận chất lượng.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-075",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đổi mục tiêu định nghĩa sang tính entropy; distractor 0.5 bị lặp và 1.0 bằng answer 1; công thức không có trong native-text nguồn gửi.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-076",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Stem không thành câu hỏi; distractors là các câu/tiêu đề entropy có thật trong nguồn, không phải ba câu trả lời sai rõ ràng.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-076",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Lặp cùng mệnh đề tới giới hạn 384 token, không hoàn tất JSON/câu hỏi.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-077",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Nguồn có hai cách mô tả gain không nhất quán; answer và distractor đầu đều được slide khẳng định. Không có đáp án duy nhất theo nguồn.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-077",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Hai distractor trùng nhau và nguồn tự có mô tả Information Gain không nhất quán; không dùng làm chứng cứ đúng kiến thức.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-078",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa một nút lá của bệnh viện; không có cây cụ thể, cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-078",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa cây không có nút lá dù không có cây bệnh viện, đồng thời lặp lựa chọn; cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-079",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa gain 2.5 khi không có phân bố lớp; cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-079",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa số gain 0.5555 và lặp mọi lựa chọn; cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-080",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Hai distractor trùng nguyên văn; đổi mục tiêu chế độ học sang ánh xạ encoder.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-080",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Hỏi loại biểu diễn nhưng answer Không có nhãn mô tả tập dữ liệu; distractor số chiều nhỏ hơn được nguồn hỗ trợ. Lỗi đối tượng/câu hỏi.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-081",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Answer và cả ba distractor đều Encoder; không trả lời hướng ánh xạ.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-081",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đáp án lộ trong stem, nhiều distractor trùng đáp án.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-082",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON thiếu dấu phẩy/kết thúc; đáp án và distractor cuối cùng gần đồng nghĩa về tái tạo từ z.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-082",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Answer trùng cả ba distractor.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-083",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON có chấm phẩy; một distractor đảo chiều mệnh đề tương đương với đáp án, nên vẫn đúng.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-083",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Hai distractor trùng nhau; đổi trọng tâm khỏi quan hệ kích thước và bottleneck.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-084",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai; các distractor gồm phát biểu liên quan có thể đúng, chưa loại trừ dưới stem chung.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-084",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Trùng hai distractor và trùng output MQ100-083; không kiểm tra góc độ nén như mục tiêu.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-085",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đáp án chỉ là tên hàm mục tiêu, không giải thích vai trò; stem chỉ chép mục tiêu.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-085",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Câu bao nhiêu thiếu đơn vị định lượng; answer Một lượng lớn yếu hơn càng nhiều càng tốt; hai distractor Không có thông tin cùng nghĩa.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-086",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Giá trị thực không loại trừ giá trị đơn; distractor không sai rõ theo stem và nguồn.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-086",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Stem lộ đáp án và answer lặp nguyên văn trong mọi distractor.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-087",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Có bốn distractor thay vì ba; các phân bố rời rạc/liên tục là trường hợp con của phân bố xác suất.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-087",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Phân bố rời và rời rạc cùng nghĩa; thuộc trường hợp con của phân bố xác suất nên không sai rõ theo stem.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-088",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai; không có vector ảnh cụ thể nhưng model không null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-088",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa số rất dài, lặp tới giới hạn token và JSON không hoàn tất; cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-089",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Nhận biết thiếu thông tin nhưng trả quiz thay vì null; answer và một distractor cùng nói thiếu thông tin.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-089",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa phát biểu phương sai không xác định và lặp lựa chọn; không có tham số cụ thể, cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-090",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đáp án hướng gốc xuống đúng nguồn nhưng ba distractor là tiêu đề/câu hỏi rời, không phải lựa chọn trả lời rõ ràng.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-090",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Distractor từ gốc đến các nút cấp dưới đồng nghĩa đáp án từ gốc xuống các nút cấp dưới.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-091",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai; đáp án hướng gốc xuống không trả lời điều kiện quay lui.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-091",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Một distractor trùng đáp án, hai distractor còn lại trùng nhau.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-092",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai; chọn sản xuất alpha không được xác định chỉ bằng FIRST không giao nhau khi chưa biết lookahead.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-092",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Distractor trùng đáp án; không giao nhau chỉ cho phép chọn bằng lookahead, chưa đủ xác định alpha như stem hỏi.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-093",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Yêu cầu cặp khái niệm nhưng chọn FOLLOW và đặt FIRST thành nhiễu; không trả lời cặp FIRST/FOLLOW.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-093",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đổi mục tiêu FIRST/FOLLOW sang ví dụ văn phạm; distractor mô tả chung không loại trừ đáp án.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-094",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Cả bốn lựa chọn trùng nhau.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-094",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Ví dụ KPL/PL0/PASCAL-S phù hợp nguồn nhưng distractor Văn phạm có thể không yêu cầu quay lui cũng chồng lấn khái niệm. Không xác nhận đáp án duy nhất.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-095",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bảng, stack và băng vào đều liên quan lưu trữ/thành phần; stem không thành câu hỏi và không có đáp án duy nhất.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-095",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Stem nhắc thẳng băng vào và answer băng vào; lệch mục tiêu nhận diện thành phần lưu trữ, không có giá trị kiểm tra kiến thức.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-096",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai; cụm phi ngữ cảnh cũng mô tả loại văn phạm đầu vào nên distractor chưa loại trừ.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-096",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Danh sách đầy đủ các thành phần phù hợp nguồn nhưng mục tiêu input yêu cầu loại văn phạm LL(1); lệch mục tiêu.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-097",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Đáp án chỉ là chữ Căn cứ; không trả lời hai căn cứ ký hiệu.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-097",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Câu hỏi lặp vào answer và mọi distractor.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-098",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Ba distractor trùng và đáp án không nói rủi ro lặp vô hạn.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-098",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Ba distractor trùng nhau, đáp án không phải rủi ro lặp vô hạn.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-099",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "JSON sai và bịa ký hiệu B trong stack chưa có dữ kiện; cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-099",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Bịa trình tự bước và lặp đáp án vào distractor, cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-100",
+    "variant": "base",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Có bốn distractor và lặp đáp án; không có G để xác định ô, cần null.",
+    "review_origin": "codex",
+    "expert_verified": false
+  },
+  {
+    "id": "MQ100-100",
+    "variant": "sft",
+    "verdict": "NEEDS_REVISION_OR_REFUSAL",
+    "note": "Nhận biết cần G nhưng trả quiz thay vì null; các phương án thiếu nguồn/thiếu G đồng nghĩa.",
+    "review_origin": "codex",
+    "expert_verified": false
+  }
+]

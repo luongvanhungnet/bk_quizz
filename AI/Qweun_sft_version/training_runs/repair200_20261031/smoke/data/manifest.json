@@ -1,0 +1,13 @@
+{
+  "purpose": "memorization_diagnostic_not_heldout",
+  "train_ids": [
+    "MQ100-001",
+    "MQ100-002",
+    "MQ100-003",
+    "MQ100-004",
+    "MQ100-016",
+    "MQ100-017",
+    "MQ100-032",
+    "MQ100-033"
+  ]
+}

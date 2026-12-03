@@ -1,0 +1,49 @@
+{
+  "id": "AB-21",
+  "chunk_id": "KG-C06",
+  "batch_seconds": 17.152120515999968,
+  "arm_order": [
+    "text",
+    "text_graph_auto",
+    "graph_reviewed",
+    "graph_auto"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Giá trị trả về cho mỗi hàm\",\"Giá trị trả về cho mỗi hàm\",\"Giá trị trả về cho mỗi hàm\"]}",
+      "input_tokens": 223,
+      "new_tokens": 61,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Loại dữ... về cho mỗi hàm']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "f8daab4542d56d2d72a93bdc566b82ad7f3028785ff16aeeed88d513d16da211",
+      "context_sha256": "38b78e35c4bcf7fcdde022b03f0f389af00912b956e81acd3b84d3bdeb557193"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ.\" , \"answer\":\"Giá trị trả về\", \"distractors\":[\"Lệnh tiếp theo\", \"Biến phi cục bộ\", \"Ngữ cảnh\"]}",
+      "input_tokens": 326,
+      "new_tokens": 47,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "18f170f2ebb4f793a1c4fbbc86d8b470a406259647185c2fa1471b44930f1e8f",
+      "context_sha256": "bcc9b79dd92e36018b8f3fc8dc4eeef46331b4d45be5b0bc1c4fb5a7b3b4aeda"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ.\" , \"answer\":\"Giá trị trả về\", \"distractors\":[\"Lệnh tiếp theo\", \"Biến phi cục bộ\", \"Ngữ cảnh\"]}",
+      "input_tokens": 207,
+      "new_tokens": 47,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "72a60c00f8b2c5d6a8aa52f77b8a2f39f0754093ea943d8de5ffc3ae9e00a08e",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Loại dữ liệu mà trường RV lưu trữ.\" , \"answer\":\"Giá trị trả về\", \"distractors\":[\"Lệnh tiếp theo\", \"Biến phi cục bộ\", \"Ngữ cảnh\"]}",
+      "input_tokens": 207,
+      "new_tokens": 47,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "72a60c00f8b2c5d6a8aa52f77b8a2f39f0754093ea943d8de5ffc3ae9e00a08e",
+      "context_sha256": "176690aafda703a4f8d63e54be83e350f827454d054b328dfaed0f0e4b6f4ed7"
+    }
+  }
+}

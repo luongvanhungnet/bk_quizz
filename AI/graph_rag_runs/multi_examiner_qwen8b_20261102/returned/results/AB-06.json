@@ -1,0 +1,288 @@
+{
+  "id": "AB-06",
+  "stages": {
+    "direct_source": {
+      "raw": "{\"question\":\"Theo tài liệu, màu trắng trong sơ đồ PGM biểu thị cho gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện\",\"xác suất tiên nghiệm\"]}",
+      "input_tokens": 296,
+      "new_tokens": 57,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.434728973000006,
+      "prompt_sha256": "7282d796d8a767528b89b4e0c332c8f0b66158e475e24fbf5cc90054c89b6bc0"
+    },
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}",
+      "input_tokens": 1994,
+      "new_tokens": 59,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.427670652000074,
+      "prompt_sha256": "27fde220e51f03d531fda533ac75c47feeff7bc4035ed95edce7d9e351831135"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"PGM\",\"màu trắng\",\"sơ đồ PGM\"],\"operation\":\"đọc hiểu\"}",
+      "input_tokens": 145,
+      "new_tokens": 24,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 2.782239800999946,
+      "prompt_sha256": "06d8d64dc34e3c52383333f2313f832458b48398c71bee03dd790c59dacaecde"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C02-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"đặt tình huống liên quan đến biểu diễn màu sắc trong sơ đồ PGM để học sinh nhận biết vai trò của màu trắng\"}",
+      "input_tokens": 1931,
+      "new_tokens": 57,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 9.149222928000086,
+      "prompt_sha256": "22a6ba43b5500fe412c0334ba89a032b8ecac88c5ac6b9649f0370b5a2536f24"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}",
+      "input_tokens": 2089,
+      "new_tokens": 59,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.664325494999957,
+      "prompt_sha256": "311d050ee10924f757b381a1c5027d366b6044b4c23c09fbf95fd66374bcc7ca"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án D đúng vì theo nguồn, màu trắng biểu diễn biến ẩn trong sơ đồ PGM. Các đáp án khác không liên quan trực tiếp đến ý nghĩa của màu trắng.\"}",
+      "input_tokens": 581,
+      "new_tokens": 73,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 8.47778819000007,
+      "prompt_sha256": "4b706fe01f43b4be8da0b8bb9a038cecdfcd429271b86d1be0f231b960945464"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.39870336943702356
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.15169949392148666
+          },
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.11502423709426808
+          },
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.09539085055004175
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.13196892002030106
+          },
+          {
+            "id": "EXT-BAYES-P009-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 9,
+            "text": "9 feature vector is called the vocabulary, so the dimension of x is equal to the size of the vocabulary. Having chosen our feature vector, we now want to build a genera tive model. So, we have to model p(x|y). But if we have, say, a vocabulary of 50000 words, then x ∈ { 0, 1}50000 (x is a 50000-dimensional vector of 0’s and 1’s), and if we were to model x explicitly with a multinomial distribution over the 2 50000 possible outcomes, then we’d end up with a (2 50000 −1)-dimensional parameter vector. This is clearly too many parameters. To model ",
+            "text_sha256": "217e371fbf89b5c094c8a6c91a7bae16248f14568ab8af867fa59f109f6f44d3",
+            "retrieval_score": 0.13090092893697186
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này. Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R04",
+          "KG-C02-R03",
+          "KG-C02-R01",
+          "KG-C02-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P009-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "fbbf669717a05d58c945de372490d47a362db7f0e31d539386f418a7c5d27609"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C02-R04",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến ẩn",
+            "predicate": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất. | biến ẩn",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu trắng biểu diễn biến ẩn",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.3932639118095511
+          },
+          {
+            "id": "KG-C02-R03",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "biến quan sát được",
+            "predicate": "Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất. | biến quan sát được",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "màu xám biểu diễn\n      biến quan sát được,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.20482619978885444
+          },
+          {
+            "id": "KG-C02-R01",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "đỉnh",
+            "predicate": "Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho một biến ngẫu nhiên. | đỉnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.15530689495790134
+          },
+          {
+            "id": "KG-C02-R02",
+            "subject": "Mô hình đồ thị xác suất (PGM)",
+            "object": "cạnh",
+            "predicate": "Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến.",
+            "text": "Mô hình đồ thị xác suất (PGM) | Mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến. | cạnh",
+            "course": "IT3190",
+            "chunk_id": "KG-C02",
+            "source_pdf_page": 278,
+            "quote": "Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.12879769673393865
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-BAYES-P002-01300",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 2,
+            "text": "( −1 2(x − µ)T Σ −1(x − µ) ) . In the equation above, “ |Σ |” denotes the determinant of the matrix Σ. For a random variable X distributed N (µ, Σ), the mean is (unsurprising- ly) given by µ: E[X] = ∫ x x p(x; µ, Σ) dx = µ The covariance of a vector-valued random variable Z is deﬁned as Cov( Z) = E[(Z − E[Z])(Z − E[Z])T ]. This generalizes the notion of the variance of a",
+            "text_sha256": "8ffac02f85d2da1af12c0a0f44fc05085020b0d7bfec192ed543619f9b919c21",
+            "retrieval_score": 0.13399862668285487
+          },
+          {
+            "id": "EXT-BAYES-P009-00000",
+            "course": "IT3190",
+            "url": "https://cs229.stanford.edu/notes_archive/cs229-notes2.pdf",
+            "pdf_page": 9,
+            "text": "9 feature vector is called the vocabulary, so the dimension of x is equal to the size of the vocabulary. Having chosen our feature vector, we now want to build a genera tive model. So, we have to model p(x|y). But if we have, say, a vocabulary of 50000 words, then x ∈ { 0, 1}50000 (x is a 50000-dimensional vector of 0’s and 1’s), and if we were to model x explicitly with a multinomial distribution over the 2 50000 possible outcomes, then we’d end up with a (2 50000 −1)-dimensional parameter vector. This is clearly too many parameters. To model ",
+            "text_sha256": "217e371fbf89b5c094c8a6c91a7bae16248f14568ab8af867fa59f109f6f44d3",
+            "retrieval_score": 0.11755683710266275
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "PGM màu trắng sơ đồ PGM Bayes prior likelihood posterior random variable graphical model",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C02-R04",
+          "KG-C02-R03",
+          "KG-C02-R01",
+          "KG-C02-R02"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-BAYES-P002-01300",
+          "EXT-BAYES-P009-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "be0f7d4725e0f9fd53bf97f70e4aa4e479ab843ed65417dba9d9f00c96abd071"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Theo tài liệu, màu trắng trong sơ đồ PGM biểu thị cho gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện\",\"xác suất tiên nghiệm\"]}",
+    "enriched_one_shot": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}",
+    "multi_candidate": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}",
+    "multi_accepted": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Màu trắng trong sơ đồ PGM biểu diễn điều gì?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\"cạnh trong mô hình đồ thị\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"D\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án D đúng vì theo nguồn, màu trắng biểu diễn biến ẩn trong sơ đồ PGM. Các đáp án khác không liên quan trực tiếp đến ý nghĩa của màu trắng.\"}",
+  "model_calls": 6
+}

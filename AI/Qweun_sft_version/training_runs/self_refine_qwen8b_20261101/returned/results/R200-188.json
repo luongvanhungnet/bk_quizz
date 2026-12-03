@@ -1,0 +1,111 @@
+{
+  "id": "R200-188",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 290,
+        "seconds": 6.998264388000052,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác theo tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\",\"• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\",\"• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thể quan sát được tập dữ liệu D\",\"• 𝑃𝜃𝐷 xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D\"]}",
+        "new_tokens": 138,
+        "input_tokens": 452,
+        "seconds": 15.454917472000034,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác theo tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+              "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+              "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thể quan sát được tập dữ liệu D",
+              "• 𝑃𝜃𝐷 xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 574,
+        "seconds": 7.327499142000079,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 574,
+        "seconds": 7.327499142000079,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Đáp án không chính xác theo tài liệu\",\"Ba đáp án nhiễu không hợp lý\"],\"evidence\":[\"• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃\",\"• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\",\"• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thể quan sát được tập dữ liệu D\",\"• 𝑃𝜃𝐷 xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D\"]}",
+        "new_tokens": 138,
+        "input_tokens": 452,
+        "seconds": 15.087378275999981,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": false,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Đáp án không chính xác theo tài liệu",
+              "Ba đáp án nhiễu không hợp lý"
+            ],
+            "evidence": [
+              "• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃",
+              "• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃",
+              "• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thể quan sát được tập dữ liệu D",
+              "• 𝑃𝜃𝐷 xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 574,
+        "seconds": 7.949508743000024,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 574,
+        "seconds": 7.949508743000024,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

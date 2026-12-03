@@ -232,6 +232,8 @@ export default function Dashboard() {
               Chào {user?.username}, dữ liệu dưới đây được đồng bộ từ BKQuiz.
             </p>
           </div>
+          <Link to="/quiz/compare"><Button variant="outline">So sánh AI sinh quiz</Button></Link>
+          <Link to="/quiz/results"><Button variant="outline">Toàn bộ kết quả sinh quiz</Button></Link>
           <Link to="/topic/new">
             <Button>
               <Plus className="h-4 w-4" />

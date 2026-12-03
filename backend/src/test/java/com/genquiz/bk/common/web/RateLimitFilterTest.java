@@ -9,6 +9,23 @@ import tools.jackson.databind.ObjectMapper;
 
 class RateLimitFilterTest {
     @Test
+    void registrationUsesGeneralLimitInsteadOfThreePerHour() throws Exception {
+        RateLimitFilter filter = new RateLimitFilter(new ObjectMapper());
+
+        for (int attempt = 1; attempt <= 4; attempt++) {
+            MockHttpServletRequest request = new MockHttpServletRequest("POST", "/api/auth/register");
+            request.setRemoteAddr("203.0.113.30");
+            MockHttpServletResponse response = new MockHttpServletResponse();
+            filter.doFilter(request, response, (ignoredRequest, ignoredResponse) -> { });
+
+            assertThat(response.getStatus()).isEqualTo(200);
+            assertThat(response.getHeader("X-RateLimit-Limit")).isEqualTo("300");
+            assertThat(response.getHeader("X-RateLimit-Remaining"))
+                    .isEqualTo(Integer.toString(300 - attempt));
+        }
+    }
+
+    @Test
     void limitsVerificationResendToThreeRequestsPerWindow() throws Exception {
         RateLimitFilter filter = new RateLimitFilter(new ObjectMapper());
 

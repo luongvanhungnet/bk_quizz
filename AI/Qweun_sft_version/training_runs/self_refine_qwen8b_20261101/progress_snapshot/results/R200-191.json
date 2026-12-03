@@ -1,0 +1,17 @@
+{
+  "id": "R200-191",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 289,
+        "seconds": 5.7002608880000025,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    }
+  ]
+}

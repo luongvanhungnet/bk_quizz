@@ -1,0 +1,108 @@
+{
+  "id": "R200-195",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Cần thêm thông tin về prior và likelihood.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}}",
+        "new_tokens": 66,
+        "input_tokens": 286,
+        "seconds": 7.476194046000046,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": false
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Câu trả lời không đúng mục tiêu: Câu hỏi yêu cầu tính xác suất hậu nghiệm khi chưa có prior và likelihood cụ thể, nhưng câu trả lời là 'Không thể tính toán được' mà không giải thích rõ ràng.\",\"Đáp án không có căn cứ: Câu trả lời 'Không thể tính toán được' không được hỗ trợ trực tiếp từ tài liệu, mà tài liệu chỉ nêu công thức và các yếu tố cần thiết để tính xác suất hậu nghiệm.\",\"Ba đáp án nhiễu không hợp lý: Đáp án 'Cần thêm thông tin về prior và likelihood' là hợp lý, nhưng hai đáp án còn lại không được hỗ trợ từ tài liệu và không có sự khác biệt rõ ràng về nghĩa.\",\"Không có lỗi về null: Câu hỏi không thiếu dữ kiện, nhưng câu trả lời không đáp ứng đúng yêu cầu của câu hỏi.\"],\"evidence\":[\"Định lý Bayes\\n𝑃𝐷𝜃𝑃𝜃\\n𝑃𝜃𝐷=\\n𝑃𝐷\\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\\nliệu.\\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\\ntập dữliệu D.\\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\\nđược tập dữliệu D khi biết trước biến 𝜃\\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\\ntập dữliệu D\\n• Cách tiếp cận Bayesian dựa trên thông sốnày.\"]}",
+        "new_tokens": 361,
+        "input_tokens": 455,
+        "seconds": 38.122118509000074,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Câu trả lời không đúng mục tiêu: Câu hỏi yêu cầu tính xác suất hậu nghiệm khi chưa có prior và likelihood cụ thể, nhưng câu trả lời là 'Không thể tính toán được' mà không giải thích rõ ràng.",
+              "Đáp án không có căn cứ: Câu trả lời 'Không thể tính toán được' không được hỗ trợ trực tiếp từ tài liệu, mà tài liệu chỉ nêu công thức và các yếu tố cần thiết để tính xác suất hậu nghiệm.",
+              "Ba đáp án nhiễu không hợp lý: Đáp án 'Cần thêm thông tin về prior và likelihood' là hợp lý, nhưng hai đáp án còn lại không được hỗ trợ từ tài liệu và không có sự khác biệt rõ ràng về nghĩa.",
+              "Không có lỗi về null: Câu hỏi không thiếu dữ kiện, nhưng câu trả lời không đáp ứng đúng yêu cầu của câu hỏi."
+            ],
+            "evidence": [
+              "Định lý Bayes\n𝑃𝐷𝜃𝑃𝜃\n𝑃𝜃𝐷=\n𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\nliệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\ntập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\nđược tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\ntập dữliệu D\n• Cách tiếp cận Bayesian dựa trên thông sốnày."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Cần thêm thông tin về prior và likelihood.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Không thể tính toán được.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}",
+        "new_tokens": 66,
+        "input_tokens": 816,
+        "seconds": 8.216340331000083,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Cần thêm thông tin về prior và likelihood.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Không thể tính toán được.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}",
+        "new_tokens": 66,
+        "input_tokens": 816,
+        "seconds": 8.216340331000083,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Câu trả lời không chính xác: 'Cần thêm thông tin về prior và likelihood.' không phải là câu trả lời mà là yêu cầu của bài toán.\",\"Đáp án nhiễu 1 không hợp lý: 'Có thể tính toán được bằng công thức Bayes.' không đúng vì công thức Bayes yêu cầu prior và likelihood cụ thể.\",\"Đáp án nhiễu 3 không hợp lý: 'Cần dữ liệu thực nghiệm để tính toán.' không đúng vì dữ liệu thực nghiệm không phải là điều kiện bắt buộc để tính xác suất hậu nghiệm.\"],\"evidence\":[\"Định lý Bayes\\n𝑃𝐷𝜃𝑃𝜃\\n𝑃𝜃𝐷=\\n𝑃𝐷\\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\\nliệu.\\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\\ntập dữliệu D.\\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\\nđược tập dữliệu D khi biết trước biến 𝜃\\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\\ntập dữliệu D\\n• Cách tiếp cận Bayesian dựa trên thông sốnày.\"]}",
+        "new_tokens": 300,
+        "input_tokens": 454,
+        "seconds": 31.389710831000002,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Câu trả lời không chính xác: 'Cần thêm thông tin về prior và likelihood.' không phải là câu trả lời mà là yêu cầu của bài toán.",
+              "Đáp án nhiễu 1 không hợp lý: 'Có thể tính toán được bằng công thức Bayes.' không đúng vì công thức Bayes yêu cầu prior và likelihood cụ thể.",
+              "Đáp án nhiễu 3 không hợp lý: 'Cần dữ liệu thực nghiệm để tính toán.' không đúng vì dữ liệu thực nghiệm không phải là điều kiện bắt buộc để tính xác suất hậu nghiệm."
+            ],
+            "evidence": [
+              "Định lý Bayes\n𝑃𝐷𝜃𝑃𝜃\n𝑃𝜃𝐷=\n𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n• Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\nliệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\ntập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\nđược tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\ntập dữliệu D\n• Cách tiếp cận Bayesian dựa trên thông sốnày."
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Cần thêm thông tin về prior và likelihood.\",\"Có thể tính toán được bằng công thức Bayes.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}",
+        "new_tokens": 66,
+        "input_tokens": 752,
+        "seconds": 8.029020946000173,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Cần thêm thông tin về prior và likelihood.\",\"Có thể tính toán được bằng công thức Bayes.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}",
+        "new_tokens": 66,
+        "input_tokens": 752,
+        "seconds": 8.029020946000173,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

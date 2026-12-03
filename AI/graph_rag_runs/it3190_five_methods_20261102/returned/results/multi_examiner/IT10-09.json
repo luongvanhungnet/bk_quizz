@@ -1,0 +1,24 @@
+{
+  "id": "IT10-09",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-09",
+    "source_id": "KG-C02",
+    "level": "Vận dụng cao",
+    "cognitive": "L4",
+    "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+  },
+  "raw": "{\"question\":\"Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?\",\"answer\":\"Cả hai thiết kế đều có ít nhất một biến ngẫu nhiên.\",\"distractors\":[\"Chỉ có một thiết kế là PGM\",\"Cả hai thiết kế đều không có biến ẩn\",\"Cả hai thiết kế đều không có prior tham số\"],\"explanation\":\"Đúng vì theo định nghĩa, cả hai thiết kế đều là PGM, và mỗi PGM phải có ít nhất một biến ngẫu nhiên (biến ẩn hoặc biến quan sát).\"}",
+  "quiz": {
+    "question": "Trong phân tích hai thiết kế PGM, điều nào sau đây là kết luận đúng đồng thời cho cả hai thiết kế?",
+    "answer": "Cả hai thiết kế đều có ít nhất một biến ngẫu nhiên.",
+    "distractors": [
+      "Chỉ có một thiết kế là PGM",
+      "Cả hai thiết kế đều không có biến ẩn",
+      "Cả hai thiết kế đều không có prior tham số"
+    ],
+    "explanation": "Đúng vì theo định nghĩa, cả hai thiết kế đều là PGM, và mỗi PGM phải có ít nhất một biến ngẫu nhiên (biến ẩn hoặc biến quan sát)."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

@@ -1,0 +1,18 @@
+{
+  "key": "three_stage-IT10-07-final-check",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi.\nMức: Vận dụng. Vận dụng: dùng điều kiện/khái niệm cho tình huống mới.\nNguồn [KG-C01, IT3190, trang PDF 274]:\nĐịnh lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23\nMCQ:\n{\"question\": \"Trong một tình huống quan sát dữ liệu mới, nếu xác suất tiên nghiệm của biến θ là 0.4, xác suất quan sát dữ liệu D là 0.5 và xác suất quan sát D cho trước θ là 0.8, thì xác suất hậu nghiệm của θ là bao nhiêu?\", \"choices\": [\"0.5\", \"0.32\", \"0.8\", \"0.64\"], \"explanation\": \"Theo định lý Bayes, xác suất hậu nghiệm P(θ|D) được tính bằng [P(D|θ) * P(θ)] / P(D). Với P(θ) = 0.4, P(D|θ) = 0.8 và P(D) = 0.5, ta có P(θ|D) = (0.8 * 0.4) / 0.5 = 0.64. Các đáp án sai không phản ánh đúng công thức tính xác suất hậu nghiệm.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Công thức tính xác suất hậu nghiệm theo định lý Bayes là P(θ|D) = [P(D|θ) * P(θ)] / P(D). Tuy nhiên, trong giải thích, P(D) được hiểu là xác suất quan sát dữ liệu D mà không có thông tin về θ, nhưng trong thực tế, P(D) là tổng xác suất của D trên toàn bộ không gian θ, không chỉ là một giá trị cố định như 0.5. Do đó, việc lấy P(D) = 0.5 là không chính xác nếu không có thông tin về các giá trị khác của θ.\",\n    \"Đáp án '0.64' được tính theo công thức nhưng không phải là giá trị chính xác nếu P(D) không được xác định đầy đủ. Trong trường hợp này, P(D) không phải là một hằng số cố định mà phụ thuộc vào phân bố tiên nghiệm của θ và likelihood P(D|θ).\"\n  ],\n  \"suggestion\": \"Câu hỏi cần cung cấp thêm thông tin về các giá trị tiên nghiệm của các biến θ khác (nếu có) để tính P(D) chính xác. Ngoài ra, cần làm rõ rằng P(D) không phải là một giá trị cố định mà là tổng xác suất của D trên toàn bộ không gian θ.\"\n}\n```",
+  "input_tokens": 590,
+  "new_tokens": 306,
+  "hit_token_cap": false,
+  "seconds": 35.19915193800034
+}

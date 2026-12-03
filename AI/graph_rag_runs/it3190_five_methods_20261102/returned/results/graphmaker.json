@@ -1,0 +1,242 @@
+[
+  {
+    "id": "IT10-01",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-01",
+      "source_id": "KG-C01",
+      "level": "Nhận biết",
+      "cognitive": "L1",
+      "goal": "Nhận diện ý nghĩa xác suất tiên nghiệm P(theta)."
+    },
+    "raw": "{\"question\":\"Trong định lý Bayes, đại lượng P(𝜃) được gọi là gì?\",\"answer\":\"xác suất tiên nghiệm\",\"distractors\":[\"xác suất hậu nghiệm\",\"xác suất (likelihood)\",\"xác suất tổng quát\"],\"explanation\":\"Theo nguồn, P(𝜃) được gọi là xác suất tiên nghiệm của biến 𝜃.\"}",
+    "quiz": {
+      "question": "Trong định lý Bayes, đại lượng P(𝜃) được gọi là gì?",
+      "answer": "xác suất tiên nghiệm",
+      "distractors": [
+        "xác suất hậu nghiệm",
+        "xác suất (likelihood)",
+        "xác suất tổng quát"
+      ],
+      "explanation": "Theo nguồn, P(𝜃) được gọi là xác suất tiên nghiệm của biến 𝜃."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-02",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-02",
+      "source_id": "KG-C01",
+      "level": "Nhận biết",
+      "cognitive": "L1",
+      "goal": "Nhận diện ý nghĩa likelihood P(D|theta)."
+    },
+    "raw": "{\"question\":\"Trong định lý Bayes, P(D|𝜃) được gọi là gì?\",\"answer\":\"xác suất (likelihood)\",\"distractors\":[\"xác suất tiên nghiệm\",\"xác suất hậu nghiệm\",\"xác suất tổng quát\"],\"explanation\":\"Theo nguồn, P(D|𝜃) được gọi là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃.\"}",
+    "quiz": {
+      "question": "Trong định lý Bayes, P(D|𝜃) được gọi là gì?",
+      "answer": "xác suất (likelihood)",
+      "distractors": [
+        "xác suất tiên nghiệm",
+        "xác suất hậu nghiệm",
+        "xác suất tổng quát"
+      ],
+      "explanation": "Theo nguồn, P(D|𝜃) được gọi là xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-03",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-03",
+      "source_id": "KG-C02",
+      "level": "Nhận biết",
+      "cognitive": "L1",
+      "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+    },
+    "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), đại lượng nào được biểu diễn bởi một đỉnh?\",\n  \"answer\": \"một biến ngẫu nhiên\",\n  \"distractors\": [\"một cạnh\", \"một biến quan sát được\", \"một biến ẩn\"],\n  \"explanation\": \"Theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho một biến ngẫu nhiên.\"\n}",
+    "quiz": {
+      "question": "Trong mô hình đồ thị xác suất (PGM), đại lượng nào được biểu diễn bởi một đỉnh?",
+      "answer": "một biến ngẫu nhiên",
+      "distractors": [
+        "một cạnh",
+        "một biến quan sát được",
+        "một biến ẩn"
+      ],
+      "explanation": "Theo nguồn, mỗi đỉnh trong mô hình đồ thị xác suất (PGM) đại diện cho một biến ngẫu nhiên."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-04",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-04",
+      "source_id": "KG-C01",
+      "level": "Thông hiểu",
+      "cognitive": "L2",
+      "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+    },
+    "raw": "{\"question\":\"Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến trước khi quan sát dữ liệu?\",\"answer\":\"P(𝜃)\",\"distractors\":[\"P(D|𝜃)\",\"P(D)\",\"P(𝜃|D)\"],\"explanation\":\"P(𝜃) là xác suất tiên nghiệm của biến 𝜃, tức là xác suất của biến trước khi quan sát dữ liệu.\"}",
+    "quiz": {
+      "question": "Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến trước khi quan sát dữ liệu?",
+      "answer": "P(𝜃)",
+      "distractors": [
+        "P(D|𝜃)",
+        "P(D)",
+        "P(𝜃|D)"
+      ],
+      "explanation": "P(𝜃) là xác suất tiên nghiệm của biến 𝜃, tức là xác suất của biến trước khi quan sát dữ liệu."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-05",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-05",
+      "source_id": "KG-C02",
+      "level": "Thông hiểu",
+      "cognitive": "L2",
+      "goal": "Phân biệt ý nghĩa cạnh có hướng và cạnh vô hướng; không suy diễn quan hệ nhân quả."
+    },
+    "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), cạnh đại diện cho điều gì?\",\n  \"answer\": \"Mối quan hệ phụ thuộc có điều kiện giữa hai biến\",\n  \"distractors\": [\n    \"Biến quan sát được được biểu diễn bằng màu xám\",\n    \"Biến ẩn được biểu diễn bằng màu trắng\",\n    \"Mỗi đỉnh đại diện cho một biến ngẫu nhiên\"\n  ],\n  \"explanation\": \"Theo nguồn, mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không phải các đặc điểm về màu sắc của biến hoặc vai trò của đỉnh.\"\n}",
+    "quiz": {
+      "question": "Trong mô hình đồ thị xác suất (PGM), cạnh đại diện cho điều gì?",
+      "answer": "Mối quan hệ phụ thuộc có điều kiện giữa hai biến",
+      "distractors": [
+        "Biến quan sát được được biểu diễn bằng màu xám",
+        "Biến ẩn được biểu diễn bằng màu trắng",
+        "Mỗi đỉnh đại diện cho một biến ngẫu nhiên"
+      ],
+      "explanation": "Theo nguồn, mỗi cạnh trong mô hình đồ thị xác suất đại diện cho mối quan hệ phụ thuộc có điều kiện giữa hai biến, không phải các đặc điểm về màu sắc của biến hoặc vai trò của đỉnh."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-06",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-06",
+      "source_id": "KG-C02",
+      "level": "Thông hiểu",
+      "cognitive": "L2",
+      "goal": "Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn."
+    },
+    "raw": "{\n  \"question\": \"Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes?\",\n  \"answer\": \"Một PGM có xác suất tiên nghiệm trên các tham số mô hình.\",\n  \"distractors\": [\n    \"Một PGM có ít nhất 1 biến ẩn.\",\n    \"Một PGM có các cạnh không có chiều.\",\n    \"Một PGM có các biến được biểu diễn bằng màu xám.\"\n  ],\n  \"explanation\": \"Đáp án đúng là 'Một PGM có xác suất tiên nghiệm trên các tham số mô hình.' vì theo nguồn, mô hình Bayes được định nghĩa như vậy. Các đáp án khác không phản ánh chính xác đặc điểm của mô hình Bayes theo thông tin trong nguồn.\"\n}",
+    "quiz": {
+      "question": "Theo nguồn, điều nào sau đây là đặc điểm của mô hình Bayes?",
+      "answer": "Một PGM có xác suất tiên nghiệm trên các tham số mô hình.",
+      "distractors": [
+        "Một PGM có ít nhất 1 biến ẩn.",
+        "Một PGM có các cạnh không có chiều.",
+        "Một PGM có các biến được biểu diễn bằng màu xám."
+      ],
+      "explanation": "Đáp án đúng là 'Một PGM có xác suất tiên nghiệm trên các tham số mô hình.' vì theo nguồn, mô hình Bayes được định nghĩa như vậy. Các đáp án khác không phản ánh chính xác đặc điểm của mô hình Bayes theo thông tin trong nguồn."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-07",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-07",
+      "source_id": "KG-C01",
+      "level": "Vận dụng",
+      "cognitive": "L3",
+      "goal": "Áp dụng phân biệt prior, likelihood, posterior vào một tình huống quan sát dữ liệu mới; cung cấp đủ tình huống trong câu hỏi."
+    },
+    "raw": "{\"question\":\"Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến 𝜃 sau khi quan sát được tập dữ liệu D?\",\"answer\":\"P(𝜃|D)\",\"distractors\":[\"P(𝜃)\",\"P(D|𝜃)\",\"P(D)\"],\"explanation\":\"P(𝜃|D) là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D, theo định nghĩa trong định lý Bayes.\"}",
+    "quiz": {
+      "question": "Trong định lý Bayes, đại lượng nào biểu thị xác suất của biến 𝜃 sau khi quan sát được tập dữ liệu D?",
+      "answer": "P(𝜃|D)",
+      "distractors": [
+        "P(𝜃)",
+        "P(D|𝜃)",
+        "P(D)"
+      ],
+      "explanation": "P(𝜃|D) là xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D, theo định nghĩa trong định lý Bayes."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-08",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-08",
+      "source_id": "KG-C02",
+      "level": "Vận dụng",
+      "cognitive": "L3",
+      "goal": "Cho một tình huống PGM với một số đỉnh quan sát được và một đỉnh chưa quan sát được, áp dụng điều kiện nhận diện mô hình biến ẩn."
+    },
+    "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), màu sắc nào được dùng để biểu diễn biến ẩn?\",\n  \"answer\": \"Màu trắng\",\n  \"distractors\": [\"Màu xanh\", \"Màu đỏ\", \"Màu vàng\"],\n  \"explanation\": \"Theo nguồn, màu trắng được dùng để biểu diễn biến ẩn trong mô hình đồ thị xác suất.\"\n}",
+    "quiz": {
+      "question": "Trong mô hình đồ thị xác suất (PGM), màu sắc nào được dùng để biểu diễn biến ẩn?",
+      "answer": "Màu trắng",
+      "distractors": [
+        "Màu xanh",
+        "Màu đỏ",
+        "Màu vàng"
+      ],
+      "explanation": "Theo nguồn, màu trắng được dùng để biểu diễn biến ẩn trong mô hình đồ thị xác suất."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-09",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-09",
+      "source_id": "KG-C02",
+      "level": "Vận dụng cao",
+      "cognitive": "L4",
+      "goal": "Phân tích hai thiết kế PGM: một có biến ẩn nhưng không có prior tham số, một có prior tham số nhưng tất cả biến được quan sát. Chọn kết luận đúng đồng thời cho cả hai; không suy diễn rằng hai nhóm loại trừ nhau nói chung."
+    },
+    "raw": "{\n  \"question\": \"Trong mô hình đồ thị xác suất (PGM), yếu tố nào được sử dụng để phân biệt giữa biến quan sát được và biến ẩn?\",\n  \"answer\": \"Màu sắc biểu diễn\",\n  \"distractors\": [\n    \"Loại cạnh trong mô hình\",\n    \"Độ phức tạp của mô hình\",\n    \"Số lượng tham số trong mô hình\"\n  ],\n  \"explanation\": \"Theo nguồn, màu xám biểu diễn biến quan sát được và màu trắng biểu diễn biến ẩn, do đó yếu tố phân biệt là màu sắc biểu diễn.\"\n}",
+    "quiz": {
+      "question": "Trong mô hình đồ thị xác suất (PGM), yếu tố nào được sử dụng để phân biệt giữa biến quan sát được và biến ẩn?",
+      "answer": "Màu sắc biểu diễn",
+      "distractors": [
+        "Loại cạnh trong mô hình",
+        "Độ phức tạp của mô hình",
+        "Số lượng tham số trong mô hình"
+      ],
+      "explanation": "Theo nguồn, màu xám biểu diễn biến quan sát được và màu trắng biểu diễn biến ẩn, do đó yếu tố phân biệt là màu sắc biểu diễn."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  },
+  {
+    "id": "IT10-10",
+    "method": "graphmaker",
+    "task": {
+      "id": "IT10-10",
+      "source_id": "KG-C02",
+      "level": "Vận dụng cao",
+      "cognitive": "L5",
+      "goal": "Đánh giá đề xuất sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes. Các lựa chọn là phương án sửa khác nhau; cần xét đủ hai điều kiện trong nguồn."
+    },
+    "raw": "{\n  \"question\": \"Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án nào là phù hợp nhất?\",\n  \"answer\": \"Thêm prior tham số và giữ lại biến ẩn\",\n  \"distractors\": [\n    \"Chuyển PGM thành mô hình vô hướng và thêm prior tham số\",\n    \"Loại bỏ biến ẩn và thêm prior tham số\",\n    \"Giữ nguyên PGM có hướng và không thêm prior tham số\"\n  ],\n  \"explanation\": \"Đáp án đúng là 'Thêm prior tham số và giữ lại biến ẩn' vì mô hình Bayes yêu cầu có prior tham số, trong khi mô hình biến ẩn cần giữ lại biến ẩn. Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện.\"\n}",
+    "quiz": {
+      "question": "Để sửa một PGM có hướng, tất cả biến quan sát được và chưa có prior tham số, để đồng thời đáp ứng mô hình biến ẩn và mô hình Bayes, phương án nào là phù hợp nhất?",
+      "answer": "Thêm prior tham số và giữ lại biến ẩn",
+      "distractors": [
+        "Chuyển PGM thành mô hình vô hướng và thêm prior tham số",
+        "Loại bỏ biến ẩn và thêm prior tham số",
+        "Giữ nguyên PGM có hướng và không thêm prior tham số"
+      ],
+      "explanation": "Đáp án đúng là 'Thêm prior tham số và giữ lại biến ẩn' vì mô hình Bayes yêu cầu có prior tham số, trong khi mô hình biến ẩn cần giữ lại biến ẩn. Các đáp án sai không đáp ứng đầy đủ cả hai điều kiện."
+    },
+    "structural_valid": true,
+    "schema_retry": false
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "total": 8,
+  "exact": 8,
+  "fresh_base_reloaded": true,
+  "heldout": false,
+  "adapter_sha256": "741cd2acf6e306508f0c6f1934bdef366585b4e53ff06197449381329b7e590d",
+  "evidence": "Observed Colab terminal summary before prior VM replacement; original smoke training evidence ZIP is retained locally",
+  "raw_reload_report_downloaded": false
+}

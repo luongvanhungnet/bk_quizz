@@ -1,0 +1,49 @@
+{
+  "id": "AB-11",
+  "chunk_id": "KG-C03",
+  "batch_seconds": 85.42431002099988,
+  "arm_order": [
+    "text",
+    "graph_reviewed",
+    "graph_auto",
+    "text_graph_auto"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Theo bạn, từ 'know' có thể được hiểu như thế nào?\" \n,\"answer\":\"Có thể hiểu như một động từ\"\n,\"distractors\":[\"Có thể hiểu như một danh từ\", \"Có thể hiểu như một trạng từ\", \"Có thể hiểu như một tính từ\"]}",
+      "input_tokens": 270,
+      "new_tokens": 67,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "dcabd6073d2adb4ce89a63e6bea6e12f5f63dd296251df7b970d7074fab102a7",
+      "context_sha256": "0a24f00fc86242f035e64660d244597f85ae6deb0b51e2a49c65faf1cf352de3"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Một từ có thể có nhiều ý nghĩa, nhưng trong trường hợp nào dưới đây, từ \"  \n\n\n\n\n\n\n\n  ,\n\n\n\n  \n\n\n\n\n\n\"answer\":\"  1.  2.  3.  4.  5.  6.  7.  8.  9.  10.  11.  12.  13.  14.  15.  16.  17.  18.  19.  20.  21.  22.  23.  24.  25.  26.  27.  28.  29.  30.  31.  32.  33.  34.  35.  36.  37.  38.  39.  40.  41.  42.  43.  44.  45.  46.  47.  48.  49.  50.  51.  52.  53.  54.  55.  56.  57.  58.  59.  60.  61.  62. \"\n\n  \n\n\n\n\n\n\n\n,  \n\n\n\n\n\n\n\n\n \"distractors\":[\"  1.  2.  3.  4.  5.  6.  7.  8.",
+      "input_tokens": 156,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 38 column 17 (char 464)",
+      "prompt_sha256": "0a481e5c4fac7ba25047dd51300c087808abf3722b71e76fe3400c7e2e33da94",
+      "context_sha256": "263307702064123b8b7bf4054a5b556bd096cef943ea995afcd8168b061157f2"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo bạn, từ 'từ' có thể được dùng để chỉ gì?\",\"answer\":\"Một từ trong ngôn ngữ Việt Nam là một phần tử đơn giản nhất của ngôn ngữ, có thể là một chữ cái hoặc một nhóm chữ.\" ,\"distractors\":[\"Một từ trong ngôn ngữ Việt Nam là một phần tử đơn giản nhất của ngôn ngữ, có thể là một chữ cái hoặc một nhóm chữ. (Sai)\",\"Một từ trong ngôn ngữ Việt Nam là một phần tử đơn giản nhất của ngôn ngữ, có thể là một chữ cái hoặc một nhóm chữ. (Sai)\",\"Một từ trong ngôn ngữ Việt Nam là một phần tử đơn giản nhất của ngôn ngữ, có thể là một chữ cái hoặc một nhóm chữ. (Sai)\"]}",
+      "input_tokens": 216,
+      "new_tokens": 164,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': \"Theo bạn,...t nhóm chữ. (Sai)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "375db31715bb29bb8952b57f2834058e2fd0c8f96a2933f14e3394d7ab84d700",
+      "context_sha256": "801e55b89d15d0ea394db66d7d04ee5b9a70b9cf8d75029ec252873c7755509d"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo bạn, từ 'một' có thể được hiểu như thế nào?\" , \"answer\":\"Một\", \"distractors\":[\"Bốn\", \"Ba\", \"Năm\"]}",
+      "input_tokens": 367,
+      "new_tokens": 43,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "0b2b2164d4043d9517aee93707b8944ef74e9cef9270a49b87d4a08a2a366bb0",
+      "context_sha256": "020713588014bda98077a6f48997f39bc14b80716510038904f51ffe652fa11a"
+    }
+  }
+}

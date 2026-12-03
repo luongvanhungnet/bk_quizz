@@ -1,0 +1,49 @@
+{
+  "id": "AB-05",
+  "chunk_id": "KG-C02",
+  "batch_seconds": 25.649984259999997,
+  "arm_order": [
+    "text_graph_auto",
+    "graph_auto",
+    "text",
+    "graph_reviewed"
+  ],
+  "outputs": {
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, màu trắng biểu diễn gì?\",\"answer\":\"Biến ẩn\",\"distractors\":[\"Biến quan sát được\",\"Biến ẩn\",\"Biến quan sát được\"]}",
+      "input_tokens": 440,
+      "new_tokens": 52,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo mô h...n quan sát được']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "c8d0dfa1e72fdbfacc6c5fb3382481e9771fc404f665d395b83dd529a04c29a0",
+      "context_sha256": "d4ee7dd7f63bc00dc278f9599cb5b41ba90a13c5921d9ad6279c4d3ff480aaab"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, mỗi đỉnh trong mô hình đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một biến quan sát được\",\"một biến ẩn\",\"một biến ngẫu nhiên\"]}",
+      "input_tokens": 265,
+      "new_tokens": 60,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo mô h... biến ngẫu nhiên']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "d1771f5d48c17d294653f60c1e5cc0456276190987667251ba8c7610e0db1e6f",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, ý nghĩa của một đỉnh là gì?\",\"answer\":\"Một đỉnh đại diện cho một biến ngẫu nhiên.\",\"distractors\":[\"Một đỉnh đại diện cho một biến ngẫu nhiên hoặc một biến quan sát được.\",\"Một đỉnh đại diện cho một biến ngẫu nhiên hoặc một biến ẩn.\",\"Một đỉnh đại diện cho một biến ngẫu nhiên hoặc một biến quan sát được.\"]}",
+      "input_tokens": 285,
+      "new_tokens": 101,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo mô h...n quan sát được.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "4c85d72ab5ccb6d40a9d9d7bd6533720c3fd88c1ad4af8dab08c41d6e00139d4",
+      "context_sha256": "6545dbaaaee29dc0dd6ddd818de1f1f65bef29227ff2449909730789ef66b17d"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Theo mô hình đồ thị xác suất PGM, mỗi đỉnh trong mô hình đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một biến quan sát được\",\"một biến ẩn\",\"một biến ngẫu nhiên\"]}",
+      "input_tokens": 265,
+      "new_tokens": 60,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo mô h... biến ngẫu nhiên']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "d1771f5d48c17d294653f60c1e5cc0456276190987667251ba8c7610e0db1e6f",
+      "context_sha256": "e0b272ca6ed0f6b250f2936379e5f4f92c27b32ae57525581362c9db7f3ef7a0"
+    }
+  }
+}

@@ -695,6 +695,7 @@ export const bkquizApi = {
     visibility: Visibility;
   }) => apiClient.request<Quiz>("/quizzes", { method: "POST", ...json(body) }),
   generateQuiz: (body: {
+    modelId?: string;
     topicId: string;
     sourceIds: string[];
     title: string;
@@ -718,6 +719,7 @@ export const bkquizApi = {
   appendQuizGeneration: (
     quizId: string,
     body: {
+      modelId?: string;
       sourceIds: string[];
       cognitiveMode: CognitiveMode;
       questionCounts: {

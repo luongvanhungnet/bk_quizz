@@ -1,0 +1,212 @@
+[
+  {
+    "id": "R200-187",
+    "raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Trước khi thực hiện thí nghiệm\", \"Khi đang quan sát dữ liệu\", \"Sau khi thu thập dữ liệu\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\", \"answer\": \"Trước khi quan sát dữ liệu.\", \"distractors\": [\"Trước khi thực hiện thí nghiệm\", \"Khi đang quan sát dữ liệu\", \"Sau khi thu thập dữ liệu\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-188",
+    "raw": "{\"question\": \"Likelihood P(D|theta) biểu diễn khả năng nào?\", \"answer\": \"Quan sát dữ liệu D khi biết theta.\", \"distractors\": [\"Khả năng xác định theta khi biết D\", \"Khả năng theta xảy ra trước khi quan sát D\", \"Khả năng tiên nghiệm của D trước khi biết theta\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Likelihood P(D|theta) biểu diễn khả năng nào?\", \"answer\": \"Quan sát dữ liệu D khi biết theta.\", \"distractors\": [\"Khả năng xác định theta khi biết D\", \"Khả năng theta xảy ra trước khi quan sát D\", \"Khả năng tiên nghiệm của D trước khi biết theta\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-189",
+    "raw": "{\"question\": \"Xác suất hậu nghiệm của theta xét thông tin nào?\", \"answer\": \"Dữ liệu D đã được quan sát.\", \"distractors\": [\"Xác suất tiên nghiệm của theta\", \"Thông tin về biến theta trước khi quan sát dữ liệu\", \"Thông tin về xác suất quan sát dữ liệu D\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Xác suất hậu nghiệm của theta xét thông tin nào?\", \"answer\": \"Dữ liệu D đã được quan sát.\", \"distractors\": [\"Xác suất tiên nghiệm của theta\", \"Thông tin về biến theta trước khi quan sát dữ liệu\", \"Thông tin về xác suất quan sát dữ liệu D\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-190",
+    "raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong mô hình đồ thị\", \"Một xác suất tiên nghiệm trên các tham số mô hình\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\", \"answer\": \"Một biến ngẫu nhiên.\", \"distractors\": [\"Một mối quan hệ phụ thuộc có điều kiện giữa hai biến\", \"Một cạnh trong mô hình đồ thị\", \"Một xác suất tiên nghiệm trên các tham số mô hình\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-191",
+    "raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến có điều kiện\", \"Biến tiên nghiệm\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\", \"answer\": \"Biến ẩn.\", \"distractors\": [\"Biến quan sát được\", \"Biến có điều kiện\", \"Biến tiên nghiệm\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-192",
+    "raw": "{\"question\": \"Mô hình LDA được slide gắn với đối tượng nào?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình Markov ẩn (HMM)\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Mô hình LDA được slide gắn với đối tượng nào?\", \"answer\": \"Các chủ đề ẩn trong dữ liệu văn bản.\", \"distractors\": [\"Mô hình hỗn hợp Gaussian (GMM)\", \"Mô hình chuỗi thời gian, dữ liệu theo thời gian hoặc có bản chất tuần tự\", \"Mô hình Markov ẩn (HMM)\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-193",
+    "raw": "{\"question\": \"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\", \"answer\": \"Khả năng xảy ra của dữ liệu.\", \"distractors\": [\"Khả năng xảy ra của giả thuyết\", \"Tần suất xuất hiện của dữ liệu\", \"Độ chính xác của mô hình\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\", \"answer\": \"Khả năng xảy ra của dữ liệu.\", \"distractors\": [\"Khả năng xảy ra của giả thuyết\", \"Tần suất xuất hiện của dữ liệu\", \"Độ chính xác của mô hình\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-194",
+    "raw": "{\"question\": \"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\", \"answer\": \"Ước lượng điểm.\", \"distractors\": [\"Phân phối tiên nghiệm đầy đủ\", \"Phân phối dữ liệu đầy đủ\", \"Phân phối đều\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\", \"answer\": \"Ước lượng điểm.\", \"distractors\": [\"Phân phối tiên nghiệm đầy đủ\", \"Phân phối dữ liệu đầy đủ\", \"Phân phối đều\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-195",
+    "raw": "null",
+    "attempts": [
+      {
+        "raw": "null"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-196",
+    "raw": "null",
+    "attempts": [
+      {
+        "raw": "null"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-197",
+    "raw": "{\"question\": \"Độ dài vector one-hot của từ bằng đại lượng nào?\", \"answer\": \"Số từ trong từ điển.\", \"distractors\": [\"Số từ trong câu\", \"Số từ trong đoạn văn\", \"Số từ trong từ điển\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Độ dài vector one-hot của từ bằng đại lượng nào?\", \"answer\": \"Số từ trong từ điển.\", \"distractors\": [\"Số từ trong câu\", \"Số từ trong đoạn văn\", \"Số từ trong từ điển\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-198",
+    "raw": "{\"question\": \"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\", \"answer\": \"0.\", \"distractors\": [\"0.5\", \"1\", \"Không xác định\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\", \"answer\": \"0.\", \"distractors\": [\"0.5\", \"1\", \"Không xác định\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-199",
+    "raw": "{\"question\": \"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\", \"answer\": \"Các từ thường xuất hiện gần nó.\", \"distractors\": [\"Các từ thường xuất hiện xa nó.\", \"Các từ có cùng phần từ gốc.\", \"Các từ có cùng loại từ.\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\", \"answer\": \"Các từ thường xuất hiện gần nó.\", \"distractors\": [\"Các từ thường xuất hiện xa nó.\", \"Các từ có cùng phần từ gốc.\", \"Các từ có cùng loại từ.\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-200",
+    "raw": "{\"question\": \"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\", \"answer\": \"Các từ bên cạnh trong một cửa sổ có kích thước cố định.\", \"distractors\": [\"Từ xuất hiện trước nó trong văn bản\", \"Từ xuất hiện sau nó trong văn bản\", \"Từ xuất hiện trong cùng một câu\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\", \"answer\": \"Các từ bên cạnh trong một cửa sổ có kích thước cố định.\", \"distractors\": [\"Từ xuất hiện trước nó trong văn bản\", \"Từ xuất hiện sau nó trong văn bản\", \"Từ xuất hiện trong cùng một câu\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-201",
+    "raw": "{\"question\": \"Word vector còn được gọi bằng tên nào?\", \"answer\": \"Word embedding.\", \"distractors\": [\"Word representations\", \"Word embeddings\", \"Word features\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Word vector còn được gọi bằng tên nào?\", \"answer\": \"Word embedding.\", \"distractors\": [\"Word representations\", \"Word embeddings\", \"Word features\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-202",
+    "raw": "{\"question\": \"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\", \"answer\": \"Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.\", \"distractors\": [\"Tần số xuất hiện của từ trong văn bản\", \"Độ dài của vector biểu diễn từ\", \"Tương đồng ngữ nghĩa giữa các từ\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\", \"answer\": \"Xác suất xuất hiện từ ngữ cảnh khi có từ trung tâm hoặc ngược lại.\", \"distractors\": [\"Tần số xuất hiện của từ trong văn bản\", \"Độ dài của vector biểu diễn từ\", \"Tương đồng ngữ nghĩa giữa các từ\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-203",
+    "raw": "{\"question\": \"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\", \"answer\": \"Hai.\", \"distractors\": [\"Một.\", \"Ba.\", \"Không có vector.\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\": \"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\", \"answer\": \"Hai.\", \"distractors\": [\"Một.\", \"Ba.\", \"Không có vector.\"]}"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-204",
+    "raw": "null",
+    "attempts": [
+      {
+        "raw": "null"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-205",
+    "raw": "null",
+    "attempts": [
+      {
+        "raw": "null"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-206",
+    "raw": "null",
+    "attempts": [
+      {
+        "raw": "null"
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-207",
+    "raw": "null",
+    "attempts": [
+      {
+        "raw": "null"
+      }
+    ],
+    "guided": false
+  }
+]

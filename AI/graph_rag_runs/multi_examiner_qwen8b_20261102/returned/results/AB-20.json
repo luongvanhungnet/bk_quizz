@@ -1,0 +1,288 @@
+{
+  "id": "AB-20",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}",
+      "input_tokens": 1826,
+      "new_tokens": 41,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.036114400000088,
+      "prompt_sha256": "0de62b83dcce23ff81e42a76c7fc5117149afe7f73616fff295bbc02c815af53"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"RA\",\"SL\"]}",
+      "input_tokens": 313,
+      "new_tokens": 39,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 4.359023376000096,
+      "prompt_sha256": "14c5ac9fafe0557a6d988535784ad14fe45ef6b250c86117f26edad8ec8ac54e"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"địa chỉ RAM\",\"dạng số\",\"bản hoạt động\",\"trang\"],\"operation\":\"đọc hiểu và xác định thông tin cụ thể\"}",
+      "input_tokens": 150,
+      "new_tokens": 34,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.681635384999936,
+      "prompt_sha256": "967f7ea9d7b3f84577b0e36eefd3e640df7f717c10ade734ad9bb82566e4691c"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C05-R02\",\"KG-C05-R04\",\"KG-C05-R03\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1779,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.306826478999938,
+      "prompt_sha256": "07eaeff101834da51187f4a49e8cafdf39f1c12063685b2c9e3d59d08dce608c"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới được gọi là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}",
+      "input_tokens": 1937,
+      "new_tokens": 43,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 7.525131025000064,
+      "prompt_sha256": "1df107b0e9308d63536bfcfa0abf6000c84fbf0d8ad884246db6485ddd56288e"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là B (DL) vì DL là viết tắt của 'Dynamic Link' - địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. Các lựa chọn khác không liên quan trực tiếp đến định nghĩa này.\"}",
+      "input_tokens": 579,
+      "new_tokens": 83,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 9.272059202000037,
+      "prompt_sha256": "ba5760f27a5c662e0f7a394db4dbb3f83df60e9673ae9b94b0d26ec551b2f834"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.744098295942202
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.744098295942202
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.342242323731517
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.30864891274837464
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "0a90a7b198457ac7c03003888cf0cfc3d8b47326cd58325ffd57e5389942bc09"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6389922767544901
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6389922767544901
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.37189641299524817
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.22378977279607817
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "địa chỉ RAM dạng số bản hoạt động trang activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "d77383aed53807228072a097dbf51627d9b4a61947335eb3b1587fc449d75037"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"RA\",\"SL\"]}",
+    "enriched_one_shot": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}",
+    "multi_candidate": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới được gọi là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}",
+    "multi_accepted": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới được gọi là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}"
+  },
+  "candidate_accepted": true,
+  "initial_raw": "{\"question\":\"Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới được gọi là gì?\",\"answer\":\"DL\",\"distractors\":[\"RV\",\"SL\",\"RA\"]}",
+  "final_review_raw": "{\"verdict\":\"PASS\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Đáp án đúng là B (DL) vì DL là viết tắt của 'Dynamic Link' - địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. Các lựa chọn khác không liên quan trực tiếp đến định nghĩa này.\"}",
+  "model_calls": 6
+}

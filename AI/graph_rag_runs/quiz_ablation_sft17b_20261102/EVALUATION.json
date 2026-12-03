@@ -1,0 +1,157 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+  "metrics": {
+    "text": {
+      "source_answerable": 18,
+      "source_insufficient": 6,
+      "json_syntax_valid": 21,
+      "codec_valid": 8,
+      "emitted_mcq": 8,
+      "quality_mcq": 1,
+      "core_correct": 2,
+      "correct_llm_null": 0,
+      "nonemission_on_answerable": 13,
+      "token_cap_hits": 3,
+      "generated_tokens": 3181,
+      "input_tokens": 6601
+    },
+    "graph_auto": {
+      "source_answerable": 18,
+      "source_insufficient": 6,
+      "json_syntax_valid": 18,
+      "codec_valid": 7,
+      "emitted_mcq": 7,
+      "quality_mcq": 1,
+      "core_correct": 3,
+      "correct_llm_null": 0,
+      "nonemission_on_answerable": 13,
+      "token_cap_hits": 6,
+      "generated_tokens": 4267,
+      "input_tokens": 5937
+    },
+    "graph_reviewed": {
+      "source_answerable": 18,
+      "source_insufficient": 6,
+      "json_syntax_valid": 17,
+      "codec_valid": 7,
+      "emitted_mcq": 7,
+      "quality_mcq": 1,
+      "core_correct": 3,
+      "correct_llm_null": 0,
+      "nonemission_on_answerable": 12,
+      "token_cap_hits": 7,
+      "generated_tokens": 4856,
+      "input_tokens": 5417
+    },
+    "text_graph_auto": {
+      "source_answerable": 18,
+      "source_insufficient": 6,
+      "json_syntax_valid": 22,
+      "codec_valid": 10,
+      "emitted_mcq": 10,
+      "quality_mcq": 3,
+      "core_correct": 5,
+      "correct_llm_null": 0,
+      "nonemission_on_answerable": 9,
+      "token_cap_hits": 2,
+      "generated_tokens": 2955,
+      "input_tokens": 9833
+    }
+  },
+  "comparisons": {
+    "graph_auto": {
+      "wins": [
+        "AB-21"
+      ],
+      "losses": [
+        "AB-18"
+      ],
+      "net": 0,
+      "difference_percentage_points": 0.0,
+      "paired_mcnemar_p": 1.0,
+      "page_cluster_differences": {
+        "KG-C01": 0,
+        "KG-C02": 0,
+        "KG-C03": 0,
+        "KG-C04": 0,
+        "KG-C05": -1,
+        "KG-C06": 1
+      },
+      "cluster_signflip_p": 1.0,
+      "document_cluster_differences": {
+        "IT3190": 0,
+        "IT3323": 0,
+        "IT4653": 0
+      },
+      "document_sensitivity_p": 1.0,
+      "primary": false
+    },
+    "graph_reviewed": {
+      "wins": [
+        "AB-21"
+      ],
+      "losses": [
+        "AB-18"
+      ],
+      "net": 0,
+      "difference_percentage_points": 0.0,
+      "paired_mcnemar_p": 1.0,
+      "page_cluster_differences": {
+        "KG-C01": 0,
+        "KG-C02": 0,
+        "KG-C03": 0,
+        "KG-C04": 0,
+        "KG-C05": -1,
+        "KG-C06": 1
+      },
+      "cluster_signflip_p": 1.0,
+      "document_cluster_differences": {
+        "IT3190": 0,
+        "IT3323": 0,
+        "IT4653": 0
+      },
+      "document_sensitivity_p": 1.0,
+      "primary": true
+    },
+    "text_graph_auto": {
+      "wins": [
+        "AB-01",
+        "AB-21"
+      ],
+      "losses": [],
+      "net": 2,
+      "difference_percentage_points": 11.11111111111111,
+      "paired_mcnemar_p": 0.5,
+      "page_cluster_differences": {
+        "KG-C01": 1,
+        "KG-C02": 0,
+        "KG-C03": 0,
+        "KG-C04": 0,
+        "KG-C05": 0,
+        "KG-C06": 1
+      },
+      "cluster_signflip_p": 0.5,
+      "document_cluster_differences": {
+        "IT3190": 1,
+        "IT3323": 1,
+        "IT4653": 0
+      },
+      "document_sensitivity_p": 0.5,
+      "primary": false
+    }
+  },
+  "primary_pilot_improvement_supported": false,
+  "total_batch_generate_seconds": 1581.5505412069995,
+  "reviewer": "Codex source review; condition names and model key hidden in packet; not independent expert or guaranteed blinded",
+  "limitations": [
+    "six reused/previously inspected pages, not unseen-document test",
+    "goals authored after graph inspection but frozen before generation; not independent preregistration",
+    "graph_reviewed includes Codex curation; graph_auto has quote-match filter only",
+    "graph-only can omit facts: non-emission is end-to-end coverage loss, not necessarily bad model refusal",
+    "MCQ content and missing-data handling only; generated explanations/citations not assessed",
+    "six page clusters are small and correlated; no broad superiority claim"
+  ],
+  "full_system_improvement_proven": false,
+  "serving_changed": false
+}

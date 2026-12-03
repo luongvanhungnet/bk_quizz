@@ -1,0 +1,23 @@
+{
+  "round-0": {
+    "semantic_pass": 16,
+    "correct_quizzes": 16,
+    "core_correct_quizzes": 18,
+    "correct_refusals": 0,
+    "total": 30
+  },
+  "round-1": {
+    "semantic_pass": 16,
+    "correct_quizzes": 16,
+    "core_correct_quizzes": 18,
+    "correct_refusals": 0,
+    "total": 30
+  },
+  "round-2": {
+    "semantic_pass": 16,
+    "correct_quizzes": 16,
+    "core_correct_quizzes": 18,
+    "correct_refusals": 0,
+    "total": 30
+  }
+}

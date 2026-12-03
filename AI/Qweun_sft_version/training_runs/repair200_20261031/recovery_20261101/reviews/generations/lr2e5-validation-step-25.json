@@ -1,0 +1,302 @@
+[
+  {
+    "id": "R200-167",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Không gian kết quả S của một phép thử là tập nào?\",\"answer\":\"Tập hợp tất cả các kết quả có thể có của một phép thử\",\"distractors\":[\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Không gian...a một phép thử']}, input_type=dict]\n    ",
+        "new_tokens": 83,
+        "seconds": 6.398818569000014,
+        "batch_seconds": 25.595274276000055,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Không gian kết quả S của một phép thử là tập nào?\",\"answer\":\"Tập hợp tất cả các kết quả có thể có của một phép thử\",\"distractors\":[\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\",\"Tập hợp các kết quả có thể có của một phép thử\"]}"
+  },
+  {
+    "id": "R200-168",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo định nghĩa trên slide, một sự kiện E là gì so với S?\",\"answer\":\"Một tập con của không gian kết quả S\",\"distractors\":[\"Một tập con của không gian kết quả S\",\"Một tập con của không gian kết quả S\",\"Một tập con của không gian kết quả S\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo địn...ng gian kết quả S']}, input_type=dict]\n    ",
+        "new_tokens": 76,
+        "seconds": 6.398818569000014,
+        "batch_seconds": 25.595274276000055,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Theo định nghĩa trên slide, một sự kiện E là gì so với S?\",\"answer\":\"Một tập con của không gian kết quả S\",\"distractors\":[\"Một tập con của không gian kết quả S\",\"Một tập con của không gian kết quả S\",\"Một tập con của không gian kết quả S\"]}"
+  },
+  {
+    "id": "R200-169",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?\",\"answer\":\"Đúng hoặc Sai\",\"distractors\":[\"Sai hoặc Đúng\",\"Đúng hoặc Đúng\",\"Sai hoặc Sai\"]}",
+        "error": null,
+        "new_tokens": 47,
+        "seconds": 6.398818569000014,
+        "batch_seconds": 25.595274276000055,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Biến ngẫu nhiên boolean có thể nhận cặp giá trị nào?\",\"answer\":\"Đúng hoặc Sai\",\"distractors\":[\"Sai hoặc Đúng\",\"Đúng hoặc Đúng\",\"Sai hoặc Sai\"]}"
+  },
+  {
+    "id": "R200-170",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?\",\"answer\":\"0 ≤ 𝑃(𝐴) ≤ 1\",\"distractors\":[\"-1 ≤ 𝑃(𝐴) ≤ 1\",\"-1 ≤ 𝑃(𝐴) ≤ 2\",\"0 ≤ 𝑃(𝐴) ≤ 2\"]}",
+        "error": null,
+        "new_tokens": 79,
+        "seconds": 6.398818569000014,
+        "batch_seconds": 25.595274276000055,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Theo tiên đề trong slide, xác suất của một sự kiện nằm trong khoảng nào?\",\"answer\":\"0 ≤ 𝑃(𝐴) ≤ 1\",\"distractors\":[\"-1 ≤ 𝑃(𝐴) ≤ 1\",\"-1 ≤ 𝑃(𝐴) ≤ 2\",\"0 ≤ 𝑃(𝐴) ≤ 2\"]}"
+  },
+  {
+    "id": "R200-171",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Xác suất đồng thời P(A,B) nói về khả năng nào?\",\"answer\":\"Khả năng xảy ra của A và B cùng lúc\",\"distractors\":[\"Khả năng xảy ra của A và B cùng lúc\",\"Khả năng xảy ra của A và B cùng lúc\",\"Khả năng xảy ra của A và B cùng lúc\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Câu hỏi ...a A và B cùng lúc']}, input_type=dict]\n    ",
+        "new_tokens": 81,
+        "seconds": 17.335200510249933,
+        "batch_seconds": 69.34080204099973,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Xác suất đồng thời P(A,B) nói về khả năng nào?\",\"answer\":\"Khả năng xảy ra của A và B cùng lúc\",\"distractors\":[\"Khả năng xảy ra của A và B cùng lúc\",\"Khả năng xảy ra của A và B cùng lúc\",\"Khả năng xảy ra của A và B cùng lúc\"]}"
+  },
+  {
+    "id": "R200-172",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Hai sự kiện A và B được gọi là độc lập thống kê nếu...?\",\"answer\":\"xác suất A xảy ra không thay đổi bởi sự kiện B\",\"distractors\":[\"xác suất A xảy ra không thay đổi bởi sự kiện B\",\"xác suất A xảy ra không thay đổi bởi sự kiện B\",\"xác suất A xảy ra không thay đổi bởi sự kiện B\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Hai sự ki...i bởi sự kiện B']}, input_type=dict]\n    ",
+        "new_tokens": 88,
+        "seconds": 17.335200510249933,
+        "batch_seconds": 69.34080204099973,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Hai sự kiện A và B được gọi là độc lập thống kê nếu...?\",\"answer\":\"xác suất A xảy ra không thay đổi bởi sự kiện B\",\"distractors\":[\"xác suất A xảy ra không thay đổi bởi sự kiện B\",\"xác suất A xảy ra không thay đổi bởi sự kiện B\",\"xác suất A xảy ra không thay đổi bởi sự kiện B\"]}"
+  },
+  {
+    "id": "R200-173",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính xác suất để gieo được mặt 6 của con xúc xắc bị lệch chưa có phân bố.\",\"answer\":\"0.16666666666666666\",\"distractors\":[\"0.16666666666666666\",\"0.16666666666666666\",\"0.16666666666666666\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Tính xác ... '0.16666666666666666']}, input_type=dict]\n    ",
+        "new_tokens": 116,
+        "seconds": 17.335200510249933,
+        "batch_seconds": 69.34080204099973,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Tính xác suất để gieo được mặt 6 của con xúc xắc bị lệch chưa có phân bố.\",\"answer\":\"0.16666666666666666\",\"distractors\":[\"0.16666666666666666\",\"0.16666666666666666\",\"0.16666666666666666\"]}"
+  },
+  {
+    "id": "R200-174",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính P(A,B) bằng số cho hai sự kiện chưa có dữ liệu thống kê.\\n\\nXác suất đồng thời:\\n• Xác suất đồng thời:\\n• Khả năng xảy ra của A và B cùng lúc.\\n• 𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\\n• Ví dụ:\\n• A: Tôi sẽ chơi bóng đá\\nvào ngày mai.\\n• B: John sẽ không chơi bóng đá.\\n• P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\\nkhông.\" , \"answer\":\"0.5\", \"distractors\":[\"0.25\", \"0.75\", \"0.1\"]}",
+        "error": null,
+        "new_tokens": 167,
+        "seconds": 17.335200510249933,
+        "batch_seconds": 69.34080204099973,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Tính P(A,B) bằng số cho hai sự kiện chưa có dữ liệu thống kê.\\n\\nXác suất đồng thời:\\n• Xác suất đồng thời:\\n• Khả năng xảy ra của A và B cùng lúc.\\n• 𝑃(𝐴, 𝐵) là tỷ lệ của không gian trong đó cả A và B đều đúng.\\n• Ví dụ:\\n• A: Tôi sẽ chơi bóng đá\\nvào ngày mai.\\n• B: John sẽ không chơi bóng đá.\\n• P (A, B): xác suất mà ngày mai tôi sẽchơi bóng còn John thì\\nkhông.\" , \"answer\":\"0.5\", \"distractors\":[\"0.25\", \"0.75\", \"0.1\"]}"
+  },
+  {
+    "id": "R200-175",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?\",\"answer\":\"[256, 480]\",\"distractors\":[\"[256, 480]\",\"[256, 480]\",\"[256, 480]\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Trong ví d...6, 480]', '[256, 480]']}, input_type=dict]\n    ",
+        "new_tokens": 72,
+        "seconds": 4.987312021500202,
+        "batch_seconds": 19.949248086000807,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Trong ví dụ crop ảnh cho ResNet, L được chọn trong khoảng nào?\",\"answer\":\"[256, 480]\",\"distractors\":[\"[256, 480]\",\"[256, 480]\",\"[256, 480]\"]}"
+  },
+  {
+    "id": "R200-176",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?\",\"answer\":\"224\",\"distractors\":[\"256\",\"480\",\"224\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Trong ví d...: ['256', '480', '224']}, input_type=dict]\n    ",
+        "new_tokens": 45,
+        "seconds": 4.987312021500202,
+        "batch_seconds": 19.949248086000807,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Trong ví dụ ResNet, ảnh được resize sao cho chiều nào bằng L?\",\"answer\":\"224\",\"distractors\":[\"256\",\"480\",\"224\"]}"
+  },
+  {
+    "id": "R200-177",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?\",\"answer\":\"224 x 224\",\"distractors\":[\"256 x 256\",\"256 x 480\",\"224 x 224\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Vùng crop ...56 x 480', '224 x 224']}, input_type=dict]\n    ",
+        "new_tokens": 61,
+        "seconds": 4.987312021500202,
+        "batch_seconds": 19.949248086000807,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Vùng crop ngẫu nhiên trong ví dụ có kích thước nào?\",\"answer\":\"224 x 224\",\"distractors\":[\"256 x 256\",\"256 x 480\",\"224 x 224\"]}"
+  },
+  {
+    "id": "R200-178",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?\",\"answer\":\"Xoay ảnh\",\"distractors\":[\"Tịnh tiến\",\"stretching\",\"shearing\"]}",
+        "error": null,
+        "new_tokens": 42,
+        "seconds": 4.987312021500202,
+        "batch_seconds": 19.949248086000807,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Phép nào sau đây là phép biến đổi ảnh được slide liệt kê?\",\"answer\":\"Xoay ảnh\",\"distractors\":[\"Tịnh tiến\",\"stretching\",\"shearing\"]}"
+  },
+  {
+    "id": "R200-179",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide Model Ensembles, khi test cần kết hợp điều gì?\",\"answer\":\"Kết hợp các mô hình\",\"distractors\":[\"Kết hợp các mô hình\",\"Kết hợp các mô hình\",\"Kết hợp các mô hình\"]}\n\n  \n  \n  \n\n",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo slide ... hợp các mô hình']}, input_type=dict]\n    ",
+        "new_tokens": 58,
+        "seconds": 23.38337418974993,
+        "batch_seconds": 93.53349675899972,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Theo slide Model Ensembles, khi test cần kết hợp điều gì?\",\"answer\":\"Kết hợp các mô hình\",\"distractors\":[\"Kết hợp các mô hình\",\"Kết hợp các mô hình\",\"Kết hợp các mô hình\"]}\n\n  \n  \n  \n\n"
+  },
+  {
+    "id": "R200-180",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?\",\"answer\":\"snapshot\",\"distractors\":[\"mô hình\", \"mô hình\", \"mô hình\"]}",
+        "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Thay vì nh...ô hình', 'mô hình']}, input_type=dict]\n    ",
+        "new_tokens": 47,
+        "seconds": 23.38337418974993,
+        "batch_seconds": 93.53349675899972,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Thay vì nhiều mô hình độc lập, slide đề xuất dùng gì của cùng một mô hình?\",\"answer\":\"snapshot\",\"distractors\":[\"mô hình\", \"mô hình\", \"mô hình\"]}"
+  },
+  {
+    "id": "R200-181",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác định tọa độ crop ngẫu nhiên chính xác của ảnh chưa được cung cấp.\\n\\nTài liệu:\\nCrop ngẫu nhiên và scale ảnh\\n• Ví dụResNet:\\n1. Chọn ngẫu nhiên L trong khoảng [256, 480]\\n2. Resize ảnh để chiều nhỏ nhất bằng L\\n3. Crop ngẫu nhiên vùng kích thước 224 x 224\\n\\nA. (120, 120)\\nB. (120, 125)\\nC. (125, 125)\\nD. (125, 120)\\nE. (120, 122)\\nF. (122, 122)\\nG. (122, 125)\\nH. (125, 122)\\nI. (122, 120)\\nJ. (120, 123)\" , \"answer\":\"C\", \"distractors\":[\"A\",\"B\",\"D\" ]}",
+        "error": null,
+        "new_tokens": 248,
+        "seconds": 23.38337418974993,
+        "batch_seconds": 93.53349675899972,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Xác định tọa độ crop ngẫu nhiên chính xác của ảnh chưa được cung cấp.\\n\\nTài liệu:\\nCrop ngẫu nhiên và scale ảnh\\n• Ví dụResNet:\\n1. Chọn ngẫu nhiên L trong khoảng [256, 480]\\n2. Resize ảnh để chiều nhỏ nhất bằng L\\n3. Crop ngẫu nhiên vùng kích thước 224 x 224\\n\\nA. (120, 120)\\nB. (120, 125)\\nC. (125, 125)\\nD. (125, 120)\\nE. (120, 122)\\nF. (122, 122)\\nG. (122, 125)\\nH. (125, 122)\\nI. (122, 120)\\nJ. (120, 123)\" , \"answer\":\"C\", \"distractors\":[\"A\",\"B\",\"D\" ]}"
+  },
+  {
+    "id": "R200-182",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính độ chínhácủa ensemble trên bệnh viện X chưa có dữ liệu. A. 100% B. 98% C. 95% D. 90% E. 85%\",\"answer\":\"B\",\"distractors\":[\"A\",\"C\",\"D\"]}\n\n  \n  \n  ",
+        "error": null,
+        "new_tokens": 71,
+        "seconds": 23.38337418974993,
+        "batch_seconds": 93.53349675899972,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Tính độ chínhácủa ensemble trên bệnh viện X chưa có dữ liệu. A. 100% B. 98% C. 95% D. 90% E. 85%\",\"answer\":\"B\",\"distractors\":[\"A\",\"C\",\"D\"]}\n\n  \n  \n  "
+  },
+  {
+    "id": "R200-183",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi PC trỏ tới đối tượng nào?\",\"answer\":\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm\",\"distractors\":[\"Thanh ghi\",\"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"T (top); trỏ tới đỉnh của ngăn xếp\"]}",
+        "error": null,
+        "new_tokens": 107,
+        "seconds": 10.073691125000096,
+        "batch_seconds": 40.29476450000038,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi PC trỏ tới đối tượng nào?\",\"answer\":\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm\",\"distractors\":[\"Thanh ghi\",\"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"T (top); trỏ tới đỉnh của ngăn xếp\"]}"
+  },
+  {
+    "id": "R200-184",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi B là con trỏ tới đâu?\",\"answer\":\"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"distractors\":[\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\", \"Thanh ghi: con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\", \"T (top): trỏ tới đỉnh của ngăn xếp\"]}",
+        "error": null,
+        "new_tokens": 143,
+        "seconds": 10.073691125000096,
+        "batch_seconds": 40.29476450000038,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi B là con trỏ tới đâu?\",\"answer\":\"B (base) : con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"distractors\":[\"PC (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\", \"Thanh ghi: con trỏ trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\", \"T (top): trỏ tới đỉnh của ngăn xếp\"]}"
+  },
+  {
+    "id": "R200-185",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi T trỏ tới đâu?\",\"answer\":\"T (top): trỏ tới đỉnh của ngăn xếp\",\"distractors\":[\"T (base): trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"T (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\",\"T (PC): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\"]}",
+        "error": null,
+        "new_tokens": 122,
+        "seconds": 10.073691125000096,
+        "batch_seconds": 40.29476450000038,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Thanh ghi T trỏ tới đâu?\",\"answer\":\"T (top): trỏ tới đỉnh của ngăn xếp\",\"distractors\":[\"T (base): trỏ tới địa chỉ gốc của vùng nhớ cục bộ. Các biến cục bộ được truy xuất gián tiếp qua con trỏ này\",\"T (program counter): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\",\"T (PC): con trỏ lệnh trỏ tới lệnh hiện tại đang thực thi trên bộ đệm chương trình\"]}"
+  },
+  {
+    "id": "R200-186",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Giá trị số hiện tại của PC khi chưa có chương trình và trạng thái chạy là gì?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+        "error": null,
+        "new_tokens": 45,
+        "seconds": 10.073691125000096,
+        "batch_seconds": 40.29476450000038,
+        "batch_size": 4
+      }
+    ],
+    "guided": true,
+    "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Giá trị số hiện tại của PC khi chưa có chương trình và trạng thái chạy là gì?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}"
+  }
+]

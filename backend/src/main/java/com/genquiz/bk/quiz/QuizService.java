@@ -377,7 +377,7 @@ public class QuizService {
 
     private String generationPayload(Quiz quiz, QuizDtos.GenerateRequest request) {
         try {
-            return objectMapper.writeValueAsString(Map.of(
+            var payload = new java.util.LinkedHashMap<String,Object>(Map.of(
                     "operation", QuizGenerationOperation.CREATE,
                     "quizId", quiz.getId(),
                     "topicId", quiz.getTopicId(),
@@ -386,6 +386,8 @@ public class QuizService {
                     "difficulty", quiz.getDifficulty(),
                     "cognitiveMode", request.resolvedCognitiveMode(),
                     "questionCounts", request.questionCounts()));
+            payload.put("modelId", request.modelId() == null || request.modelId().isBlank() ? "base" : request.modelId());
+            return objectMapper.writeValueAsString(payload);
         } catch (JacksonException exception) {
             throw new IllegalStateException("Không thể tạo payload sinh câu hỏi", exception);
         }
@@ -408,6 +410,7 @@ public class QuizService {
                             ? Difficulty.MEDIUM : quiz.getDifficulty());
             payload.put("cognitiveMode", request.cognitiveMode());
             payload.put("questionCounts", request.questionCounts());
+            payload.put("modelId", request.modelId() == null || request.modelId().isBlank() ? "base" : request.modelId());
             payload.put("baseQuizVersion", quiz.getVersion());
             payload.put("baseQuestionCount", existing.size());
             payload.put(

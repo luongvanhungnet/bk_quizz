@@ -1,0 +1,3 @@
+{
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 'một biến ngẫu nhiên' không phải là đáp án đúng theo nội dung nguồn. Nguồn nói rõ: 'Mỗi đỉnh đại diện cho một biến ngẫu nhiên' – đây là thông tin chính xác, nhưng câu hỏi yêu cầu 'nhận diện đại lượng được biểu diễn bởi một đỉnh', và 'biến ngẫu nhiên' không phải là đại lượng, mà là đối tượng.\"\n  ],\n  \"suggestion\": \"Đáp án đúng là 'một biến ngẫu nhiên' nếu câu hỏi được hiểu là 'đại lượng được biểu diễn' – nhưng theo logic, 'biến ngẫu nhiên' là đối tượng, không phải đại lượng. Đáp án chính xác theo nội dung nguồn là 'một biến ngẫu nhiên', nhưng cần điều chỉnh câu hỏi để tránh hiểu nhầm giữa 'đối tượng' và 'đại lượng'.\"\n}\n```"
+}

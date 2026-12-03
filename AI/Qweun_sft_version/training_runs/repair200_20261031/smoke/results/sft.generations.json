@@ -1,0 +1,50 @@
+[
+  {
+    "id": "MQ100-001",
+    "raw": "{\"question\":\"Một hệ thống dự đoán giá thuê nhà dưới dạng số thực. Theo nguồn, đây là bài toán nào?\",\"answer\":\"Hồi quy\",\"distractors\":[\"Phân loại\",\"Phân cụm\",\"Phát hiện ngoại lai\"]}",
+    "seconds": 7.599898402999997,
+    "new_tokens": 54
+  },
+  {
+    "id": "MQ100-002",
+    "raw": "{\"question\":\"Theo nguồn, multi-class khác multi-label ở điểm nào?\",\"answer\":\"Multi-class chỉ gán một nhãn, còn multi-label có thể gán nhiều nhãn cho mỗi quan sát.\",\"distractors\":[\"Cả hai bắt buộc dự đoán số thực liên tục.\",\"Cả hai luôn chỉ gán một nhãn.\",\"Multi-class gán nhiều nhãn, multi-label chỉ gán một nhãn.\"]}",
+    "seconds": 11.563222032000112,
+    "new_tokens": 85
+  },
+  {
+    "id": "MQ100-003",
+    "raw": "{\"question\":\"Một ảnh được gắn đồng thời các nhãn chim, tổ và cây. Theo nguồn, đây là loại phân loại nào?\",\"answer\":\"Multi-label classification\",\"distractors\":[\"Hồi quy\",\"Phân loại bắt buộc một nhãn duy nhất\",\"Multi-class classification\"]}",
+    "seconds": 8.003015200999926,
+    "new_tokens": 58
+  },
+  {
+    "id": "MQ100-004",
+    "raw": "{\"question\":\"Theo nguồn, trong bước gán cụm của K-means, mỗi quan sát được xử lý thế nào?\",\"answer\":\"Gán vào một cụm có centroid gần quan sát nhất.\",\"distractors\":[\"Đồng thời chia cho mọi cụm bằng các xác suất gán mềm.\",\"Luôn gán vào cụm có nhiều quan sát nhất.\",\"Luôn giữ cụm ban đầu và không bao giờ xét lại khoảng cách.\"]}",
+    "seconds": 12.791781576000176,
+    "new_tokens": 99
+  },
+  {
+    "id": "MQ100-016",
+    "raw": "null",
+    "seconds": 0.5992497189999995,
+    "new_tokens": 2
+  },
+  {
+    "id": "MQ100-017",
+    "raw": "null",
+    "seconds": 0.39431663400000616,
+    "new_tokens": 2
+  },
+  {
+    "id": "MQ100-032",
+    "raw": "null",
+    "seconds": 0.3984074289999171,
+    "new_tokens": 2
+  },
+  {
+    "id": "MQ100-033",
+    "raw": "null",
+    "seconds": 0.48269682499994815,
+    "new_tokens": 2
+  }
+]

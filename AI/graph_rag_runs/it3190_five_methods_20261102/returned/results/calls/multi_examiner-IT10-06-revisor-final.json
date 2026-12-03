@@ -1,0 +1,18 @@
+{
+  "key": "multi_examiner-IT10-06-revisor-final",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn kiểm tra MCQ dựa duy nhất vào nguồn. Kiểm tra đáp án thực sự đúng, duy nhất một lựa chọn đúng về nghĩa, distractor sai nhưng hợp lý, không trùng nghĩa, phù hợp mục tiêu và mức tư duy. Không mặc định key model đúng. Trả JSON {\"pass\":true/false,\"issues\":[...],\"suggestion\":\"...\"}. Không tự khen; chỉ ra lỗi cụ thể."
+    },
+    {
+      "role": "user",
+      "content": "Mục tiêu: Giải thích khác biệt giữa mô hình biến ẩn và mô hình Bayes theo các điều kiện trong nguồn.\nMức: Thông hiểu. Thông hiểu: diễn giải hoặc phân biệt ý nghĩa.\nNguồn [KG-C02, IT3190, trang PDF 278]:\nCác loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27\nMCQ:\n{\"question\": \"Sự khác biệt giữa mô hình biến ẩn và mô hình Bayes được thể hiện qua yếu tố nào trong nguồn?\", \"choices\": [\"Mô hình biến ẩn không có xác suất tiên nghiệm, trong khi mô hình Bayes không có biến ẩn.\", \"Mô hình Bayes không có biến ẩn, trong khi mô hình biến ẩn có xác suất tiên nghiệm trên các tham số.\", \"Mô hình Bayes có ít biến ẩn hơn mô hình biến ẩn.\", \"Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.\"], \"explanation\": \"Mô hình Bayes tập trung vào việc xác định xác suất tiên nghiệm cho các tham số của mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn, không nhất thiết liên quan đến xác suất tiên nghiệm.\"}"
+    }
+  ],
+  "raw": "```json\n{\n  \"pass\": false,\n  \"issues\": [\n    \"Đáp án 1 sai vì mô hình biến ẩn có biến ẩn, trong khi mô hình Bayes không nhất thiết phải có biến ẩn (theo nguồn).\",\n    \"Đáp án 2 sai vì mô hình Bayes có xác suất tiên nghiệm trên các tham số, trong khi mô hình biến ẩn không nhất thiết có xác suất tiên nghiệm trên các tham số.\",\n    \"Đáp án 3 sai vì không có thông tin so sánh số lượng biến ẩn giữa hai mô hình trong nguồn.\"\n  ],\n  \"suggestion\": \"Đáp án đúng là: 'Mô hình Bayes có xác suất tiên nghiệm trên các tham số mô hình, trong khi mô hình biến ẩn chỉ yêu cầu có ít nhất một biến ẩn.' (Đáp án 4).\"\n}\n```",
+  "input_tokens": 548,
+  "new_tokens": 189,
+  "hit_token_cap": false,
+  "seconds": 21.641929003000314
+}

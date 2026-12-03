@@ -1,0 +1,158 @@
+{
+  "id": "R200-210",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Khi callee kết thúc, DL được dùng với mục đích nào?\",\"explanation\":\"DL (dynamic link) được sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc. Điều này giúp chương trình caller tiếp tục thực thi từ điểm mà nó đã gọi callee.\",\"evidence\":[\"Máy ngăn xếp\\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\\ncủa chương trình gọi (caller) khi chương trình được\\ngọi (callee) kết thúc\"],\"distractors\":[\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Tìm tới lệnh tiếp theo của caller\",\"Truy nhập các biến phi cục bộ\"]}",
+      "seconds": 16.267039467999894,
+      "new_tokens": 152,
+      "input_tokens": 304,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\"}",
+      "seconds": 2.11008959999981,
+      "new_tokens": 17,
+      "input_tokens": 261,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.\",\"evidence\":[\"DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc\"],\"reason\":\"Nguồn trực tiếp xác nhận DL được dùng để hồi phục ngữ cảnh của caller khi callee kết thúc.\"}",
+      "seconds": 9.818924811999977,
+      "new_tokens": 86,
+      "input_tokens": 356,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Lưu trữ giá trị trả về cho mỗi hàm\",\"Tìm tới lệnh tiếp theo của caller\",\"Truy nhập các biến phi cục bộ\"]}",
+      "seconds": 4.193666474000111,
+      "new_tokens": 37,
+      "input_tokens": 372,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"DL được xác định rõ trong nguồn là để hồi phục ngữ cảnh của caller khi callee kết thúc, đáp án đúng và các lựa chọn khác là thông tin liên quan nhưng không phải mục đích của DL.\"}",
+      "seconds": 9.766936587000146,
+      "new_tokens": 84,
+      "input_tokens": 480,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Khi callee kết thúc, DL được dùng với mục đích nào?\", \"answer\": \"Hồi phục ngữ cảnh của caller.\", \"distractors\": [\"Lưu trữ giá trị trả về cho mỗi hàm\", \"Tìm tới lệnh tiếp theo của caller\", \"Truy nhập các biến phi cục bộ\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "evidence": [
+      "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller) khi chương trình được gọi (callee) kết thúc"
+    ],
+    "reason": "Nguồn trực tiếp xác nhận DL được dùng để hồi phục ngữ cảnh của caller khi callee kết thúc."
+  },
+  "backend_evidence": [
+    "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+  ],
+  "candidate_raw": "{\"question\": \"DL được dùng với mục đích nào khi callee kết thúc?\", \"answer\": \"Hồi phục ngữ cảnh của caller.\", \"distractors\": [\"Lưu trữ giá trị trả về cho mỗi hàm\", \"Tìm tới lệnh tiếp theo của caller\", \"Truy nhập các biến phi cục bộ\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "DL được dùng với mục đích nào khi callee kết thúc?",
+    "options": [
+      {
+        "text": "Tìm tới lệnh tiếp theo của caller",
+        "correct": false
+      },
+      {
+        "text": "Lưu trữ giá trị trả về cho mỗi hàm",
+        "correct": false
+      },
+      {
+        "text": "Hồi phục ngữ cảnh của caller.",
+        "correct": true
+      },
+      {
+        "text": "Truy nhập các biến phi cục bộ",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "DL được xác định rõ trong nguồn là để hồi phục ngữ cảnh của caller khi callee kết thúc, đáp án đúng và các lựa chọn khác là thông tin liên quan nhưng không phải mục đích của DL."
+  },
+  "accepted_raw": "{\"question\": \"DL được dùng với mục đích nào khi callee kết thúc?\", \"answer\": \"Hồi phục ngữ cảnh của caller.\", \"distractors\": [\"Lưu trữ giá trị trả về cho mỗi hàm\", \"Tìm tới lệnh tiếp theo của caller\", \"Truy nhập các biến phi cục bộ\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "DL được dùng với mục đích nào khi callee kết thúc?",
+    "options": [
+      {
+        "text": "Tìm tới lệnh tiếp theo của caller",
+        "correct": false
+      },
+      {
+        "text": "Lưu trữ giá trị trả về cho mỗi hàm",
+        "correct": false
+      },
+      {
+        "text": "Hồi phục ngữ cảnh của caller.",
+        "correct": true
+      },
+      {
+        "text": "Truy nhập các biến phi cục bộ",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "DL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

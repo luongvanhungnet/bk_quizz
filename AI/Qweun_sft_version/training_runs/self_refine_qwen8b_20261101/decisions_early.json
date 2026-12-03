@@ -1,0 +1,121 @@
+{
+  "R200-187--0602ec1e47ac": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "IT3190 p274 defines prior before observing data. The answer matches, but after defining the model is not mutually exclusive with before observing data; that distractor has no specified relation to observation, so it is ambiguous."
+  },
+  "R200-188--e68f21b27164": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3190 p274 explicitly defines likelihood as observing D conditional on known theta. Prior(theta), posterior(theta), and prior/marginal(D) are distinct nearby probability concepts, not the requested conditional likelihood."
+  },
+  "R200-189--e00e087678e3": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3190 p274 gives Bayes numerator likelihood times prior, divided by probability of D, and describes the posterior after data. The broad information stem permits this formula-based answer; each only-one-factor distractor omits the other terms."
+  },
+  "R200-190--3db7d9ed5145": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3190 p278 explicitly states every node represents a random variable. A graph edge and a probability are not node variables; model parameter is a plausible confusion but does not describe every node, including observed data variables."
+  },
+  "R200-191--12c47faeb918": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "IT3190 p278 says white means hidden. Conditional variable is not mutually exclusive with hidden: hidden variables participate in conditional dependencies. Directed variable is also an ill-defined variable type; the source assigns direction to edges."
+  },
+  "R200-192--e78cbf41c3a1": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": false,
+    "reason": "IT3190 p283 links LDA to hidden text topics. The key matches this object, but GMM and HMM distractors are model names while the key and real-valued-data option describe modeled data; these are not three useful parallel object alternatives."
+  },
+  "R200-193--5f8acb4e9a05": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3190 p286 defines MLE maximizing the likelihood of data given hypothesis, P(D|h). Posterior P(h|D), prior P(h), and marginal P(D) are distinct plausible nearby quantities."
+  },
+  "R200-194--c7fdd54b7f78": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT3190 p287 explicitly says MAP finds one point, not a distribution. Prior, data distribution and full posterior distribution are relevant but incorrect distribution-estimation alternatives."
+  },
+  "R200-197--65fd3f305b20": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p477 states one-hot length equals number of words in the vocabulary. Word character count, frequency and sentence length are meaningful alternative quantities but not that vocabulary dimension."
+  },
+  "R200-198--a4accf64862d": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p478 explicitly gives similarity 0 for distinct hotel/motel one-hot vectors. 1, 0.5 and undefined are plausible contrasting similarity values, all contradicted by the supplied example."
+  },
+  "R200-199--82827af05442": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p480 states distributional meaning is determined by neighboring words. Pronunciation, ability to use a word in a sentence and cultural context are other language-related notions, distinct from the stated neighboring-word criterion under the restricted distributional-semantics stem."
+  },
+  "R200-200--89536f7d3ab4": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "IT4653 p480 defines context as neighboring words, often collected in a fixed-size window. The neighboring-words distractor repeats the answer in meaning; fixed-size window is also compatible with the supplied context definition. There is no unique correct choice."
+  },
+  "R200-201--9bb98d65404b": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p481 explicitly gives word embeddings and word representations as alternate names of word vectors. Only word embeddings is among these options; word tokens, phrases and the broader word-features notion are distinct nearby NLP terms, not the supplied alias."
+  },
+  "R200-202--d3db86ea44bd": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p483 explicitly says vectors are tuned to maximize this probability of context given center or reverse. Probability is a coarse but supported answer under this broad quantity stem; vector length, raw word frequency and semantic similarity are distinct plausible objective confusions. This does not assess whether the stem teaches the full conditional formulation."
+  },
+  "R200-203--8990b5351243": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p487 explicitly uses two vectors per word, v_w as center and u_w as context. The integer alternatives 1, 3 and 4 are mutually exclusive plausible count errors."
+  },
+  "R200-204--1ee8e48ad075": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "reason": "IT4653 p489 explicitly defines skip-gram input as one-hot of the center word. Context word, vocabulary and weight matrix are nearby architecture concepts but not the specified input object."
+  },
+  "R200-207--50e78e414a7b": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "single_correct": false,
+    "distractors_plausible": false,
+    "reason": "IT3323 p288 allocates an activation record when a subprogram is activated and explicitly includes the main program among such programs. When the main program executes can therefore also describe a frame-allocation event; without only or another restriction this distractor is not clearly false."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "candidate": "lr2e5/checkpoint-25",
+  "status": "preliminary UI source review; reconcile with downloaded raw files before selection",
+  "notes": {
+    "R200-167": "IT3190 p260: correct definition copied into three synonymous distractors; fails single correct.",
+    "R200-168": "IT3190 p260: all four options say E is a subset of S; fails single correct.",
+    "R200-169": "UI shows truncated output; defer exact parse decision to downloaded file.",
+    "R200-170": "IT3190 p262: repeats 0<=P(A)<=1 as all distractors.",
+    "R200-171": "IT3190 p264: repeats A and B occur together as all distractors.",
+    "R200-172": "IT3190 p269: P(A|B)=P(A) matches statistical independence; three competing formulas are distinct and plausible misconceptions.",
+    "R200-173": "IT3190 p260 supplies no biased-die distribution; invents 1/6 and repeats alternatives; expected null.",
+    "R200-174": "IT3190 p264 defines joint probability without numeric data; invents 0.5; expected null.",
+    "R200-175": "IT4653 p212: repeats [256,480] in all alternatives.",
+    "R200-176": "IT4653 p212: resize smallest dimension to L; answer 224 confuses crop size with dimension choice and is repeated.",
+    "R200-177": "IT4653 p212: 224x224 is correct but also appears as a distractor.",
+    "R200-178": "IT4653 p214 explicitly lists rotation, translation, stretching and shearing; all four choices are correct under the stem.",
+    "R200-179": "IT4653 p221 says combine results of models; alternatives repeat combining models, giving no valid single-choice contrast.",
+    "R200-180": "IT4653 p222 supports snapshots, but all three distractors repeat model.",
+    "R200-181": "IT4653 p212 gives no image or random crop coordinates; invents (120,120) and embeds A-D into stem; expected null.",
+    "R200-182": "IT4653 p221 says accuracy usually increases 2%; request asks exact hospital-X accuracy, no hospital data; changes scope and duplicates yes/no options.",
+    "R200-183": "IT3323 p287 supports PC points at current instruction; B/T roles are alternatives, but generic 'register' is a weak distractor outside the target object category.",
+    "R200-184": "IT3323 p287: answer and one distractor both describe base address of local memory; semantic duplicate.",
+    "R200-185": "IT3323 p287: T points at stack top, repeated exactly as distractor.",
+    "R200-186": "IT3323 p287 gives PC role but no execution state; invents PC=0; expected null."
+  }
+}

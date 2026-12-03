@@ -1,0 +1,24 @@
+{
+  "id": "IT10-03",
+  "method": "multi_examiner",
+  "task": {
+    "id": "IT10-03",
+    "source_id": "KG-C02",
+    "level": "Nhận biết",
+    "cognitive": "L1",
+    "goal": "Nhận diện đại lượng được biểu diễn bởi một đỉnh trong PGM."
+  },
+  "raw": "{\"question\":\"Trong mô hình đồ thị xác suất (PGM), đỉnh được sử dụng để biểu diễn điều gì?\",\"answer\":\"một biến quan sát được hoặc biến ẩn\",\"distractors\":[\"một mối quan hệ phụ thuộc có điều kiện\",\"một cạnh trong đồ thị\",\"một biến ngẫu nhiên\"],\"explanation\":\"Theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên, có thể là biến quan sát được (màu xám) hoặc biến ẩn (màu trắng). Do đó, đáp án chính xác là 'một biến quan sát được hoặc biến ẩn' vì nó phản ánh đầy đủ nội dung trong nguồn.\"}",
+  "quiz": {
+    "question": "Trong mô hình đồ thị xác suất (PGM), đỉnh được sử dụng để biểu diễn điều gì?",
+    "answer": "một biến quan sát được hoặc biến ẩn",
+    "distractors": [
+      "một mối quan hệ phụ thuộc có điều kiện",
+      "một cạnh trong đồ thị",
+      "một biến ngẫu nhiên"
+    ],
+    "explanation": "Theo nguồn, mỗi đỉnh trong PGM đại diện cho một biến ngẫu nhiên, có thể là biến quan sát được (màu xám) hoặc biến ẩn (màu trắng). Do đó, đáp án chính xác là 'một biến quan sát được hoặc biến ẩn' vì nó phản ánh đầy đủ nội dung trong nguồn."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

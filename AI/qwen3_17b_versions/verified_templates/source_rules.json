@@ -1,0 +1,17 @@
+{
+  "snapshot_sha256": "e42f04791a3ed9694d0572093c1b68395cb794e47e1da88a9aa9a59b6ad56428",
+  "document_id": "24109b08-c51c-4066-8613-a1dfbe46352d",
+  "review_origin": "Codex manually checked K-means assignment and Online K-means update against frozen source; no independent expert",
+  "rules": {
+    "nearest": {
+      "chunk_index": 9,
+      "source_id": "9900db64-dd2e-54a9-9baf-3163a1413d28",
+      "text_sha256": "ab12a97212719a7526bc4a16943a5bb18c089edb93d98ba32bec01ec8287a3b1"
+    },
+    "online": {
+      "chunk_index": 27,
+      "source_id": "59954a87-8cae-511e-ba17-35821153e5e2",
+      "text_sha256": "5355f44e467c51637e811543ae7a99e28f57cca4ec024c03af11432cde8dfef7"
+    }
+  }
+}

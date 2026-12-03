@@ -1,0 +1,105 @@
+{
+  "id": "R200-216",
+  "stages": [
+    {
+      "round": 0,
+      "output": {
+        "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+        "new_tokens": 43,
+        "input_tokens": 228,
+        "seconds": 5.2442692290001105,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true
+    },
+    {
+      "round": 1,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Không có dữ kiện để xác định giá trị số của RA khi chưa có chương trình\",\"Không có cơ sở để chọn đáp án là 0\"],\"evidence\":[\"Máy ngăn xếp\\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\\ncủa chương trình gọi (caller) khi chương trình được\\ngọi (callee) kết thúc\\nRA (return address): Sử dụng để tìm tới lệnh tiếp\\ntheo của caller khi callee kết thúc\\nSL (static link): Sử dụng để truy nhập các biến phi\\ncục bộ\"]}",
+        "new_tokens": 152,
+        "input_tokens": 364,
+        "seconds": 16.022501968999677,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Không có dữ kiện để xác định giá trị số của RA khi chưa có chương trình",
+              "Không có cơ sở để chọn đáp án là 0"
+            ],
+            "evidence": [
+              "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+        "new_tokens": 43,
+        "input_tokens": 505,
+        "seconds": 4.825510095000027,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+        "new_tokens": 43,
+        "input_tokens": 505,
+        "seconds": 4.825510095000027,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    },
+    {
+      "round": 2,
+      "critique": {
+        "raw": "{\"verdict\":\"REVISE\",\"errors\":[\"Không có dữ kiện để xác định giá trị số của RA khi chưa có chương trình\",\"Không có cơ sở để chọn đáp án là 0\"],\"evidence\":[\"Máy ngăn xếp\\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\\ncủa chương trình gọi (caller) khi chương trình được\\ngọi (callee) kết thúc\\nRA (return address): Sử dụng để tìm tới lệnh tiếp\\ntheo của caller khi callee kết thúc\\nSL (static link): Sử dụng để truy nhập các biến phi\\ncục bộ\"]}",
+        "new_tokens": 152,
+        "input_tokens": 364,
+        "seconds": 16.782022332999986,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936,
+        "checks": {
+          "schema_valid": true,
+          "quotes_exact": true,
+          "value": {
+            "verdict": "REVISE",
+            "errors": [
+              "Không có dữ kiện để xác định giá trị số của RA khi chưa có chương trình",
+              "Không có cơ sở để chọn đáp án là 0"
+            ],
+            "evidence": [
+              "Máy ngăn xếp\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\ncủa chương trình gọi (caller) khi chương trình được\ngọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\ntheo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\ncục bộ"
+            ]
+          }
+        }
+      },
+      "candidate": {
+        "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+        "new_tokens": 43,
+        "input_tokens": 505,
+        "seconds": 4.761585631999878,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "candidate_contract_valid": true,
+      "output": {
+        "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+        "new_tokens": 43,
+        "input_tokens": 505,
+        "seconds": 4.761585631999878,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      },
+      "contract_valid": true,
+      "action": "accepted_structurally"
+    }
+  ]
+}

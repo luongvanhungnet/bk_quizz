@@ -1,0 +1,49 @@
+{
+  "id": "AB-10",
+  "chunk_id": "KG-C03",
+  "batch_seconds": 153.88122514799988,
+  "arm_order": [
+    "text",
+    "graph_auto",
+    "graph_reviewed",
+    "text_graph_auto"
+  ],
+  "outputs": {
+    "text": {
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Theo tài liệu, cách xác định tập từ thuộc ngữcảnh của một từ được thực hiện bằng cách nào?\",\"answer\":\"Dựa vào các từ thường xuất hiện gần nó.\",\"distractors\":[\"Dựa vào các từ thường xuất hiện gần nó. (Sai, vì đây là cách xác định tập từ thuộc ngữcảnh của một từ.)\",\"Dựa vào các từ thường xuất hiện gần nó. (Sai, vì đây là cách xác định tập từ thuộc ngữcảnh của một từ.)\",\"Dựa vào các từ thường xuất hiện gần nó. (Sai, vì đây là cách xác định tập từ thuộc ngữcảnh của một từ.)\"]}",
+      "input_tokens": 266,
+      "new_tokens": 149,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Câu hỏi ...nh của một từ.)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "98348c5d8b094b6ad1ee575ad4ad84d8aafe3c5a92c27adfce6ad548df9b050f",
+      "context_sha256": "0a24f00fc86242f035e64660d244597f85ae6deb0b51e2a49c65faf1cf352de3"
+    },
+    "graph_auto": {
+      "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.\\n\\nA. Xác định từ ngữ nghĩa phân tán.\\nB. Xác định từ ngữ nghĩa phân tán.\\nC. Xác định từ ngữ nghĩa phân tán.\\nD. Xác định từ ngữ nghĩa phân tán.\\nE. Xác định từ ngữ nghĩa phân tán.\\nF. Xác định từ ngữ nghĩa phân tán.\\nG. Xác định từ ngữ nghĩa phân tán.\\nH. Xác định từ ngữ nghĩa phân tán.\\nI. Xác định từ ngữ nghĩa phân tán.\\nJ. Xác định từ ngữ nghĩa phân tán.\\nK. Xác định từ ngữ nghĩa phân tán.\\nL. Xác định từ ngữ nghĩa phân tán.\\nM. Xác định từ ngữ nghĩa phân tán.\\nN. Xác định từ ngữ nghĩa phân tán.\\nO. Xác định từ ngữ nghĩa ph\" , \"answer\":\"C\", \"distractors\":[\"A\", \"B\", \"C12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901",
+      "input_tokens": 212,
+      "new_tokens": 384,
+      "hit_token_cap": true,
+      "error": "Unterminated string starting at: line 1 column 673 (char 672)",
+      "prompt_sha256": "214c96aefc8bd51c44a02cbc45e33d990f1f0a5ce4a1402e65141b1a9553d9ca",
+      "context_sha256": "801e55b89d15d0ea394db66d7d04ee5b9a70b9cf8d75029ec252873c7755509d"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Câu hỏi trắc nghiệm: Theo đoạn văn, cách xác định tập từ thuộc ngữ cảnh của một từ là gì?\",\"answer\":\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh.\",\"distractors\":[\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh. (Sai)\",\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh. (Sai)\",\"Phân tích từ ngữ nghĩa phân tán theo các từ khác trong cùng một nhóm ngữ cảnh. (Sai)\"]}",
+      "input_tokens": 152,
+      "new_tokens": 132,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Câu hỏi ...m ngữ cảnh. (Sai)']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "60a5c53ea97d233a47d45f610d790aa0e94b17aa82707bb930b67b7e104613a9",
+      "context_sha256": "263307702064123b8b7bf4054a5b556bd096cef943ea995afcd8168b061157f2"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.\\n\\nTrong ví dụ, từ 'một' được dùng để chỉ một vật thể cụ thể. Tuy nhiên, từ 'một' có thể được dùng để chỉ một số lượng không xác định. Ví dụ: 'một người', 'một cái bút', 'một cái cây'. \\n\\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \\n\\nTừ 'một' có thể được dùng để chỉ một vật thể cụ thể. \\n\\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \\n\\nTừ 'một' có thể được dùng để chỉ một vật thể cụ thể. \\n\\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \\n\\nTừ 'một' có thể được dùng để ch\" , \"answer\":\"Một\", \"distractors\":[\"B\", \"C\", \"D\"]}",
+      "input_tokens": 363,
+      "new_tokens": 236,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "e65b1f5831677619b3b4c961f9d33abefc261dd85f9c4c3a973f61c7eea1d697",
+      "context_sha256": "020713588014bda98077a6f48997f39bc14b80716510038904f51ffe652fa11a"
+    }
+  }
+}

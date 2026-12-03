@@ -185,6 +185,21 @@ class RealTokenizerGrammarTests(unittest.TestCase):
         self.assertEqual(self.tok.decode(sent[3:]),text)
         self.assertIn(self.tok.eos_token_id,p.enforcer.get_allowed_tokens(sent).allowed_tokens)
     def test_real_qwen_mcq_path_allows_valid_json_and_eos(self):self.assert_allowed('{"correct_labels":["A"]}',mcq_schema(list('ABCD')))
+    def test_nested_nullable_schema_keeps_vietnamese_token_paths(self):
+        from constrained import Prefix
+        schema={'anyOf':[{'type':'object','properties':{'question':{'type':'string'},
+            'answer':{'type':'string'},'distractors':{'type':'array','items':{'type':'string'},'minItems':3,'maxItems':3}},
+            'required':['question','answer','distractors'],'additionalProperties':False},{'type':'null'}]}
+        for answer in ['Đúng','Đỉnh ngăn xếp','Tập con','Hàm khả vi']:
+            with self.subTest(answer=answer):
+                text=json.dumps(dict(question='Câu hỏi?',answer=answer,distractors=['B','C','D']),ensure_ascii=False,separators=(',',':'))
+                prefix=Prefix(self.data,schema);sent=[151644,872,198]
+                for token in self.tok.encode(text,add_special_tokens=False):
+                    allowed=prefix.enforcer.get_allowed_tokens(sent).allowed_tokens
+                    self.assertNotIn(self.tok.eos_token_id,allowed)
+                    self.assertIn(token,allowed,'Valid Vietnamese token blocked; do not hide this with decomposition')
+                    sent.append(token)
+                self.assertIn(self.tok.eos_token_id,prefix.enforcer.get_allowed_tokens(sent).allowed_tokens)
     def test_real_qwen_multiselect(self):self.assert_allowed('{"correct_labels":["A","C"]}',mcq_schema(list('ABCD'),True))
     def test_real_vietnamese_compact_output_path(self):
         row=read_rows(WORK/'validation.samples.jsonl')[0]

@@ -1,0 +1,22 @@
+{
+  "status": "awaiting_validation_review_before_test",
+  "candidates": {
+    "results/lr2e5/checkpoint-50/adapter_model.safetensors": "117b07b0a70ef434d3dd9a85985c3867b5c2f9ff4da546f8d62f0565aec4c78b",
+    "results/lr2e5/checkpoint-25/adapter_model.safetensors": "a0fc23c97a55fbd195b7061bc19f55db60697ee41eb9d4bfd0088ba33608351d",
+    "results/lr5e5/checkpoint-50/adapter_model.safetensors": "c7a08930b6a63dc9ee1d9fef164db8d4c2313fea2aeff228fb80b3394d907a8e",
+    "results/lr5e5/checkpoint-25/adapter_model.safetensors": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1"
+  },
+  "validation_files": {
+    "results/config.json": "a5e08828c78d04a31efdb128068e98c104436cb2cd29f7e2fc7101351b6cc933",
+    "results/environment.json": "99fcafcb7022bc9d97da5f9637611f81828ac667fd288563ec9532e15a4b8a70",
+    "results/lr2e5/validation-step-25.json": "c80a6817bf2392ecde1d76161c83c4c104c6462f9596c871cb074bc807766e90",
+    "results/lr2e5/training_complete.json": "466f73bbec17aa1d2db06af1255b10d12f32f6fe4a10ed86ecdd6595308e003d",
+    "results/lr2e5/trainer_state.json": "9d66152e3ba6387bd07b1becf7e8a091dd49e75ae16c2ab295497173ebd3eab5",
+    "results/lr2e5/validation-step-50.json": "933068034835ca0c59b4e5d3e93d8d870225f36253d664c87f52ce588778670b",
+    "results/lr5e5/validation-step-25.json": "ff52e96ae1f75a3064b0a01973b747ec2dedc9e8cbc3474f68081dd7bb35783f",
+    "results/lr5e5/training_complete.json": "60a7f3294066d34bc41dc600b08ae58c41c7dade2c65d600d847c97161fb452d",
+    "results/lr5e5/trainer_state.json": "ed8ae2ed955d78ffd062f2246979aca1013cced27b18834fb67d83ff9ed06cdf",
+    "results/lr5e5/validation-step-50.json": "d021381d9894df6e880f53330a8640aa20a66b1147cb31f298122970353ed1fa"
+  },
+  "test_executed": false
+}

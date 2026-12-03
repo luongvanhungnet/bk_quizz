@@ -1,0 +1,158 @@
+{
+  "id": "R200-199",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\",\"explanation\":\"Theo ngữ nghĩa phân tán, ý nghĩa của một từ được xác định thông qua các từ khác thường xuất hiện gần nó trong văn bản. Điều này phản ánh cách ý nghĩa của từ được hình thành từ ngữ cảnh mà nó xuất hiện.\",\"evidence\":[\"Biểu diễn từ bằng ngữ cảnh của nó\\n• Ngữ nghĩa phân tán: Ý nghĩa một từ được quyết định\\nbởi các từ thường xuất hiện gần nó\\n“You shall know a word by the company it keeps”\\n(J. R. Firth 1957: 11)\\n• Khi một từ xuất hiện trong văn bản, ngữ cảnh của nó là\\ntập hợp các từ xuất hiện bên cạnh (trong một cửa sổ\\ncó kích thước cố định)\\n• Dùng nhiều ngữ cảnh khác nhau của một từ để xây\\nđựng ý nghĩa của nó\"],\"distractors\":[\"Cách phát âm của từ trong tiếng nói.\",\"Mức độ phổ biến của từ trong ngôn ngữ.\",\"Tần suất xuất hiện của từ trong văn bản.\"]}",
+      "seconds": 27.34281480499976,
+      "new_tokens": 244,
+      "input_tokens": 346,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\"}",
+      "seconds": 2.8624601479996272,
+      "new_tokens": 22,
+      "input_tokens": 303,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.\",\"evidence\":[\"• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định bởi các từthường xuất hiện gần nó\"],\"reason\":\"Nguồn cung cấp trực tiếp thông tin về yếu tố quyết định ý nghĩa trong ngữ nghĩa phân tán.\"}",
+      "seconds": 9.99951132499973,
+      "new_tokens": 86,
+      "input_tokens": 403,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "distractors": {
+      "raw": "{\"distractors\":[\"Các từ thường xuất hiện xa nó.\",\"Các từ có cùng phần từ gốc.\",\"Các từ có cùng loại từ.\"]}",
+      "seconds": 4.521948298000098,
+      "new_tokens": 33,
+      "input_tokens": 416,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "final_check": {
+      "raw": "{\"scope_correct\":true,\"answer_supported\":true,\"explanation_supported\":true,\"single_correct\":true,\"distractors_plausible\":true,\"answer_not_revealed\":true,\"reason\":\"Đáp án đúng được hỗ trợ trực tiếp từ nguồn, các lựa chọn nhiễu hợp lý và câu hỏi phù hợp với mục tiêu.\"}",
+      "seconds": 8.05933511800049,
+      "new_tokens": 70,
+      "input_tokens": 520,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\", \"answer\": \"Các từ thường xuất hiện gần nó.\", \"distractors\": [\"Cách phát âm của từ trong tiếng nói.\", \"Mức độ phổ biến của từ trong ngôn ngữ.\", \"Tần suất xuất hiện của từ trong văn bản.\"]}",
+  "control_evidence_valid": false,
+  "control_error": "Evidence not found in original source",
+  "verification": {
+    "status": "SUPPORTED",
+    "question_ok": true,
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "evidence": [
+      "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định bởi các từthường xuất hiện gần nó"
+    ],
+    "reason": "Nguồn cung cấp trực tiếp thông tin về yếu tố quyết định ý nghĩa trong ngữ nghĩa phân tán."
+  },
+  "backend_evidence": [
+    "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+  ],
+  "candidate_raw": "{\"question\": \"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\", \"answer\": \"Các từ thường xuất hiện gần nó.\", \"distractors\": [\"Các từ thường xuất hiện xa nó.\", \"Các từ có cùng phần từ gốc.\", \"Các từ có cùng loại từ.\"]}",
+  "candidate_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?",
+    "options": [
+      {
+        "text": "Các từ thường xuất hiện gần nó.",
+        "correct": true
+      },
+      {
+        "text": "Các từ thường xuất hiện xa nó.",
+        "correct": false
+      },
+      {
+        "text": "Các từ có cùng loại từ.",
+        "correct": false
+      },
+      {
+        "text": "Các từ có cùng phần từ gốc.",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+      }
+    ]
+  },
+  "final_judgment": {
+    "scope_correct": true,
+    "answer_supported": true,
+    "explanation_supported": true,
+    "single_correct": true,
+    "distractors_plausible": true,
+    "answer_not_revealed": true,
+    "reason": "Đáp án đúng được hỗ trợ trực tiếp từ nguồn, các lựa chọn nhiễu hợp lý và câu hỏi phù hợp với mục tiêu."
+  },
+  "accepted_raw": "{\"question\": \"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\", \"answer\": \"Các từ thường xuất hiện gần nó.\", \"distractors\": [\"Các từ thường xuất hiện xa nó.\", \"Các từ có cùng phần từ gốc.\", \"Các từ có cùng loại từ.\"]}",
+  "accepted_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?",
+    "options": [
+      {
+        "text": "Các từ thường xuất hiện gần nó.",
+        "correct": true
+      },
+      {
+        "text": "Các từ thường xuất hiện xa nó.",
+        "correct": false
+      },
+      {
+        "text": "Các từ có cùng loại từ.",
+        "correct": false
+      },
+      {
+        "text": "Các từ có cùng phần từ gốc.",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Câu hỏi phù hợp với mục tiêu và được hỗ trợ bởi nguồn.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó"
+      }
+    ]
+  },
+  "status": "ACCEPTED",
+  "detail": "",
+  "model_calls": 5
+}

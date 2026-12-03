@@ -1,0 +1,49 @@
+{
+  "id": "AB-15",
+  "chunk_id": "KG-C04",
+  "batch_seconds": 66.98909896999999,
+  "arm_order": [
+    "graph_auto",
+    "graph_reviewed",
+    "text_graph_auto",
+    "text"
+  ],
+  "outputs": {
+    "graph_auto": {
+      "raw": "{\"question\":\"Một số từ trong tập từ vựng cố định được biểu diễn bằng đại lượng xác suất, tập lớn nhiều văn bản, đại lượng véctơ biểu diễn, và từ trong tập từ vựng cố định. Theo bạn, phương pháp nào là đúng nhất?\",\"answer\":\"tập lớn nhiều văn bản\",\"distractors\":[\"đại lượng xác suất\", \"đại lượng véctơ biểu diễn\", \"từ trong tập từ vựng cố định\"]}",
+      "input_tokens": 255,
+      "new_tokens": 102,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "223e64245df005cda2114143511b9aeff6020fe24ace26c8406befa3b420c83b",
+      "context_sha256": "49ec12a46e0a81e84d22d079736fde5a1169466d274678ff0a5c906eef8378d7"
+    },
+    "graph_reviewed": {
+      "raw": "{\"question\":\"Dựa vào thông tin trên, hãy chọn phương án đúng nhất về cách biểu diễn của từ trong tập từ vựng cố định của Word2vec. \\n\\nA. Tạo ra một tập lớn nhiều văn bản.\\nB. Sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.\\nC. Tạo ra một tập nhỏ nhiều văn bản.\\nD. Sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.\\nE. Câu hỏi không có đáp án đúng.\\nF. Câu hỏi không có đáp án đúng.\\nG. Câu hỏi không có đáp án đúng.\\nH. Câu hỏi không có đáp án đúng.\" , \"answer\":\"B\", \"distractors\":[\"A\", \"C\", \"D\"]}",
+      "input_tokens": 185,
+      "new_tokens": 173,
+      "hit_token_cap": false,
+      "error": null,
+      "prompt_sha256": "3820eabddd81beec25d605f15dacbfe1047d1a59cbdc7d34d96921932ca4e388",
+      "context_sha256": "f0e4bbacd6c60c98f9520c000a1da03d79184ccdd24403682fac2543efcb43cb"
+    },
+    "text_graph_auto": {
+      "raw": "{\"question\":\"Theo tài liệu, phương pháp Word2vec sử dụng đại lượng xác suất để tính toán mối quan hệ giữa các từ trong văn bản. Đâu là một ví dụ cụ thể về điều này?\",\"answer\":\"Các từ trong văn bản được biểu diễn bằng một véctơ.\",\"distractors\":[\"Các từ trong văn bản được biểu diễn bằng một véctơ.\" ,\"Các từ trong văn bản được biểu diễn bằng một véctơ.\" ,\"Các từ trong văn bản được biểu diễn bằng một véctơ.\" ]}",
+      "input_tokens": 432,
+      "new_tokens": 118,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...bằng một véctơ.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "a59ed13119241787b20063db0062927a22dd4de4b93bcf5074177d7d2d0445c8",
+      "context_sha256": "2b5c52c032c6f2427ffff43610f4f38ce2c0279b348bed9a63dec963452bf271"
+    },
+    "text": {
+      "raw": "{\"question\":\"Theo tài liệu, Word2vec sử dụng phương pháp nào để học biểu diễn từ?\",\"answer\":\"Sử dụng phương pháp học từ điển.\",\"distractors\":[\"Sử dụng phương pháp học từ điển.\" , \"Sử dụng phương pháp học từ điển.\" , \"Sử dụng phương pháp học từ điển.\" ]}",
+      "input_tokens": 291,
+      "new_tokens": 73,
+      "hit_token_cap": false,
+      "error": "1 validation error for MinimalQuestion\n  Value error, Need one answer and three distinct nonempty distractors [type=value_error, input_value={'question': 'Theo tài l...p học từ điển.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+      "prompt_sha256": "89cdf50b925105a09d0fd5bfdc6e8a9c7a05e0f20a2b86b454ac64d156311d0f",
+      "context_sha256": "39f9791dfc0b7fa27af4957111267198bacb9fe5a501a367250ca1a5229faa03"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+BÁO CÁO TOÀN DIỆN VỀ DỮ LIỆU VÀ QUÁ TRÌNH HUẤN LUYỆN (CPT & SFT) CÁC PHIÊN BẢN MÔ HÌNH TRÊN BKQUIZ
+Ngày lập báo cáo: 12/11/2026 | Thư mục: docs/reference/reports/BAO-CAO-TRAIN-CAC-PHIEN-BAN-QWEN3.txt
+Đối tượng khảo sát: Danh mục mô hình và checkpoint hiển thị trên giao diện BKQuiz (theo registry và database quiz_model_catalog)
+
+================================================================================
+I. TỔNG QUAN HỆ THỐNG MÔ HÌNH VÀ DANH MỤC TRÊN GIAO DIỆN
+================================================================================
+
+Trên giao diện web của BKQuiz (khu vực "So sánh AI" và "Sinh thêm câu hỏi bằng AI"), danh sách mô hình (model selector) phản ánh toàn bộ tiến trình nghiên cứu từ mô hình gốc (Base) qua Tiếp tục tiền huấn luyện (Continued Pre-training - CPT) đến Tinh chỉnh có giám sát (Supervised Fine-tuning - SFT).
+
+Danh sách gồm hai nhóm chính:
+1. Chín biến thể chính (Registry variants): Được chuẩn hóa trong AI/qwen3_17b_versions/registry.json, mỗi phiên bản có một hợp đồng suy luận (inference contract) và mục tiêu xác định.
+2. Các checkpoint trung gian (Intermediate checkpoints): Được tự động phát hiện bởi scripts/provision_quiz_models.py từ các lượt train LoRA thực tế trên Colab (gồm các mốc step/epoch của đợt CPT 27 môn học và đợt SFT Repair200).
+
+Mô hình nền tảng (Base Model):
+- Kiến trúc: Qwen/Qwen3-1.7B (Alibaba Cloud)
+- Mã định danh commit (revision): 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+- Cấu hình kiến trúc: 28 transformer blocks, 16 attention heads (8 KV heads), context length 40.960 token, embedding 2048.
+- Môi trường huấn luyện chung: Google Colab GPU Tesla T4 (15 GiB VRAM), QLoRA 4-bit (NF4, FP16 compute), bitsandbytes 0.49.1, peft 0.18.1, transformers 4.57.6, torch 2.11.0 / 2.14.1.
+
+================================================================================
+II. CHI TIẾT CÁC PHIÊN BẢN TIẾP TỤC TIỀN HUẤN LUYỆN (CPT)
+================================================================================
+
+Mục đích chung của giai đoạn CPT: Cung cấp tri thức chuyên ngành Công nghệ thông tin Đại học Bách Khoa Hà Nội vào trọng số của mô hình ngôn ngữ nhỏ (1.7B) thông qua bài toán tự hồi quy (causal language modeling - Next Token Prediction), giúp mô hình nắm vững thuật ngữ, cấu trúc thuật toán và định lý trước khi làm nhiệm vụ sinh câu hỏi.
+
+1. CPT IT3170 · Qwen3-1.7B
+--------------------------------------------------------------------------------
+- Tên hiển thị: CPT IT3170 · Qwen3-1.7B
+- ID hệ thống: cpt_it3170
+- Dữ liệu huấn luyện:
+  + Toàn bộ slide bài giảng, giáo trình môn học IT3170 (Thuật toán ứng dụng - ĐHBK Hà Nội).
+  + Bao gồm các chủ đề: Đồ thị, Nhánh cận, Quy hoạch động, Khử đệ quy, Phân tích độ phức tạp thuật toán.
+- Phương pháp & Triển khai:
+  + Sau khi train CPT trên Colab, các tensor LoRA được gộp trực tiếp (full merge) vào trọng số FP16 của Qwen3-1.7B tại AI/Qwen_cpt_version/local_qwen3/models/merged_hf_fp16.
+  + Trọng số sau gộp được convert sang GGUF và lượng tử hóa Q4_K_M (qwen3-it3170-cpt-Q4_K_M.gguf).
+  + Nạp sẵn vào Ollama cục bộ với tag: qwen3-it3170-cpt:1.7b (digest: 58367a7dbadf...).
+- Mục đích: Tạo mô hình chuyên sâu (specialized expert) cho học phần Thuật toán ứng dụng, phục vụ tạo quiz chuyên đề sâu.
+
+2. Base + CPT 27 courses (cpt27) và các Checkpoint liên quan
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: cpt_27courses_20261023_001 (23–24/10/2026).
+- Dữ liệu huấn luyện:
+  + Ngữ liệu bài giảng chuẩn hóa của 27 môn học Công nghệ Thông tin cốt lõi tại ĐHBK Hà Nội (khoảng 134 units văn bản, gồm IT3190, IT4653, IT3323, IT3080, IT3011, v.v.).
+  + Quy trình làm sạch: OCR Paddle/VLM, loại bỏ slide mục lục/trùng lặp, chuẩn hóa công thức toán học và biểu diễn bảng biểu.
+- Cấu hình huấn luyện (Run configuration):
+  + LoRA target modules: Toàn bộ linear layers (q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj).
+  + LoRA rank r = 16, lora_alpha = 32, dropout = 0.05.
+  + Optimizer: AdamW 8-bit, learning rate 1e-4, batch size 1, gradient accumulation 4.
+  + Tổng bước: 395 steps (1 epoch), thời gian train: 2064,9 giây trên Tesla T4.
+  + Train loss: Giảm từ 2.56 xuống 1.94 (diagnostic loss: 1.73 -> 1.50).
+- Các phiên bản/checkpoint xuất hiện trong danh mục giao diện:
+  a) CPT · smoke/checkpoint-1:
+     - Checkpoint ở bước đầu tiên của lượt chạy thử nghiệm smoke test.
+     - Mục đích: Kiểm tra tích hợp pipeline, luồng ghi nhận gradient và tensor LoRA trước khi kích hoạt train chính thức.
+  b) CPT · smoke/adapter:
+     - Adapter hoàn tất 2 bước smoke test (runtime 13,07s, global_step=2, loss 2.56).
+     - Mục đích: Kiểm tra tính tương thích khi tải adapter về máy nội bộ.
+  c) CPT · train/checkpoint-375:
+     - Trọng số lưu lại ở bước 375/395 của đợt train chính thức trên 27 môn học.
+     - Mục đích: Lưu trạng thái gần cực tiểu hội tụ để phòng ngừa rủi ro overfitting ở cuối epoch.
+  d) Base + CPT 27 courses (cpt27 - train/adapter):
+     - Adapter chính thức hoàn tất toàn bộ 395 bước đợt CPT 27 môn.
+     - SHA256 adapter: b46d53c4807be3fdb4e246dc1066ea3dc4895128abbce5902cf65ee1e9c6a120.
+     - SHA256 config: 332b12c48d0421ed269f01bb9110224f005d8b50cac571c6f0ba0a5d0d470499.
+- Mục đích: Mở rộng vốn từ vựng và tri thức khái quát trên diện rộng cho sinh viên toàn ngành CNTT, chuẩn bị nền tảng cho việc sinh quiz đa môn học.
+
+================================================================================
+III. CHI TIẾT CÁC PHIÊN BẢN TINH CHỈNH CÓ GIÁM SÁT (SFT)
+================================================================================
+
+Mục đích chung của giai đoạn SFT: Huấn luyện mô hình tuân thủ quy cách sinh câu hỏi trắc nghiệm (Instruction Following), cấu trúc đầu ra theo định dạng JSON có cấu trúc, tạo các phương án nhiễu hợp lý (distractors), xác định duy nhất một đáp án đúng, và biết từ chối (trả null) khi tài liệu không đủ dữ kiện.
+
+1. Base + SFT native, no CPT (sft_native)
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: four_way_20261025 (25/10/2026).
+- Mô hình nền: Qwen3-1.7B base gốc (không gắn adapter CPT).
+- Dữ liệu huấn luyện:
+  + Bộ câu hỏi trắc nghiệm mẫu (MCQ) có trích dẫn nguồn (grounded JSON).
+  + Yêu cầu model sinh đầy đủ: stem, options (4 lựa chọn kèm cờ correct), explanation và citations trích dẫn văn bản nguồn.
+- Đánh giá trên tập test 40 câu:
+  + Test NLL: 0.3565 | Perplexity (PPL): 1.428.
+  + Khớp đáp án nguồn (source-key agreement): 18/40 câu.
+  + Đầu ra đạt đúng cú pháp JSON và citations hợp lệ: 4/12 câu.
+- SHA256 adapter: b306e99e6da93760075af49f8339ad5f47164c0abe54598fa62799692d1267a4.
+- Mục đích: Đo lường khả năng học tác vụ sinh câu hỏi có căn cứ khi chỉ dùng SFT thuần túy trên mô hình gốc, làm đối trọng so sánh với phương pháp kết hợp CPT.
+
+2. Base + CPT27 + SFT native (cpt27_sft_native)
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: four_way_20261025 (25/10/2026).
+- Mô hình nền: Qwen3-1.7B đã nạp trọng số CPT 27 môn học (cpt27).
+- Phương pháp: Huấn luyện tiếp hợp tiếp nối (Cascaded / Stacked adaptation).
+- Đánh giá trên tập test 40 câu:
+  + Test NLL: 0.2549 (thấp nhất trong 4 bản so sánh) | PPL: 1.290.
+  + Khớp đáp án nguồn: 1/40 câu.
+  + JSON + citations hợp lệ: 2/12 câu.
+- SHA256 adapter: 1fc9e9f64d7a7d00c4d31939f594df089d166cc56f41ec94b58ad73623569f35.
+- Mục đích & Nhận xét: Kiểm tra giả thuyết xếp chồng CPT + SFT. Kết quả thực nghiệm cho thấy tuy loss và perplexity giảm sâu (mô hình dự đoán từ tiếp theo rất tự tin), nhưng khả năng sinh đúng đáp án mục tiêu lại bị suy giảm nghiêm trọng do hiện tượng gò bó biểu diễn (representation drift).
+
+3. Base + theory SFT v2 (sft_theory_v2)
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: theory_v2_20261026 (26/10/2026).
+- Dữ liệu huấn luyện:
+  + Tập mẫu tinh chế chuyên sâu về lý thuyết và khái niệm khoa học máy tính (Data Structures, Algorithms, Compilers, Distributed Systems).
+  + Hợp đồng theory-v2: Ràng buộc chặt chẽ về mặt định nghĩa, phân biệt các khái niệm tương đồng.
+- SHA256 adapter: 7366567d26cfe4f649cc78744e4e1855b53444e327e28b82e056dd21484b7060.
+- Mục đích: Tập trung giải quyết điểm yếu của mô hình khi sinh câu hỏi lý thuyết: tránh câu hỏi chung chung hoặc các phương án nhiễu sai một cách ngớ ngẩn.
+
+4. Base + compact SFT pilot (sft_compact50)
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: compact_seed50_base_sft_20261030 (30/10/2026).
+- Dữ liệu huấn luyện:
+  + Bộ compact_quiz_seed50_v3: 40 train / 5 validation / 5 test, được rà soát từng mẫu qua Codex.
+  + Chứa 3 yêu cầu sinh quiz và 2 yêu cầu thiếu dữ kiện cần từ chối.
+- Cải cách hợp đồng (Compact Contract):
+  + Cắt giảm độ dài và độ phức tạp: Model không phải sinh các trường type, correct, acceptedAnswers, citations.
+  + Chỉ sinh: stem, options (mảng 4 chuỗi), answer_index (0–3), explanation ngắn gọn, evidence_ids.
+  + Khi thiếu dữ kiện: Trả status="INSUFFICIENT_EVIDENCE", questions=[], reason="...".
+- Quá trình huấn luyện:
+  + 3 epoch, 30 steps trên Colab T4 (thời gian: 391,36s). QLoRA r=16, alpha=32, lr=1e-4.
+  + Validation loss: Giảm từ 3.8273 xuống 1.3356. Chọn checkpoint-30.
+- SHA256 adapter: 8e18f5cc4c9c911a27220d0ceeb3d84c2bffce34509b90644ba82fd36f7d27db.
+- Mục đích & Kết quả: Giảm gánh nặng token xuất ra để hạn chế lỗi đứt gãy JSON của mô hình nhỏ. Kết quả cho thấy mô hình học được cấu trúc compact và biết từ chối một trường hợp thiếu dữ kiện, nhưng vẫn còn lỗi trùng phương án (A=C=D).
+
+5. Base + minimal100 SFT (sft_minimal100)
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: minimal100_base_sft_20261031 (31/10/2026).
+- Dữ liệu huấn luyện:
+  + Bộ minimal_quiz_100: 50 train (43 quiz, 7 thiếu dữ kiện) / 20 validation / 30 test.
+  + Dữ liệu chia nghiêm ngặt theo nhóm kiến thức và trang slide khác nhau giữa các split (IT3190, IT4653, IT3323).
+- Cải cách hợp đồng cực tiểu (Minimal Contract v1):
+  + Lược bỏ triệt để mọi trường quản trị khỏi model: Bỏ cả explanation, evidence_ids, answer_index.
+  + Model chỉ trả JSON: {"question": "...", "answer": "...", "distractors": ["...", "...", "..."]} hoặc trả null nếu thiếu dữ kiện.
+  + Backend hoàn toàn sở hữu việc xáo trộn phương án, gán vị trí đáp án đúng và trích dẫn bằng chứng từ nguồn.
+- Quá trình huấn luyện:
+  + 3 epoch, 39 steps trên Colab T4 (thời gian: 288,52s). QLoRA r=16, alpha=32, lr=1e-4.
+  + Validation loss: Giảm từ 3.3078 xuống 1.3459 (chọn checkpoint-26 ở epoch 2).
+- SHA256 adapter: 3a7bd5b4a5b9fafc530df09e44ead1acf0c6305f4d6cb417f4294d60c3334157.
+- Mục đích & Kết quả: Đạt bước nhảy vọt về tỷ lệ sinh đúng cú pháp JSON (28/30 so với 20/30 của Base). Tuy nhiên, model vẫn chưa biết trả null khi gặp 6 yêu cầu thiếu dữ kiện trong tập test.
+
+6. Base + repair200 (sft_repair200) và các Checkpoint thực nghiệm
+--------------------------------------------------------------------------------
+- Đợt huấn luyện: repair200_20261031 / recovery_20261101 (01/11/2026).
+- Dữ liệu huấn luyện:
+  + Bộ minimal_repair200_v2: Mở rộng lên 200 train (150 quiz + 50 null) / 20 validation (15 quiz + 5 null) / 30 test (24 quiz + 6 null).
+  + Tăng mạnh tỷ lệ trường hợp thiếu dữ kiện (chiếm 25% số dòng) để giải quyết dứt điểm lỗi bịa thông tin khi tài liệu thiếu dữ liệu.
+- Thiết kế thử nghiệm lưới (Hyperparameter Grid Search):
+  + Chạy thực nghiệm 2 mức learning rate: 2e-5 và 5e-5, mỗi mức chạy 2 epoch / 50 steps trên GPU T4.
+  + Đánh giá toàn bộ 20 mẫu validation theo 4 tiêu chí khắt khe: (1) đúng mục tiêu, (2) đáp án có căn cứ, (3) duy nhất một phương án đúng, (4) ba phương án nhiễu hợp lý.
+- Các checkpoint ghi nhận trên giao diện:
+  a) SFT · weights/lr2e5/checkpoint-25:
+     - Bước 25 với lr=2e-5. Đạt 0/20 tiêu chí validation.
+  b) SFT · weights/lr2e5/checkpoint-50:
+     - Bước 50 với lr=2e-5. Đạt 1/20 tiêu chí validation.
+  c) Base + repair200 selected checkpoint-25 (weights/lr5e5/checkpoint-25):
+     - Bước 25 với lr=5e-5. Đạt kết quả cao nhất: 3/20 tiêu chí validation (và 3/15 câu đủ dữ kiện đúng tuyệt đối).
+     - Đây là checkpoint chiến thắng (selected checkpoint) được khóa chính thức cho sft_repair200.
+     - SHA256 adapter: 0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1.
+  d) SFT · weights/lr5e5/checkpoint-50:
+     - Bước 50 với lr=5e-5. Dù train loss tiếp tục giảm nhưng điểm chất lượng validation tụt xuống 2/20 (bắt đầu có dấu hiệu suy giảm tính khái quát hóa).
+- Mục đích: Sửa chữa các lỗi logic và hiện tượng mất cân bằng dữ liệu, tìm điểm cân bằng tối ưu giữa việc sinh câu hỏi trắc nghiệm và việc nhận biết giới hạn dữ kiện nguồn.
+
+================================================================================
+IV. BẢNG ĐỐI CHIẾU CÁC MỤC TRÊN MENU CHỌN MÔ HÌNH (GIAO DIỆN WEB)
+================================================================================
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Tên trên giao diện UI                  Loại      Nguồn dữ liệu / Huấn luyện                 Checkpoint / Bước    Mục đích chính
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Qwen3-1.7B base                        Base      Qwen/Qwen3-1.7B gốc (Alibaba Cloud)         Gốc (revision 70d2)  Mốc đối chứng cơ sở (Baseline)
+CPT IT3170 · Qwen3-1.7B                CPT       Slide bài giảng môn Thuật toán ứng dụng      Merged Q4_K_M       Chuyên gia môn IT3170
+Base + CPT 27 courses                  CPT       27 môn học CNTT ĐHBK Hà Nội (~134 units)    Step 395 (Epoch 1)   Tri thức miền CNTT diện rộng
+CPT · .../smoke/checkpoint-1           CPT       Khởi đầu chạy thử nghiệm CPT 27 môn        Step 1               Kiểm thử khởi tạo gradient LoRA
+CPT · .../smoke/adapter                CPT       Hoàn tất chạy thử nghiệm CPT 27 môn        Step 2               Kiểm thử export & tải trọng số
+CPT · .../train/checkpoint-375         CPT       Điểm chốt trước kết thúc CPT 27 môn        Step 375             Phòng ngừa overfitting cuối epoch
+Base + SFT native, no CPT              SFT       Bộ câu hỏi trắc nghiệm có trích dẫn        Native grounded      Sinh quiz trực tiếp từ base
+Base + CPT27 + SFT native              CPT+SFT   SFT native trên nền weights CPT 27 môn      Cascaded LoRA        Thử nghiệm kết hợp 2 giai đoạn
+Base + theory SFT v2                   SFT       Bộ câu hỏi lý thuyết chọn lọc v2           Theory schema        Hỏi định nghĩa và lý thuyết
+Base + compact SFT pilot               SFT       compact_quiz_seed50_v3 (40 train)          Step 30 (Epoch 3)    Tinh giản trường JSON đầu ra
+Base + minimal100 SFT                  SFT       minimal_quiz_100 (50 train, minimal schema)Step 26 (Epoch 2)    Cực tiểu hóa: chỉ Q, A, Distractors
+Base + repair200 selected cp-25        SFT       minimal_repair200 (200 train, 25% null)    Step 25 (lr=5e-5)    Chuẩn hóa sinh quiz & từ chối (null)
+SFT · .../lr2e5/checkpoint-25          SFT       minimal_repair200 với lr=2e-5              Step 25              Khảo sát tốc độ học thấp
+SFT · .../lr2e5/checkpoint-50          SFT       minimal_repair200 với lr=2e-5              Step 50              Khảo sát hội tụ ở lr thấp
+SFT · .../lr5e5/checkpoint-50          SFT       minimal_repair200 với lr=5e-5              Step 50              Khảo sát quá khớp ở lr=5e-5
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+================================================================================
+V. KẾT LUẬN VÀ BÀI HỌC KINH NGHIỆM TỪ CÁC ĐỢT HUẤN LUYỆN
+================================================================================
+
+1. Khoảng cách giữa Loss và Chất lượng Ngữ nghĩa (Loss vs Semantic Quality):
+   - Qua tất cả các đợt train (từ CPT27 đến Compact50, Minimal100, Repair200), validation loss và perplexity giảm sâu là minh chứng toán học cho thấy mô hình đã học được phân phối từ và cấu trúc cú pháp mong muốn.
+   - Tuy nhiên, loss giảm KHÔNG tự động chuyển thành chất lượng logic: Mô hình vẫn có thể sinh JSON hoàn hảo nhưng chứa 2 đáp án cùng đúng, distractor mang nghĩa phủ định mơ hồ, hoặc trích dẫn đúng số liệu slide nhưng hiểu sai bản chất.
+
+2. Thách thức mất cân bằng token khi học cơ chế Từ chối (Refusal / Null):
+   - Trong đợt Repair200, các mẫu thiếu dữ kiện chiếm tới 25% số dòng dữ liệu (50/200 mẫu), nhưng chuỗi mục tiêu "null" chỉ chiếm 100 token trên tổng số 11.235 token giám sát (0,89%).
+   - Tỷ lệ token quá nhỏ khiến hàm mất mát trung bình (Cross-Entropy Loss) không đủ sức nặng để ép mô hình học được hành vi trả null, dẫn đến việc mô hình vẫn có xu hướng tự biên tự diễn (hallucination) thay vì từ chối.
+
+3. Vai trò không thể thay thế của Hệ thống Codec & Ràng buộc phía Server:
+   - Việc chuyển từ hợp đồng phức tạp (nhiều metadata) sang hợp đồng cực tiểu (Minimal: chỉ question, answer, distractors) đã giúp mô hình 1.7B đạt tỷ lệ sinh JSON hợp lệ lên tới 93% (28/30).
+   - Mọi nhiệm vụ như xáo trộn đáp án ngẫu nhiên, gán thẻ đúng/sai, đối chiếu trích dẫn nguyên văn và kiểm tra tính toán số học (như K-means trong verified_quiz_templates) phải do tầng ứng dụng (Backend/RAG Service) đảm nhiệm thay vì phó mặc hoàn toàn cho LLM.

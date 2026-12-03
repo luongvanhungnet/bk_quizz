@@ -1,0 +1,24 @@
+{
+  "id": "IT10-04",
+  "method": "self_refinement",
+  "task": {
+    "id": "IT10-04",
+    "source_id": "KG-C01",
+    "level": "Thông hiểu",
+    "cognitive": "L2",
+    "goal": "Phân biệt tiên nghiệm và hậu nghiệm theo thời điểm quan sát dữ liệu."
+  },
+  "raw": "{\n  \"question\": \"Trong định lý Bayes, yếu tố nào biểu thị sự không chắc chắn về biến 𝜃 trước khi quan sát dữ liệu?\",\n  \"answer\": \"Xác suất tiên nghiệm của biến 𝜃 là 𝑃(𝜃)\",\n  \"distractors\": [\n    \"Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D là 𝑃(𝐷)\",\n    \"Xác suất chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃 là 𝑃(𝐷|𝜃)\",\n    \"Xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D là 𝑃(𝜃|𝐷)\"\n  ],\n  \"explanation\": \"Theo định nghĩa trong định lý Bayes, 𝑃(𝜃) là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn về 𝜃 trước khi quan sát dữ liệu. Các lựa chọn còn lại lần lượt tương ứng với các khái niệm khác trong định lý Bayes.\"\n}",
+  "quiz": {
+    "question": "Trong định lý Bayes, yếu tố nào biểu thị sự không chắc chắn về biến 𝜃 trước khi quan sát dữ liệu?",
+    "answer": "Xác suất tiên nghiệm của biến 𝜃 là 𝑃(𝜃)",
+    "distractors": [
+      "Xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D là 𝑃(𝐷)",
+      "Xác suất chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến 𝜃 là 𝑃(𝐷|𝜃)",
+      "Xác suất hậu nghiệm của 𝜃 khi đã quan sát được tập dữ liệu D là 𝑃(𝜃|𝐷)"
+    ],
+    "explanation": "Theo định nghĩa trong định lý Bayes, 𝑃(𝜃) là xác suất tiên nghiệm của biến 𝜃, thể hiện sự không chắc chắn về 𝜃 trước khi quan sát dữ liệu. Các lựa chọn còn lại lần lượt tương ứng với các khái niệm khác trong định lý Bayes."
+  },
+  "structural_valid": true,
+  "schema_retry": false
+}

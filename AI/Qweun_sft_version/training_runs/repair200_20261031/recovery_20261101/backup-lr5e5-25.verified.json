@@ -1,0 +1,13 @@
+{
+  "checkpoint": "results/lr5e5/checkpoint-25",
+  "archive": "backup-lr5e5-25.zip",
+  "archive_sha256": "9356d1cb777fe9253fa224a68b3a09a9035c1a53966bd56d65f3e081ccc9df77",
+  "adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+  "original_adapter_sha256": "0fcaf6ca025f1b1d6523204fea289dbb921456a0f7a898d21081087d3dd298e1",
+  "matches_original": true,
+  "receipt_source": "Colab training stdout checkpoint callback",
+  "archive_local": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\checkpoint_archives\\backup-lr5e5-25.zip",
+  "adapter_local": "D:\\BKQuiz\\AI\\Qweun_sft_version\\training_runs\\repair200_20261031\\recovery_20261101\\weights\\lr5e5\\checkpoint-25",
+  "complete_optimizer_state": true,
+  "verified_download": true
+}

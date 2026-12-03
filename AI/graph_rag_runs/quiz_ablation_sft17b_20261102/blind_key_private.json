@@ -1,0 +1,130 @@
+{
+  "text|AB-01": {
+    "model_answer": "P(D|θ) = P(θ) * P(D|θ) * P(D)",
+    "packet_id": "B019"
+  },
+  "text|AB-08": {
+    "model_answer": "30",
+    "packet_id": "B013"
+  },
+  "text|AB-11": {
+    "model_answer": "Có thể hiểu như một động từ",
+    "packet_id": "B010"
+  },
+  "text|AB-13": {
+    "model_answer": "Q",
+    "packet_id": "B004"
+  },
+  "text|AB-18": {
+    "model_answer": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller) – DL",
+    "packet_id": "B005"
+  },
+  "text|AB-20": {
+    "model_answer": "1000",
+    "packet_id": "B009"
+  },
+  "text|AB-23": {
+    "model_answer": "SL là static link, dùng để truy cập các biến phi cục bộ",
+    "packet_id": "B026"
+  },
+  "text|AB-24": {
+    "model_answer": "0x00000000",
+    "packet_id": "B025"
+  },
+  "graph_auto|AB-01": {
+    "model_answer": "P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+    "packet_id": "B015"
+  },
+  "graph_auto|AB-06": {
+    "model_answer": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+    "packet_id": "B024"
+  },
+  "graph_auto|AB-08": {
+    "model_answer": "C",
+    "packet_id": "B014"
+  },
+  "graph_auto|AB-13": {
+    "model_answer": "B",
+    "packet_id": "B011"
+  },
+  "graph_auto|AB-15": {
+    "model_answer": "tập lớn nhiều văn bản",
+    "packet_id": "B002"
+  },
+  "graph_auto|AB-16": {
+    "model_answer": "1000",
+    "packet_id": "B006"
+  },
+  "graph_auto|AB-21": {
+    "model_answer": "Giá trị trả về",
+    "packet_id": "B018"
+  },
+  "graph_reviewed|AB-01": {
+    "model_answer": "P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+    "packet_id": "B015"
+  },
+  "graph_reviewed|AB-06": {
+    "model_answer": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+    "packet_id": "B024"
+  },
+  "graph_reviewed|AB-08": {
+    "model_answer": "C",
+    "packet_id": "B014"
+  },
+  "graph_reviewed|AB-13": {
+    "model_answer": "A",
+    "packet_id": "B020"
+  },
+  "graph_reviewed|AB-14": {
+    "model_answer": "Từ đó sẽ bị loại bỏ khỏi danh sách.",
+    "packet_id": "B003"
+  },
+  "graph_reviewed|AB-15": {
+    "model_answer": "B",
+    "packet_id": "B017"
+  },
+  "graph_reviewed|AB-21": {
+    "model_answer": "Giá trị trả về",
+    "packet_id": "B018"
+  },
+  "text_graph_auto|AB-01": {
+    "model_answer": "P(θ) là xác suất tiên nghiệm của biến θ",
+    "packet_id": "B007"
+  },
+  "text_graph_auto|AB-06": {
+    "model_answer": "Biến ẩn",
+    "packet_id": "B001"
+  },
+  "text_graph_auto|AB-08": {
+    "model_answer": "27",
+    "packet_id": "B012"
+  },
+  "text_graph_auto|AB-10": {
+    "model_answer": "Một",
+    "packet_id": "B022"
+  },
+  "text_graph_auto|AB-11": {
+    "model_answer": "Một",
+    "packet_id": "B023"
+  },
+  "text_graph_auto|AB-13": {
+    "model_answer": "E",
+    "packet_id": "B027"
+  },
+  "text_graph_auto|AB-17": {
+    "model_answer": "Khi chương trình con được kích hoạt.",
+    "packet_id": "B008"
+  },
+  "text_graph_auto|AB-18": {
+    "model_answer": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller).",
+    "packet_id": "B021"
+  },
+  "text_graph_auto|AB-19": {
+    "model_answer": "Bản hoạt động chứa giá trị trả về của hàm.",
+    "packet_id": "B016"
+  },
+  "text_graph_auto|AB-21": {
+    "model_answer": "Giá trị trả về",
+    "packet_id": "B018"
+  }
+}

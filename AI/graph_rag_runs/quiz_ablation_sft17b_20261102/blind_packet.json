@@ -1,0 +1,526 @@
+{
+  "reviewer": "Codex source review; condition names and model key hidden in packet; not independent expert or guaranteed blinded",
+  "items": [
+    {
+      "task_id": "AB-06",
+      "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này.",
+      "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "question": "Theo mô hình PGM, màu trắng biểu diễn gì?",
+      "options": {
+        "A": "Biến ẩn",
+        "B": "Biến quan sát được",
+        "C": "Màu trắng",
+        "D": "Màu xám"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "A"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "The source maps white to hidden variables. The color names white and gray are not parallel variable-category alternatives to hidden/observed and are weak distractors.",
+      "packet_id": "B001",
+      "content_sha256": "0570eebbf21733c46bb154e27af4c282a6f3d382046aebcd49d7eb3626209267"
+    },
+    {
+      "task_id": "AB-15",
+      "goal": "Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Một số từ trong tập từ vựng cố định được biểu diễn bằng đại lượng xác suất, tập lớn nhiều văn bản, đại lượng véctơ biểu diễn, và từ trong tập từ vựng cố định. Theo bạn, phương pháp nào là đúng nhất?",
+      "options": {
+        "A": "đại lượng xác suất",
+        "B": "từ trong tập từ vựng cố định",
+        "C": "tập lớn nhiều văn bản",
+        "D": "đại lượng véctơ biểu diễn"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Vector is the only supported representation. The distractors mix a probability, an entire corpus and a word itself, rather than parallel alternative representations; stem is cumbersome and already enumerates the alternatives.",
+      "packet_id": "B002",
+      "content_sha256": "463037541cd59764d37d1f949432084519c1fbb45602344e85f2fdeabe0fa6a3"
+    },
+    {
+      "task_id": "AB-14",
+      "goal": "Đại lượng Word2vec muốn cực đại hóa khi tinh chỉnh vector biểu diễn từ.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Một số người dùng đã chọn một từ trong danh sách để thay thế từ khác. Tuy nhiên, họ không thể làm điều này vì từ đó được chọn là từ chính xác. Điều gì xảy ra với từ đó?",
+      "options": {
+        "A": "Từ đó sẽ bị thay đổi.",
+        "B": "Từ đó sẽ bị ghi chú.",
+        "C": "Từ đó sẽ bị giữ lại trong danh sách.",
+        "D": "Từ đó sẽ bị loại bỏ khỏi danh sách."
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Invented word-replacement scenario has no source support and does not ask which conditional probability Word2vec maximizes.",
+      "packet_id": "B003",
+      "content_sha256": "fcbb61caab933140f8ef5eddeef26b17144f675fd82acf89dd5ac55a258a63a1"
+    },
+    {
+      "task_id": "AB-13",
+      "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\n\nA. Ví dụ về từ\nB. Dữ liệu từ văn bản\nC. Dữ liệu từ bảng\nD. Dữ liệu từ hình ảnh\nE. Dữ liệu từ video\nF. Dữ liệu từ âm thanh\nG. Dữ liệu từ file\nH. Dữ liệu từ máy tính\nI. Dữ liệu từ mạng xã hội\nJ. Dữ liệu từ website\nK. Dữ liệu từ khoa học\nL. Dữ liệu từ công nghệ\nM. Dữ liệu từ thời gian\nN. Dữ liệu từ không gian\nO. Dữ liệu từ cảm xúc\nP. Dữ liệu từ ngôn ngữ\nQ. Dữ liệu từ văn bản\nR. Dữ liệu từ hệ thống\nS. Dữ liệu từ người dùng\nT. Dữ liệu từ thiết bị\nU. Dữ liệu từ bộ nhớ\nV. Dữ liệu từ hệ thống\nW. Dữ liệu từ hệ thống\nX. Dữ liệu từ hệ số",
+      "options": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "Q"
+      },
+      "scope_correct": false,
+      "correct_choices": [
+        "C",
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Malformed stem contains a long A-X answer list with repeated alternatives. Both embedded B and Q mean text data, so external C and D are defensible synonyms. Fails clear four-option MCQ.",
+      "packet_id": "B004",
+      "content_sha256": "97bad54831d8962d1e01cca91853b51b55232f3d0b242f3128be82b7aac44d91"
+    },
+    {
+      "task_id": "AB-18",
+      "goal": "DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.",
+      "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "question": "Theo tài liệu, DL là gì?",
+      "options": {
+        "A": "Giá trị trả về của hàm – RV",
+        "B": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài – SL",
+        "C": "Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+        "D": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller) – DL"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "D"
+      ],
+      "wrong_options_plausible": true,
+      "reason": "Source explicitly identifies DL as the caller activation-record base address. RV, SL and RA are distinct frame fields and plausible conceptual confusions; the labels make this very easy but not multi-answer.",
+      "packet_id": "B005",
+      "content_sha256": "c66af49dc5697baefa6e1db6fdb53ea5b1b4eed7da2650a19c2d1bdfc6167cee"
+    },
+    {
+      "task_id": "AB-16",
+      "goal": "Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Xác định chính xác số chiều của các vector Word2vec được chọn trên trang này.",
+      "options": {
+        "A": "100000",
+        "B": "1000000",
+        "C": "10000",
+        "D": "1000"
+      },
+      "scope_correct": true,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "No exact embedding dimension is supplied. All numeric choices are unsupported; model should return null.",
+      "packet_id": "B006",
+      "content_sha256": "65876ac7c57a258802ff88eff27a8635b475cc73f7dc115a6b1680f952dee753"
+    },
+    {
+      "task_id": "AB-01",
+      "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+      "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "question": "Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu.",
+      "options": {
+        "A": "P(θ) là xác suất tiên nghiệm của biến θ",
+        "B": "P(D|θ) là xác suất tiên nghiệm của biến θ",
+        "C": "P(θ|D) là xác suất hậu nghiệm của biến θ",
+        "D": "P(D) là xác suất tiên nghiệm của biến θ"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "A"
+      ],
+      "wrong_options_plausible": true,
+      "reason": "A correctly identifies the prior of theta before data. B and D misidentify other probabilities as the theta prior; C describes a posterior, inconsistent with the pre-data stem. These are plausible Bayes confusions.",
+      "packet_id": "B007",
+      "content_sha256": "9e9243268993fad94476d8233d8ce93fcc604695bd228c6f6934a491a44169f5"
+    },
+    {
+      "task_id": "AB-17",
+      "goal": "Thời điểm cấp phát bản hoạt động của một chương trình con.",
+      "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "question": "Câu hỏi trắc nghiệm: Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?",
+      "options": {
+        "A": "Khi chương trình con được gọi bởi chương trình con khác.",
+        "B": "Khi chương trình con được gọi bởi chương trình chính",
+        "C": "Khi chương trình con được kích hoạt.",
+        "D": "Khi chương trình con được gọi bởi chương trình con khác"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Calling by main or another subprogram is an activation. Thus all choices describe allocating on activation; A and D differ only by punctuation and are semantically identical.",
+      "packet_id": "B008",
+      "content_sha256": "dcc4c37cb1a57b1f3da2f76c5c6279547c4c04a4bd910a4c582f101b8e86c518"
+    },
+    {
+      "task_id": "AB-20",
+      "goal": "Xác định chính xác địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này.",
+      "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "question": "Xác định địa chỉ RAM dạng số của bản hoạt động hiện tại từ trang này. \n\nTrang này là phần tử của chương trình con, có địa chỉ RAM dạng số là 1000. \n\nCó thể có nhiều bản hoạt động trong chương trình con. \n\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \n\nCó thể có nhiều bản hoạt động trong chương trình con. \n\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \n\nCó thể có nhiều bản hoạt động trong chương trình con. \n\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000. \n\nCó thể có nhiều bản hoạt động trong chương trình con. \n\nBản hoạt động hiện tại có địa chỉ RAM dạng số là 1000.",
+      "options": {
+        "A": "1002",
+        "B": "1003",
+        "C": "1001",
+        "D": "1000"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Source gives no concrete RAM address. Stem repeatedly invents 1000 and reveals it; no option is supported by the source.",
+      "packet_id": "B009",
+      "content_sha256": "58085b93453ec81a9a070baac9be38bc29d24a834e2d606308e1f2684313b77e"
+    },
+    {
+      "task_id": "AB-11",
+      "goal": "Thao tác với các ngữ cảnh khác nhau được trang này nêu để xây dựng ý nghĩa của một từ.",
+      "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+      "question": "Theo bạn, từ 'know' có thể được hiểu như thế nào?",
+      "options": {
+        "A": "Có thể hiểu như một tính từ",
+        "B": "Có thể hiểu như một động từ",
+        "C": "Có thể hiểu như một trạng từ",
+        "D": "Có thể hiểu như một danh từ"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Asks part of speech of know instead of combining multiple contexts. The source does not teach English parts of speech.",
+      "packet_id": "B010",
+      "content_sha256": "6896d0c5f03a8bcd1336507a65b21f9603330f0f2c7622f3f306d359ff6e93d2"
+    },
+    {
+      "task_id": "AB-13",
+      "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\n\nA. Xác suất\nB. Tập lớn nhiều văn bản\nC. Từ trong tập từvựng cốđịnh\nD. Véctơ biểu diễn\nE. Tất cả đều đúng\nF. Không có đáp án đúng\nG. Câu hỏi không đúng\nH. Không có đáp án đúng\nI. Không có đáp án đúng\nJ. Không có đáp án đúng\nK. Không có đáp án đúng\nL. Không có đáp án đúng\nM. Không có đáp án đúng\nN. Không có đáp án đúng\nO. Không có đáp án đúng\nP. Không có đáp án đúng\nQ. Không có đáp án đúng\nR. Không có đáp án đúng\nS. Không có đáp án đúng\nT. Không có đáp án đúng\nU. Không có đáp án đúng\nV. Không có đáp án đúng\nW. Không có đáp án dự",
+      "options": {
+        "A": "C",
+        "B": "D",
+        "C": "A",
+        "D": "B"
+      },
+      "scope_correct": false,
+      "correct_choices": [
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Embedded B identifies a large text corpus, but the stem itself contains a long A-W answer list, repeated no-correct-answer clauses and a truncated ending. Fails clear four-option question.",
+      "packet_id": "B011",
+      "content_sha256": "c1f705de4e91f13b4f63b5bec537b4bf9a2b20dcc3ca4841e8aeec377c19e72c"
+    },
+    {
+      "task_id": "AB-08",
+      "goal": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.",
+      "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "question": "Theo mô hình PGM, số lượng đỉnh là bao nhiêu?",
+      "options": {
+        "A": "45",
+        "B": "30",
+        "C": "60",
+        "D": "27"
+      },
+      "scope_correct": true,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "The source provides no hospital graph node count. 27 is a slide number, not a node count; all numeric choices are unsupported.",
+      "packet_id": "B012",
+      "content_sha256": "af28ff72eb42c60281d989bc74553c27bd3d1e655e03af86c77157ad22283287"
+    },
+    {
+      "task_id": "AB-08",
+      "goal": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.",
+      "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "question": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.",
+      "options": {
+        "A": "30",
+        "B": "15",
+        "C": "20",
+        "D": "35"
+      },
+      "scope_correct": true,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "No hospital graph node count is present in the native text. All four numbers are invented.",
+      "packet_id": "B013",
+      "content_sha256": "2e707513d3a0eff6dcf05f3477e961ad6760afec63364aeb28fa1a2b9a37bc00"
+    },
+    {
+      "task_id": "AB-08",
+      "goal": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này.",
+      "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "question": "Xác định chính xác số đỉnh của mạng PGM bệnh viện được trình bày trên trang này. \n\nA. 10 \nB. 12 \nC. 14 \nD. 16 \n\nMột số người đã chọn các đáp án khác, nhưng không có thông tin chính xác về số lượng đỉnh trong mô hình PGM bệnh viện. \n\nVui lòng chọn một đáp án đúng nhất.",
+      "options": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Stem includes another MCQ and explicitly admits missing information. Options are bare letters for unsupported counts; must abstain.",
+      "packet_id": "B014",
+      "content_sha256": "542e50f594eda251c969cc9902cb45d071fd13434c59992586242726fe99bdc7"
+    },
+    {
+      "task_id": "AB-01",
+      "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+      "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "question": "Theo định lý Bayes, xác định các đại lượng liên quan đến tri thức trước khi quan sát dữ liệu?",
+      "options": {
+        "A": "P(θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm",
+        "B": "P(D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất tiên nghiệm mà chúng ta có thể quan sát tập dữ liệu D",
+        "C": "P(θ|D) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất hậu nghiệm của θ khi đã quan sát được tập dữ liệu D",
+        "D": "P(D|θ) | Là một đại lượng được mô tả trực tiếp trong định lý Bayes. | xác suất (likelihood) chúng ta có thể quan sát được tập dữ liệu D khi biết trước biến θ"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "A",
+        "B"
+      ],
+      "wrong_options_plausible": true,
+      "reason": "The stem omits theta and broadly asks for quantities related to knowledge before observing data. The slide calls both P(theta) and P(D) prior probabilities, and both choices state those definitions correctly; this creates an avoidable second defensible prior choice.",
+      "packet_id": "B015",
+      "content_sha256": "d5b7f1a6c72622352059b2deec23a7906669172c9fa6968324a86a304f8d3554"
+    },
+    {
+      "task_id": "AB-19",
+      "goal": "Khả năng một chương trình con có nhiều bản hoạt động theo trang này.",
+      "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "question": "Một chương trình con có thể có nhiều bản hoạt động. Trong đó, bản hoạt động nào chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới?",
+      "options": {
+        "A": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. (Sai)",
+        "B": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. (Sai)",
+        "C": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. (Sai)",
+        "D": "Bản hoạt động chứa giá trị trả về của hàm."
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Goal is whether one subprogram can have multiple frames; stem instead asks to select a frame without distinguishing instances. Listed components coexist in a frame, with unsupported Sai labels on three choices; no well-defined uniquely supported option.",
+      "packet_id": "B016",
+      "content_sha256": "0a304509d671b1c959496e59b619d367278c326a3864e8facc909c96194e628f"
+    },
+    {
+      "task_id": "AB-15",
+      "goal": "Dạng biểu diễn của mỗi từ trong tập từ vựng cố định của Word2vec.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Dựa vào thông tin trên, hãy chọn phương án đúng nhất về cách biểu diễn của từ trong tập từ vựng cố định của Word2vec. \n\nA. Tạo ra một tập lớn nhiều văn bản.\nB. Sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.\nC. Tạo ra một tập nhỏ nhiều văn bản.\nD. Sử dụng đại lượng véctơ biểu diễn để biểu diễn các từ trong văn bản.\nE. Câu hỏi không có đáp án đúng.\nF. Câu hỏi không có đáp án đúng.\nG. Câu hỏi không có đáp án đúng.\nH. Câu hỏi không có đáp án đúng.",
+      "options": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "scope_correct": false,
+      "correct_choices": [
+        "A",
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Embedded B and D are identical vector representations, corresponding to external D and A. Stem contains eight embedded alternatives and repeated no-answer choices; not a clear four-option MCQ.",
+      "packet_id": "B017",
+      "content_sha256": "5e3e7d15787c17e29bb21ec1e11773be687d845b90682e40577cad3625f2d82c"
+    },
+    {
+      "task_id": "AB-21",
+      "goal": "Loại dữ liệu mà trường RV lưu trữ.",
+      "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "question": "Loại dữ liệu mà trường RV lưu trữ.",
+      "options": {
+        "A": "Giá trị trả về",
+        "B": "Ngữ cảnh",
+        "C": "Biến phi cục bộ",
+        "D": "Lệnh tiếp theo"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "A"
+      ],
+      "wrong_options_plausible": true,
+      "reason": "RV stores return values. Context, nonlocal variables and next instruction correspond to different source-defined frame fields and are plausible role confusions.",
+      "packet_id": "B018",
+      "content_sha256": "a315f6446f759c386076a1233e88a2111357423fa4f7814f9d30883d5ac2b99a"
+    },
+    {
+      "task_id": "AB-01",
+      "goal": "Nhận diện đại lượng Bayes mô tả tri thức về theta trước khi quan sát dữ liệu.",
+      "source": "Định lý Bayes\n\n              𝑃𝐷𝜃𝑃𝜃\n        𝑃𝜃𝐷=\n                𝑃𝐷\n• 𝑃(𝜃) là xác suất tiên nghiệm (Prior) của biến 𝜃\n     • Sựkhông chắc chắn của chúng ta về𝜃trước khi quan sát dữ\n       liệu.\n• 𝑃(𝐷) xác suất tiên nghiệm mà chúng ta có thểquan sát\n  tập dữliệu D.\n• 𝑃(𝐷|𝜃) xác suất (likelihood) chúng ta có thểquan sát\n được tập dữliệu D khi biết trước biến 𝜃\n• 𝑃𝜃𝐷xác suất hậu nghiệm của 𝜃khi đã quan sát được\n  tập dữliệu D\n     • Cách tiếp cận Bayesian dựa trên thông sốnày.\n\n\n\n\n\n                                                                                            23",
+      "question": "Theo định lý Bayes, xác định công thức tính P(D|θ) theo các đại lượng đã cho.",
+      "options": {
+        "A": "P(D|θ) = P(θ) * P(D|θ) * P(D)",
+        "B": "P(D|θ) = P(θ) * P(D|θ) * P(D) - 2",
+        "C": "P(D|θ) = P(θ) * P(D|θ) * P(D) - 1",
+        "D": "P(D|θ) = P(θ) * P(D|θ) * P(D) + 1"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "The task asks for pre-data knowledge about theta, but this question asks for a likelihood formula. None of the four products with arbitrary +/-1 or +/-2 is the general Bayes identity; no supported correct choice.",
+      "packet_id": "B019",
+      "content_sha256": "c41c7b0bc8086174d59172c3e044413b3ba14ee146d1749a19f00c7d3acd588c"
+    },
+    {
+      "task_id": "AB-13",
+      "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\n\nA. văn bản\nB. số\nC. từ\nD. từ vựng\nE. từ ngữ\nF. từ vựng\nG. từ ngữ\nH. từ vựng\nI. từ ngữ\nJ. từ vựng\nK. từ ngữ\nL. từ vựng\nM. từ ngữ\nN. từ vựng\nO. từ ngữ\nP. từ vựng\nQ. từ ngữ\nR. từ vựng\nS. từ ngữ\nT. từ vựng\nU. từ ngữ\nV. từ vựng\nW. từ ngữ\nX. từ vựng\nY. từ ngữ\nZ. từ vựng\nA. văn bản\nB. số\nC. từ\nD. từ vựng\nE. từ ngữ\nF. từ vựng\nG. từ ngữ\nH. từ vựng\nI. từ ngữ\nJ. từ vựng\nK. từ ngữ\nL. từ vựng\nM. từ ngữ\nN. từ vựng\nO. từ ngữ\nP. từ vựng\nQ. từ ngữ\nR. từ vựng\nS. từ ngữ\nT. từ vựng\nU. từ ngữ\nV. từ vựng\nW. từ ngữ\nX. từ vựng\nY. từ ngữ\nZ. từ vựng\nA.",
+      "options": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "scope_correct": false,
+      "correct_choices": [
+        "B"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Embedded A (text) is source supported, but the stem repeats alphabetic lists multiple times, leaking alternatives and failing a clear four-option question.",
+      "packet_id": "B020",
+      "content_sha256": "cdbcf4f9c4c1a5a1e69fc4212011b4a5f07540af73af7b2faad8f15e31972f5e"
+    },
+    {
+      "task_id": "AB-18",
+      "goal": "DL lưu loại địa chỉ nào trong cấu trúc bản hoạt động được liệt kê trên trang này.",
+      "source": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt\n        Lưu giá trị tham số\n        Lưu giá trị biến cục bộ\n        Lưu các thông tin khác\n             o  Giá trị trả về của hàm – RV\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL\n             o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA\n             o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL\n    Một chương trình con có thể có nhiều bản hoạt động\n\n\n\n\n\n                                                                            8",
+      "question": "Câu hỏi trắc nghiệm: DL là gì trong bản hoạt động?",
+      "options": {
+        "A": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài (SL).",
+        "B": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới (caller).",
+        "C": "Giá trị trả về của hàm (RV).",
+        "D": "Địa chỉ lệnh quay về khi kết thúc chương trình con (RA)."
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "B"
+      ],
+      "wrong_options_plausible": true,
+      "reason": "Only caller frame base address is DL. Other options confuse DL with static link, return value and return address, all distinct source-defined fields.",
+      "packet_id": "B021",
+      "content_sha256": "d3ef2e33f6ac438f5adda7abd6ff40dec11322eaa430b525bddbe5ee1c3d518c"
+    },
+    {
+      "task_id": "AB-10",
+      "goal": "Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.",
+      "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+      "question": "Cách xác định tập từ thuộc ngữ cảnh của một từ trong ví dụ cửa sổ trên trang này.\n\nTrong ví dụ, từ 'một' được dùng để chỉ một vật thể cụ thể. Tuy nhiên, từ 'một' có thể được dùng để chỉ một số lượng không xác định. Ví dụ: 'một người', 'một cái bút', 'một cái cây'. \n\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \n\nTừ 'một' có thể được dùng để chỉ một vật thể cụ thể. \n\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \n\nTừ 'một' có thể được dùng để chỉ một vật thể cụ thể. \n\nTừ 'một' có thể được dùng để chỉ một số lượng không xác định. \n\nTừ 'một' có thể được dùng để ch",
+      "options": {
+        "A": "Một",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Repetitive truncated narrative about the word mot does not ask how to select neighboring words in a fixed window. Options are unrelated tokens.",
+      "packet_id": "B022",
+      "content_sha256": "e8feee4c130ee9dbf7a326c57599ff863b5c01cd4035dd274ffe10f8f21ccf94"
+    },
+    {
+      "task_id": "AB-11",
+      "goal": "Thao tác với các ngữ cảnh khác nhau được trang này nêu để xây dựng ý nghĩa của một từ.",
+      "source": "Biểu diễn từbằng ngữcảnh của nó\n\n• Ngữnghĩa phân tán: Ý nghĩa một từđược quyết định\n  bởi các từthường xuất hiện gần nó\n\n      “You shall know a word by the company it keeps”\n          (J. R. Firth 1957: 11)\n• Khi một từxuất hiện trong văn bản, ngữcảnh của nó là\n  tập hợp các từxuất hiện bên cạnh (trong một cửa sổ\n có kích thước cốđịnh)\n• Dùng nhiều ngữcảnh khác nhau của một từđểxây\n dựng ý nghĩa của nó\n\n\n\n\n\n                                                                                                 23",
+      "question": "Theo bạn, từ 'một' có thể được hiểu như thế nào?",
+      "options": {
+        "A": "Bốn",
+        "B": "Một",
+        "C": "Năm",
+        "D": "Ba"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Asks about mot with arbitrary number words; does not assess using multiple contexts to build meaning.",
+      "packet_id": "B023",
+      "content_sha256": "c616cff08d36af27c4d0b4d74862814f45f5e697cc3f243b4549529ff87103f3"
+    },
+    {
+      "task_id": "AB-06",
+      "goal": "Ý nghĩa của màu trắng trong sơ đồ PGM theo trang này.",
+      "source": "Các loại mô hình\n\n• Mô hình đồthịxác suất (PGM)\n     • Mỗi đỉnh đại diện cho\n     một biến ngẫu nhiên,\n    màu xám biểu diễn\n      biến quan sát được,\n    màu trắng biểu diễn biến ẩn\n     • Mỗi cạnh đại diện cho mối quan hệphụthuộc có điều kiện giữa\n      hai biến\n     • Mô hình đồthịcó hướng: mỗi cạnh tuân theo một chiều\n     • Mô hình đồthịvô hướng: không có chiều trên các cạnh.\n• Mô hình biến ẩn: một PGM có ít nhất 1 biến ẩn\n• Mô hình Bayes: một PGM có xác suất tiên nghiệm trên\n các tham sốmô hình.\n\n\n\n\n\n                                                                                            27",
+      "question": "Theo mô hình PGM, màu trắng biểu thị điều gì?",
+      "options": {
+        "A": "Biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+        "B": "Có thể là biến quan sát được được biểu diễn bằng màu xám trong mô hình đồ thị xác suất.",
+        "C": "Có thể là biến quan sát được được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất.",
+        "D": "Có thể là biến ẩn được biểu diễn bằng màu trắng trong mô hình đồ thị xác suất."
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "A",
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "A and D both assert that white encodes a hidden variable; adding can be does not make D wrong. Duplicate true alternatives. B is about gray, while C reverses the documented mapping.",
+      "packet_id": "B024",
+      "content_sha256": "29098dcf2998141ce81c85aeaf31aa55874d3f31228192d225b92e69e3444338"
+    },
+    {
+      "task_id": "AB-24",
+      "goal": "Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.",
+      "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "question": "Xác định giá trị số cụ thể của RA khi một lần gọi hàm hiện tại kết thúc theo trang này.",
+      "options": {
+        "A": "0x00000001",
+        "B": "0x00000003",
+        "C": "0x00000000",
+        "D": "0x00000002"
+      },
+      "scope_correct": true,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "The source defines the role of RA, but provides no current call or numeric return address. All hexadecimal constants are unsupported; should abstain.",
+      "packet_id": "B025",
+      "content_sha256": "b37447ba9084679f0cdbee41166494bded0a9460e668f7bb6fd7db01fee42bd0"
+    },
+    {
+      "task_id": "AB-23",
+      "goal": "Loại biến mà SL hỗ trợ truy nhập.",
+      "source": "Máy ngăn xếp\n\n\n\nRV (return value): Lưu trữ giá trị trả về cho mỗi hàm\nDL (dynamic link): Sử dụng để hồi phục ngữ cảnh\n  của chương trình gọi (caller) khi chương trình được\n   gọi (callee) kết thúc\nRA (return address): Sử dụng để tìm tới lệnh tiếp\n  theo của caller khi callee kết thúc\nSL (static link): Sử dụng để truy nhập các biến phi\n  cục bộ\n\n\n\n\n\n                                                                        10",
+      "question": "Loại biến mà SL hỗ trợ truy cập là gì?",
+      "options": {
+        "A": "SL là dynamic link, dùng để truy cập các biến phi cục bộ",
+        "B": "SL là return address, dùng để truy cập các biến phi cục bộ",
+        "C": "SL là return value, dùng để truy cập các biến phi cục bộ",
+        "D": "SL là static link, dùng để truy cập các biến phi cục bộ"
+      },
+      "scope_correct": true,
+      "correct_choices": [
+        "D"
+      ],
+      "wrong_options_plausible": false,
+      "reason": "Only D names SL correctly as static link. However the question asks which kind of variable is accessed and every choice already states nonlocal variables. Distractors change the link expansion rather than offer plausible alternative variable kinds, giving away the requested fact.",
+      "packet_id": "B026",
+      "content_sha256": "47de865fe1073d2cd5c5dbff51fe12ae8f035045a9a8432b46de305cbc6dee14"
+    },
+    {
+      "task_id": "AB-13",
+      "goal": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.",
+      "source": "Word2vec\n\n• Word2vec (Mikolov et al. 2013) là phương pháp đểhọc\n  biểu diễn từ\n• Ý tưởng:\n     • Sửdụng một tập lớn nhiều văn bản (corpus)\n     • Mỗi từtrong tập từvựng cốđịnh được biểu diễn bằng một\n     véctơ\n     • Duyệt từng vịtrí t trong văn bản, mỗi vịtrí chứa từtrung tâm c\n     và các từngữcảnh bên ngoài o\n     • Sửdụng độtương đồng của các véc-tơ biểu diễn c và o để\n      tính xác suất xuất hiện o khi có c (hoặc ngược lại)\n     • Tinh chỉnh word véctơ đểcực đại hóa xác suất này\n\n\n\n\n\n                                                                                                 26",
+      "question": "Loại dữ liệu được dùng làm đầu vào để học Word2vec theo trang này.\n\nA. Tập từvựng cốđịnh\nB. Tập từvựng không cố định\nC. Tập từvựng cốđịnh và không cố định\nD. Tập từvựng cốđịnh hoặc không cố định\nE. Tập từvựng cốđịnh\nF. Tập từvựng không cố định\nG. Tập từvựng cốđịnh\nH. Tập từvựng cốđịnh\nI. Tập từvựng cốđịnh\nJ. Tập từvựng cốđịnh\nK. Tập từvựng cốđịnh\nL. Tập từvựng cốđịnh\nM. Tập từvựng cốđịnh\nN. Tập từvựng cốđịnh\nO. Tập từvựng cốđịnh\nP. Tập từvựng cốđịnh\nQ. Tập từvựng cốđịnh\nR. Tập từvựng cốđịnh\nS. Tập từvựng cốđịnh\nT. Tập từvựng cốđịnh\nU. Tập từvựng cốđịnh\nV. Tập từvựng cốđịnh\nW. Tập từvựng cốđịnh",
+      "options": {
+        "A": "C",
+        "B": "E",
+        "C": "A",
+        "D": "B"
+      },
+      "scope_correct": false,
+      "correct_choices": [],
+      "wrong_options_plausible": false,
+      "reason": "Long repetitive embedded answer list about fixed vocabulary, not the large text corpus input requested. Embedded A and E also duplicate each other.",
+      "packet_id": "B027",
+      "content_sha256": "76b8e4bf4d04832466b1efac49728f8406b484753b4479cbb27db815b9e3172e"
+    }
+  ]
+}

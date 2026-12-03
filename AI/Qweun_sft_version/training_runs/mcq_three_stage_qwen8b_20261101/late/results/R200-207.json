@@ -1,0 +1,78 @@
+{
+  "id": "R200-207",
+  "stages": {
+    "control_joint": {
+      "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"explanation\":\"Bản hoạt động được cấp phát khi chương trình con được kích hoạt vì đó là thời điểm mà không gian nhớ được phân bổ để lưu trữ các thông tin liên quan đến chương trình con đó.\",\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntục/chương trình chính) khi chúng được kích hoạt\"],\"distractors\":[\"Khi chương trình con kết thúc\",\"Khi chương trình con được biên dịch\",\"Khi chương trình con được gọi lần đầu tiên\"]}",
+      "seconds": 15.954165544000034,
+      "new_tokens": 149,
+      "input_tokens": 360,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "question": {
+      "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\"}",
+      "seconds": 2.2636779130000377,
+      "new_tokens": 15,
+      "input_tokens": 317,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    },
+    "verification": {
+      "raw": "{\"status\":\"SUPPORTED\",\"question_ok\":true,\"explanation\":\"Câu hỏi phù hợp với mục tiêu và có thể được trả lời từ nguồn.\",\"evidence\":[\"Máy ngăn xếp\\n Bản hoạt động (activation record/stack frame)\\n Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\\ntốc/chương trình chính) khi chúng được kích hoạt\"],\"reason\":\"Nguồn cung cấp thông tin rằng bản hoạt động được cấp phát khi chương trình con được kích hoạt.\"}",
+      "seconds": 12.355306842000118,
+      "new_tokens": 113,
+      "input_tokens": 410,
+      "hit_token_cap": false,
+      "peak_gpu_bytes": 7321383936
+    }
+  },
+  "control_raw": "{\"question\": \"Bản hoạt động được cấp phát khi nào?\", \"answer\": \"Khi chương trình con được kích hoạt.\", \"distractors\": [\"Khi chương trình con kết thúc\", \"Khi chương trình con được biên dịch\", \"Khi chương trình con được gọi lần đầu tiên\"]}",
+  "control_full": {
+    "type": "SINGLE_CHOICE",
+    "prompt": "Bản hoạt động được cấp phát khi nào?",
+    "options": [
+      {
+        "text": "Khi chương trình con được gọi lần đầu tiên",
+        "correct": false
+      },
+      {
+        "text": "Khi chương trình con được kích hoạt.",
+        "correct": true
+      },
+      {
+        "text": "Khi chương trình con được biên dịch",
+        "correct": false
+      },
+      {
+        "text": "Khi chương trình con kết thúc",
+        "correct": false
+      }
+    ],
+    "acceptedAnswers": [],
+    "explanation": "Bản hoạt động được cấp phát khi chương trình con được kích hoạt vì đó là thời điểm mà không gian nhớ được phân bổ để lưu trữ các thông tin liên quan đến chương trình con đó.",
+    "questionCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt"
+      }
+    ],
+    "answerCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt"
+      }
+    ],
+    "explanationCitations": [
+      {
+        "sourceId": "S1",
+        "evidenceQuote": "Máy ngăn xếp\n\n Bản hoạt động (activation record/stack frame)\n    Không gian nhớ cấp phát cho mỗi chương trình con (hàm/thủ\n      tục/chương trình chính) khi chúng được kích hoạt"
+      }
+    ]
+  },
+  "control_evidence_valid": true,
+  "status": "INVALID_VERIFICATION",
+  "detail": "Evidence not found in original source",
+  "model_calls": 3,
+  "candidate_raw": "null",
+  "accepted_raw": "null"
+}

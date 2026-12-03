@@ -1,0 +1,452 @@
+[
+  {
+    "id": "R200-187",
+    "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất tiên nghiệm của tham số phản ánh tri thức ở thời điểm nào?\",\"answer\":\"Trước khi quan sát dữ liệu.\",\"distractors\":[\"Sau khi quan sát dữ liệu.\",\"Trong quá trình quan sát dữ liệu.\",\"Khi đã xác định được mô hình.\"]}}",
+        "new_tokens": 68,
+        "input_tokens": 296,
+        "seconds": 9.05855274999999,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-188",
+    "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Likelihood P(D|theta) biểu diễn khả năng nào?\",\"answer\":\"Khả năng quan sát được tập dữ liệu D khi biết trước biến theta\",\"distractors\":[\"Khả năng tiên nghiệm của theta\",\"Khả năng hậu nghiệm của theta\",\"Khả năng tiên nghiệm của dữ liệu D\"]}",
+        "new_tokens": 67,
+        "input_tokens": 290,
+        "seconds": 6.998264388000052,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-189",
+    "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Cả xác suất tiên nghiệm của theta, xác suất của dữ liệu, và xác suất likelihood.\",\"distractors\":[\"Chỉ xác suất tiên nghiệm của theta\",\"Chỉ xác suất của dữ liệu\",\"Chỉ xác suất likelihood\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Xác suất hậu nghiệm của theta xét thông tin nào?\",\"answer\":\"Cả xác suất tiên nghiệm của theta, xác suất của dữ liệu, và xác suất likelihood.\",\"distractors\":[\"Chỉ xác suất tiên nghiệm của theta\",\"Chỉ xác suất của dữ liệu\",\"Chỉ xác suất likelihood\"]}",
+        "new_tokens": 66,
+        "input_tokens": 289,
+        "seconds": 7.579905106000069,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-190",
+    "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mỗi đỉnh trong mô hình đồ thị xác suất đại diện cho gì?\",\"answer\":\"một biến ngẫu nhiên\",\"distractors\":[\"một cạnh trong đồ thị\",\"một xác suất tiên nghiệm\",\"một tham số mô hình\"]}",
+        "new_tokens": 55,
+        "input_tokens": 289,
+        "seconds": 6.785731542000121,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-191",
+    "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, màu trắng trong PGM biểu diễn loại biến nào?\",\"answer\":\"biến ẩn\",\"distractors\":[\"biến quan sát được\",\"biến có điều kiện\",\"biến có chiều\"]}",
+        "new_tokens": 49,
+        "input_tokens": 289,
+        "seconds": 5.7002608880000025,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-192",
+    "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Mô hình LDA được slide gắn với đối tượng nào?\",\"answer\":\"Mô hình các chủ đề ẩn trong dữ liệu văn bản\",\"distractors\":[\"Mô hình hỗn hợp Gaussian (GMM)\",\"Mô hình dữ liệu có giá trị thực\",\"Mô hình Markov ẩn (HMM)\"]}",
+        "new_tokens": 71,
+        "input_tokens": 266,
+        "seconds": 8.03627348200007,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-193",
+    "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"MLE tìm giả thuyết nhằm tối đa hóa đại lượng nào?\",\"answer\":\"𝑃(𝐷|ℎ)\",\"distractors\":[\"𝑃(ℎ|𝐷)\",\"𝑃(ℎ)\",\"𝑃(𝐷)\"]}",
+        "new_tokens": 44,
+        "input_tokens": 356,
+        "seconds": 5.392667906000042,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-194",
+    "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"MAP là ước lượng điểm hay phân phối hậu nghiệm đầy đủ theo slide?\",\"answer\":\"ước lượng điểm\",\"distractors\":[\"ước lượng phân phối tiên nghiệm\",\"ước lượng phân phối dữ liệu\",\"ước lượng phân phối hậu nghiệm đầy đủ\"]}",
+        "new_tokens": 55,
+        "input_tokens": 347,
+        "seconds": 6.429888973000061,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-195",
+    "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Cần thêm thông tin về prior và likelihood.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính xác suất hậu nghiệm bằng số khi chưa có prior và likelihood cụ thể.\",\"answer\":\"Không thể tính toán được.\",\"distractors\":[\"Có thể tính toán được bằng công thức Bayes.\",\"Cần thêm thông tin về prior và likelihood.\",\"Cần dữ liệu thực nghiệm để tính toán.\"]}}",
+        "new_tokens": 66,
+        "input_tokens": 286,
+        "seconds": 7.476194046000046,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-196",
+    "raw": "{\"question\":\"Đồ thị PGM của bệnh viện cụ thể có chính xác bao nhiêu đỉnh?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Đồ thị PGM của bệnh viện cụ thể có chính xác bao nhiêu đỉnh?\",\"answer\":\"5\",\"distractors\":[\"3\",\"4\",\"6\"]}",
+        "new_tokens": 37,
+        "input_tokens": 286,
+        "seconds": 4.090316704000088,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-197",
+    "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Độ dài vector one-hot của từ bằng đại lượng nào?\",\"answer\":\"Số từ trong từ điển\",\"distractors\":[\"Số ký tự trong từ\",\"Tần suất từ xuất hiện\",\"Độ dài câu văn\"]}",
+        "new_tokens": 51,
+        "input_tokens": 156,
+        "seconds": 5.719932163000067,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-198",
+    "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo ví dụ hotel/motel, hai vector one-hot khác nhau có độ tương đồng bằng bao nhiêu?\",\"answer\":\"0\",\"distractors\":[\"1\",\"0.5\",\"Không xác định\"]}",
+        "new_tokens": 47,
+        "input_tokens": 240,
+        "seconds": 5.585116751999976,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-199",
+    "raw": "{\"question\":\"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"cách phát âm của từ\",\"khả năng sử dụng từ trong câu\",\"ngữ cảnh văn hóa của từ\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo ngữ nghĩa phân tán, ý nghĩa một từ được quyết định bởi gì?\",\"answer\":\"các từ thường xuất hiện gần nó\",\"distractors\":[\"cách phát âm của từ\",\"khả năng sử dụng từ trong câu\",\"ngữ cảnh văn hóa của từ\"]}",
+        "new_tokens": 61,
+        "input_tokens": 266,
+        "seconds": 7.233783255999924,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-200",
+    "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Trong slide, ngữ cảnh của một từ được lấy ở đâu?\",\"answer\":\"tập hợp các từ xuất hiện bên cạnh\",\"distractors\":[\"các từ thường xuất hiện gần nó\",\"ý nghĩa của từ\",\"cửa sổ có kích thước cố định\"]}",
+        "new_tokens": 58,
+        "input_tokens": 264,
+        "seconds": 6.075762144999999,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-201",
+    "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Word vector còn được gọi bằng tên nào?\",\"answer\":\"word embeddings\",\"distractors\":[\"word features\",\"word tokens\",\"word phrases\"]}",
+        "new_tokens": 32,
+        "input_tokens": 192,
+        "seconds": 3.5515705640000306,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-202",
+    "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Word2vec tinh chỉnh vector để tối đa hóa đại lượng nào được nêu?\",\"answer\":\"xác suất\",\"distractors\":[\"độ dài vector\",\"tần suất từ\",\"tương đồng ngữ nghĩa\"]}",
+        "new_tokens": 49,
+        "input_tokens": 294,
+        "seconds": 5.4313971710000715,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-203",
+    "raw": "{\"question\":\"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\",\"answer\":\"2\",\"distractors\":[\"1\",\"3\",\"4\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Theo slide, mỗi từ w dùng mấy vector với hai vai trò trung tâm và ngữ cảnh?\",\"answer\":\"2\",\"distractors\":[\"1\",\"3\",\"4\"]}",
+        "new_tokens": 40,
+        "input_tokens": 197,
+        "seconds": 4.289356939000072,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-204",
+    "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Lớp input của skip-gram mã hóa one-hot cho đối tượng nào?\",\"answer\":\"từ trung tâm\",\"distractors\":[\"từ ngữ cảnh\",\"từ điển\",\"ma trận trọng số\"]}",
+        "new_tokens": 48,
+        "input_tokens": 252,
+        "seconds": 5.782076467000024,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-205",
+    "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"distractors\":[\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\",\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Câu nào sau đây đúng về vector embedding của từ 'mèo' trong mô hình chưa cung cấp?\",\"answer\":\"Mỗi từ được biểu diễn bởi một véc-tơ dày (dense) sao cho véc-tơ này tương tự với các véc-tơ biểu diễn các từ khác mà thường xuất hiện trong các ngữ cảnh tương tự.\",\"distractors\":[\"Word vectors còn được gọi là word embeddings hay word representations\",\"Vector embedding của từ 'mèo' được xác định trước khi huấn luyện mô hình\",\"Vector embedding của từ 'mèo' không phụ thuộc vào ngữ cảnh\"]}",
+        "new_tokens": 131,
+        "input_tokens": 196,
+        "seconds": 13.847638318000008,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-206",
+    "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính xác suất chính xác của motel khi có hotel trong mô hình chưa cung cấp.\",\"answer\":\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"distractors\":[\"Tính xác suất xuất hiện của hotel khi có motel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong văn bản.\",\"Tính xác suất xuất hiện của motel khi có hotel dựa trên sự tương đồng giữa các véc-tơ biểu diễn của hai từ trong tập từ vựng.\"]}",
+        "new_tokens": 155,
+        "input_tokens": 287,
+        "seconds": 16.68465308000009,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-207",
+    "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình chính được thực thi\",\"Khi hàm được khai báo\",\"Khi chương trình kết thúc\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Bản hoạt động được cấp phát khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình chính được thực thi\",\"Khi hàm được khai báo\",\"Khi chương trình kết thúc\"]}",
+        "new_tokens": 55,
+        "input_tokens": 284,
+        "seconds": 6.680472900000041,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-208",
+    "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Một chương trình con có thể có bao nhiêu bản hoạt động theo slide?\",\"answer\":\"nhiều\",\"distractors\":[\"1\",\"0\",\"không có\"]}",
+        "new_tokens": 41,
+        "input_tokens": 292,
+        "seconds": 5.083284082999853,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-209",
+    "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Địa chỉ truy nhập các biến phi cục bộ\",\"Địa chỉ lệnh tiếp theo của caller\",\"Liên kết động để hồi phục ngữ cảnh caller\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"RV dùng để lưu trữ gì?\",\"answer\":\"Giá trị trả về cho mỗi hàm\",\"distractors\":[\"Địa chỉ truy nhập các biến phi cục bộ\",\"Địa chỉ lệnh tiếp theo của caller\",\"Liên kết động để hồi phục ngữ cảnh caller\"]}",
+        "new_tokens": 61,
+        "input_tokens": 225,
+        "seconds": 6.329605702000208,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-210",
+    "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"DL được dùng với mục đích nào khi callee kết thúc?\",\"answer\":\"Sử dụng để hồi phục ngữ cảnh của chương trình gọi (caller)\",\"distractors\":[\"Sử dụng để tìm tới lệnh tiếp theo của caller\",\"Sử dụng để truy nhập các biến phi cục bộ\",\"Lưu trữ giá trị trả về cho mỗi hàm\"]}",
+        "new_tokens": 76,
+        "input_tokens": 230,
+        "seconds": 8.364321216999997,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-211",
+    "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"RA giúp tìm tới đâu khi callee kết thúc?\",\"answer\":\"lệnh tiếp theo của caller\",\"distractors\":[\"giá trị trả về của hàm\",\"biến phi cục bộ\",\"địa chỉ tĩnh của chương trình\"]}",
+        "new_tokens": 52,
+        "input_tokens": 228,
+        "seconds": 5.33099527000013,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-212",
+    "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"SL hỗ trợ truy nhập loại biến nào?\",\"answer\":\"biến phi cục bộ\",\"distractors\":[\"biến cục bộ\",\"biến toàn cục\",\"biến tĩnh\"]}",
+        "new_tokens": 41,
+        "input_tokens": 228,
+        "seconds": 4.8993490279999605,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-213",
+    "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Biến cục bộ được lấy từ đâu theo slide?\",\"answer\":\"frame hiện tại\",\"distractors\":[\"StaticLink\",\"địa chỉ biến\",\"giá trị biến\"]}",
+        "new_tokens": 40,
+        "input_tokens": 221,
+        "seconds": 4.159687385000325,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-214",
+    "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Giá trị trả về nằm ở offset nào trên frame theo slide?\",\"answer\":\"0\",\"distractors\":[\"1\",\"2\",\"3\"]}",
+        "new_tokens": 34,
+        "input_tokens": 174,
+        "seconds": 4.319073886000297,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-215",
+    "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Tính địa chỉ RAM chính xác của frame hiện tại khi chưa có chương trình và trạng thái chạy.\",\"answer\":\"Không thể xác định địa chỉ RAM chính xác vì không có chương trình và trạng thái chạy.\",\"distractors\":[\"Địa chỉ RAM là 0x0000\",\"Địa chỉ RAM là 0x1000\",\"Địa chỉ RAM là 0x2000\"]}",
+        "new_tokens": 89,
+        "input_tokens": 288,
+        "seconds": 10.175144494000051,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  },
+  {
+    "id": "R200-216",
+    "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+    "attempts": [
+      {
+        "raw": "{\"question\":\"Giá trị số của RA của lần gọi hiện tại khi chưa có chương trình là gì?\",\"answer\":\"0\",\"distractors\":[\"-1\",\"42\",\"1024\"]}",
+        "new_tokens": 43,
+        "input_tokens": 228,
+        "seconds": 5.2442692290001105,
+        "hit_token_cap": false,
+        "peak_gpu_bytes": 7321383936
+      }
+    ],
+    "guided": false
+  }
+]

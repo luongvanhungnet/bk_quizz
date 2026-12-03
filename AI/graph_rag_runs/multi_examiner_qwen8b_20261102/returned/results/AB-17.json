@@ -1,0 +1,306 @@
+{
+  "id": "AB-17",
+  "stages": {
+    "enriched_one_shot": {
+      "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con được thực thi lần đầu\",\"Khi chương trình con kết thúc\"]}",
+      "input_tokens": 1822,
+      "new_tokens": 65,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.541587234999952,
+      "prompt_sha256": "4b05d881612f57fca77b93c86a62a6181bcc9ed9816a36730171ae64f558a5c9"
+    },
+    "direct_source": {
+      "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được khai báo\"]}",
+      "input_tokens": 305,
+      "new_tokens": 64,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 6.978757890999987,
+      "prompt_sha256": "99655a558d8d3e6709ba4f258b9d5945db6f2559f66e077a139dec81b036fe18"
+    },
+    "identificador": {
+      "raw": "{\"terms\":[\"thời điểm cấp phát bản hoạt động\",\"chương trình con\"],\"operation\":\"xác định khái niệm\"}",
+      "input_tokens": 143,
+      "new_tokens": 27,
+      "cap": 128,
+      "hit_token_cap": false,
+      "seconds": 3.121226998000111,
+      "prompt_sha256": "ee436dc89b02c82376940d74d2dcae9db9dbe251df2dbff3491052843d000167"
+    },
+    "explorador": {
+      "raw": "{\"evidence_ids\":[\"KG-C05-R02\",\"KG-C05-R03\",\"KG-C05-R04\"],\"risk\":\"nguy cơ hiểu sai hoặc thiếu dữ kiện\",\"strategy\":\"cách đặt tình huống phù hợp mục tiêu\"}",
+      "input_tokens": 1761,
+      "new_tokens": 55,
+      "cap": 192,
+      "hit_token_cap": false,
+      "seconds": 8.28432927799986,
+      "prompt_sha256": "e677697b623fbb0cba4c71c090f864da2ee665851eb0370910a458a76ca9e6dc"
+    },
+    "fabricator": {
+      "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được gọi lần đầu tiên\"]}",
+      "input_tokens": 1919,
+      "new_tokens": 65,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 9.653404758000079,
+      "prompt_sha256": "9779e416be61ecb653ad615fb978abce91301fd0b32e6a1e9acfc47bbbdaebf7"
+    },
+    "revisor": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lựa chọn A sai vì bản hoạt động được cấp phát khi chương trình con được kích hoạt, không phải khi biên dịch. Lựa chọn C sai vì bản hoạt động được cấp phát khi chương trình con được kích hoạt, không phải khi kết thúc. Lựa chọn D sai vì bản hoạt động được cấp phát mỗi khi chương trình con được kích hoạt, không chỉ lần đầu tiên.\"}",
+      "input_tokens": 594,
+      "new_tokens": 113,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 12.360529978000159,
+      "prompt_sha256": "8077c783c4d6d7e67c3390b002edb85aa0198a8160cca1db23f54181cfe561ef"
+    },
+    "revision": {
+      "raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được gọi lần đầu tiên\"]}",
+      "input_tokens": 2175,
+      "new_tokens": 65,
+      "cap": 384,
+      "hit_token_cap": false,
+      "seconds": 10.269199316999902,
+      "prompt_sha256": "69e7f3ed49d57804b91540f3317677024f446a05e0d77edeca3a0eb7914d54f5"
+    },
+    "revisor_final": {
+      "raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lựa chọn A sai vì bản hoạt động được cấp phát khi chương trình con được kích hoạt, không phải khi biên dịch. Lựa chọn C sai vì bản hoạt động được cấp phát khi chương trình con được kích hoạt, không phải khi kết thúc. Lựa chọn D sai vì bản hoạt động được cấp phát mỗi khi chương trình con được kích hoạt, không chỉ lần đầu tiên.\"}",
+      "input_tokens": 594,
+      "new_tokens": 113,
+      "cap": 256,
+      "hit_token_cap": false,
+      "seconds": 12.412882115000002,
+      "prompt_sha256": "8077c783c4d6d7e67c3390b002edb85aa0198a8160cca1db23f54181cfe561ef"
+    }
+  },
+  "tool_calls": {
+    "default": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.7332064182563665
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.7332064182563665
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.4460189210336598
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.32187552885382426
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "Thời điểm cấp phát bản hoạt động của một chương trình con. activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "37216a20ae7311f7a35393f7da25db524cf066b2c4e897b0a30cb3e9abdc2118"
+      }
+    },
+    "agent": {
+      "pack": {
+        "graph_search": [
+          {
+            "id": "KG-C05-R02",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới. | Địa chỉ cơ sở của bản hoạt động của chương trình con gọi tới",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n               gọi tới (caller) – DL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6248543822612563
+          },
+          {
+            "id": "KG-C05-R04",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "predicate": "Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài. | Địa chỉ cơ sở của bản hoạt động của chương trình con bao ngoài",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ cơ sở của bản hoạt động của chương trình con\n            bao ngoài – SL",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.6248543822612563
+          },
+          {
+            "id": "KG-C05-R03",
+            "subject": "Bản hoạt động",
+            "object": "Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "predicate": "Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con.",
+            "text": "Bản hoạt động | Bản hoạt động chứa địa chỉ lệnh quay về khi kết thúc chương trình con. | Địa chỉ lệnh quay về khi kết thúc chương trình con",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Địa chỉ lệnh quay về khi kết thúc chương trình con – RA",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.488546619597646
+          },
+          {
+            "id": "KG-C05-R01",
+            "subject": "Bản hoạt động",
+            "object": "Giá trị trả về của hàm",
+            "predicate": "Bản hoạt động chứa giá trị trả về của hàm.",
+            "text": "Bản hoạt động | Bản hoạt động chứa giá trị trả về của hàm. | Giá trị trả về của hàm",
+            "course": "IT3323",
+            "chunk_id": "KG-C05",
+            "source_pdf_page": 288,
+            "quote": "o  Giá trị trả về của hàm – RV",
+            "knowledge_type": "conceptual",
+            "tag_origin": "Codex broad pedagogical tag, not source assertion or expert validated",
+            "retrieval_score": 0.23524906183874433
+          }
+        ],
+        "bloom_search": {
+          "id": "remember_understand",
+          "operation": "Nhận biết hoặc diễn giải đúng khái niệm theo mục tiêu, không cưỡng ép thành HOTS.",
+          "knowledge_types": [
+            "factual",
+            "conceptual"
+          ]
+        },
+        "domain_search": [
+          {
+            "id": "EXT-RUNTIME-P022-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 22,
+            "text": "22 Activation Records • The information needed to manage one procedure activation is called an activation record (AR) or a stack frame • If procedure F calls G, then G’s activation record contains a mix of info about F and G.",
+            "text_sha256": "3c38340704329aa2b1a7ea034a16937bd4490a89fdddacdf8fae6840828a0cd5",
+            "retrieval_score": 0.2390290219060175
+          },
+          {
+            "id": "EXT-RUNTIME-P024-00000",
+            "course": "IT3323",
+            "url": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+            "pdf_page": 24,
+            "text": "24 The Contents of a Typical AR for G • Space for G’s return value • Actual parameters • Pointer to the previous activation record – The control link; points to AR of caller of G • Machine status prior to calling G – Contents of registers & program counter – Local variables • Other temporary values",
+            "text_sha256": "1b79a7031260c9ed649902c14d16d1c6fd57efe89cf70aacf461e40b07413181",
+            "retrieval_score": 0.22714297913762405
+          }
+        ],
+        "authority": "Only native slide text establishes course facts. External passages are auxiliary; cannot supply an exact missing slide-specific number."
+      },
+      "trace": {
+        "query": "thời điểm cấp phát bản hoạt động chương trình con activation record stack frame dynamic link static link return address caller",
+        "graph_pool": 4,
+        "graph_ids": [
+          "KG-C05-R02",
+          "KG-C05-R04",
+          "KG-C05-R03",
+          "KG-C05-R01"
+        ],
+        "bloom_id": "remember_understand",
+        "domain_ids": [
+          "EXT-RUNTIME-P022-00000",
+          "EXT-RUNTIME-P024-00000"
+        ],
+        "external_search": "TF-IDF search over primary PDFs actually downloaded in Colab; no general search API",
+        "pack_sha256": "9fab096ff1e01cd97ccf535c14f976dddc929df4b6bf81ce0f504db110bd5077"
+      }
+    }
+  },
+  "status": "complete",
+  "outputs": {
+    "direct_source": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được khai báo\"]}",
+    "enriched_one_shot": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con được thực thi lần đầu\",\"Khi chương trình con kết thúc\"]}",
+    "multi_candidate": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được gọi lần đầu tiên\"]}",
+    "multi_accepted": "null"
+  },
+  "candidate_accepted": false,
+  "initial_raw": "{\"question\":\"Thời điểm cấp phát bản hoạt động của một chương trình con là khi nào?\",\"answer\":\"Khi chương trình con được kích hoạt\",\"distractors\":[\"Khi chương trình con được biên dịch\",\"Khi chương trình con kết thúc\",\"Khi chương trình con được gọi lần đầu tiên\"]}",
+  "final_review_raw": "{\"verdict\":\"REVISE\",\"correct_options\":[\"B\"],\"scope_ok\":true,\"distractors_ok\":true,\"bloom_ok\":true,\"feedback\":\"Lựa chọn A sai vì bản hoạt động được cấp phát khi chương trình con được kích hoạt, không phải khi biên dịch. Lựa chọn C sai vì bản hoạt động được cấp phát khi chương trình con được kích hoạt, không phải khi kết thúc. Lựa chọn D sai vì bản hoạt động được cấp phát mỗi khi chương trình con được kích hoạt, không chỉ lần đầu tiên.\"}",
+  "model_calls": 8
+}

@@ -107,6 +107,7 @@ class Settings(BaseSettings):
     gemini_max_concurrency: int = Field(default=2, ge=1, le=20)
     gemini_retry_initial_delay_seconds: float = Field(default=1, ge=0, le=30)
     llm_fallback_enabled: bool = True
+    quiz_gemini_enabled: bool = True
     gemini_oauth_enabled: bool = True
     gemini_oauth_model: str = "gemini-3.6-flash"
     gemini_oauth_quota_project: str = ""
