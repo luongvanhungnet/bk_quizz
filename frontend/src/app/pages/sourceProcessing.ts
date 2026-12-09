@@ -10,6 +10,7 @@ export interface SourceProcessingInput {
 export interface SourceProcessingDescription {
   label: string;
   warning: string | undefined;
+  warningCode: "REINDEX_FAILED" | "DOCUMENT_PROCESSOR_UNAVAILABLE" | "DOCUMENT_PROCESSING_DELAYED" | undefined;
 }
 
 export function shouldShowReindexAction(source: {
@@ -35,23 +36,27 @@ export function describeSourceProcessing(
   if (stage === "REINDEX_FAILED" && source.status === "READY") {
     return {
       label: "Sẵn sàng với chỉ mục trước đó",
+      warningCode: "REINDEX_FAILED",
       warning: "Lập chỉ mục lại thất bại; phiên bản trước vẫn có thể sử dụng.",
     };
   }
-  if (stage === "QUEUED" && source.status !== "UPLOADED") {
-    const warning = !source.processorAvailable
-      ? "Bộ xử lý RAG chưa hoạt động. Tài liệu đã được lưu và sẽ tự tiếp tục khi worker được khởi động."
+  const warningCode = processing
+    ? !source.processorAvailable
+      ? "DOCUMENT_PROCESSOR_UNAVAILABLE"
       : source.processingDelayed
-        ? "Tài liệu đang chờ đến lượt xử lý. Bạn không cần tải lại tệp."
-        : undefined;
-    return { label: "Đã tải lên, đang chờ bộ xử lý RAG", warning };
-  }
-  const warning =
-    processing && (!source.processorAvailable || source.processingDelayed)
-      ? "Bộ xử lý tài liệu chưa hoạt động hoặc đang quá tải. Tài liệu đã được lưu và sẽ tự tiếp tục khi dịch vụ hoạt động."
+        ? "DOCUMENT_PROCESSING_DELAYED"
+        : undefined
+    : undefined;
+  const warning = warningCode === "DOCUMENT_PROCESSOR_UNAVAILABLE"
+    ? "Bộ xử lý tài liệu chưa hoạt động. Tài liệu đã được lưu."
+    : warningCode === "DOCUMENT_PROCESSING_DELAYED"
+      ? "Tài liệu đang chờ hoặc xử lý lâu hơn dự kiến. Bạn không cần tải lại tệp."
       : undefined;
-  if (source.status === "UPLOADED" || source.indexingStep === "QUEUED") {
-    return { label: "Đã tải lên, đang chờ bộ xử lý", warning };
+  if (processing && stage === "QUEUED" && source.status !== "UPLOADED") {
+    return { label: "Đã tải lên, đang chờ bộ xử lý RAG", warning, warningCode };
+  }
+  if (source.status === "UPLOADED" || (processing && source.indexingStep === "QUEUED")) {
+    return { label: "Đã tải lên, đang chờ bộ xử lý", warning, warningCode };
   }
   const labels: Record<string, string> = {
     REINDEX_QUEUED: "Đang xử lý lại tài liệu",
@@ -64,5 +69,5 @@ export function describeSourceProcessing(
     READY: "Sẵn sàng để sinh quiz",
     FAILED: "Xử lý tài liệu thất bại",
   };
-  return { label: labels[stage] ?? "Đang xử lý tài liệu", warning };
+  return { label: labels[stage] ?? labels[source.status] ?? "Đang xử lý tài liệu", warning, warningCode };
 }

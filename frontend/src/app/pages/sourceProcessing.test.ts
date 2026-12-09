@@ -24,8 +24,20 @@ describe("describeSourceProcessing", () => {
     });
 
     expect(description.warning).toBe(
-      "Bộ xử lý tài liệu chưa hoạt động hoặc đang quá tải. Tài liệu đã được lưu và sẽ tự tiếp tục khi dịch vụ hoạt động.",
+      "Bộ xử lý tài liệu chưa hoạt động. Tài liệu đã được lưu.",
     );
+  });
+
+  it("distinguishes slow processing from worker unavailability", () => {
+    const source = {
+      status: "EMBEDDING",
+      indexingStep: "PARSING",
+      indexingProgress: 30,
+      processingDelayed: true,
+      processorAvailable: true,
+    };
+    expect(describeSourceProcessing(source).warningCode).toBe("DOCUMENT_PROCESSING_DELAYED");
+    expect(describeSourceProcessing({ ...source, status: "READY" }).warningCode).toBeUndefined();
   });
 
   it("uses Vietnamese labels for every processing stage", () => {
@@ -63,7 +75,7 @@ describe("describeSourceProcessing", () => {
     });
 
     expect(description.label).toBe("Đã tải lên, đang chờ bộ xử lý RAG");
-    expect(description.warning).toContain("Bộ xử lý RAG chưa hoạt động");
+    expect(description.warning).toContain("Bộ xử lý tài liệu chưa hoạt động");
   });
 
   it("labels an in-place reindex without presenting it as a new upload", () => {

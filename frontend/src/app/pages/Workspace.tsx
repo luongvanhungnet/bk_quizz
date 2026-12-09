@@ -452,7 +452,7 @@ export default function Workspace() {
                       )}
                       {processing.warning && (
                         <div className="mt-2 rounded border border-amber-200 bg-amber-50 p-2 text-xs text-amber-900">
-                          <b>{source.indexingStep === "REINDEX_FAILED" ? "REINDEX_FAILED" : "DOCUMENT_PROCESSOR_UNAVAILABLE"}</b>
+                          <b>{processing.warningCode}</b>
                           <p>{processing.warning}</p>
                           <Button size="sm" variant="outline" className="mt-2" onClick={() => void sources.refetch()}>
                             Kiểm tra lại
@@ -698,6 +698,12 @@ export default function Workspace() {
                     >
                       Xóa
                     </Button>
+                    {currentQuiz.ownerId === user?.id && (
+                      <Button size="sm" variant="outline"
+                        onClick={() => navigate(`/quizzes/${currentQuiz.id}/rubric`)}>
+                        Chấm theo rubric
+                      </Button>
+                    )}
                     {currentQuiz.status === "PUBLISHED" && (
                       <Button
                         size="sm"

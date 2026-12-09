@@ -109,16 +109,16 @@ public class SelectedModelGenerator {
         UUID quiz=UUID.fromString(payload.path("quizId").asText());UUID owner=job.getSubjectUserId();
         var model=archive.model(payload.path("modelId").asText());
         boolean distillation = DistillationRuntime.supports(model.runtimeModel());
-        boolean originalMergedAdapter = "Qwen3_Top3_Merge".equals(model.id());
+        boolean sharedGeneration = DistillationRuntime.usesSharedGeneration(model.id());
         if(jdbc.queryForObject("SELECT count(*) FROM quizzes WHERE id=? AND owner_id=? AND deleted_at IS NULL",Integer.class,quiz,owner)!=1)throw new IllegalStateException("Quiz owner mismatch");
         int count=payload.path("questionCounts").path("singleChoice").asInt();
         var sources=new ArrayList<UUID>();for(JsonNode id:payload.path("sourceIds"))sources.add(UUID.fromString(id.asText()));
-        var context=jdbc.query("SELECT c.content FROM source_chunks c JOIN source_documents d ON d.id=c.document_id WHERE d.owner_id=? AND d.id=ANY(?) AND c.active_snapshot=true AND length(c.content)>40 ORDER BY c.chunk_index LIMIT 48",(r,n)->r.getString(1),owner,sources.toArray(UUID[]::new));
+        var context=jdbc.query("SELECT c.content FROM source_chunks c JOIN source_documents d ON d.id=c.document_id WHERE d.owner_id=? AND d.id=ANY(?) AND c.active_snapshot=true AND length(c.content)>40 ORDER BY c.chunk_index, d.id LIMIT 48",(r,n)->r.getString(1),owner,sources.toArray(UUID[]::new));
         String text=String.join("\n\n",context);if(text.length()>12000)text=text.substring(0,12000);
         var all=mapper.createArrayNode();String endpoint=null;
-        int attemptLimit = originalMergedAdapter ? Math.max(count, Math.min(context.size(), count * 2)) : count;
+        int attemptLimit = sharedGeneration ? Math.max(count, Math.min(context.size(), count * 2)) : count;
         for (int ordinal = 0; ordinal < attemptLimit; ordinal++) {
-            if (originalMergedAdapter) {
+            if (sharedGeneration) {
                 if (all.size() == count) break;
                 jobs.heartbeat(job.getId(), job.getLockedBy());
             }
@@ -128,7 +128,7 @@ public class SelectedModelGenerator {
                 source = chunk.substring(0, Math.min(6000, chunk.length()));
             }
             String requestedLevel = payload.path("cognitiveMode").asText("BALANCED");
-            int questionIndex = originalMergedAdapter ? all.size() : ordinal;
+            int questionIndex = sharedGeneration ? all.size() : ordinal;
             String level = distillation && !LEVEL_GOALS.containsKey(requestedLevel)
                     ? "L" + (questionIndex % 5 + 1) : requestedLevel;
             jobs.progress(job.getId(), 10 + (int) (80.0 * questionIndex / Math.max(1, count)),
@@ -143,7 +143,7 @@ public class SelectedModelGenerator {
                 if (distillation) {
                     body = Map.of("model", model.id(), "messages", messages, "stream", false, "max_tokens", 512,
                             "temperature", 0.0, "chat_template_kwargs", Map.of("enable_thinking", false),
-                            "response_format", originalMergedAdapter ? Map.of("type", "json_object") : DISTILLATION_FORMAT);
+                            "response_format", sharedGeneration ? Map.of("type", "json_object") : DISTILLATION_FORMAT);
                 } else if (model.runtimeModel().startsWith("ollama:")) {
                     body = Map.of("model", model.runtimeModel().substring(7), "messages", messages, "stream", false,
                             "think", false, "format", "json", "options", Map.of(
@@ -188,7 +188,7 @@ public class SelectedModelGenerator {
             for(JsonNode q:parsed)if(valid(q)&&all.size()<count)all.add(q);
             if("REQUEST_FAILED".equals(status))break;
         }
-        if (originalMergedAdapter) {
+        if (sharedGeneration) {
             jobs.heartbeat(job.getId(), job.getLockedBy());
             if (all.isEmpty()) {
                 throw new NonRetryableJobException("QUIZ_MODEL_NO_VALID_QUESTIONS");

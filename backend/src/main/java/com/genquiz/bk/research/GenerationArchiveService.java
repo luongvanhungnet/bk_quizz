@@ -25,13 +25,13 @@ public class GenerationArchiveService {
     }
     public List<Model> models() {
         return jdbc.query("SELECT * FROM quiz_model_catalog ORDER BY label,id", (r,n)-> {
-            String runtime = r.getString("runtime_model");
+            String id = r.getString("id");
+            String runtime = DistillationRuntime.catalogRuntime(id, r.getString("runtime_model"));
             String status = r.getString("runtime_status");
-            if ("AVAILABLE".equals(status) && DistillationRuntime.supports(runtime)
-                    && !DistillationRuntime.files(runtime).available()) {
-                status = "ARTIFACT_MISSING";
+            if (DistillationRuntime.supports(runtime) && ("AVAILABLE".equals(status) || DistillationRuntime.usesSharedGeneration(id))) {
+                status = DistillationRuntime.files(runtime).available() ? "AVAILABLE" : "ARTIFACT_MISSING";
             }
-            return new Model(r.getString("id"), r.getString("label"), r.getString("base_model"),
+            return new Model(id, r.getString("label"), r.getString("base_model"),
                     r.getString("training_description"), runtime, status, r.getString("artifact_sha256"));
         });
     }

@@ -90,6 +90,10 @@ export const router = createBrowserRouter([
             lazy: async () => ({ Component: (await import("./pages/GenerationResults")).default }),
           },
           {
+            path: "/quizzes/:quizId/rubric",
+            lazy: async () => ({ Component: (await import("./pages/QuizRubric")).default }),
+          },
+          {
             path: "/workspace/:id",
             lazy: async () => ({
               Component: (await import("./pages/Workspace")).default,
