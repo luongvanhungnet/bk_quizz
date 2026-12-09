@@ -255,6 +255,7 @@ public class Job {
     public int getMaxAttempts() { return maxAttempts; }
     public Instant getAvailableAt() { return availableAt; }
     public Instant getHeartbeatAt() { return heartbeatAt; }
+    public String getLockedBy() { return lockedBy; }
     public String getErrorCode() { return errorCode; }
     public String getErrorMessage() { return errorMessage; }
     public String getUpstreamRequestId() { return upstreamRequestId; }

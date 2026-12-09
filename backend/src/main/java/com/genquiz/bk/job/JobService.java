@@ -129,9 +129,9 @@ public class JobService {
     }
 
     @Transactional
-    public Optional<Job> claimNext(String workerId) {
+    public Optional<Job> claimNext(String workerId, boolean authEmailEnabled) {
         Instant now = Instant.now(clock);
-        Optional<Job> job = jobs.lockNextAvailable(now);
+        Optional<Job> job = jobs.lockNextAvailable(now, authEmailEnabled);
         job.ifPresent(value -> {
             value.claim(workerId, now);
             if (value.getType() == JobType.QUIZ_GENERATION) {

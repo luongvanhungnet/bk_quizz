@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Component;
 
 @Component
-@ConditionalOnProperty(name = "bkquiz.jobs.worker-enabled", havingValue = "true")
+@ConditionalOnProperty(name = {"bkquiz.jobs.worker-enabled", "bkquiz.jobs.auth-email-enabled"}, havingValue = "true")
 public class ResendWorkerConfigurationValidator implements ApplicationRunner {
     private final ResendMailClient client;
     public ResendWorkerConfigurationValidator(ResendMailClient client) { this.client = client; }

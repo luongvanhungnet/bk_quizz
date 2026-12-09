@@ -10,4 +10,9 @@ describe("quiz question limit", () => {
     expect(remainingQuestionCapacity(99)).toBe(1);
     expect(remainingQuestionCapacity(100)).toBe(0);
   });
+
+  it("clamps remaining capacity to zero when exceeding the limit and handles zero", () => {
+    expect(remainingQuestionCapacity(101)).toBe(0);
+    expect(remainingQuestionCapacity(0)).toBe(100);
+  });
 });

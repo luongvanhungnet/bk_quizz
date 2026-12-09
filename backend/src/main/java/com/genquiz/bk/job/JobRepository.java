@@ -25,11 +25,13 @@ public interface JobRepository extends JpaRepository<Job, UUID> {
     @Query(value = """
             select * from jobs
              where status in ('QUEUED', 'RETRY') and available_at <= :now
+               and (:authEmailEnabled = true or type <> 'AUTH_EMAIL')
              order by priority, available_at, created_at
              for update skip locked
              limit 1
             """, nativeQuery = true)
-    Optional<Job> lockNextAvailable(@Param("now") Instant now);
+    Optional<Job> lockNextAvailable(@Param("now") Instant now,
+                                    @Param("authEmailEnabled") boolean authEmailEnabled);
 
     @Query("select j from Job j where j.status = com.genquiz.bk.job.JobStatus.RUNNING " +
             "and j.heartbeatAt < :staleBefore")

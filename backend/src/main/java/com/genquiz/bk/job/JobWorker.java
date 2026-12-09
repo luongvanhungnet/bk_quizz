@@ -12,6 +12,7 @@ import com.genquiz.bk.auth.ResendConnectivityException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.slf4j.MDC;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
@@ -38,11 +39,14 @@ public class JobWorker {
     private final RagProperties ragProperties;
     private final QuizGenerationBatchProperties quizBatchProperties;
     private final String workerId;
+    private final boolean authEmailEnabled;
 
     public JobWorker(JobService jobs, List<JobHandler> handlers, AppProperties properties,
                      SourceService sources, QuizService quizzes,
                      JobWorkerPresenceService presence, RagProperties ragProperties,
-                     QuizGenerationBatchProperties quizBatchProperties) {
+                     QuizGenerationBatchProperties quizBatchProperties,
+                     @Value("${bkquiz.jobs.auth-email-enabled:true}") boolean authEmailEnabled) {
+        this.authEmailEnabled = authEmailEnabled;
         this.jobs = jobs; this.properties = properties; this.sources = sources; this.quizzes = quizzes;
         this.presence = presence; this.ragProperties = ragProperties;
         this.quizBatchProperties = quizBatchProperties;
@@ -68,7 +72,7 @@ public class JobWorker {
 
     @Scheduled(fixedDelayString = "${bkquiz.jobs.poll-delay:1s}")
     public void poll() {
-        jobs.claimNext(workerId).ifPresent(this::process);
+        jobs.claimNext(workerId, authEmailEnabled).ifPresent(this::process);
     }
 
     @Scheduled(fixedDelayString = "30s")
@@ -150,6 +154,8 @@ public class JobWorker {
             return rag.getMessage();
         }
         return switch (safeCode(type, exception)) {
+            case "QUIZ_MODEL_ARTIFACT_MISSING" -> "Máy chủ thiếu tệp mô hình AI đã chọn.";
+            case "QUIZ_MODEL_NO_VALID_QUESTIONS" -> "Mô hình không tạo được câu hỏi có dẫn chứng hợp lệ.";
             case "QUESTION_DIFFICULTY_INVALID" -> "Độ khó của câu hỏi không hợp lệ.";
             case "QUIZ_PERSISTENCE_FAILED" -> "Backend không thể lưu quiz do dữ liệu không thỏa ràng buộc.";
             case "SOURCE_NOT_INDEXED" -> "Một hoặc nhiều tài liệu chưa được lập chỉ mục RAG.";
@@ -195,6 +201,11 @@ public class JobWorker {
     }
 
     static String failureCode(JobType type, Exception exception) {
+        if (type == JobType.QUIZ_GENERATION && exception instanceof NonRetryableJobException
+                && ("QUIZ_MODEL_ARTIFACT_MISSING".equals(exception.getMessage())
+                || "QUIZ_MODEL_NO_VALID_QUESTIONS".equals(exception.getMessage()))) {
+            return exception.getMessage();
+        }
         if (exception instanceof ResendDeliveryException resend) {
             return resend.code();
         }

@@ -1,0 +1,116 @@
+{
+  "summary": [
+    {
+      "model": "qwen3:1.7b",
+      "valid_json": "1/4",
+      "valid_schema": "1/4",
+      "passed": "1/4",
+      "total_sec": 57.05
+    },
+    {
+      "model": "qwen3:8b",
+      "valid_json": "1/4",
+      "valid_schema": "1/4",
+      "passed": "1/4",
+      "total_sec": 230.29
+    }
+  ],
+  "details": [
+    {
+      "model": "qwen3:1.7b",
+      "id": "LOCAL-01",
+      "type": "grounded",
+      "elapsed_sec": 16.03,
+      "eval": {
+        "valid_json": false,
+        "valid_schema": false,
+        "passed": false
+      },
+      "raw": ""
+    },
+    {
+      "model": "qwen3:1.7b",
+      "id": "LOCAL-02",
+      "type": "grounded",
+      "elapsed_sec": 13.99,
+      "eval": {
+        "valid_json": false,
+        "valid_schema": false,
+        "passed": false
+      },
+      "raw": ""
+    },
+    {
+      "model": "qwen3:1.7b",
+      "id": "LOCAL-03",
+      "type": "grounded",
+      "elapsed_sec": 14.05,
+      "eval": {
+        "valid_json": false,
+        "valid_schema": false,
+        "passed": false
+      },
+      "raw": ""
+    },
+    {
+      "model": "qwen3:1.7b",
+      "id": "LOCAL-04",
+      "type": "unanswerable",
+      "elapsed_sec": 12.98,
+      "eval": {
+        "valid_json": true,
+        "valid_schema": true,
+        "passed": true
+      },
+      "raw": "{\"question\": null, \"options\": [], \"answer_index\": null}"
+    },
+    {
+      "model": "qwen3:8b",
+      "id": "LOCAL-01",
+      "type": "grounded",
+      "elapsed_sec": 63.47,
+      "eval": {
+        "valid_json": false,
+        "valid_schema": false,
+        "passed": false
+      },
+      "raw": ""
+    },
+    {
+      "model": "qwen3:8b",
+      "id": "LOCAL-02",
+      "type": "grounded",
+      "elapsed_sec": 56.25,
+      "eval": {
+        "valid_json": false,
+        "valid_schema": false,
+        "passed": false
+      },
+      "raw": ""
+    },
+    {
+      "model": "qwen3:8b",
+      "id": "LOCAL-03",
+      "type": "grounded",
+      "elapsed_sec": 55.44,
+      "eval": {
+        "valid_json": false,
+        "valid_schema": false,
+        "passed": false
+      },
+      "raw": ""
+    },
+    {
+      "model": "qwen3:8b",
+      "id": "LOCAL-04",
+      "type": "unanswerable",
+      "elapsed_sec": 55.14,
+      "eval": {
+        "valid_json": true,
+        "valid_schema": true,
+        "passed": true
+      },
+      "raw": "{\"question\": null, \"options\": [], \"answer_index\": null}"
+    }
+  ]
+}

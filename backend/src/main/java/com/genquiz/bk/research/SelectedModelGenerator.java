@@ -2,6 +2,7 @@ package com.genquiz.bk.research;
 
 import com.genquiz.bk.job.Job;
 import com.genquiz.bk.job.JobService;
+import com.genquiz.bk.job.NonRetryableJobException;
 import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
@@ -55,6 +56,9 @@ public class SelectedModelGenerator {
     @jakarta.annotation.PreDestroy void stop(){if(sidecar!=null)sidecar.destroy();}
     private Path root(){Path p=Path.of(System.getProperty("user.dir")).toAbsolutePath();while(p!=null&&!p.resolve("rag-service").toFile().isDirectory())p=p.getParent();if(p==null)throw new IllegalStateException("BKQuiz workspace not found");return p;}
     private String endpoint(GenerationArchiveService.Model model)throws Exception{
+        if ("ARTIFACT_MISSING".equals(model.runtimeStatus())) {
+            throw new NonRetryableJobException("QUIZ_MODEL_ARTIFACT_MISSING");
+        }
         if(!"AVAILABLE".equals(model.runtimeStatus())||model.runtimeModel()==null)throw new IllegalStateException(model.trainingDescription());
         if(model.runtimeModel().startsWith("ollama:"))return System.getenv().getOrDefault("BKQUIZ_OLLAMA_URL","http://127.0.0.1:11436")+"/api/chat";
         String runtime = model.runtimeModel();
@@ -65,7 +69,7 @@ public class SelectedModelGenerator {
             Path log;
             if (DistillationRuntime.supports(runtime)) {
                 var files = DistillationRuntime.files(runtime);
-                if (!files.available()) throw new IllegalStateException("Thiếu gói mô hình " + model.id());
+                if (!files.available()) throw new NonRetryableJobException("QUIZ_MODEL_ARTIFACT_MISSING");
                 binary = files.server();
                 base = files.base();
                 adapter = files.adapter();
@@ -105,22 +109,30 @@ public class SelectedModelGenerator {
         UUID quiz=UUID.fromString(payload.path("quizId").asText());UUID owner=job.getSubjectUserId();
         var model=archive.model(payload.path("modelId").asText());
         boolean distillation = DistillationRuntime.supports(model.runtimeModel());
+        boolean originalMergedAdapter = "Qwen3_Top3_Merge".equals(model.id());
         if(jdbc.queryForObject("SELECT count(*) FROM quizzes WHERE id=? AND owner_id=? AND deleted_at IS NULL",Integer.class,quiz,owner)!=1)throw new IllegalStateException("Quiz owner mismatch");
         int count=payload.path("questionCounts").path("singleChoice").asInt();
         var sources=new ArrayList<UUID>();for(JsonNode id:payload.path("sourceIds"))sources.add(UUID.fromString(id.asText()));
         var context=jdbc.query("SELECT c.content FROM source_chunks c JOIN source_documents d ON d.id=c.document_id WHERE d.owner_id=? AND d.id=ANY(?) AND c.active_snapshot=true AND length(c.content)>40 ORDER BY c.chunk_index LIMIT 48",(r,n)->r.getString(1),owner,sources.toArray(UUID[]::new));
         String text=String.join("\n\n",context);if(text.length()>12000)text=text.substring(0,12000);
         var all=mapper.createArrayNode();String endpoint=null;
-        for(int ordinal=0;ordinal<count;ordinal++){
+        int attemptLimit = originalMergedAdapter ? Math.max(count, Math.min(context.size(), count * 2)) : count;
+        for (int ordinal = 0; ordinal < attemptLimit; ordinal++) {
+            if (originalMergedAdapter) {
+                if (all.size() == count) break;
+                jobs.heartbeat(job.getId(), job.getLockedBy());
+            }
             String source = text;
             if (distillation && !context.isEmpty()) {
                 String chunk = context.get(ordinal % context.size());
                 source = chunk.substring(0, Math.min(6000, chunk.length()));
             }
             String requestedLevel = payload.path("cognitiveMode").asText("BALANCED");
+            int questionIndex = originalMergedAdapter ? all.size() : ordinal;
             String level = distillation && !LEVEL_GOALS.containsKey(requestedLevel)
-                    ? "L" + (ordinal % 5 + 1) : requestedLevel;
-            jobs.progress(job.getId(),10+(int)(80.0*ordinal/Math.max(1,count)),"MODEL_"+model.id()+"_QUESTION_"+(ordinal+1));
+                    ? "L" + (questionIndex % 5 + 1) : requestedLevel;
+            jobs.progress(job.getId(), 10 + (int) (80.0 * questionIndex / Math.max(1, count)),
+                    "MODEL_" + model.id() + "_QUESTION_" + (questionIndex + 1));
             String raw="",error=null;
             try{
                 if(endpoint==null)endpoint=endpoint(model);
@@ -131,7 +143,7 @@ public class SelectedModelGenerator {
                 if (distillation) {
                     body = Map.of("model", model.id(), "messages", messages, "stream", false, "max_tokens", 512,
                             "temperature", 0.0, "chat_template_kwargs", Map.of("enable_thinking", false),
-                            "response_format", DISTILLATION_FORMAT);
+                            "response_format", originalMergedAdapter ? Map.of("type", "json_object") : DISTILLATION_FORMAT);
                 } else if (model.runtimeModel().startsWith("ollama:")) {
                     body = Map.of("model", model.runtimeModel().substring(7), "messages", messages, "stream", false,
                             "think", false, "format", "json", "options", Map.of(
@@ -143,18 +155,27 @@ public class SelectedModelGenerator {
                 var response=http.send(HttpRequest.newBuilder(URI.create(endpoint)).timeout(Duration.ofMinutes(4)).header("Content-Type","application/json").POST(HttpRequest.BodyPublishers.ofString(mapper.writeValueAsString(body))).build(),HttpResponse.BodyHandlers.ofString());
                 if(response.statusCode()!=200){raw=response.body();throw new IllegalStateException("Model endpoint trả HTTP "+response.statusCode());}
                 JsonNode returned=mapper.readTree(response.body());raw=model.runtimeModel().startsWith("ollama:")?returned.path("message").path("content").asText():returned.path("choices").path(0).path("message").path("content").asText();
-            }catch(Exception e){error=e.getMessage();}
+            } catch (NonRetryableJobException missingModel) {
+                UUID output = persistence.capture(owner, quiz, job.getId(), model.id(), ordinal,
+                        raw, missingModel.getMessage());
+                persistence.classify(output, mapper.createArrayNode(), "REQUEST_FAILED",
+                        missingModel.getMessage());
+                throw missingModel;
+            } catch (Exception e) {
+                error = e.getMessage();
+            }
             UUID output=persistence.capture(owner,quiz,job.getId(),model.id(),ordinal,raw,error);
             var parsed=mapper.createArrayNode();String status=error!=null?"REQUEST_FAILED":"INVALID_FORMAT";
             try{
                 if(error==null){JsonNode value=mapper.readTree(raw);
+                    var validation = distillation ? validateDistillation(value, source) : DistillationValidation.VALID;
                     if (value != null && (value.isNull() || (distillation && value.size() == 1
                             && "insufficient".equals(value.path("status").asText())))) {
                         status="REFUSAL";error=distillation ? "AI báo tài liệu thiếu dữ kiện." : "AI trả null.";
                     }
-                    else if (distillation && !validDistillation(value, source)) {
-                        status = "INVALID_FORMAT";
-                        error = "Đầu ra cần đúng cấu trúc Distillation và có trích dẫn trong tài liệu.";
+                    else if (validation != DistillationValidation.VALID) {
+                        status = validation.name();
+                        error = validation.message;
                     }
                     else{var candidates=value.has("questions")?value.path("questions"):mapper.createArrayNode().add(value);
                         for(JsonNode candidate:candidates){var q=normalize(candidate,level);if(q!=null)parsed.add(q);}
@@ -166,6 +187,12 @@ public class SelectedModelGenerator {
             persistence.classify(output,parsed,status,error);
             for(JsonNode q:parsed)if(valid(q)&&all.size()<count)all.add(q);
             if("REQUEST_FAILED".equals(status))break;
+        }
+        if (originalMergedAdapter) {
+            jobs.heartbeat(job.getId(), job.getLockedBy());
+            if (all.isEmpty()) {
+                throw new NonRetryableJobException("QUIZ_MODEL_NO_VALID_QUESTIONS");
+            }
         }
         int saved=persistence.saveQuestions(owner,quiz,all,"APPEND".equals(payload.path("operation").asText()),payload.path("baseQuizVersion").asLong());
         return mapper.writeValueAsString(Map.of("quizId",quiz,"model",model.id(),"requestedCount",count,"savedCount",saved,"rawOutputPreserved",true));
@@ -182,21 +209,41 @@ public class SelectedModelGenerator {
         return List.of(Map.of("role", "system", "content", DISTILLATION_SYSTEM),
                 Map.of("role", "user", "content", "Yêu cầu: " + goal + "\n\n<TAI_LIEU>\n" + source + "\n</TAI_LIEU>"));
     }
-    static boolean validDistillation(JsonNode value, String source) {
-        if (value == null || !value.isObject() || !"ok".equals(value.path("status").asText())) return false;
+    enum DistillationValidation {
+        VALID(null),
+        INVALID_FORMAT("Đầu ra AI thiếu trường bắt buộc hoặc sai cấu trúc JSON."),
+        INVALID_EVIDENCE("Trích dẫn phải có ít nhất 5 từ và khớp nguyên văn với đoạn nguồn.");
+
+        private final String message;
+
+        DistillationValidation(String message) {
+            this.message = message;
+        }
+    }
+
+    static DistillationValidation validateDistillation(JsonNode value, String source) {
+        if (value == null || !value.isObject() || !"ok".equals(value.path("status").asText())) {
+            return DistillationValidation.INVALID_FORMAT;
+        }
         for (var property : value.properties()) {
-            if (!DISTILLATION_FIELDS.contains(property.getKey())) return false;
+            if (!DISTILLATION_FIELDS.contains(property.getKey())) return DistillationValidation.INVALID_FORMAT;
         }
-        for (String field : List.of("question", "answer", "explanation", "evidence")) {
-            if (!value.path(field).isTextual() || value.path(field).asText().isBlank()) return false;
+        for (String field : List.of("question", "answer", "explanation")) {
+            if (!value.path(field).isTextual() || value.path(field).asText().isBlank()) {
+                return DistillationValidation.INVALID_FORMAT;
+            }
         }
+        var evidence = value.path("evidence");
         var distractors = value.path("distractors");
-        if (!distractors.isArray() || distractors.size() != 3) return false;
-        for (JsonNode choice : distractors) {
-            if (!choice.isTextual() || choice.asText().isBlank()) return false;
+        if (!evidence.isTextual() || !distractors.isArray() || distractors.size() != 3) {
+            return DistillationValidation.INVALID_FORMAT;
         }
-        String quote = value.path("evidence").asText().strip().replaceAll("(?U)\\s+", " ");
-        return quote.split(" ").length >= 5 && source.replaceAll("(?U)\\s+", " ").contains(quote);
+        for (JsonNode choice : distractors) {
+            if (!choice.isTextual() || choice.asText().isBlank()) return DistillationValidation.INVALID_FORMAT;
+        }
+        String quote = evidence.asText().strip().replaceAll("(?U)\\s+", " ");
+        return quote.split(" ").length >= 5 && source.replaceAll("(?U)\\s+", " ").contains(quote)
+                ? DistillationValidation.VALID : DistillationValidation.INVALID_EVIDENCE;
     }
     JsonNode normalize(JsonNode value,String level){
         String prompt=value.path("prompt").asText(value.path("question").asText());if(prompt.isBlank())return null;

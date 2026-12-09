@@ -12,6 +12,7 @@ frontend/coverage/
 frontend/playwright-report/
 frontend/test-results/
 # Local AI models
+/Qwen3_Top3_Merge.gguf
 rag-service/data/models/embedding-onnx/onnx/*.onnx
 rag-service/client_secret.json
 # Secrets and local config

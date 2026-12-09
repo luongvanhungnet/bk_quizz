@@ -24,8 +24,13 @@ class SelectedModelGeneratorTest {
                  "distractors":["Bytes","Functions","Modules"], "explanation":"len counts elements.",
                  "evidence":"len counts the elements of a collection"}
                 """);
-        assertThat(SelectedModelGenerator.validDistillation(candidate, "In Python, len counts\nthe elements of a collection.")).isTrue();
-        assertThat(SelectedModelGenerator.validDistillation(candidate, "Other information.")).isFalse();
-        assertThat(SelectedModelGenerator.validDistillation(mapper.readTree("null"), "Other information.")).isFalse();
+        assertThat(SelectedModelGenerator.validateDistillation(candidate, "In Python, len counts\nthe elements of a collection."))
+                .isEqualTo(SelectedModelGenerator.DistillationValidation.VALID);
+        assertThat(SelectedModelGenerator.validateDistillation(candidate, "Other information."))
+                .isEqualTo(SelectedModelGenerator.DistillationValidation.INVALID_EVIDENCE);
+        assertThat(SelectedModelGenerator.validateDistillation(mapper.readTree("null"), "Other information."))
+                .isEqualTo(SelectedModelGenerator.DistillationValidation.INVALID_FORMAT);
+        assertThat(SelectedModelGenerator.validateDistillation(mapper.readTree("{\"status\":\"ok\"}"), "Other information."))
+                .isEqualTo(SelectedModelGenerator.DistillationValidation.INVALID_FORMAT);
     }
 }

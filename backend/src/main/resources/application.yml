@@ -134,6 +134,7 @@ bkquiz:
     batch-success-delay: ${QUIZ_BATCH_SUCCESS_DELAY:15s}
   jobs:
     worker-enabled: ${WORKER_ENABLED:true}
+    auth-email-enabled: ${WORKER_AUTH_EMAIL_ENABLED:true}
     poll-delay: ${JOB_POLL_DELAY:2s}
     heartbeat-delay: ${JOB_WORKER_HEARTBEAT_DELAY:10s}
     lease-duration: ${JOB_LEASE_DURATION:2m}
