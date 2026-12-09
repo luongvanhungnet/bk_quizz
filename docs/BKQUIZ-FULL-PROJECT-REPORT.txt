@@ -1,0 +1,338 @@
+BKQUIZ — FULL PROJECT REPORT
+===========================
+Repository baseline: release 7, commit 5a07d0e dated December 3, 2026.
+Scope: product workflows, system architecture, data, security, AI research,
+testing, deployment, operations, and known limitations.
+
+1. PROJECT PURPOSE AND OUTCOME
+------------------------------
+BKQuiz is a web application for turning learning materials into quizzes,
+organizing them into topics, and using them for self-study or classroom
+assessment. It brings together document intake, question authoring, review,
+publishing, assignment, submission, and analysis. A teacher can author a
+quiz manually, import questions from a spreadsheet, or request AI drafts
+grounded in selected learning materials. The editor lets the author inspect
+the question, options, explanation, and source before publishing.
+
+The project has two related outputs. The application supports the complete
+quiz lifecycle, including accounts, classroom collaboration, and grading.
+The research workbench compares retrieval methods and model checkpoints
+and records their outputs and scores. A research model can be useful for
+one task or dataset while performing poorly on another. The report treats
+product behavior, benchmark results, and deployment configuration as
+separate kinds of evidence.
+
+2. USERS AND PRODUCT WORKFLOWS
+-----------------------------
+Students manage personal topics, explore public content, save topics or
+quizzes, join classrooms by code, take quizzes, and review their own
+results. Teachers can create classrooms, manage access and join codes,
+share topics, assign quizzes, set deadlines and feedback policies, and
+review class submissions. Classroom conversations support attachments.
+Administrative staff use permission-specific tools for account support,
+moderation, operations, and analytics.
+
+The authoring workflow begins with a topic and optional learning materials.
+The author can create a blank quiz, write or reorder questions, import an
+XLSX template, or select indexed sources for generation. The documented
+single-answer authoring and import flow requires four distinct options
+and one correct answer. Generated drafts can include an explanation,
+citations, and warnings for manual review. After review the author can
+publish the quiz and share it or assign it to a classroom.
+
+When an attempt begins, the server captures the question content used for
+that attempt. Subsequent edits to the quiz do not change the version used
+for grading that submission. The backend evaluates answers and records the
+result on submission. Practice can expose feedback during the attempt.
+Classroom assignments can release answers immediately, after the deadline,
+or withhold them according to their policy. An eligible student can ask
+the AI tutor about an attempt from the results screen.
+
+The teacher's analytics view summarizes participation, results, and
+per-question outcomes. Community features support discovery, bookmarks,
+and ratings for public content. Generation history and the model
+comparison screen expose research and prior generation results, including
+per-user records subject to ownership checks.
+
+Example end-to-end scenario
+
+  A teacher uploads a lecture PDF to a topic, waits for indexing, and
+  requests draft questions at selected cognitive levels. The teacher
+  checks the cited passages and revises the options before publication.
+  A student joins the classroom, opens the assignment, and submits an
+  attempt. The server grades the stored snapshot. The teacher inspects
+  per-question results, and the student sees the feedback allowed by the
+  assignment policy.
+
+3. SOFTWARE ARCHITECTURE AND DATA
+--------------------------------
+The monorepo is divided into three main applications.
+
+  frontend/    React 18 and TypeScript, built with Vite. React Router
+               handles navigation, TanStack Query manages server state,
+               ECharts renders analytics, and KaTeX renders mathematics.
+
+  backend/     Java 17 and Spring Boot 4.1. Spring MVC exposes the REST
+               API, Spring Security enforces authorization, JPA manages
+               persistence, and Flyway maintains the business schema.
+               The backend owns quiz policy, submission, and grading.
+
+  rag-service/ Python 3.11 and FastAPI. The service handles document
+               parsing, indexing, retrieval, and model calls. Alembic
+               manages the RAG metadata schema.
+
+The browser calls the Spring API. Spring resolves the authenticated user
+and checks permissions before calling the internal RAG API. Background
+workers handle longer operations so the request that creates a job does
+not have to wait for document processing or generation. Job status,
+milestones, and stored results drive the progress views in the browser.
+
+Supporting directories include AI/ for data preparation and research,
+infra/ for local dependencies, scripts/ for maintenance and artifact
+processing, and .github/workflows/ for CI and releases.
+
+PostgreSQL stores accounts, preferences, topics, quizzes, questions,
+choices, attempts, classrooms, assignments, announcements or notifications,
+and job records. Topics link related sources and quizzes. Classrooms
+link memberships, shared topics, assignments, and conversations. Attempts
+carry the graded content snapshot and submission state. Flyway migrations
+V1–V32 also cover citation snapshots, generation history, administrative
+RBAC and analytics, and the persisted model comparison catalog.
+
+Binary attachments and source files have a separate storage lifecycle.
+The backend records file references, metadata, and SHA-256 checksums.
+Local storage and S3-compatible storage are available through configuration.
+RAG stores document-processing metadata separately from the business
+schema and maintains the vector index used for retrieval. A failed
+reindex can leave the previously active snapshot available. This lets
+existing retrieval continue while a new indexing attempt is diagnosed.
+
+4. IDENTITY, ACCESS CONTROL, AND OPERATIONS
+------------------------------------------
+Account registration, login, verification, password reset, and refresh
+are built into the application. Passwords are hashed with BCrypt. The API
+uses short-lived JWT access tokens. The opaque refresh token is delivered
+in an HttpOnly cookie, stored as a hash on the server, and rotated. Resend
+delivers account emails through the Spring worker. Verified email is
+required for actions such as AI generation, publication, and joining
+a class.
+
+Student and teacher account types represent product roles. Administrative
+RBAC is managed separately and includes OWNER, ADMIN, SUPPORT, ANALYST,
+and MODERATOR permissions. An explicit, one-time bootstrap can grant
+OWNER to an existing account. Privileged actions are audited. Resource
+access is checked at the API using ownership, membership, publication
+state, or administrative permissions. Downloads of private files require
+authorization before a temporary signed link can be issued in supported
+storage configurations.
+
+Upload controls include file size and type validation. The documented
+avatar path verifies the actual media type, scans content, and normalizes
+images. Rate limits, AI cost limits, and account reputation rules help
+control abuse and resource use. Operational dashboards cover account and
+content activity, jobs, and errors. Actuator and RAG health endpoints,
+readiness checks, and correlated logs are available for diagnosis.
+
+5. DOCUMENT PROCESSING AND QUIZ GENERATION
+----------------------------------------
+The RAG service accepts PDF, DOCX, PPTX, TXT, and Markdown. Extraction
+creates text chunks with source information for retrieval and citations.
+PDF extraction uses the text layer and page structure through PyMuPDF.
+Configured Gemini Vision can help recover difficult formula regions,
+and validated LaTeX can be retained for use in retrieval and display.
+Formula extraction can finish with a PARTIAL state. Image-only PDFs
+need an OCR workflow beyond the documented application parser.
+
+Retrieval can rewrite a conversational query, search multilingual
+embeddings and BM25 keyword indexes, and merge ranked candidates with
+Reciprocal Rank Fusion. The service can optionally rerank candidates
+with a cross-encoder, remove duplicates, diversify the evidence, and
+bound the context sent to a model. Keyword retrieval is useful for exact
+technical identifiers, while vectors help match paraphrases.
+
+A generation request selects indexed sources, question counts, and
+cognitive levels. BKQuiz uses L1 Recall, L2 Understand, L3 Apply,
+L4 Analyze, and L5 Challenge. Mixed levels can be allocated across a
+batch. The provider configuration supports Gemini and local Qwen
+paths, including research runtimes through Ollama or llama.cpp where
+the required artifacts and processes exist. The question-answering and
+quiz-generation provider chains are configured independently.
+
+The generator checks the JSON contract, expected question count, slot
+requirements, and source citations. Citation matching can resolve a
+normalized or close match to an actual passage from the source. Job
+checkpoints retain completed work so retry can focus on missing slots.
+The application preserves source references and review warnings for
+the editor. Valid JSON and a valid quotation each measure a particular
+property. A reviewer still needs to establish that there is exactly one
+correct answer and that the distractors are plausible.
+
+6. MODEL DEVELOPMENT AND DATA PROVENANCE
+---------------------------------------
+Qwen3-1.7B is the principal small-model research baseline. The CPT
+experiments continue next-token training on IT3170 lecture material or
+on a 27-course corpus of cleaned slide and textbook extracts. The
+CPT27 smoke checkpoints come from the smoke run on that corpus. They
+are distinct from the 375-step checkpoint and the final 395-step adapter.
+
+Native SFT uses 281 training, 40 validation, and 40 test examples
+filtered from exam PDFs with a usable native text layer. The retained
+answers come from the source material, with some existing source-grounded
+Codex explanations. A separate pipeline queued page images for review,
+OCR, and possible VLM processing. The documented native release excluded
+pages still awaiting those steps. The model inventory identifies no
+verified result trained on an export of that PNG review queue.
+
+CPT27 + native SFT continues the CPT27 adapter with the same native
+examples. Theory V2 trains from the original base using newly prepared
+quiz and QA examples grounded in native textbook passages. Compact50,
+Minimal100, and Repair200 vary the output contract and the training
+examples. Minimal outputs a question, answer and distractors or null.
+Repair200 uses 150 quiz targets and 50 insufficient-evidence targets
+in training, and compares checkpoints at two learning rates.
+
+The DeepSeek distillation experiment uses Python 3.13.5 documentation
+and a shared pool of 240 training requests. V0 is the base. V1 learns
+teacher answers, V2 adds reasoning targets, V3 learns from ranked
+teacher candidates, and V4 learns teacher corrections of base outputs.
+V5 applies DPO to preferred and rejected responses from a V1 starting
+point, with an SFT control. V6 continues V1 for three feedback rounds
+using 80 corrections and 80 replay examples per round. V7 also starts
+from V1 and uses an eight-group GRPO pilot. The V6 lineage in this
+experiment has no documented CPT27 or native exam SFT stage.
+
+7. RESEARCH RESULTS AND INTERPRETATION
+------------------------------------
+The completed 23-version clustering benchmark, committed December 3,
+uses the same 15 prompts per model from one clustering document, with
+three prompts per cognitive level. DeepSeek V4 Pro reviews anonymized
+model outputs. Each quiz earns one point each for a unique correct
+answer, source grounding, and plausible distractors. All 345 cases
+were graded.
+
+  Model                Points /45   Full passes /15   Points/sec
+  cpt27_smoke_1           15              5             0.132
+  sft_theory_v2           15              4             0.116
+  sft_native              15              4             0.110
+  cpt27_smoke_2           13              3             0.146
+  Distillation_v6         11              3             0.345
+  Qwen3-1.7B base         10              3             0.197
+
+CPT27 smoke step 1 produced the most fully passing quizzes in this
+test. Theory V2 and native SFT each grounded six quizzes, tying for
+the highest source-grounding count. V6 led in rubric points per
+generation second. Different entries used Transformers/PEFT or
+llama.cpp CUDA, so the speed result measures the model and runtime
+together. Minimal100 was the sole L4 scorer with 1/9, which means
+one rubric criterion was met across its three L4 prompts. The small,
+single-document test limits how far these rankings can generalize.
+The earlier 30-case CPU benchmark handoff describes a separate run.
+
+In the 120-request Python documentation distillation test, V6 passed
+all six content criteria on 3/100 answerable requests, all in
+Vietnamese. It refused 4/100 answerable requests and correctly refused
+4/20 insufficient-evidence requests. Base correctly refused 14/20
+insufficient-evidence requests and incorrectly refused 44/100
+answerable requests. That experiment tests a different corpus and
+rubric from the clustering benchmark.
+
+Minimal100 improved valid JSON from 20/30 for base to 28/30 on its
+own test. Repair200 guided decoding improved JSON parsing from 23/30
+to 28/30, but the selected adapter passed the four content criteria
+on 3/24 answerable cases versus 9/24 for guided base. A separate
+verified-template experiment achieved 30/30 valid numerical answers
+and distractor sets for three fixed K-means exercise types versus
+2/30 from Qwen on the same arithmetic cases. That result supports
+using a deterministic solver where the exercise admits an exact
+solution. It applies to the tested arithmetic exercise families.
+
+8. DEVELOPMENT, TESTING, AND RELEASE
+-----------------------------------
+The application can run as individual local services, through Docker
+Compose, or through the documented cloud configuration. Local guides
+use 5173 for Vite, 8080 for Spring, and 8090 for RAG. The environment
+template documents configuration variables, and the runbook covers
+PostgreSQL, Redis, vector storage, migrations, workers, and readiness.
+The Spring worker processes application jobs including email. The
+documented local RAG worker uses Celery.
+
+GitHub Actions runs Maven verify, frontend lint and type checks,
+Vitest, and the production build. RAG CI includes Alembic migrations,
+pytest, Ruff, mypy, dependency checking, OpenAPI verification, and
+container integration tests. Test coverage includes auth and resource
+permissions, importing questions, attempt snapshots, grading, job
+state and retry, quiz data contracts, retrieval, source citations,
+and document isolation across users.
+
+The October 29 local PostgreSQL validation recorded 158 completed
+backend tests passing, with 24 skipped because Docker was unavailable.
+Its authenticated /api/auth/me probe completed 180/180 requests with a
+10.07 ms median and 19.37 ms P95 in that environment. The November 25
+engineering report records 105 passing frontend tests and 33 passing
+RAG tests in its scoped run. These are historical measurements rather
+than new test results or production capacity measurements.
+
+The documented cloud configuration places Spring and the private RAG
+service on Google Cloud Run, with Cloudflare Pages for the frontend.
+Neon PostgreSQL holds relational data, Cloudflare R2 provides object
+storage, and Qdrant provides vector search. Upstash Redis supports
+coordination. Pub/Sub, Cloud Tasks, and Cloud Scheduler handle cloud
+job delivery and scheduling. Ably supports cloud realtime delivery,
+while the local setup also supports STOMP.
+
+The release workflow authenticates to Google Cloud through GitHub OIDC
+and Workload Identity Federation, builds images tagged by commit,
+runs Flyway and Alembic migration jobs, deploys and smoke-tests private
+RAG, then deploys and health-checks Spring and publishes the frontend.
+It records release information and can redirect traffic to the prior
+ready revision after a failed smoke check. Revision rollback restores
+traffic. Schema and data changes have their own migration lifecycle.
+The cloud documentation describes the supported release configuration.
+This report does not assert that a particular live revision is active.
+
+9. LIMITATIONS AND REPRODUCIBILITY
+--------------------------------
+Source extraction quality depends on the document. Scanned pages and
+mathematical notation can require extra preprocessing. Model evaluation
+should distinguish output parsing, correctness, grounding, distractor
+quality, cognitive level, and refusal behavior. Increasing conformity
+to a schema or lowering validation loss can coexist with poorer quiz
+content. The completed clustering and distillation benchmarks support
+within-test comparisons, while a cross-course test with independent
+review would be necessary to establish a broader quality ranking.
+
+Availability of local model variants depends on model files, exports,
+and runtime configuration. Git tracks code, manifests, and many reports.
+Model weights, delivery archives, and temporary run files are frequently
+ignored by Git and require separate storage or restoration. Preserve the
+dataset split or snapshot, model revision, adapter hash, inference
+configuration, and per-case scores when reproducing a result. End-to-end
+production load, operating cost, and live service status were outside
+the evidence reviewed for this report.
+
+10. REPOSITORY SOURCES
+---------------------
+Paths below are relative to the repository root.
+
+  README.md
+  docs/index.md
+  docs/BAO-CAO-DO-AN-TOT-NGHIEP-BKQUIZ.txt
+  docs/tutorials/11-cach-chay-du-an.md
+  docs/guides/deploy/01-spring-cloud-run-neon.md through
+    docs/guides/deploy/10-cicd-release.md
+  docs/architecture/admin-security-architecture.md
+  docs/architecture/admin-dashboard-and-analytics.md
+  docs/architecture/anti-abuse-and-reputation.md
+  docs/reference/reports/backend-local-postgres-validation-2026-10-29.md
+  docs/reference/reports/BAO-CAO-TRAIN-CAC-PHIEN-BAN-QWEN3.txt
+  docs/reference/reports/THAY-DOI-TRIEN-KHAI-BKQUIZ-V0-V7-20261125.txt
+  AI/Qweun_sft_version/BAO_CAO_LICH_SU_TIEN_XU_LY_SFT.md
+  AI/Qweun_sft_version/training_runs/minimal100_base_sft_20261031/REPORT.md
+  AI/Qweun_sft_version/training_runs/repair200_20261031/recovery_20261101/REPORT.md
+  AI/qwen3_17b_versions/registry.json
+  AI/qwen3_17b_versions/teacher_distillation/README.md
+  rag-service/evaluation/reports/clustering-t4-15/README.md
+  rag-service/evaluation/reports/clustering-t4-15/rubric-scores.json
+  frontend/src/app/routes.tsx
+  backend/src/main/resources/db/migration/
+  .github/workflows/ci.yml, rag-ci.yml, and release.yml

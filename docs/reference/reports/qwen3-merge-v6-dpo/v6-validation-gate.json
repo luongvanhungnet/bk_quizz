@@ -1,0 +1,32 @@
+{
+  "baseline-validation": {
+    "count": 60,
+    "unsupported_quiz_ids": [],
+    "spec": {
+      "cases": "bc445960aec5a8a140ad54546f8dfe0062d6b47d646b1ab565248adefc20a3cd",
+      "batch": 4,
+      "max_new_tokens": 512,
+      "sample": false,
+      "seed": 42,
+      "adapter_sha256": "3fa557fb5055c73c2392d3d4aa80250dd3f00b79373f7d34d3ace15265a77db4",
+      "base": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+    }
+  },
+  "round-1-validation": {
+    "count": 8,
+    "unsupported_quiz_ids": [
+      "doc-val-0-003"
+    ],
+    "spec": {
+      "cases": "bc445960aec5a8a140ad54546f8dfe0062d6b47d646b1ab565248adefc20a3cd",
+      "batch": 4,
+      "max_new_tokens": 512,
+      "sample": false,
+      "seed": 42,
+      "adapter_sha256": "d026e1a01c944cfdc1e06173e654bbed547a0c55828155ac7749b9b662c0c11a",
+      "base": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+    }
+  }
+}

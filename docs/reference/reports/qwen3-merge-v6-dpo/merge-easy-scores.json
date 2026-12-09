@@ -1,0 +1,78 @@
+{
+  "cpt27_smoke_1": {
+    "points": 3,
+    "full_passes": 0,
+    "seconds": 71.32,
+    "format_failures": 0,
+    "per_case": {
+      "CLUST-L1-01": {
+        "unique": 0,
+        "grounded": 0,
+        "distractors": 0,
+        "reason": "Copies the instruction and puts a question in the answer field."
+      },
+      "CLUST-L1-02": {
+        "unique": 0,
+        "grounded": 1,
+        "distractors": 0,
+        "reason": "Correct centroid definition, but the cluster mean is also correct and two distractors repeat."
+      },
+      "CLUST-L1-03": {
+        "unique": 0,
+        "grounded": 1,
+        "distractors": 0,
+        "reason": "Correct nearest-centroid rule, but the 2D option overlaps with it."
+      },
+      "CLUST-L1-05": {
+        "unique": 0,
+        "grounded": 1,
+        "distractors": 0,
+        "reason": "The keyed fact is supported, but sensitivity to outliers is also a disadvantage."
+      },
+      "CLUST-L1-06": {
+        "unique": 0,
+        "grounded": 0,
+        "distractors": 0,
+        "reason": "Includes the right sign but corrupts the keyed formula, and the alternatives overlap."
+      }
+    }
+  },
+  "merge": {
+    "points": 5,
+    "full_passes": 0,
+    "seconds": 82.08,
+    "format_failures": 0,
+    "per_case": {
+      "CLUST-L1-01": {
+        "unique": 1,
+        "grounded": 0,
+        "distractors": 0,
+        "reason": "The keyed option uniquely identifies unlabeled input, but the stem wrongly frames it as after clustering and the distractors overlap."
+      },
+      "CLUST-L1-02": {
+        "unique": 0,
+        "grounded": 1,
+        "distractors": 0,
+        "reason": "The centroid definition is grounded, but the mean of the cluster is also correct."
+      },
+      "CLUST-L1-03": {
+        "unique": 0,
+        "grounded": 1,
+        "distractors": 0,
+        "reason": "The nearest-centroid answer is supported, but the stem copies the instruction and an option repeats it."
+      },
+      "CLUST-L1-05": {
+        "unique": 1,
+        "grounded": 1,
+        "distractors": 0,
+        "reason": "The keyed disadvantage is supported and unique, but two distractors both deny sensitivity to outliers."
+      },
+      "CLUST-L1-06": {
+        "unique": 0,
+        "grounded": 0,
+        "distractors": 0,
+        "reason": "Includes the right sign but corrupts the keyed formula, and the alternatives overlap."
+      }
+    }
+  }
+}

@@ -19,7 +19,7 @@ final class DistillationRuntime {
 
     static Fileset files(String runtime) {
         String id = runtime.substring(PREFIX.length());
-        if (!id.matches("Distillation_v[0-7]")) {
+        if (!id.matches("Distillation_v[0-7]") && !id.equals("Qwen3_Top3_Merge")) {
             throw new IllegalArgumentException("Unknown Distillation model " + id);
         }
         Path workspace = Path.of(System.getProperty("user.dir")).toAbsolutePath();

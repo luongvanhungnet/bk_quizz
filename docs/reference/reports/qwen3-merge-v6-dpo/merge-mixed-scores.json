@@ -1,0 +1,81 @@
+{
+  "grader": "Codex, reviewed numbered outputs against source and gold before reading labels",
+  "results": {
+    "cpt27_smoke_1": {
+      "points": 1,
+      "full_passes": 0,
+      "format_failures": 0,
+      "seconds": 73.45182470022701,
+      "per_case": {
+        "CLUST-L1-04": {
+          "unique": 0,
+          "grounded": 1,
+          "distractors": 0,
+          "reason": "Answer cites real convergence criteria, but distractors are themselves valid convergence criteria and the stem omits the requested centroid focus."
+        },
+        "CLUST-L2-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Answer confuses avoiding wrongful removal of observations with protecting centroids."
+        },
+        "CLUST-L3-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Distances are missing and R is incorrect. Q maximizes the nearest-centroid distance."
+        },
+        "CLUST-L4-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Omits both alternatives and their numbers, confuses the tradeoff, and repeats the keyed conclusion among the options."
+        },
+        "CLUST-L5-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Omits constraints and candidate measurements. k=4 is correct, not k=3."
+        }
+      }
+    },
+    "merge": {
+      "points": 1,
+      "full_passes": 0,
+      "format_failures": 0,
+      "seconds": 73.03319280000869,
+      "per_case": {
+        "CLUST-L1-04": {
+          "unique": 0,
+          "grounded": 1,
+          "distractors": 0,
+          "reason": "Keyed centroid criterion is source-supported, but the stem repeats instructions rather than posing the question and other options are genuine convergence criteria."
+        },
+        "CLUST-L2-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Answer confuses avoiding wrongful removal of observations with protecting centroids."
+        },
+        "CLUST-L3-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Distances are missing and R is incorrect. Q maximizes the nearest-centroid distance."
+        },
+        "CLUST-L4-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Omits both alternatives and their numbers and conflates within-cluster with between-cluster distance."
+        },
+        "CLUST-L5-04": {
+          "unique": 0,
+          "grounded": 0,
+          "distractors": 0,
+          "reason": "Omits constraints and candidate measurements. k=4 is correct, not k=3."
+        }
+      }
+    }
+  }
+}

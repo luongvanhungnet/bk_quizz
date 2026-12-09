@@ -69,6 +69,10 @@ export const router = createBrowserRouter([
               Component: (await import("./pages/Dashboard")).default,
             }),
           },
+          ...(import.meta.env.VITE_TEST_BILLING_ENABLED === "true" ? [{
+            path: "/billing-test",
+            lazy: async () => ({ Component: (await import("./pages/TestBilling")).default }),
+          }] : []),
           {
             path: "/topic/new",
             lazy: async () => ({

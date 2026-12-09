@@ -27,6 +27,7 @@ Hướng dẫn theo từng bước để bắt đầu với dự án.
 - [09. IAM và hardening production cho RAG](guides/deploy/09-production-hardening.md)
 - [10. CI/CD release bằng GitHub Actions](guides/deploy/10-cicd-release.md)
 - [Cấu hình Resend cho email xác thực](guides/deploy/resend-email.md)
+- [Customer pilot acceptance](guides/deploy/customer-pilot-acceptance.md)
 
 ### Nghiên cứu và so sánh AI
 
@@ -47,6 +48,8 @@ Hướng dẫn theo từng bước để bắt đầu với dự án.
 - [Prompt dùng để so sánh Ollama](reference/ai/ollama-comparison-prompt.txt)
 
 ### Báo cáo và bằng chứng đã lưu
+
+- [Đánh giá chất lượng nội dung câu hỏi AI và trang xem dữ liệu](DANH-GIA-CHAT-LUONG-NOI-DUNG-CAU-HOI-AI.md)
 
 - [Kiểm tra backend với PostgreSQL local](reference/reports/backend-local-postgres-validation-2026-10-29.md)
 - [Kiểm tra khả năng vận hành khi bỏ Docker](reference/reports/docker-removal-readiness-2026-10-29.md)

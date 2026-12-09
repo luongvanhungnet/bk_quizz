@@ -1,0 +1,39 @@
+{
+  "points": 4,
+  "full_passes": 0,
+  "format_failures": 0,
+  "timing_comparable": false,
+  "reason_timing": "One wall-clock observation exceeded 4500 seconds; cause unverified.",
+  "per_case": {
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Copies the instruction and keys a cluster definition instead of identifying unlabeled inputs."
+    },
+    "CLUST-L1-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Center and mean are both valid definitions of a K-means centroid."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "The keyed assignment rule is supported, but the stem is an instruction and the last option repeats it."
+    },
+    "CLUST-L1-05": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "Choosing k in advance is correct; two distractors overlap in how they dismiss outliers."
+    },
+    "CLUST-L1-06": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "The keyed positive sign is bundled with garbled or unsupported formula claims; distractors repeat those claims."
+    }
+  }
+}

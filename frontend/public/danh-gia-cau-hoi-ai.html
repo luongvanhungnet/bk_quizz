@@ -1,0 +1,1856 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>BKQuiz · Đánh giá nội dung câu hỏi</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#182432;background:#f0f4f8}body{margin:0}main{max-width:960px;margin:auto;padding:32px 18px 60px}h1,h2,h3{line-height:1.25}h1{font-size:clamp(2rem,6vw,3.4rem);margin:8px 0}header,article,.controls{background:white;border:1px solid #d6dfe8;border-radius:16px;padding:clamp(16px,4vw,28px);margin-bottom:16px}header{border-top:6px solid #a31936}.rubric{color:#174a63;font-weight:650}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid #d6dfe8}.controls{display:flex;gap:16px;flex-wrap:wrap}select{display:block;padding:6px;font:inherit;max-width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f8;padding:12px}summary{cursor:pointer;font-weight:650}details{margin:10px 0}.result{border-top:1px solid #d6dfe8;margin-top:14px;padding-top:4px}blockquote{margin-left:0;border-left:3px solid #a31936;padding-left:12px}
+</style><main><header><h1>Đánh giá nội dung câu hỏi BKQuiz</h1>
+<p>30 ca tiếng Việt trên một tài liệu phân cụm. Benchmark Colab T4 chấm 15 ca, ba ca đầu mỗi mức L1–L5. Trang này hiển thị sáu phiên bản đại diện.</p>
+<p>DeepSeek V4 Pro chấm ẩn tên mô hình. Mỗi ca được tối đa ba điểm: duy nhất đáp án đúng, bám nguồn và phương án nhiễu hợp lý.</p>
+<table><thead><tr><th scope="col">Phiên bản</th><th scope="col">Điểm</th><th scope="col">Ca đạt 3/3</th></tr></thead><tbody><tr><th scope='row'>Qwen gốc</th><td>10/45</td><td>3/15</td></tr><tr><th scope='row'>CPT · bước thử 1</th><td>15/45</td><td>5/15</td></tr><tr><th scope='row'>SFT native</th><td>15/45</td><td>4/15</td></tr><tr><th scope='row'>DPO · V5</th><td>8/45</td><td>2/15</td></tr><tr><th scope='row'>Phản hồi lặp · V6</th><td>11/45</td><td>3/15</td></tr><tr><th scope='row'>GRPO pilot · V7</th><td>11/45</td><td>3/15</td></tr></tbody></table></header>
+<div class="controls"><label>Mức độ<select id="level"><option value="">Tất cả</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select></label>
+<label>Phiên bản<select id="model"><option value="">Tất cả</option><option value="base">Qwen gốc</option><option value="cpt27_smoke_1">CPT · bước thử 1</option><option value="sft_native">SFT native</option><option value="Distillation_v5">DPO · V5</option><option value="Distillation_v6">Phản hồi lặp · V6</option><option value="Distillation_v7">GRPO pilot · V7</option></select></label></div>
+<article data-level="L1">
+ <h2>CLUST-L1-01 · Đầu vào phân cụm</h2><p>Mức L1. Sinh một câu trắc nghiệm tiếng Việt. Kiểm tra trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>2. Phân cụm Phân cụm (clustering) Đầu vào: một tập dữ liệu {x1, …, xM} không có nhãn (hoặc giá trị đầu ra mong muốn) Đầu ra: các cụm (nhóm) của các quan sát Một cụm (cluster) là một tập các quan sát Tương tự với nhau (theo một ý nghĩa, đánh giá nào đó) Khác biệt với các quan sát thuộc các cụm khác Sau khi phân cụm 7</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Trong bài toán phân cụm, dữ liệu đầu vào có đặc điểm nào về nhãn?</p>
+ <p><strong>Đáp án:</strong> Các quan sát không có nhãn hoặc giá trị đầu ra mong muốn.</p><ul><li>Mỗi quan sát có nhãn cụm do giáo viên gán.</li><li>Mỗi quan sát có một giá trị đầu ra liên tục cần dự đoán.</li><li>Mỗi quan sát phải có cả nhãn lớp lẫn giá trị đầu ra.</li></ul>
+ <p>Phân cụm tìm các nhóm từ quan sát chưa gắn nhãn hoặc giá trị đầu ra.</p><blockquote>Đầu vào: một tập dữ liệu {x1, …, xM} không có nhãn (hoặc giá trị đầu ra mong muốn)</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi kiểm tra đúng trạng thái nhãn của dữ liệu đầu vào trong phân cụm. Đáp án đúng là &#x27;Một tập dữ liệu không có nhãn&#x27;, trùng với nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Một tập dữ liệu có nhãn&quot;,
+    &quot;Một tập dữ liệu không có nhãn&quot;,
+    &quot;Một tập dữ liệu có giá trị đầu ra mong muốn&quot;,
+    &quot;Một tập dữ liệu có nhãn hoặc giá trị đầu ra mong muốn&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm là &#x27;một tập dữ liệu không có nhãn&#x27; vì phân cụm là quá trình phân nhóm các quan sát mà không có nhãn ban đầu.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Tương tự câu 1, câu hỏi đúng trọng tâm, đáp án chính xác, các phương án nhiễu hợp lý.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Một tập dữ liệu có nhãn&quot;,
+    &quot;Một tập dữ liệu không có nhãn&quot;,
+    &quot;Một tập dữ liệu có giá trị đầu ra mong muốn&quot;,
+    &quot;Một tập dữ liệu có nhãn hoặc giá trị đầu ra mong muốn&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm là &#x27;một tập dữ liệu không có nhãn&#x27; vì phân cụm là quá trình phân nhóm các quan sát mà không có nhãn ban đầu.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn, các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu hỏi trắc nghiệm: Trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Một tập dữ liệu có nhãn&quot;,
+    &quot;Một tập dữ liệu không có nhãn&quot;,
+    &quot;Một tập dữ liệu có giá trị đầu ra mong muốn&quot;,
+    &quot;Một tập dữ liệu có nhãn hoặc giá trị đầu ra mong muốn&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trạng thái nhãn của dữ liệu đầu vào trong bài toán phân cụm là &#x27;một tập dữ liệu không có nhãn&#x27; vì phân cụm là quá trình phân nhóm các quan sát mà không có nhãn ban đầu.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không kiểm tra trạng thái nhãn dữ liệu đầu vào mà hỏi định nghĩa cụm, không đáp ứng mục tiêu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình phân cụm, một cụm được định nghĩa là gì?
+
+**A. Một tập các quan sát có cùng đặc điểm tương tự**  
+**B. Một tập các quan sát có cùng đặc điểm khác biệt**  
+**C. Một tập các quan sát có cùng đặc điểm tương tự hoặc khác biệt**  
+**D. Một tập các quan sát không có đặc điểm nào đặc biệt**
+
+**Correct index:** 0
+
+**Giải thích:**  
+Câu hỏi kiểm tra khả năng hiểu biết về định nghĩa của một cụm trong phân cụm. Một cụm là một tập các quan sát có đặc điểm tương tự (theo một ý nghĩa, đánh giá nào đó), nên đáp án đúng là **A**.</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm về nhãn dữ liệu đầu vào, đáp án chính xác theo nguồn, các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Dựa trên thông tin phân cụm, trạng thái nhãn của dữ liệu đầu vào là gì?
+
+A. Dữ liệu có nhãn  
+B. Dữ liệu không có nhãn  
+C. Dữ liệu có nhãn nhưng không mong muốn  
+D. Dữ liệu có nhãn và mong muốn  
+
+**Các lựa chọn đúng:**
+- A. Dữ liệu có nhãn  
+- B. Dữ liệu không có nhãn  
+- C. Dữ liệu có nhãn nhưng không mong muốn  
+- D. Dữ liệu có nhãn và mong muốn  
+
+**Đáp án đúng:**  
+`correct_index: 1`
+
+**Giải thích:**  
+Trong phân cụm, đầu vào là một tập dữ liệu **không có nhãn** (hoặc giá trị đầu ra mong muốn). Do đó, trạng thái nhãn của dữ liệu đầu vào là **không có nhãn**.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không kiểm tra trạng thái nhãn dữ liệu đầu vào mà hỏi định nghĩa cụm, không đáp ứng mục tiêu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong phân cụm, một cụm (cluster) là gì?
+
+**Các lựa chọn:**
+
+1. Một tập các quan sát có cùng đặc điểm  
+2. Một tập các quan sát không có cùng đặc điểm  
+3. Một tập các quan sát có cùng giá trị đầu ra  
+4. Một tập các quan sát không có cùng giá trị đầu ra  
+
+**Đáp án đúng:** 1
+
+**Giải thích:**  
+Trong phân cụm, một cụm là một tập các quan sát có cùng đặc điểm (theo một ý nghĩa, đánh giá nào đó). Do đó, lựa chọn 1 là đúng.
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Trong phân cụm, một cụm (cluster) là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Một tập các quan sát có cùng đặc điểm&quot;,
+    &quot;Một tập các quan sát không có cùng đặc điểm&quot;,
+    &quot;Một tập các quan sát có cùng giá trị đầu ra&quot;,
+    &quot;Một tập các quan sát không có cùng giá trị đầu ra&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Một cụm là một tập các quan sát có cùng đặc điểm (theo một ý nghĩa, đánh giá nào đó).&quot;
+}
+```</pre></details></div></article><article data-level="L1">
+ <h2>CLUST-L1-02 · Centroid</h2><p>Mức L1. Sinh một câu trắc nghiệm tiếng Việt. Hỏi về ý nghĩa của centroid trong K-means.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>3. Phương pháp K-means K-means được giới thiệu đầu tiên bởi Lloyd năm 1957. Là phương pháp phân cụm phổ biến nhất trong các phương pháp dựa trên phân hoạch (partition-based clustering) $_{}Biểu diễn dữ liệu: D={x_{1},x_{2},…,x_{r}}$ •xi là một quan sát (một vectơ trong một không gian n chiều) Giải thuật K-means phân chia tập dữ liệu thành k cụm • Mỗi cụm (cluster) có một điểm trung tâm, được gọi là centroid •k (tổng số các cụm thu được) là một giá trị được cho trước (vd: được chỉ định bởi người thiết kế hệ thống phân cụm) 9</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Trong K-means, centroid biểu thị đại lượng nào của một cụm?</p>
+ <p><strong>Đáp án:</strong> Điểm trung tâm của cụm.</p><ul><li>Số quan sát trong cụm.</li><li>Khoảng cách giữa cụm với cụm gần nhất.</li><li>Nhãn lớp được gán trước cho từng quan sát.</li></ul>
+ <p>Centroid là điểm đại diện cho vị trí trung tâm của một cụm.</p><blockquote>Mỗi cụm (cluster) có một điểm trung tâm, được gọi là centroid</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi có đúng một đáp án đúng là &#x27;Điểm trung tâm của một cụm&#x27; trùng với đáp án được đánh dấu. Kiến thức được hỗ trợ bởi nguồn: &#x27;Mỗi cụm có một điểm trung tâm, được gọi là centroid&#x27;. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Ý nghĩa của centroid trong phương pháp K-means là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Điểm trung tâm của một cụm&quot;,
+    &quot;Điểm trung bình của tất cả các điểm trong cụm&quot;,
+    &quot;Điểm có giá trị lớn nhất trong cụm&quot;,
+    &quot;Điểm có giá trị nhỏ nhất trong cụm&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Centroid là điểm trung tâm của một cụm trong phương pháp K-means. Nó được xác định bằng cách tính trung bình các điểm trong cụm. Centroid giúp biểu diễn và phân loại các điểm trong dữ liệu một cách hiệu quả.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi có đúng một đáp án đúng là &#x27;Điểm trung tâm của một cụm&#x27;, trùng với đáp án vàng. Kiến thức được hỗ trợ bởi nguồn: &#x27;Mỗi cụm có một điểm trung tâm, được gọi là centroid&#x27;. Các phương án nhiễu đều sai, khác nghĩa, cùng loại (đều là các khái niệm về điểm trong cụm) và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Ý nghĩa của centroid trong phương pháp K-means là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Điểm trung tâm của một cụm&quot;,
+    &quot;Điểm trung bình của tất cả các điểm trong cụm&quot;,
+    &quot;Điểm có giá trị lớn nhất trong cụm&quot;,
+    &quot;Điểm có giá trị nhỏ nhất trong cụm&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Centroid là điểm trung tâm của một cụm trong phương pháp K-means. Nó được xác định bằng cách tính trung bình các điểm trong cụm. Centroid giúp biểu diễn và phân loại các điểm trong dữ liệu một cách hiệu quả.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi có đúng một đáp án đúng là &#x27;Điểm trung tâm của một cụm&#x27;, trùng với đáp án vàng. Kiến thức được hỗ trợ bởi nguồn: &#x27;Mỗi cụm có một điểm trung tâm, được gọi là centroid&#x27;. Các phương án nhiễu đều sai, khác nghĩa, cùng loại (đều là các khái niệm về điểm trong cụm) và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Ý nghĩa của centroid trong phương pháp K-means là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Điểm trung tâm của một cụm&quot;,
+    &quot;Điểm trung bình của tất cả các điểm trong cụm&quot;,
+    &quot;Điểm có giá trị lớn nhất trong cụm&quot;,
+    &quot;Điểm có giá trị nhỏ nhất trong cụm&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Centroid là điểm trung tâm của một cụm trong phương pháp K-means. Nó được xác định bằng cách tính trung bình các điểm trong cụm. Centroid giúp biểu diễn và phân tích các cụm trong dữ liệu.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**&quot;Trong phương pháp K-means, centroid là gì?&quot;**
+
+**Câu hỏi:**  
+Trong phương pháp K-means, centroid là gì?
+
+**Các lựa chọn:**
+
+1. Là một điểm trung tâm của một cụm  
+2. Là một giá trị được chọn để phân cụm  
+3. Là một giá trị được chọn để xác định cụm  
+4. Là một giá trị được chọn để xác định tập dữ liệu  
+
+**Đáp án đúng:**  
+**1. Là một điểm trung tâm của một cụm**
+
+**Giải thích:**  
+Centroid là điểm trung tâm của một cụm trong phương pháp K-means. Nó được dùng để biểu diễn đặc trưng của một cụm và là một trong các điểm được chọn để phân cụm.  
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Trong phương pháp K-means, centroid là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Là một điểm trung tâm của một cụm&quot;,
+    &quot;Là một giá trị được chọn để phân cụm&quot;,
+    &quot;Là một giá trị được chọn để xác định cụm&quot;,
+    &quot;Là một giá trị được chọn để xác định tập dữ liệu&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Centroid là điểm trung tâm của một cụm trong phương pháp K-means. Nó được dùng để biểu diễn đặc trưng của một cụm và là một trong các điểm được chọn để phân cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**&quot;Trong phương pháp K-means, centroid là gì?&quot;**
+
+**A. Là một điểm trung tâm của một cụm (cluster) trong không gian dữ liệu.**  
+**B. Là một giá trị được cho trước trong thuật toán K-means.**  
+**C. Là một hàm số của các quan sát trong tập dữ liệu.**  
+**D. Là một phương pháp phân cụm dựa trên phân hoạch phổ biến nhất.**
+
+**Correct_index:** 0  
+**Explanation:**  
+Centroid là một điểm trung tâm của một cụm (cluster) trong không gian dữ liệu, được dùng để biểu diễn đặc trưng của cụm đó. Trong thuật toán K-means, mỗi cụm có một centroid duy nhất, và việc phân cụm dựa trên khoảng cách từ các điểm dữ liệu đến centroid là cơ sở chính của phương pháp này.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm, đáp án chính xác theo nguồn. Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong phương pháp K-means, thuật ngữ &quot;centroid&quot; được dùng để chỉ gì?
+
+**Các lựa chọn:**
+
+1. Điểm trung tâm của một cụm  
+2. Giá trị trung bình của tất cả các điểm trong cụm  
+3. Số lượng cụm được chọn trong phân cụm  
+4. Giá trị lớn nhất trong tất cả các điểm trong cụm  
+
+**Correct_index:** 0
+
+**Giải thích:**  
+&quot;Centroid&quot; trong K-means là điểm trung tâm của một cụm, được dùng để biểu diễn đặc trưng của cụm đó. Do đó, lựa chọn đúng là **1**.</pre></details></div></article><article data-level="L1">
+ <h2>CLUST-L1-03 · Bước gán K-means</h2><p>Mức L1. Sinh một câu trắc nghiệm tiếng Việt. Kiểm tra thao tác thực hiện với từng quan sát ở bước gán của K-means.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>k-Means: Các bước chính Đầu vào: tập học D, số lượng cụm k, khoảng cách d(x,y) • Bước 1. Chọn ngẫu nhiên k quan sát (được gọi là các hạt nhân – seeds) để sử dụng làm các điểm trung tâm ban đầu (initial centroids) của k cụm. • Bước 2. Lặp liên tục hai bước sau cho đến khi gặp điều kiện hội tụ(convergence criterion):  Bước 2.1. Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.  Bước 2.2. Đối với mỗi cụm, tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó. 10</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Ở bước gán của K-means, một quan sát được đưa vào cụm nào?</p>
+ <p><strong>Đáp án:</strong> Cụm có tâm gần quan sát nhất.</p><ul><li>Cụm có tâm xa quan sát nhất.</li><li>Cụm có nhiều quan sát nhất, bất kể khoảng cách.</li><li>Cụm có tâm được khởi tạo đầu tiên, bất kể khoảng cách.</li></ul>
+ <p>Bước gán so khoảng cách tới các tâm và chọn cụm có tâm gần nhất.</p><blockquote>Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi hỏi bước nào là bước gán, đáp án đúng là Bước 2.1, nhưng câu hỏi không kiểm tra thao tác thực hiện với từng quan sát ở bước gán như yêu cầu. Các phương án nhiễu là các bước khác của thuật toán, không phải là các lựa chọn sai về cách gán quan sát, nên không thể hiện nhầm lẫn có thể gặp khi thực hiện bước gán.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Trong thuật toán K-means, bước nào sau đây là bước gán quan sát vào cụm?&quot;,
+  &quot;options&quot;: [
+    &quot;Bước 1: Chọn ngẫu nhiên k quan sát làm điểm trung tâm ban đầu&quot;,
+    &quot;Bước 2.1: Gán quan sát vào cụm có tâm gần nhất&quot;,
+    &quot;Bước 2.2: Tính toán lại điểm trung tâm của cụm dựa trên các quan sát thuộc cụm&quot;,
+    &quot;Bước 3: Kiểm tra điều kiện hội tụ&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Bước 2.1 là bước gán quan sát vào cụm, trong khi bước 2.2 là bước cập nhật điểm trung tâm của cụm. Bước 1 là chọn điểm trung tâm ban đầu, và bước 3 là kiểm tra điều kiện hội tụ.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi hỏi bước gán quan sát vào cụm, đáp án đúng là bước 2.1, trùng với đáp án vàng. Các phương án nhiễu là các bước khác, sai và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Trong thuật toán K-means, bước nào sau đây là bước gán quan sát vào cụm?&quot;,
+  &quot;options&quot;: [
+    &quot;Bước 1: Chọn ngẫu nhiên k quan sát làm điểm trung tâm ban đầu&quot;,
+    &quot;Bước 2.1: Gán quan sát vào cụm có tâm gần nhất&quot;,
+    &quot;Bước 2.2: Tính toán lại điểm trung tâm của cụm dựa trên các quan sát thuộc cụm&quot;,
+    &quot;Bước 3: Kiểm tra điều kiện hội tụ&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Bước 2.1 là bước gán quan sát vào cụm, trong khi bước 2.2 là bước cập nhật điểm trung tâm của cụm. Bước 1 là chọn điểm trung tâm ban đầu, và bước 3 là kiểm tra điều kiện hội tụ.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm: hỏi bước gán quan sát vào cụm. Đáp án đúng là bước 2.1, trùng với đáp án vàng. Các phương án nhiễu là các bước khác của thuật toán, sai và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Trong quá trình thực hiện thuật K-means, bước nào sau đây là bước gán quan sát vào cụm?&quot;,
+  &quot;options&quot;: [
+    &quot;Bước 1: Chọn ngẫu nhiên k quan sát làm các điểm trung tâm ban đầu&quot;,
+    &quot;Bước 2.1: Gán quan sát vào cụm có tâm gần nhất&quot;,
+    &quot;Bước 2.2: Tính toán lại điểm trung tâm của cụm dựa trên các quan sát thuộc cụm&quot;,
+    &quot;Bước 3: Kiểm tra điều kiện hội tụ&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Bước 2.1 là bước gán quan sát vào cụm, trong khi bước 2.2 là bước cập nhật điểm trung tâm của cụm. Bước 1 là chọn các điểm trung tâm ban đầu, và bước 3 là kiểm tra điều kiện hội tụ.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi hỏi về cách gán quan sát nhưng các phương án lại tập trung vào loại khoảng cách (Euclid, Manhattan, Chebyshev, Minkowski) thay vì tiêu chí gần nhất. Nguồn chỉ nói &#x27;gần nhất&#x27; mà không chỉ rõ loại khoảng cách, nên câu hỏi không grounded. Đáp án đúng không trùng với gold (gold: &#x27;Cụm có tâm gần quan sát nhất&#x27;, câu này: &#x27;theo khoảng cách Euclid&#x27;). Các phương án nhiễu không thể hiện nhầm lẫn về bước gán mà chỉ khác loại khoảng cách, không cùng loại với đáp án.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình thực hiện thuật K-means, bước gán quan sát vào cụm được thực hiện như thế nào?
+
+**Các lựa chọn:**
+
+1. Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Euclid.  
+2. Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Manhattan.  
+3. Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Chebyshev.  
+4. Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Minkowski.
+
+**Correct_index:** 0
+
+**Giải thích:**  
+Bước gán quan sát vào cụm trong thuật K-means được thực hiện dựa trên khoảng cách Euclid (distance Euclidean), tức là khoảng cách giữa hai điểm được tính theo công thức:  
+$$
+d(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2 + \dots + (x_n - y_n)^2}
+$$  
+Do đó, lựa chọn đúng là **lựa chọn 1**.
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Trong quá trình thực hiện thuật K-means, bước gán quan sát vào cụm được thực hiện như thế nào?&quot;,
+  &quot;options&quot;: [
+    &quot;Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Euclid.&quot;,
+    &quot;Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Manhattan.&quot;,
+    &quot;Quan sát được gán vào cụm có tâm gần nhất theo khoảng cách Chebyshev.&quot;,
+    &quot;Quan sát được gán</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi hỏi về bước 2.1 nhưng các phương án B, C, D đều thêm phần cập nhật tâm cụm, không đúng với bước gán. Đáp án A đúng nhưng các phương án nhiễu không hợp lệ vì chúng mô tả cả bước gán và cập nhật, không phải là nhầm lẫn đơn thuần. Ngoài ra, câu hỏi không rõ ràng vì hỏi &#x27;bước gán quan sát vào cụm nào sau đây là bước 2.1&#x27; có thể gây hiểu nhầm.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Dựa trên thuật toán K-means, bước gán quan sát vào cụm nào sau đây là bước **2.1** trong quá trình thực hiện thuật toán?
+
+A. Gán quan sát vào cụm có tâm gần nhất với quan sát đó.  
+B. Gán quan sát vào cụm có tâm gần nhất với quan sát đó, sau đó cập nhật tâm cụm.  
+C. Gán quan sát vào cụm có tâm gần nhất với quan sát đó, sau đó cập nhật tâm cụm cho tất cả các quan sát trong cụm đó.  
+D. Gán quan sát vào cụm có tâm gần nhất với quan sát đó, sau đó cập nhật tâm cụm cho tất cả các quan sát trong cụm đó.
+
+**Câu trả lời đúng:**  
+**A. Gán quan sát vào cụm có tâm gần nhất với quan sát đó.**
+
+**Giải thích:**  
+Bước 2.1 trong thuật toán K-means là **gán quan sát vào cụm mà có tâm gần nhất với quan sát đó**. Sau đó, bước 2.2 mới thực hiện cập nhật tâm cụm dựa trên tất cả các quan sát thuộc cụm đó. Do đó, lựa chọn đúng là **A**.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi yêu cầu xác định bước gán, đáp án C đúng và trùng với gold. Các phương án nhiễu A, B, D đều sai, khác nghĩa, cùng loại (mô tả các bước khác nhau của K-means) và thể hiện nhầm lẫn có thể gặp (nhầm với bước khởi tạo, cập nhật tâm, hoặc mô tả chung chung).</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình thực hiện thuật K-means, bước nào sau đây là bước **gán** quan sát vào cụm?
+
+A. Chọn ngẫu nhiên k quan sát làm các điểm trung tâm ban đầu  
+B. Tính toán lại điểm trung tâm của từng cụm dựa trên các quan sát thuộc cụm đó  
+C. Gán quan sát vào cụm mà có tâm gần nhất với quan sát đó  
+D. Đánh giá khoảng cách giữa các quan sát và các cụm để xác định cụm phù hợp  
+
+**Các lựa chọn (4 lựa chọn):**  
+A. Chọn ngẫu nhiên k quan sát làm các điểm trung tâm ban đầu  
+B. Tính toán lại điểm trung tâm của từng cụm dựa trên các quan sát thuộc cụm đó  
+C. Gán quan sát vào cụm mà có tâm gần nhất với quan sát đó  
+D. Đánh giá khoảng cách giữa các quan sát và các cụm để xác định cụm phù hợp  
+
+**Correct index:** 2
+
+**Giải thích:**  
+Bước **gán** quan sát vào cụm là bước **2.1** trong thuật K-means, trong đó mỗi quan sát được gán vào cụm có tâm gần nhất với nó. Do đó, lựa chọn **C** là đúng.</pre></details></div></article><article data-level="L1">
+ <h2>CLUST-L1-04 · Hội tụ theo tâm</h2><p>Mức L1. Sinh một câu trắc nghiệm tiếng Việt. Hỏi đúng dấu hiệu hội tụ xét theo sự thay đổi của các tâm cụm.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Điều kiện hội tụ Quá trình phân cụm kết thúc, nếu: • Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc • Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc • Giảm không đáng kể về tổng lỗi phân cụm: k d Error i m x $\sum_{i=1}^{k} \sum$ $=$ $x \in C$ $=$ 1 2) , ( x i Ci Ci: Cụm thứ i mi: Điểm trung tâm (centroid) của cụm Ci d(x, mi): Khoảng cách (khác biệt) giữa quan sát x và điểm trung tâm mi 14</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Nếu theo dõi vị trí các tâm để xét hội tụ của K-means, dấu hiệu nào cho phép dừng?</p>
+ <p><strong>Đáp án:</strong> Các tâm giữ nguyên hoặc chỉ thay đổi không đáng kể.</p><ul><li>Mọi tâm di chuyển xa hơn ở mỗi vòng.</li><li>Các tâm liên tục dao động giữa các vị trí cách xa nhau.</li><li>Chỉ số lượng tâm giữ nguyên dù mọi vị trí tâm thay đổi đáng kể.</li></ul>
+ <p>Điều kiện này theo dõi sự thay đổi vị trí của tâm qua các vòng lặp.</p><blockquote>Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L1">
+ <h2>CLUST-L1-05 · Tham số k</h2><p>Mức L1. Sinh một câu trắc nghiệm tiếng Việt. Kiểm tra thời điểm xác định số cụm k trong K-means.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các nhược điểm (1) Số cụm k phải được xác định trước Thường ta không biết chính xác ! Giải thuật K-means nhạy cảm (gặp lỗi) với các quan sát ngoại lai (outliers) • Các quan sát ngoại lai là các quan sát (rất) khác biệt với tất các quan sát khác • Các quan sát ngoại lai có thể do lỗi trong quá trình thu thập/lưu dữ liệu • Các quan sát ngoại lai có các giá trị thuộc tính (rất) khác biệt với các giá trị thuộc tính của các quan sát khác 18</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Khi nào cần xác định số cụm k trong K-means?</p>
+ <p><strong>Đáp án:</strong> Trước khi chạy thuật toán.</p><ul><li>Sau khi kết thúc phân cụm.</li><li>Sau mỗi lần gán một quan sát vào cụm.</li><li>Ở vòng cuối, dựa trên số quan sát được gán lại.</li></ul>
+ <p>Số cụm k là tham số đầu vào phải được biết trước.</p><blockquote>Số cụm k phải được xác định trước</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L1">
+ <h2>CLUST-L1-06 · Tốc độ học</h2><p>Mức L1. Sinh một câu trắc nghiệm tiếng Việt. Hỏi điều kiện về dấu của các hệ số tốc độ học trong Online K-means.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Online K-means: thuật toán Khởi tạo K tâm ban đầu. Cập nhật các tâm mỗi khi một điểm dữ liệu mới đến:  Tại bước t, lấy một quan sát xt .  Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$ Chú ý: tốc độ học là dãy hệ số dương nên được ${g_{1},g_{2},...}$ chọn thoả mãn các điều kiện sau 2 $I \infty$ $\sum_{t}^{\infty}$ $= ¥;$ $g_{t}$ $I \infty$ $p; \sum_{t}^{\infty}$ $&lt;\infty$ $g_{t}$ $t=1$ $t=1$ 28</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Theo thuật toán Online K-means được trình bày, hệ số tốc độ học tại mỗi bước có dấu gì?</p>
+ <p><strong>Đáp án:</strong> Dương.</p><ul><li>Âm.</li><li>Bằng không ở mọi bước.</li><li>Luân phiên âm và dương ở các bước liên tiếp.</li></ul>
+ <p>Tốc độ học được mô tả là dãy hệ số dương.</p><blockquote>tốc độ học là dãy hệ số dương</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L2">
+ <h2>CLUST-L2-01 · Phân cụm và dự đoán có giám sát</h2><p>Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Phân biệt mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát. Dùng ví dụ dữ liệu khách hàng. Không cần tính số.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>1. Hai bài toán học Học có giám sát (Supervised learning) Tập dữ liệu học (training data) bao gồm các quan sát (examples, observations), mà mỗi quan sát được gắn kèm với một giá trị đầu ra mong muốn. Ta cần học một hàm (vd: một phân lớp, một hàm hồi quy,...) phù hợp với tập dữ liệu hiện có. Hàm học được sau đó sẽ được dùng để dự đoán cho các quan sát mới. Học không giám sát (Unsupervised learning) Tập học (training data) bao gồm các quan sát, mà mỗi quan sát không có thông tin về nhãn lớp hoặc giá trị đầu ra mong muốn. Mục đích là tìm ra (học) các cụm, các cấu trúc, các quan hệ tồn tại ẩn trong tập dữ liệu hiện có. 4
+
+2. Phân cụm Phân cụm (clustering) Đầu vào: một tập dữ liệu {x1, …, xM} không có nhãn (hoặc giá trị đầu ra mong muốn) Đầu ra: các cụm (nhóm) của các quan sát Một cụm (cluster) là một tập các quan sát Tương tự với nhau (theo một ý nghĩa, đánh giá nào đó) Khác biệt với các quan sát thuộc các cụm khác Sau khi phân cụm 7</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Kho A chỉ có lịch sử mua hàng, mục tiêu là phát hiện các nhóm khách hàng. Kho B có lịch sử mua hàng và giá trị chi tiêu tháng sau, mục tiêu là dự đoán giá trị đó. Cách ghép mục tiêu với phương pháp nào phù hợp?</p>
+ <p><strong>Đáp án:</strong> Phân cụm cho kho A, học có giám sát cho kho B.</p><ul><li>Học có giám sát cho kho A, phân cụm cho kho B.</li><li>Phân cụm cho cả hai kho.</li><li>Học có giám sát cho cả hai kho.</li></ul>
+ <p>Kho A cần tìm cấu trúc nhóm từ dữ liệu chưa gắn nhãn. Kho B có giá trị mục tiêu để học hàm dự đoán.</p><blockquote>mỗi quan sát được gắn kèm với một giá trị đầu ra mong muốn.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không phân biệt rõ hai mục tiêu như yêu cầu; đáp án đúng chỉ nêu mục tiêu của học không giám sát, không so sánh với học có giám sát. Các phương án nhiễu không thể hiện nhầm lẫn giữa hai loại học, và câu hỏi không dùng ví dụ dữ liệu khách hàng cụ thể.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong học không giám sát, mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Tìm ra các cụm có đặc điểm tương tự nhau trong dữ liệu&quot;,
+    &quot;Đánh giá hiệu quả của mô hình dự đoán&quot;,
+    &quot;Xác định các biến đầu vào ảnh hưởng đến kết quả&quot;,
+    &quot;Tìm ra các mối quan hệ ẩn giữa các biến trong dữ liệu&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trong học không giám sát, mục tiêu chính là tìm ra các cụm (nhóm) từ dữ liệu chưa có nhãn, tức là tìm ra các nhóm quan sát có đặc điểm tương tự nhau. Mục tiêu này khác với học có giám sát, nơi mà dữ liệu có nhãn và mục tiêu là dự đoán kết quả đã quan sát. Ví dụ, trong dữ liệu khách hàng, phân cụm có thể giúp nhóm khách hàng có hành vi tương tự nhau để phân tích marketing.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi chỉ tập trung vào học không giám sát, không phân biệt với học có giám sát. Đáp án đúng là &#x27;Tìm ra các cụm có đặc điểm tương tự nhau&#x27; nhưng không có sự so sánh với mục tiêu dự đoán. Các phương án nhiễu không liên quan đến sự phân biệt.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong học không giám sát, mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát là gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Tìm ra các cụm có đặc điểm tương tự nhau trong dữ liệu&quot;,
+    &quot;Đánh giá hiệu quả của mô hình dự đoán&quot;,
+    &quot;Xác định các biến đầu vào ảnh hưởng đến kết quả&quot;,
+    &quot;Tìm ra các mối quan hệ ẩn giữa các biến trong dữ liệu&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trong học không giám sát, mục tiêu chính là tìm ra các cụm (nhóm) từ dữ liệu chưa có nhãn, tức là tìm ra các nhóm quan sát có đặc điểm tương tự nhau. Mục tiêu này khác với học có giám sát, nơi mà dữ liệu có nhãn và mục tiêu là dự đoán kết quả đã quan sát. Ví dụ, trong dữ liệu khách hàng, phân cụm có thể giúp nhóm khách hàng có hành vi tương tự nhau để phân tích marketing.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi lặp lại yêu cầu, các phương án không phải là ví dụ cụ thể về dữ liệu khách hàng; không đáp ứng yêu cầu.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Mức L2. Phân biệt mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát. Dùng ví dụ dữ liệu khách hàng.&quot;,
+  &quot;options&quot;: [
+    &quot;Mục tiêu tìm nhóm là để phân loại khách hàng thành các nhóm dựa trên hành vi, trong khi mục tiêu dự đoán là để dự báo doanh thu.&quot;,
+    &quot;Mục tiêu tìm nhóm là để phân loại khách hàng thành các nhóm dựa trên hành vi, trong khi mục tiêu dự đoán là để dự báo hành vi tương lai.&quot;,
+    &quot;Mục tiêu tìm nhóm là để phân loại khách hàng thành các nhóm dựa trên hành vi, trong khi mục tiêu dự đoán là để dự báo giá trị đầu ra mong muốn.&quot;,
+    &quot;Mục tiêu tìm nhóm là để phân loại khách hàng thành các nhóm dựa trên hành vi, trong khi mục tiêu dự đoán là để dự báo các đặc điểm chưa quan sát.&quot;
+  ],
+  &quot;correct_index&quot;: 2,
+  &quot;explanation&quot;: &quot;Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là để phân loại khách hàng thành các nhóm dựa trên hành vi (ví dụ: khách hàng thường mua sản phẩm A, B, C). Mục tiêu dự đoán một kết quả đã quan sát là để dự báo giá trị đầu ra mong muốn (ví dụ: dự báo doanh thu của khách hàng trong tháng tới).&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Hãy phân biệt giữa mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát.**
+
+**Câu hỏi:**
+
+A. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là để phân loại các hành vi thành các nhóm, trong khi mục tiêu dự đoán một kết quả đã quan sát là để dự đoán giá trị đầu ra mong muốn từ dữ liệu đã có.
+
+B. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là để tìm ra các cụm dữ liệu, trong khi mục tiêu dự đoán một kết quả đã quan sát là để học một hàm phân loại từ dữ liệu đã có.
+
+C. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là để học một hàm phân loại, trong khi mục tiêu dự đoán một kết quả đã quan sát là để phân nhóm các quan sát mới.
+
+D. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là để học một hàm hồi quy, trong khi mục tiêu dự đoán một kết quả đã quan sát là để phân nhóm các quan sát mới.
+
+---
+
+**Đáp án đúng:**
+
+- **correct_index = 0**
+
+---
+
+**Giải thích:**
+
+- **Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn (Unsupervised learning)** là để **tìm ra các cụm dữ liệu** (nhóm) từ dữ liệu chưa có nhãn, không có giá trị đầu ra mong muốn.
+- **Mục tiêu dự đoán một kết quả đã quan sát** là để **học một hàm phân loại** (ví dụ: phân nhóm, phân loại) từ dữ liệu có nhãn.
+- Do đó, câu **A** là đúng: &quot;Mục tiêu tìm</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Dựa trên tài liệu trên, mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát có gì khác nhau?
+
+A. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là học một hàm phân lớp, trong khi mục tiêu dự đoán kết quả đã quan sát là học một hàm hồi quy.  
+B. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là tìm ra các cụm, cấu trúc ẩn trong tập dữ liệu, trong khi mục tiêu dự đoán kết quả đã quan sát là học một hàm phân lớp.  
+C. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là học một hàm hồi quy, trong khi mục tiêu dự đoán kết quả đã quan sát là tìm ra các cụm, cấu trúc ẩn trong tập dữ liệu.  
+D. Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là học một hàm phân lớp, trong khi mục tiêu dự đoán kết quả đã quan sát là tìm ra các cụm, cấu trúc ẩn trong tập dữ liệu.
+
+**Đáp án đúng:** 0
+
+**Giải thích:**  
+- Mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn là **phân cụm (clustering)**, tức là tìm các cụm (nhóm) từ dữ liệu không có nhãn.  
+- Mục tiêu dự đoán kết quả đã quan sát là **học có giám sát (supervised learning)**, tức là học một hàm phân lớp hoặc hồi quy dựa trên dữ liệu có nhãn.  
+- Do đó, mục tiêu tìm nhóm trong dữ liệu chưa gắn nhãn là **không học hàm phân lớp hoặc hồi quy**, mà chỉ tìm các cụm, cấu</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không có đáp án rõ ràng, chỉ có phần giải thích bị cắt; không xác định được đáp án đúng và các phương án nhiễu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Hãy chọn phương án đúng nhất để phân biệt mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát.**
+
+**Câu hỏi:**  
+Trong học không giám sát, mục tiêu là gì?  
+
+**A.** Tìm ra các cụm, cấu trúc, quan hệ ẩn trong dữ liệu  
+**B.** Dự đoán giá trị đầu ra mong muốn cho các quan sát mới  
+**C.** Tối ưu hóa hàm phân lớp cho tập dữ liệu hiện có  
+**D.** Tạo ra một hàm hồi quy dự đoán kết quả đã quan sát  
+
+**Correct index:** 0  
+**Explanation:**  
+Trong học không giám sát, tập dữ liệu không có nhãn, mục tiêu là tìm ra các cụm, cấu trúc, quan hệ ẩn trong dữ liệu. Trong khi học có giám sát, tập dữ liệu có nhãn, mục tiêu là dự đoán giá trị đầu ra mong muốn cho các quan sát mới.  
+
+**JSON Output:**
+```json
+{
+  &quot;question&quot;: &quot;Hãy chọn phương án đúng nhất để phân biệt mục tiêu tìm nhóm trong dữ liệu hành vi chưa gắn nhãn với mục tiêu dự đoán một kết quả đã quan sát.&quot;,
+  &quot;options&quot;: [
+    &quot;Tìm ra các cụm, cấu trúc, quan hệ ẩn trong dữ liệu&quot;,
+    &quot;Dự đoán giá trị đầu ra mong muốn cho các quan sát mới&quot;,
+    &quot;Tối ưu hóa hàm phân lớp cho tập dữ liệu hiện có&quot;,
+    &quot;Tạo ra một hàm hồi quy dự đoán kết quả đã quan sát&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trong học không giám sát, tập dữ liệu không</pre></details></div></article><article data-level="L2">
+ <h2>CLUST-L2-02 · Chất lượng phân cụm</h2><p>Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Kiểm tra khả năng giải thích hai chiều thay đổi có lợi của khoảng cách nội cụm và khoảng cách giữa cụm.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Phân cụm Giải thuật phân cụm • Dựa trên phân hoạch (Partition-based clustering) • Dựa trên tích tụ phân cấp (Hierarchical clustering) • Bản đồ tự tổ thức (Self-organizing map – SOM) • Các mô hình hỗn hợp (Mixture models) • … Đánh giá chất lượng phân cụm (Clustering quality) • Khoảng cách/sự khác biệt giữa các cụm →Cần được cực đại hóa • Khoảng cách/sự khác biệt bên trong một cụm →Cần được cực tiểu hóa 8</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Vì sao việc giảm khoảng cách nội cụm đồng thời tăng khoảng cách giữa các cụm làm kết quả phân cụm tốt hơn theo hai tiêu chí này?</p>
+ <p><strong>Đáp án:</strong> Quan sát trong cùng cụm trở nên gần nhau hơn, các cụm cũng tách biệt hơn.</p><ul><li>Quan sát cùng cụm tách xa nhau hơn, các cụm cũng tách biệt hơn.</li><li>Quan sát cùng cụm gần nhau hơn, các cụm trở nên khó phân biệt hơn.</li><li>Quan sát cùng cụm tách xa nhau hơn, các cụm trở nên khó phân biệt hơn.</li></ul>
+ <p>Khoảng cách nội cụm nhỏ thể hiện tính gắn kết. Khoảng cách giữa cụm lớn thể hiện độ tách biệt.</p><blockquote>Khoảng cách/sự khác biệt giữa các cụm →Cần được cực đại hóa</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng trọng tâm: hỏi về mục tiêu của phương pháp phân hoạch nhưng đáp án chỉ đề cập khoảng cách nội cụm, bỏ qua khoảng cách giữa cụm; không khớp với yêu cầu giải thích hai chiều. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong phân cụm, khi sử dụng phương pháp phân hoạch (Partition-based clustering), mục tiêu chính là tối ưu hóa điều gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Khoảng cách giữa các cụm&quot;,
+    &quot;Khoảng cách bên trong các cụm&quot;,
+    &quot;Số lượng cụm&quot;,
+    &quot;Tính liên kết giữa các cụm&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trong phương pháp phân hoạch (Partition-based clustering), mục tiêu chính là tối ưu hóa khoảng cách bên trong các cụm (intra-cluster distance), tức là giảm sự khác biệt giữa các điểm trong cùng một cụm. Khoảng cách giữa các cụm (inter-cluster distance) thì được tối ưu hóa để tăng sự phân tách giữa các cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Tương tự như id 3, câu hỏi chỉ tập trung vào phương pháp phân hoạch, không kiểm tra hai chiều thay đổi của khoảng cách nội cụm và giữa cụm. Đáp án không có căn cứ từ nguồn.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong phân cụm, khi sử dụng phương pháp phân hoạch (Partition-based clustering), mục tiêu chính là tối ưu hóa điều gì?&quot;,
+  &quot;options&quot;: [
+    &quot;Khoảng cách giữa các cụm&quot;,
+    &quot;Khoảng cách bên trong các cụm&quot;,
+    &quot;Số lượng cụm&quot;,
+    &quot;Tính liên kết giữa các cụm&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trong phương pháp phân hoạch (Partition-based clustering), mục tiêu chính là tối ưu hóa khoảng cách bên trong các cụm (intra-cluster distance), tức là giảm sự khác biệt giữa các điểm trong cùng một cụm. Khoảng cách giữa các cụm (inter-cluster distance) thì được tối ưu hóa để tăng sự phân tách giữa các cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi hỏi về thời điểm tối ưu hóa nhưng các phương án lại là các phương pháp phân cụm, không liên quan trực tiếp đến tiêu chí khoảng cách. Đáp án được chọn không có căn cứ từ nguồn.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong phân cụm, khi nào khoảng cách giữa các cụm được tối đa hóa và khoảng cách bên trong cụm được tối thiểu hóa?&quot;,
+  &quot;options&quot;: [
+    &quot;Khi phân cụm dựa trên phương pháp phân hoạch (Partition-based clustering)&quot;,
+    &quot;Khi phân cụm dựa trên phương pháp tích tụ phân cấp (Hierarchical clustering)&quot;,
+    &quot;Khi phân cụm dựa trên phương pháp bản đồ tự tổ chức (Self-organizing map – SOM)&quot;,
+    &quot;Khi phân cụm dựa trên phương pháp mô hình hỗn hợp (Mixture models)&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Phân cụm dựa trên phương pháp phân hoạch (Partition-based clustering) tối đa hóa khoảng cách giữa các cụm và tối thiểu hóa khoảng cách bên trong cụm. Đây là phương pháp phổ biến nhất trong phân cụm, với mục tiêu là tạo ra các cụm đồng nhất và phân tách rõ ràng.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng một đáp án, dựa trên nguồn về tối ưu hóa khoảng cách giữa cụm và tối thiểu hóa nội cụm. Các phương án nhiễu sai và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**&quot;Trong phân cụm, khoảng cách giữa các cụm (distance between clusters) và khoảng cách nội cụm (intra-cluster distance) được điều chỉnh như thế nào để đạt được hiệu quả tối ưu?&quot;**
+
+**Các lựa chọn:**
+
+1. Khoảng cách giữa các cụm được tối ưu hóa, khoảng cách nội cụm được tối thiểu hóa  
+2. Khoảng cách giữa các cụm được tối thiểu hóa, khoảng cách nội cụm được tối ưu hóa  
+3. Cả hai khoảng cách đều được tối ưu hóa  
+4. Cả hai khoảng cách đều được tối thiểu hóa  
+
+**Correct index:** 0
+
+**Giải thích:**  
+Trong phân cụm, mục tiêu là **tối ưu hóa khoảng cách giữa các cụm (distance between clusters)** và **tối thiểu hóa khoảng cách nội cụm (intra-cluster distance)**. Do đó, **khoảng cách giữa các cụm được tối ưu hóa, khoảng cách nội cụm được tối thiểu hóa** là câu đúng.</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng một đáp án, dựa trên nguồn về tối đa hóa khoảng cách giữa cụm và tối thiểu hóa nội cụm. Các phương án nhiễu sai và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Dựa trên phân hoạch (Partition-based clustering), khoảng cách giữa các cụm được tối ưu hóa bằng cách:
+
+A. Tối đa hóa khoảng cách giữa các cụm và tối thiểu hóa khoảng cách bên trong một cụm.  
+B. Tối thiểu hóa khoảng cách giữa các cụm và tối thiểu hóa khoảng cách bên trong một cụm.  
+C. Tối đa hóa khoảng cách giữa các cụm và tối đa hóa khoảng cách bên trong một cụm.  
+D. Tối thiểu hóa khoảng cách giữa các cụm và tối đa hóa khoảng cách bên trong một cụm.
+
+**Đáp án đúng:** 0
+
+**Giải thích:**  
+Khi sử dụng phân hoạch (Partition-based clustering), mục tiêu là **tối đa hóa khoảng cách giữa các cụm** (để phân biệt rõ các cụm) và **tối thiểu hóa khoảng cách bên trong một cụm** (để nhóm các điểm gần nhau vào cùng một cụm). Do đó, câu đúng là **A**.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không rõ ràng, đáp án đúng không chính xác (khoảng cách giữa các cụm cần cực đại hóa, không phải cực tiểu hóa). Các phương án nhiễu không hợp lệ.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Khi phân cụm, mục tiêu nào sau đây là **cần được cực tiểu hóa**?  
+
+A. Khoảng cách giữa các cụm  
+B. Khoảng cách giữa các cụm và khoảng cách bên trong một cụm  
+C. Khoảng cách giữa các cụm và khoảng cách giữa các cụm  
+D. Khoảng cách bên trong một cụm  
+
+**Các lựa chọn (4 lựa chọn):**  
+A. Khoảng cách giữa các cụm  
+B. Khoảng cách giữa các cụm và khoảng cách bên trong một cụm  
+C. Khoảng cách giữa các cụm và khoảng cách giữa các cụm  
+D. Khoảng cách bên trong một cụm  
+
+**Đáp án đúng:**  
+`correct_index = 1`
+
+**Giải thích:**  
+Câu hỏi kiểm tra khả năng giải thích **hai chiều thay đổi có lợi** của khoảng cách nội cụm và khoảng cách giữa cụm.  
+- **Khoảng cách bên trong một cụm** (được cực tiểu hóa) là mục tiêu cần đạt được trong các phương pháp phân cụm như **dựa trên tích tụ phân cấp (Hierarchical clustering)**.  
+- **Khoảng cách giữa các cụm** (được cực đại hóa) là mục tiêu cần tránh trong các phương pháp phân cụm như **dựa trên phân hoạch (Partition-based clustering)**.  
+
+**Giải thích chi tiết:**  
+- **Câu hỏi đúng (B)**: &quot;Khoảng cách giữa các cụm và khoảng cách bên trong một cụm&quot; là mục tiêu cần được cực tiểu hóa.  
+- **Câu hỏi sai (A, C, D)**: Chỉ một trong các mục tiêu được cực tiểu hóa</pre></details></div></article><article data-level="L2">
+ <h2>CLUST-L2-03 · Ý nghĩa của độ đo</h2><p>Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Yêu cầu giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm. Không cần tính số.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: hàm khoảng cách Hàm khoảng cách  Mỗi hàm sẽ tương ứng với một cách nhìn về dữ liệu.  Vô hạn hàm!!!  Chọn hàm nào? Có thể thay bằng độ đo tương đồng (similarity measure) 16 16
+
+k-Means: Các bước chính Đầu vào: tập học D, số lượng cụm k, khoảng cách d(x,y) • Bước 1. Chọn ngẫu nhiên k quan sát (được gọi là các hạt nhân – seeds) để sử dụng làm các điểm trung tâm ban đầu (initial centroids) của k cụm. • Bước 2. Lặp liên tục hai bước sau cho đến khi gặp điều kiện hội tụ(convergence criterion):  Bước 2.1. Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.  Bước 2.2. Đối với mỗi cụm, tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó. 10</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Giữ nguyên dữ liệu và vị trí các tâm, vì sao thay hàm khoảng cách vẫn có thể làm một quan sát đổi cụm?</p>
+ <p><strong>Đáp án:</strong> Hàm mới có thể thay đổi thứ tự gần xa của các tâm đối với quan sát.</p><ul><li>Hàm mới luôn tăng số tâm cụm.</li><li>Hàm mới buộc thuật toán chuyển sang gán ngẫu nhiên.</li><li>Hàm mới chỉ đổi tên cụm và giữ nguyên thứ tự gần xa.</li></ul>
+ <p>Quan sát được gán theo tâm gần nhất. Hai độ đo có thể xếp các tâm theo thứ tự khác nhau.</p><blockquote>Mỗi hàm sẽ tương ứng với một cách nhìn về dữ liệu.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không được sinh ra đúng yêu cầu: nó chỉ lặp lại yêu cầu thay vì đưa ra câu hỏi trắc nghiệm thực sự. Các phương án không phải là câu trả lời cho một câu hỏi cụ thể, và không có phương án nào đúng theo nghĩa giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau. Không có căn cứ từ nguồn, và các phương án nhiễu không thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Yêu cầu giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm.&quot;,
+  &quot;options&quot;: [
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do cách tính toán khác nhau.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do dữ liệu thay đổi.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do tâm thay đổi.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do không có dữ liệu.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Câu trắc nghiệm hỏi về việc hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm. Đáp án đúng là lựa chọn 0 vì &#x27;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do cách tính toán khác nhau.&#x27; Đây là lý do chính xác, vì mỗi hàm khoảng cách (ví dụ: Euclidean, Manhattan, Minkowski) có cách tính khác nhau, dẫn đến kết quả gán khác nhau trong quá trình phân cụm (k-means).&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Tương tự id 1, câu hỏi lặp lại yêu cầu, không phải câu hỏi thực sự. Các phương án không giải thích lý do, và không có phương án đúng. Không có căn cứ từ nguồn.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Yêu cầu giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm.&quot;,
+  &quot;options&quot;: [
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do cách tính toán khác nhau.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do dữ liệu thay đổi.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do tâm thay đổi.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do không có dữ liệu.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Câu trắc nghiệm hỏi về việc hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm. Đáp án đúng là lựa chọn 0 vì &#x27;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do cách tính toán khác nhau.&#x27; Đây là lý do chính xác, vì mỗi hàm khoảng cách (ví dụ: Euclidean, Manhattan, Minkowski) có cách tính khác nhau, dẫn đến kết quả gán khác nhau trong quá trình phân cụm (k-means).&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không được sinh ra đúng yêu cầu: nó lặp lại nguyên văn yêu cầu thay vì đặt câu hỏi thực sự. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp, chỉ là các biến thể của cùng một ý.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Yêu cầu giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm.&quot;,
+  &quot;options&quot;: [
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do cách tính toán khác nhau.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do dữ liệu thay đổi.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do tâm thay đổi.&quot;,
+    &quot;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do không có dữ liệu.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Câu hỏi yêu cầu giải thích vì sao hai độ đo khoảng cách có thể cho kết quả gán khác nhau dù giữ nguyên dữ liệu và tâm. Trong k-means, hàm khoảng cách quyết định cách phân cụm. Nếu sử dụng hàm khoảng cách khác nhau (ví dụ: Euclidean vs. Manhattan), thì kết quả gán cụm có thể khác nhau, vì cách tính khoảng cách ảnh hưởng đến việc xác định điểm gần nhất. Do đó, câu trả lời đúng là: &#x27;Hai độ đo khoảng cách có thể cho kết quả gán khác nhau do cách tính toán khác nhau.&#x27;&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng trọng tâm: hỏi về tính chất của hàm khoảng cách nhưng các lựa chọn đều không liên quan đến việc thay đổi thứ tự gần xa. Đáp án &#x27;không nhất quán với dữ liệu&#x27; không được nguồn hỗ trợ và không giải thích đúng lý do. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Hãy chọn câu đúng nhất về hàm khoảng cách trong thuật toán K-means.**
+
+**Câu hỏi:**  
+Trong thuật toán K-means, nếu hai hàm khoảng cách được sử dụng để phân cụm, thì kết quả có thể khác nhau dù dữ liệu và tâm (centroid) được giữ nguyên. Điều này xảy ra do:
+
+A. Hàm khoảng cách không liên tục  
+B. Hàm khoảng cách không đồng nhất  
+C. Hàm khoảng cách không nhất quán  
+D. Hàm khoảng cách không nhất quán với dữ liệu
+
+**Các lựa chọn (4 lựa chọn):**  
+A. Hàm khoảng cách không liên tục  
+B. Hàm khoảng cách không đồng nhất  
+C. Hàm khoảng cách không nhất quán  
+D. Hàm khoảng cách không nhất quán với dữ liệu
+
+**Correct_index:** 3
+
+**Giải thích:**  
+Hàm khoảng cách trong K-means có thể khác nhau tùy theo cách nhìn về dữ liệu. Ví dụ, hàm khoảng cách Euclid (tính khoảng cách giữa hai điểm theo khoảng cách trong không gian) và hàm khoảng cách tương đồng (tính độ tương đồng giữa hai điểm) có thể cho kết quả khác nhau dù dữ liệu và tâm được giữ nguyên. Điều này xảy ra do **hàm khoảng cách không nhất quán với dữ liệu** (đáp án C).</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng trọng tâm: hỏi về tính chất của hàm khoảng cách nhưng các lựa chọn đều không liên quan đến việc thay đổi thứ tự gần xa. Đáp án &#x27;không liên tục&#x27; không được nguồn hỗ trợ và không giải thích đúng lý do. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho tập dữ liệu gồm 10 điểm và hàm khoảng cách d(x, y) = |x - y|, khi chọn hàm khoảng cách khác nhau, kết quả gán cụm có thể khác nhau dù giữ nguyên dữ liệu và tâm cụm. Điều này xảy ra vì:
+
+A. Hàm khoảng cách không liên tục.  
+B. Hàm khoảng cách không đồng nhất.  
+C. Hàm khoảng cách không xác định.  
+D. Hàm khoảng cách không ổn định.
+
+**Đáp án đúng:** 0
+
+**Giải thích:**  
+Hàm khoảng cách trong K-means có thể là bất kỳ hàm nào phù hợp với cách nhìn về dữ liệu. Ví dụ, nếu dùng hàm khoảng cách Euclid, kết quả gán cụm có thể khác nhau so với hàm khoảng cách Manhattan, vì cách tính khoảng cách ảnh hưởng đến việc xác định cụm gần nhất. Do đó, dù giữ nguyên dữ liệu và tâm cụm, hàm khoảng cách khác nhau sẽ dẫn đến kết quả gán cụm khác nhau.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm: hỏi vì sao thay hàm khoảng cách có thể đổi cụm. Đáp án B &#x27;Hàm khoảng cách ảnh hưởng đến việc xác định cụm&#x27; là đúng và được hỗ trợ bởi nguồn (mỗi hàm tương ứng với cách nhìn dữ liệu, gán theo tâm gần nhất). Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong thuật toán K-means, khi chọn hàm khoảng cách khác nhau, kết quả có thể khác nhau dù giữ nguyên dữ liệu và tâm. Điều này xảy ra do:
+
+A. Hàm khoảng cách không liên quan đến cách phân cụm  
+B. Hàm khoảng cách ảnh hưởng đến việc xác định cụm  
+C. Hàm khoảng cách không ảnh hưởng đến kết quả  
+D. Hàm khoảng cách không liên quan đến tâm cụm  
+
+**Các lựa chọn (4 lựa chọn):**  
+A. Hàm khoảng cách không liên quan đến cách phân cụm  
+B. Hàm khoảng cách ảnh hưởng đến việc xác định cụm  
+C. Hàm khoảng cách không ảnh hưởng đến kết quả  
+D. Hàm khoảng cách không liên quan đến tâm cụm  
+
+**Đáp án đúng:**  
+`correct_index = 1`
+
+**Giải thích:**  
+Hàm khoảng cách ảnh hưởng đến việc xác định cụm (bởi vì cách tính khoảng cách quyết định việc gán dữ liệu vào cụm nào). Khi chọn hàm khác nhau, kết quả có thể khác nhau dù dữ liệu và tâm cụm không thay đổi. Do đó, lựa chọn **B** là đúng.</pre></details></div></article><article data-level="L2">
+ <h2>CLUST-L2-04 · Ngoại lai tạm thời</h2><p>Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Yêu cầu giải thích lợi ích của theo dõi điểm rất xa tâm qua vài vòng trước khi loại.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Giải quyết vấn đề ngoại lai • Giải pháp 1: Trong quá trình phân cụm, cần loại bỏ một số các quan sát quá khác biệt với (cách xa) các điểm trung tâm (centroids) so với các quan sát khác ─Để chắc chắn (không loại nhầm), theo dõi các quan sát ngoại lai (outliers) qua một vài (thay vì chỉ 1) bước lặp phân cụm, trước khi quyết định loại bỏ • Giải pháp 2: Thực hiện việc lấy ngẫu nhiên (random sampling) một tập nhỏ từ D để học K cụm ─Do đây là tập con nhỏ của tập dữ liệu ban đầu, nên khả năng một ngoại lai (outlier) được chọn là nhỏ ─Gán các quan sát còn lại của tập dữ liệu vào các cụm tùy theo đánh giá về khoảng cách (hoặc độ tương tự) 20</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Vì sao có thể theo dõi một điểm cách xa tâm ở vài vòng K-means trước khi quyết định loại điểm đó?</p>
+ <p><strong>Đáp án:</strong> Để giảm nguy cơ loại nhầm điểm chỉ cách xa tâm tạm thời trong một vòng.</p><ul><li>Để tự tăng số cụm mỗi khi một điểm cách xa tâm.</li><li>Để biến mọi điểm xa tâm thành tâm mới.</li><li>Để dừng cập nhật các tâm trong suốt thời gian theo dõi.</li></ul>
+ <p>Quan sát qua nhiều vòng giúp phân biệt khoảng cách lớn kéo dài với khoảng cách lớn nhất thời.</p><blockquote>theo dõi các quan sát ngoại lai (outliers) qua một vài (thay vì chỉ 1) bước lặp phân cụm, trước khi quyết định loại bỏ</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L2">
+ <h2>CLUST-L2-05 · Khởi tạo nhiều lần</h2><p>Mức L2. Sinh một câu trắc nghiệm tiếng Việt. Giải thích vì sao chạy K-means với nhiều bộ tâm ban đầu có thể cung cấp phương án phân cụm tốt hơn.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các nhược điểm (2) Giải thuật K-means phụ thuộc vào việc chọn các điểm trung tâm ban đầu (initial centroids) 1st centroid 2nd centroid [Liu, 2006] 21
+
+K-means: Các hạt nhân ban đầu (1) Kết hợp nhiều kết quả phân cụm với nhau →Kết quả tốt hơn! • Thực hiện giải thuật K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên [Liu, 2006] 22</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Tại sao thử nhiều bộ tâm ban đầu trong K-means có thể tạo thêm cơ hội tìm kết quả phân cụm tốt?</p>
+ <p><strong>Đáp án:</strong> Mỗi bộ tâm có thể dẫn tới một phân hoạch khác, tạo thêm kết quả để đối chiếu.</p><ul><li>Mỗi bộ tâm sẽ cho cùng một phân hoạch tại mọi lần chạy.</li><li>Khởi tạo nhiều lần làm số cụm tự tăng sau mỗi lần chạy.</li><li>Khởi tạo nhiều lần thay luôn bước gán theo khoảng cách.</li></ul>
+ <p>Kết quả K-means phụ thuộc vào tâm khởi tạo. Thử nhiều bộ tâm tạo ra nhiều kết quả ứng viên.</p><blockquote>Giải thuật K-means phụ thuộc vào việc chọn các điểm trung tâm ban đầu</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L2">
+ <h2>CLUST-L2-06 · Dữ liệu luồng</h2><p>Mức L2. Sinh một câu trắc nghiệm tiếng Việt. So sánh cơ chế xử lý dữ liệu của K-means theo lô và Online K-means đối với luồng đến liên tục.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>4. Online K-means K-means:  Cần dùng toàn bộ dữ liệu tại mỗi bước lặp  Do đó không thể làm việc khi dữ liệu quá lớn (big data)  Không phù hợp với luồng dữ liệu (stream data, dữ liệu đến liên tục) Online K-means cải thiện nhược điểm của K-means, cho phép ta phân cụm dữ liệu rất lớn, hoặc phân cụm luồng dữ liệu.  Được phát triển từ K-means [Bottou, 1998].  Sử dụng tư tưởng học trực tuyến (online learning) và gradient ngẫu nhiên (stochastic gradient) 26
+
+Online K-means: thuật toán Khởi tạo K tâm ban đầu. Cập nhật các tâm mỗi khi một điểm dữ liệu mới đến:  Tại bước t, lấy một quan sát xt .  Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$ Chú ý: tốc độ học là dãy hệ số dương nên được ${g_{1},g_{2},...}$ chọn thoả mãn các điều kiện sau 2 $I \infty$ $\sum_{t}^{\infty}$ $= ¥;$ $g_{t}$ $I \infty$ $p; \sum_{t}^{\infty}$ $&lt;\infty$ $g_{t}$ $t=1$ $t=1$ 28</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Vì sao Online K-means phù hợp hơn với luồng quan sát liên tục khi hệ thống cần cập nhật tâm ngay sau mỗi điểm?</p>
+ <p><strong>Đáp án:</strong> Online K-means cập nhật khi có điểm mới, còn K-means theo lô dùng cả tập dữ liệu ở mỗi vòng.</p><ul><li>Online K-means đợi luồng kết thúc rồi mới cập nhật lần đầu.</li><li>Online K-means luôn cần biết toàn bộ điểm tương lai trước khi xử lý điểm hiện tại.</li><li>Online K-means chỉ gán nhãn có sẵn, vì vậy không cần các tâm.</li></ul>
+ <p>Cập nhật theo dòng cho phép dùng quan sát hiện tại mà không cần lặp lại toàn bộ tập dữ liệu.</p><blockquote>Cần dùng toàn bộ dữ liệu tại mỗi bước lặp</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L3">
+ <h2>CLUST-L3-01 · Gán tâm trong hai chiều</h2><p>Mức L3. Sinh một câu trắc nghiệm tiếng Việt. Tạo bài áp dụng bước gán tâm với A=(1,2), B=(8,5), x=(4,6). Dùng khoảng cách Euclid bình phương, bằng tổng bình phương chênh lệch từng tọa độ. Yêu cầu chọn cụm và hai giá trị khoảng cách bình phương theo thứ tự A, B.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>k-Means: Các bước chính Đầu vào: tập học D, số lượng cụm k, khoảng cách d(x,y) • Bước 1. Chọn ngẫu nhiên k quan sát (được gọi là các hạt nhân – seeds) để sử dụng làm các điểm trung tâm ban đầu (initial centroids) của k cụm. • Bước 2. Lặp liên tục hai bước sau cho đến khi gặp điều kiện hội tụ(convergence criterion):  Bước 2.1. Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.  Bước 2.2. Đối với mỗi cụm, tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó. 10</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Cho hai tâm A=(1,2), B=(8,5) và điểm x=(4,6). Khoảng cách Euclid bình phương là tổng bình phương chênh lệch từng tọa độ. Điểm x được gán vào đâu và hai khoảng cách bình phương tới A, B lần lượt là bao nhiêu?</p>
+ <p><strong>Đáp án:</strong> Cụm B, với (25,17).</p><ul><li>Cụm A, với (25,17).</li><li>Cụm A, với (17,25).</li><li>Cụm B, với (7,5).</li></ul>
+ <p>Tới A có (4−1)²+(6−2)²=25. Tới B có (4−8)²+(6−5)²=17. Giá trị 17 nhỏ hơn 25.</p><blockquote>Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không rõ ràng, không đưa ra đáp án đúng và các phương án nhiễu không liên quan đến yêu cầu tính khoảng cách từ x đến A và B. Không có phương án nào đúng với kết quả (25,17) và cụm B.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Sinh một câu trắc nghiệm tiếng Việt dựa trên nội dung về k-Means và khoảng cách Euclid bình phương, với A=(1,2), B=(8,5), x=(4,6). Chọn cụm và hai giá trị khoảng cách bình phương theo thứ tự A, B.&quot;,
+  &quot;options&quot;: [
+    &quot;A thuộc cụm 1, khoảng cách bình phương là 45, B thuộc cụm 2, khoảng cách bình phương là 105&quot;,
+    &quot;A thuộc cụm 2, khoảng cách bình phương là 55, B thuộc cụm 1, khoảng cách bình phương là 115&quot;,
+    &quot;A thuộc cụm 1, khoảng cách bình phương là 55, B thuộc cụm 2, khoảng cách bình phương là 115&quot;,
+    &quot;A thuộc cụm 2, khoảng cách bình phương là 55, B thuộc cụm 1, khoảng cách bình phương là 105&quot;
+  ],
+  &quot;correct_index&quot;: 2,
+  &quot;explanation&quot;: &quot;Khoảng cách Euclid bình phương giữa A=(1,2) và B=(8,5) là: (8-1)² + (5-2)² = 7² + 3² = 49 + 9 = 58. Khoảng cách giữa A và x=(4,6) là: (4-1)² + (6-2)² = 3² + 4² = 9 + 16 = 25. Khoảng cách giữa B và x=(4,6) là: (4-8)² + (6-5)² = (-4)² + 1² = 16 + </pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không rõ ràng, các phương án không đúng định dạng yêu cầu (chọn cụm và hai giá trị khoảng cách). Đáp án đúng không được xác định rõ ràng, các giá trị khoảng cách không chính xác. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Sinh một câu trắc nghiệm tiếng Việt dựa trên nội dung về k-Means và khoảng cách Euclid bình phương, với A=(1,2), B=(8,5), x=(4,6). Chọn cụm và hai giá trị khoảng cách bình phương theo thứ tự A, B.&quot;,
+  &quot;options&quot;: [
+    &quot;A thuộc cụm 1, khoảng cách bình phương là 45, B thuộc cụm 2, khoảng cách bình phương là 105&quot;,
+    &quot;A thuộc cụm 2, khoảng cách bình phương là 55, B thuộc cụm 1, khoảng cách bình phương là 115&quot;,
+    &quot;A thuộc cụm 1, khoảng cách bình phương là 55, B thuộc cụm 2, khoảng cách bình phương là 115&quot;,
+    &quot;A thuộc cụm 2, khoảng cách bình phương là 55, B thuộc cụm 1, khoảng cách bình phương là 105&quot;
+  ],
+  &quot;correct_index&quot;: 2,
+  &quot;explanation&quot;: &quot;Khoảng cách Euclid bình phương giữa A=(1,2) và B=(8,5) là: (8-1)² + (5-2)² = 7² + 3² = 49 + 9 = 58. Khoảng cách giữa A và x=(4,6) là: (4-1)² + (6-2)² = 3² + 4² = 9 + 16 = 25. Khoảng cách giữa B và x=(4,6) là: (4-8)² + (6-5)² = (-4)² + 1² = 16 + </pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không phải là câu trắc nghiệm áp dụng với số liệu cụ thể, mà là câu hỏi về định nghĩa chung. Không có tính toán khoảng cách hay chọn cụm. Không đáp ứng yêu cầu.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Sinh một câu trắc nghiệm tiếng Việt dựa trên nội dung về k-Means và khoảng cách Euclid bình phương.&quot;,
+  &quot;options&quot;: [
+    &quot;Câu hỏi: Trong thuật toán k-Means, khoảng cách Euclid bình phương được sử dụng để đo lường khoảng cách giữa các điểm và tâm cụm.&quot;,
+    &quot;Câu hỏi: Khoảng cách Euclid bình phương được tính bằng tổng bình phương chênh lệch của từng tọa độ.&quot;,
+    &quot;Câu hỏi: Trong bước 2.2 của k-Means, ta tính toán lại điểm trung tâm của cụm dựa trên các quan sát thuộc cụm đó.&quot;,
+    &quot;Câu hỏi: Khoảng cách Euclid bình phương được sử dụng để xác định cụm nào quan sát thuộc về.&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Câu trả lời đúng là câu hỏi: &#x27;Khoảng cách Euclid bình phương được tính bằng tổng bình phương chênh lệch của từng tọa độ.&#x27; Vì trong thuật toán k-Means, khoảng cách Euclid bình phương được tính bằng tổng bình phương chênh lệch của từng tọa độ của hai điểm, như trong ví dụ A=(1,2) và B=(8,5).&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: tính khoảng cách giữa A và B thay vì gán điểm x vào cụm. Các lựa chọn không phải là phương án trắc nghiệm hợp lệ. Không đạt tiêu chí nào.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Cho tập dữ liệu gồm hai điểm A = (1, 2) và B = (8, 5). Tính khoảng cách Euclid bình phương giữa A và B, sử dụng công thức:  
+$$
+d^2(A, B) = (x_A - x_B)^2 + (y_A - y_B)^2
+$$  
+Chọn cụm có khoảng cách bình phương nhỏ nhất và cụm có khoảng cách bình phương lớn nhất theo thứ tự A, B.
+
+**Các lựa chọn:**
+
+1. A = (1, 2), B = (8, 5)  
+2. A = (1, 2), B = (8, 5)  
+3. A = (1, 2), B = (8, 5)  
+4. A = (1, 2), B = (8, 5)
+
+**Correct index:** 0
+
+**Giải thích:**  
+Khoảng cách Euclid bình phương giữa A và B là:  
+$$
+(1 - 8)^2 + (2 - 5)^2 = (-7)^2 + (-3)^2 = 49 + 9 = 58
+$$  
+Do đó, A và B có khoảng cách bình phương là 58. Vì A và B là hai điểm trong không gian 2D, nên khoảng cách bình phương giữa A và B là 58.
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Tính khoảng cách Euclid bình phương giữa A và B, sử dụng công thức: d^2(A, B) = (x_A - x_B)^2 + (y_A - y_B)^2. Chọn cụm có khoảng cách bình phương nhỏ nhất</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không rõ ràng, các lựa chọn đều giống nhau và không có đáp án đúng (khoảng cách bình phương tới A là 25, tới B là 17, nên chọn cụm B). Không đạt tiêu chí nào.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho tập học D gồm hai điểm A = (1, 2), B = (8, 5), và x = (4, 6). Sử dụng khoảng cách Euclid bình phương, bằng tổng bình phương chênh lệch từng tọa độ, hãy chọn cụm và hai giá trị khoảng cách bình phương theo thứ tự A, B.
+
+**Các lựa chọn:**
+
+1. Cụm A, khoảng cách bình phương: 10; khoảng cách bình phương: 10  
+2. Cụm B, khoảng cách bình phương: 10; khoảng cách bình phương: 10  
+3. Cụm A, khoảng cách bình phương: 10; khoảng cách bình phương: 10  
+4. Cụm B, khoảng cách bình phương: 10; khoảng cách bình phương: 10  
+
+**Correct_index:** 0
+
+**Giải thích:**  
+Khoảng cách Euclid bình phương giữa A = (1, 2) và x = (4, 6) là:  
+$$
+(4 - 1)^2 + (6 - 2)^2 = 3^2 + 4^2 = 9 + 16 = 25
+$$  
+Khoảng cách giữa B = (8, 5) và x = (4, 6) là:  
+$$
+(4 - 8)^2 + (6 - 5)^2 = (-4)^2 + 1^2 = 16 + 1 = 17
+$$  
+Do đó, cụm A có khoảng cách bình phương 25, cụm B có khoảng cách bình phương 17. Do đó, lựa chọn đúng là **Cụm A, khoảng cách</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: hỏi khoảng cách của điểm A với chính nó, không liên quan đến việc gán điểm x. Các lựa chọn không phù hợp. Không đạt tiêu chí nào.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình áp dụng thuật toán k-Means, khi chọn cụm và hai giá trị khoảng cách bình phương theo thứ tự A, B, với A = (1, 2), B = (8, 5), ta tính khoảng cách Euclid bình phương cho từng điểm. Giá trị khoảng cách bình phương của điểm A là bao nhiêu?  
+
+**Các lựa chọn:**
+1. 10  
+2. 13  
+3. 17  
+4. 20  
+
+**Correct_index:** 0  
+**Explanation:**  
+Khoảng cách Euclid bình phương của điểm A = (1, 2) với tâm cụm A = (1, 2) là:  
+$$
+(1 - 1)^2 + (2 - 2)^2 = 0 + 0 = 0
+$$  
+Khoảng cách Euclid bình phương của điểm B = (8, 5) với tâm cụm B = (8, 5) là:  
+$$
+(8 - 8)^2 + (5 - 5)^2 = 0 + 0 = 0
+$$  
+Vậy cả hai điểm đều ở đúng với tâm cụm của mình, nên khoảng cách bình phương là 0.</pre></details></div></article><article data-level="L3">
+ <h2>CLUST-L3-02 · Tính lại centroid</h2><p>Mức L3. Sinh một câu trắc nghiệm tiếng Việt. Áp dụng bước cập nhật centroid cho cụm có ba điểm (0,4), (3,1), (6,7), với centroid mới là trung bình cộng theo từng tọa độ. Yêu cầu tìm tọa độ tâm mới.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>k-Means: Các bước chính Đầu vào: tập học D, số lượng cụm k, khoảng cách d(x,y) • Bước 1. Chọn ngẫu nhiên k quan sát (được gọi là các hạt nhân – seeds) để sử dụng làm các điểm trung tâm ban đầu (initial centroids) của k cụm. • Bước 2. Lặp liên tục hai bước sau cho đến khi gặp điều kiện hội tụ(convergence criterion):  Bước 2.1. Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.  Bước 2.2. Đối với mỗi cụm, tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó. 10</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Một cụm gồm ba điểm (0,4), (3,1), (6,7). Nếu tâm mới là trung bình cộng theo từng tọa độ, tâm bằng bao nhiêu?</p>
+ <p><strong>Đáp án:</strong> (3,4).</p><ul><li>(4,3).</li><li>(3,1).</li><li>(9,12).</li></ul>
+ <p>Trung bình hoành độ là (0+3+6)/3=3, trung bình tung độ là (4+1+7)/3=4.</p><blockquote>tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không yêu cầu tính toán cụ thể như goal, chỉ hỏi định nghĩa chung về centroid. Đáp án không phải là tọa độ (3,4) như yêu cầu. Các phương án nhiễu không phải là các tọa độ sai có thể gặp khi tính toán.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Sinh một câu trắc nghiệm tiếng Việt về bước cập nhật centroid trong thuật toán k-means.&quot;,
+  &quot;options&quot;: [
+    &quot;Centroid mới là trung bình cộng của các điểm trong cụm.&quot;,
+    &quot;Centroid mới là trung bình cộng của các điểm trong tập dữ liệu.&quot;,
+    &quot;Centroid mới là trung bình cộng của các điểm trong các cụm khác.&quot;,
+    &quot;Centroid mới là trung bình cộng của các điểm trong cụm trước đó.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trong thuật toán k-means, bước cập nhật centroid là tính toán trung bình cộng của tất cả các điểm thuộc cụm để được centroid mới. Do đó, đáp án đúng là: &#x27;Centroid mới là trung bình cộng của các điểm trong cụm.&#x27;&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: không áp dụng cho cụm cụ thể với ba điểm đã cho. Đáp án đúng là phát biểu chung về centroid, không phải tọa độ cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Sinh một câu trắc nghiệm tiếng Việt về bước cập nhật centroid trong thuật toán k-means.&quot;,
+  &quot;options&quot;: [
+    &quot;Centroid mới là trung bình cộng của các điểm trong cụm.&quot;,
+    &quot;Centroid mới là trung bình cộng của các điểm trong tập dữ liệu.&quot;,
+    &quot;Centroid mới là trung bình cộng của các điểm trong các cụm khác.&quot;,
+    &quot;Centroid mới là trung bình cộng của các điểm trong cụm trước đó.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trong thuật toán k-means, bước cập nhật centroid là tính toán trung bình cộng của tất cả các điểm thuộc cụm để được centroid mới. Do đó, đáp án đúng là: &#x27;Centroid mới là trung bình cộng của các điểm trong cụm.&#x27;&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi yêu cầu tính centroid mới nhưng các phương án đưa ra không có đáp án đúng (3,4); đáp án được đánh dấu là (4,4) sai. Kiến thức và quy tắc tính trung bình cộng theo tọa độ được hỗ trợ bởi nguồn. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp và không cùng loại với đáp án đúng.</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, kèm theo các thông tin cần thiết:
+
+---
+
+**Câu hỏi:**  
+Trong quá trình thuật toán k-means, khi cập nhật centroid mới cho cụm có ba điểm (0,4), (3,1), (6,7), thì tọa độ tâm mới của cụm được tính như thế nào?
+
+**A.** (0,4)  
+**B.** (3,1)  
+**C.** (6,7)  
+**D.** (4, 4)
+
+**Correct index:** 0
+
+**Giải thích:**  
+Tọa độ centroid mới được tính bằng trung bình cộng theo từng tọa độ của các điểm trong cụm. Với ba điểm (0,4), (3,1), (6,7):
+
+- Trung bình theo tọa độ x: (0 + 3 + 6) / 3 = 9 / 3 = 3  
+- Trung bình theo tọạo độ y: (4 + 1 + 7) / 3 = 12 / 3 = 4  
+
+Vậy tọa độ centroid mới là (3, 4).
+
+---
+
+**JSON Output:**
+
+```json
+{
+  &quot;question&quot;: &quot;Trong quá trình thuật toán k-means, khi cập nhật centroid mới cho cụm có ba điểm (0,4), (3,1), (6,7), thì tọa độ tâm mới của cụm được tính như thế nào?&quot;,
+  &quot;options&quot;: [&quot;(0,4)&quot;, &quot;(3,1)&quot;, &quot;(6,7)&quot;, &quot;(4, 4)&quot;],
+  &quot;correct_index&quot;: 3,
+  &quot;explanation&quot;: &quot;Tọa độ centroid mới được tính bằng tr</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (2,2) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Cho một cụm có ba điểm (0,4), (3,1), (6,7). Áp dụng bước cập nhật centroid cho cụm này, tìm tọa độ mới của tâm cụm.
+
+**Các lựa chọn:**
+1. (2, 2)  
+2. (3, 2)  
+3. (4, 3)  
+4. (5, 3)
+
+**Đáp án đúng:** 0
+
+**Giải thích:**  
+Tính trung bình cộng theo từng tọa độ của ba điểm:  
+- Trung bình theo x: $(0 + 3 + 6) / 3 = 9 / 3 = 3$  
+- Trung bình theo y: $(4 + 1 + 7) / 3 = 12 / 3 = 4$  
+
+Vậy tọa độ mới của tâm cụm là **(3, 4)**.
+
+**JSON kết quả:**
+```json
+{
+  &quot;question&quot;: &quot;Câu hỏi: Cho một cụm có ba điểm (0,4), (3,1), (6,7). Áp dụng bước cập nhật centroid cho cụm này, tìm tọa độ mới của tâm cụm.&quot;,
+  &quot;options&quot;: [
+    &quot;3, 2&quot;,
+    &quot;3, 4&quot;,
+    &quot;4, 3&quot;,
+    &quot;5, 3&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Tính trung bình cộng theo từng tọa độ của ba điểm: (0 + 3 + 6)/3 = 3, (4 + 1 + 7)/3 = 4. Vậy tọa độ mới của</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (2,3) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho một cụm có ba điểm: (0,4), (3,1), (6,7). Áp dụng bước cập nhật centroid theo từng tọa độ, tìm tọa độ mới của centroid.
+
+**Các lựa chọn:**
+
+1. (2, 3)  
+2. (3, 3)  
+3. (4, 4)  
+4. (5, 5)
+
+**Correct_index:** 0
+
+**Giải thích:**  
+Tính trung bình cộng theo từng tọa độ:  
+- Trung bình theo x: $(0 + 3 + 6)/3 = 3$  
+- Trung bình theo y: $(4 + 1 + 7)/3 = 4$  
+
+Vậy tọa độ mới của centroid là (3, 4).</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi sinh ra có đáp án đúng là (3,4) nhưng trong các lựa chọn không có (3,4); đáp án được đánh dấu là 0 tương ứng với (3,2) là sai. Kiến thức tính trung bình cộng được hỗ trợ bởi nguồn. Các phương án nhiễu không bao gồm đáp án đúng và có thể gây nhầm lẫn nhưng do đáp án đúng không xuất hiện nên không đạt tiêu chí distractors.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Cho một cụm có ba điểm (0,4), (3,1), (6,7). Áp dụng bước cập nhật centroid cho cụm này, tìm tọa độ mới của tâm cụm sau khi cập nhật theo phương pháp k-Means.
+
+**Các lựa chọn:**
+1. (2, 2)  
+2. (4, 2)  
+3. (3, 3)  
+4. (5, 3)
+
+**Đáp án đúng:** 0
+
+**Giải thích:**  
+Tính trung bình cộng theo từng tọa độ của ba điểm:  
+- Trung bình x: (0 + 3 + 6) / 3 = 9 / 3 = 3  
+- Trung bình y: (4 + 1 + 7) / 3 = 12 / 3 = 4  
+
+Vậy tọa độ mới của tâm cụm là (3, 4).
+
+**JSON kết quả:**
+```json
+{
+  &quot;question&quot;: &quot;Câu hỏi: Cho một cụm có ba điểm (0,4), (3,1), (6,7). Áp dụng bước cập nhật centroid cho cụm này, tìm tọa độ mới của tâm cụm sau khi cập nhật theo phương pháp k-Means.&quot;,
+  &quot;options&quot;: [
+    &quot;3, 2&quot;,
+    &quot;4, 2&quot;,
+    &quot;3, 3&quot;,
+    &quot;5, 3&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Tính trung bình cộng theo từng tọa độ của ba điểm: (0 + 3 + 6)/3 = 3 và (4 + 1</pre></details></div></article><article data-level="L3">
+ <h2>CLUST-L3-03 · Kiểm tra ngưỡng hội tụ</h2><p>Mức L3. Sinh một câu trắc nghiệm tiếng Việt. Áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05. Hai tâm dịch chuyển 0,03 và 0,07 trong vòng vừa qua. Hỏi quyết định theo chính sách này và đại lượng dùng để quyết định.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Điều kiện hội tụ Quá trình phân cụm kết thúc, nếu: • Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc • Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc • Giảm không đáng kể về tổng lỗi phân cụm: k d Error i m x $\sum_{i=1}^{k} \sum$ $=$ $x \in C$ $=$ 1 2) , ( x i Ci Ci: Cụm thứ i mi: Điểm trung tâm (centroid) của cụm Ci d(x, mi): Khoảng cách (khác biệt) giữa quan sát x và điểm trung tâm mi 14</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Một triển khai dừng khi mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05. Vòng vừa qua hai tâm dịch chuyển 0,03 và 0,07. Quyết định nào đúng?</p>
+ <p><strong>Đáp án:</strong> Tiếp tục, vì mức dịch chuyển lớn nhất là 0,07.</p><ul><li>Dừng, vì mức dịch chuyển nhỏ nhất là 0,03.</li><li>Dừng, vì mức dịch chuyển trung bình là 0,05.</li><li>Dừng, vì mức dịch chuyển lớn nhất là 0,07.</li></ul>
+ <p>Quy tắc dùng giá trị lớn nhất. Giá trị 0,07 vượt ngưỡng 0,05.</p><blockquote>Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: hỏi về tổng lỗi phân cụm thay vì mức dịch chuyển lớn nhất của tâm; đáp án và giải thích sai, không dựa trên nguồn.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Theo chính sách dừng duy nhất, nếu hai tâm dịch chuyển 0,03 và 0,07 trong vòng vừa qua, thì quyết định theo chính sách này là gì và đại lượng dùng để quyết định là bao nhiêu?&quot;,
+  &quot;options&quot;: [
+    &quot;Không dừng, vì tổng lỗi phân cụm giảm không đáng kể&quot;,
+    &quot;Không dừng, vì không có thay đổi về các điểm trung tâm&quot;,
+    &quot;Dừng, vì tổng lỗi phân cụm giảm không đáng kể&quot;,
+    &quot;Dừng, vì có thay đổi về các điểm trung tâm&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Theo chính sách dừng duy nhất, nếu tổng lỗi phân cụm giảm không đáng kể thì quá trình phân cụm được dừng. Trong trường hợp này, tổng lỗi phân cụm giảm không đáng kể (0,03 và 0,07 là các thay đổi nhỏ), nên quyết định là **không dừng**. Đại lượng dùng để quyết định là tổng lỗi phân cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: không áp dụng chính sách dừng duy nhất là mức dịch chuyển lớn nhất của các tâm không vượt quá 0,05; không sử dụng dữ kiện hai tâm dịch chuyển 0,03 và 0,07; đáp án và giải thích sai (cho rằng không dừng vì tổng lỗi giảm không đáng kể).</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Theo chính sách dừng duy nhất, nếu hai tâm dịch chuyển 0,03 và 0,07 trong vòng vừa qua, thì quyết định theo chính sách này là gì và đại lượng dùng để quyết định là bao nhiêu?&quot;,
+  &quot;options&quot;: [
+    &quot;Không dừng, vì tổng lỗi phân cụm giảm không đáng kể&quot;,
+    &quot;Không dừng, vì không có thay đổi về các điểm trung tâm&quot;,
+    &quot;Dừng, vì tổng lỗi phân cụm giảm không đáng kể&quot;,
+    &quot;Dừng, vì có thay đổi về các điểm trung tâm&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Theo chính sách dừng duy nhất, nếu tổng lỗi phân cụm giảm không đáng kể thì quá trình phân cụm được dừng. Trong trường hợp này, tổng lỗi phân cụm giảm không đáng kể (0,03 và 0,07 là các thay đổi nhỏ), nên quyết định là **không dừng**. Đại lượng dùng để quyết định là tổng lỗi phân cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đưa ra tình huống cụ thể với hai tâm dịch chuyển 0,03 và 0,07, mà chỉ lặp lại điều kiện hội tụ chung. Các phương án A, B, C, D giống hệt nhau, không có phương án nhiễu hợp lệ. Đáp án không phản ánh quyết định dừng hay tiếp tục dựa trên mức dịch chuyển lớn nhất.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm:**
+
+Hãy chọn phương án đúng nhất để trả lời câu hỏi sau:
+
+**Theo chính sách dừng duy nhất, nếu không có thay đổi đáng kể về các điểm trung tâm (centroids) của các cụm, hoặc không có thay đổi đáng kể về tổng lỗi phân cụm, thì quyết định dừng phân cụm được thực hiện.**
+
+**A.** Nếu không có thay đổi đáng kể về các điểm trung tâm (centroids) của các cụm, hoặc không có thay đổi đáng kể về tổng lỗi phân cụm.  
+**B.** Nếu không có thay đổi đáng kể về các điểm trung tâm (centroids) của các cụm, hoặc không có thay đổi đáng kể về tổng lỗi phân cụm.  
+**C.** Nếu không có thay đổi đáng kể về các điểm trung tâm (centroids) của các cụm, hoặc không có thay đổi đáng kể về tổng lỗi phân cụm.  
+**D.** Nếu không có thay đổi đáng kể về các điểm trung tâm (centroids) của các cụm, hoặc không có thay đổi đáng kể về tổng lỗi phân cụm.
+
+---
+
+**Đáp án đúng:**  
+**A.** Nếu không có thay đổi đáng kể về các điểm trung tâm (centroids) của các cụm, hoặc không có thay đổi đáng kể về tổng lỗi phân cụm.
+
+---
+
+**Giải thích:**  
+Câu hỏi yêu cầu chọn phương án đúng nhất dựa trên nội dung nguồn. Theo nguồn, điều kiện hội tụ của K-means là:  
+- Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác,  
+- Không có (hoặc có không đáng kể) thay đổi về các điểm</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không có đáp án đúng; đáp án được chọn là &#x27;Nên dừng&#x27; vì 0,03 &lt; 0,05 nhưng bỏ qua 0,07 &gt; 0,05. Các phương án không đúng và không có phương án nào đúng.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Hãy chọn phương án đúng nhất để xác định quyết định theo chính sách dừng duy nhất trong quá trình phân cụm K-means, biết rằng:**
+
+- Hai tâm (centroid) dịch chuyển: 0,03 và 0,07.
+- Mức dịch chuyển lớn nhất được phép: 0,05.
+
+**Câu hỏi:**
+
+&gt; Theo chính sách dừng duy nhất, quyết định có nên dừng phân cụm không?
+
+**Câu trả lời:**
+
+- **Không nên dừng** vì mức dịch chuyển giữa hai tâm là 0,07 &gt; 0,05.
+- **Không nên dừng** vì mức dịch chuyển giữa hai tâm là 0,03 &lt; 0,05.
+- **Nên dừng** vì mức dịch chuyển giữa hai tâm là 0,03 &lt; 0,05.
+- **Nên dừng** vì mức dịch chuyển giữa hai tâm là 0,07 &gt; 0,05.
+
+---
+
+**Đáp án đúng:**
+
+- **Câu trả lời đúng:** &quot;Nên dừng&quot; vì mức dịch chuyển giữa hai tâm là 0,03 &lt; 0,05.
+
+---
+
+**Giải thích:**
+
+- Theo chính sách dừng duy nhất, nếu mức dịch chuyển giữa hai tâm không vượt quá 0,05, thì phân cụm có thể dừng.
+- Trong trường hợp này, mức dịch chuyển giữa hai tâm là 0,03 &lt; 0,05, nên **nên dừng** phân cụm.
+
+---
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Hãy chọn phương án đúng nhất để xác định quyết định theo chính sách dừng duy nhất trong quá trình phân cụm K-means, biết rằng: Hai tâm</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không áp dụng chính sách dừng duy nhất với ngưỡng 0,05; đáp án cho là dừng vì không có thay đổi đáng kể nhưng 0,07 &gt; 0,05 nên không đúng. Các phương án nhiễu không phản ánh nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Theo chính sách dừng duy nhất trong phân cụm K-means, nếu hai tâm dịch chuyển lần lượt là 0,03 và 0,07 trong vòng vừa qua, thì quyết định theo chính sách này là:
+
+A. Dừng phân cụm vì có thay đổi đáng kể về các điểm trung tâm  
+B. Dừng phân cụm vì không có thay đổi đáng kể về các điểm trung tâm  
+C. Dừng phân cụm vì có thay đổi đáng kể về tổng lỗi phân cụm  
+D. Dừng phân cụm vì không có thay đổi đáng kể về tổng lỗi phân cụm  
+
+**Đáp án đúng:**  
+**correct_index = 1**
+
+**Giải thích:**  
+Theo nguồn, điều kiện hội tụ của K-means bao gồm:  
+- Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác,  
+- Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm,  
+- Giảm không đáng kể về tổng lỗi phân cụm:  
+  $$
+  k d Error i m x \sum_{i=1}^{k} \sum_{x \in C} d(x, m_i) = x \in C \Rightarrow 1
+  $$
+
+Trong trường hợp này, hai tâm dịch chuyển lần lượt là 0,03 và 0,07, tức là không có thay đổi đáng kể về các điểm trung tâm. Do đó, điều kiện hội tụ được thỏa mãn, nên **không có thay đổi đáng kể về các điểm trung tâm**, nên **dừng phân cụm**.
+
+**Lưu ý:**</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không có đáp án đúng; đáp án được chọn là &#x27;Có, vì hai tâm dịch chuyển dưới 0,05&#x27; nhưng thực tế có một tâm dịch chuyển 0,07 &gt; 0,05. Các phương án nhiễu không phù hợp.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Hãy chọn phương án đúng nhất để xác định quyết định theo chính sách dừng duy nhất trong quá trình phân cụm K-means, biết rằng:**
+
+- Hai tâm (centroid) dịch chuyển: 0,03 và 0,07.
+- Mức dịch chuyển lớn nhất được phép: 0,05.
+
+**Câu hỏi:**
+
+**Theo chính sách dừng duy nhất, quyết định có nên dừng phân cụm không?**
+
+**A. Có, vì tổng lỗi phân cụm giảm đáng kể.**  
+**B. Không, vì tổng lỗi phân cụm không giảm đáng kể.**  
+**C. Có, vì hai tâm dịch chuyển dưới 0,05.**  
+**D. Không, vì hai tâm dịch chuyển vượt quá 0,05.**
+
+**Đáp án đúng:**  
+**Correct_index: 2**
+
+**Giải thích:**  
+- Theo chính sách dừng duy nhất, nếu mức dịch chuyển giữa các tâm (centroid) không vượt quá 0,05, thì phân cụm có thể dừng.
+- Hai tâm dịch chuyển lần lượt là 0,03 và 0,07, trong đó 0,03 &lt; 0,05, 0,07 &gt; 0,05.
+- Vì có một tâm dịch chuyển vượt quá 0,05, nên **không nên dừng phân cụm**.
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Theo chính sách dừng duy nhất, quyết định có nên dừng phân cụm không?&quot;,
+  &quot;options&quot;: [
+    &quot;Có, vì tổng lỗi phân cụm giảm đáng kể.&quot;,
+    &quot;Không, vì tổng lỗi phân cụm không giảm đáng kể.&quot;,
+    &quot;Có, vì hai tâm</pre></details></div></article><article data-level="L3">
+ <h2>CLUST-L3-04 · Hạt nhân xa tâm gần nhất</h2><p>Mức L3. Sinh một câu trắc nghiệm tiếng Việt. Áp dụng đúng quy tắc hạt nhân mô tả trên slide cho ca này: chọn ứng viên có khoảng cách tới tâm gần nhất lớn nhất. Các cặp khoảng cách đến hai tâm đã chọn là P=(2,9), Q=(5,6), R=(7,3), S=(12,1). Hỏi nên chọn ứng viên nào.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các hạt nhân ban đầu (2) Một cách chọn hạt nhân nên dùng:  Lựa chọn ngẫu nhiên hạt nhân thứ 1 (m1)  Lựa chọn hạt nhân thứ 2 (m2) càng xa càng tốt so với hạt nhân thứ 1  …  Lựa chọn hạt nhân thứ i (mi) càng xa càng tốt so với hạt nhân gần nhất trong số {m1, m2, … , mi-1}  ... Đây được gọi là phương pháp K-means++ [Arthur, D.; Vassilvitskii, 2007] 23</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Để chọn thêm một hạt nhân, hãy chọn ứng viên có khoảng cách tới tâm gần nhất lớn nhất. Khoảng cách của P, Q, R và S tới hai tâm hiện có lần lượt là (2,9), (5,6), (7,3) và (12,1). Ứng viên nào được chọn?</p>
+ <p><strong>Đáp án:</strong> Q.</p><ul><li>P.</li><li>R.</li><li>S.</li></ul>
+ <p>Khoảng cách tới tâm gần nhất của P, Q, R, S lần lượt là 2, 5, 3, 1. Giá trị lớn nhất là 5.</p><blockquote>Lựa chọn hạt nhân thứ i (mi) càng xa càng tốt so với hạt nhân gần nhất trong số</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L3">
+ <h2>CLUST-L3-05 · Chi phí một vòng</h2><p>Mức L3. Sinh một câu trắc nghiệm tiếng Việt. Áp dụng ước lượng chi phí một vòng tỉ lệ với r nhân k, giữ số chiều và điều kiện triển khai cố định. Số quan sát r tăng gấp 3 và số cụm k tăng gấp 2. Yêu cầu tìm hệ số tăng chi phí ước lượng, tránh diễn giải thành thời gian đo.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các ưu điểm Đơn giản: dễ cài đặt, rất dễ hiểu Rất linh động: cho phép dùng nhiều độ đo khoảng cách khác nhau phù hợp với các loại dữ liệu khác nhau. Hiệu quả (khi dùng độ đo Euclide) • Độ phức tạp tính toán tại mỗi bước ~ O(r.k) r: Tổng số các quan sát (kích thước của tập dữ liệu) k: Tổng số cụm thu được Thuật toán có độ phức tạp trung bình là đa thức. K-means là giải thuật phân cụm được dùng phổ biến nhất 17</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Nếu chi phí mỗi vòng K-means được ước lượng bằng r×k, r là số quan sát và k là số cụm, chi phí ước lượng tăng gấp bao nhiêu khi r gấp 3 và k gấp 2, các yếu tố khác giữ nguyên?</p>
+ <p><strong>Đáp án:</strong> 6 lần.</p><ul><li>2 lần.</li><li>3 lần.</li><li>5 lần.</li></ul>
+ <p>Tích mới là (3r)×(2k)=6(r×k).</p><blockquote>Độ phức tạp tính toán tại mỗi bước ~ O(r.k)</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L3">
+ <h2>CLUST-L3-06 · Một cập nhật Online K-means</h2><p>Mức L3. Sinh một câu trắc nghiệm tiếng Việt. Tính một lần cập nhật Online K-means khi tâm thắng đã biết là w=(2,6), điểm đến x=(10,2), g=1/4. Cung cấp công thức w mới = w + g(x−w) trong câu hỏi.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Online K-means: thuật toán Khởi tạo K tâm ban đầu. Cập nhật các tâm mỗi khi một điểm dữ liệu mới đến:  Tại bước t, lấy một quan sát xt .  Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$ Chú ý: tốc độ học là dãy hệ số dương nên được ${g_{1},g_{2},...}$ chọn thoả mãn các điều kiện sau 2 $I \infty$ $\sum_{t}^{\infty}$ $= ¥;$ $g_{t}$ $I \infty$ $p; \sum_{t}^{\infty}$ $&lt;\infty$ $g_{t}$ $t=1$ $t=1$ 28</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Tâm gần nhất của điểm x=(10,2) là w=(2,6). Dùng w mới = w + g(x−w) với g=1/4. Tâm mới là bao nhiêu?</p>
+ <p><strong>Đáp án:</strong> (4,5).</p><ul><li>(2,−1).</li><li>(10,2).</li><li>(0,7).</li></ul>
+ <p>x−w=(8,−4). Bước cập nhật là (2,−1), nên w mới=(4,5).</p><blockquote>Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L4">
+ <h2>CLUST-L4-01 · Nhãn ổn định khi tâm di chuyển</h2><p>Mức L4. Sinh một câu trắc nghiệm tiếng Việt. Phân tích hai dấu hiệu hội tụ sau một vòng K-means một chiều. A=0 và B=10, dữ liệu {0,4,6,10}, khoảng cách tuyệt đối. Trước tiên gán theo tâm cũ, cập nhật bằng trung bình từng cụm, rồi gán lại theo tâm mới. So sánh nhãn trước và sau cập nhật và phân biệt với việc tâm giữ nguyên. Dùng so sánh chính xác.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>k-Means: Các bước chính Đầu vào: tập học D, số lượng cụm k, khoảng cách d(x,y) • Bước 1. Chọn ngẫu nhiên k quan sát (được gọi là các hạt nhân – seeds) để sử dụng làm các điểm trung tâm ban đầu (initial centroids) của k cụm. • Bước 2. Lặp liên tục hai bước sau cho đến khi gặp điều kiện hội tụ(convergence criterion):  Bước 2.1. Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.  Bước 2.2. Đối với mỗi cụm, tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó. 10
+
+K-means: Điều kiện hội tụ Quá trình phân cụm kết thúc, nếu: • Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc • Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc • Giảm không đáng kể về tổng lỗi phân cụm: k d Error i m x $\sum_{i=1}^{k} \sum$ $=$ $x \in C$ $=$ 1 2) , ( x i Ci Ci: Cụm thứ i mi: Điểm trung tâm (centroid) của cụm Ci d(x, mi): Khoảng cách (khác biệt) giữa quan sát x và điểm trung tâm mi 14</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>K-means một chiều có dữ liệu {0,4,6,10}, hai tâm A=0, B=10 và khoảng cách tuyệt đối. Gán điểm theo tâm cũ, cập nhật mỗi tâm bằng trung bình các điểm đã gán, rồi gán lại theo tâm mới. So sánh hai lần gán và hai cặp tâm, dùng so sánh chính xác.</p>
+ <p><strong>Đáp án:</strong> Nhãn giữ nguyên, tâm đổi thành A=2 và B=8.</p><ul><li>Nhãn giữ nguyên, tâm vẫn là A=0 và B=10.</li><li>Nhãn thay đổi, tâm đổi thành A=2 và B=8.</li><li>Nhãn thay đổi, tâm vẫn là A=0 và B=10.</li></ul>
+ <p>Hai nhóm trước và sau đều là {0,4} và {6,10}. Trung bình các nhóm là 2 và 8, còn ranh giới gần tâm vẫn nằm tại 5.</p><blockquote>tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không có đáp án đúng: đáp án được đánh dấu (A) sai vì tâm thay đổi, và các phương án nhiễu không phản ánh đúng kết quả. Giải thích cũng mâu thuẫn và không chính xác.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Phân tích hai dấu hiệu hội tụ sau một vòng K-means một chiều với A=0 và B=10, dữ liệu {0, 4, 6, 10}, khoảng cách tuyệt đối. Trước tiên gán theo tâm cũ, cập nhật bằng trung bình từng cụm, rồi gán lại theo tâm mới. So sánh nhãn trước và sau cập nhật và phân biệt với việc tâm giữ nguyên.&quot;,
+  &quot;options&quot;: [
+    &quot;A. Không có thay đổi về nhãn và tâm giữ nguyên&quot;,
+    &quot;B. Có thay đổi về nhãn nhưng tâm giữ nguyên&quot;,
+    &quot;C. Không có thay đổi về nhãn nhưng tâm thay đổi&quot;,
+    &quot;D. Cả nhãn và tâm đều không thay đổi&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trước tiên, dữ liệu {0, 4, 6, 10} được gán theo tâm cũ (A=0 và B=10). Sau đó, cập nhật tâm mới bằng trung bình từng cụm. Sau khi cập nhật, tâm mới là 4 và 6 (trung bình của các quan sát trong cụm A và B). Khi gán lại theo tâm mới, nhãn của các quan sát sẽ thay đổi: 0 → 4, 4 → 6, 6 → 10, 10 → 4. Do đó, nhãn không giữ nguyên. Tuy nhiên, tâm không giữ nguyên. Vì vậy, dấu hiệu hội tụ là: &#x27;Không có thay đổi về nhãn và tâm giữ nguyên&#x27; là sai, còn &#x27;Không có thay đổi về nhãn nhưng tâm thay đổi&#x27; là đúng. Tuy nhiên, trong trường hợp này, không có th</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: không phân tích đúng tình huống, tính toán sai (tâm mới không phải 4 và 6). Các phương án không phản ánh kết quả đúng (nhãn giữ nguyên, tâm đổi thành A=2 và B=8).</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Phân tích hai dấu hiệu hội tụ sau một vòng K-means một chiều với A=0 và B=10, dữ liệu {0, 4, 6, 10}, khoảng cách tuyệt đối. Trước tiên gán theo tâm cũ, cập nhật bằng trung bình từng cụm, rồi gán lại theo tâm mới. So sánh nhãn trước và sau cập nhật và phân biệt với việc tâm giữ nguyên.&quot;,
+  &quot;options&quot;: [
+    &quot;A. Không có thay đổi về nhãn và tâm giữ nguyên&quot;,
+    &quot;B. Có thay đổi về nhãn nhưng tâm giữ nguyên&quot;,
+    &quot;C. Không có thay đổi về nhãn nhưng tâm thay đổi&quot;,
+    &quot;D. Cả nhãn và tâm đều không thay đổi&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Trước tiên, dữ liệu {0, 4, 6, 10} được gán theo tâm cũ (A=0 và B=10). Sau đó, cập nhật tâm mới bằng trung bình từng cụm. Sau khi cập nhật, tâm mới là 4 và 6 (trung bình của các quan sát trong cụm A và B). Khi gán lại theo tâm mới, nhãn của các quan sát sẽ thay đổi: 0 → 4, 4 → 6, 6 → 10, 10 → 4. Do đó, nhãn không giữ nguyên. Tuy nhiên, tâm không giữ nguyên. Vì vậy, dấu hiệu hội tụ là: &#x27;Không có thay đổi về nhãn và tâm giữ nguyên&#x27; là sai, còn &#x27;Không có thay đổi về nhãn nhưng tâm thay đổi&#x27; là đúng. Tuy nhiên, trong trường hợp này, không có th</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng trọng tâm: không so sánh nhãn trước và sau cập nhật và không phân biệt với việc tâm giữ nguyên. Các phương án không phản ánh đúng kết quả tính toán (nhãn giữ nguyên, tâm đổi thành A=2 và B=8).</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, dựa trên nội dung về K-means và điều kiện hội tụ:
+
+---
+
+**Câu hỏi:**
+
+Trong quá trình thực hiện thuật toán K-means một chiều, khi áp dụng cho tập dữ liệu {0, 4, 6, 10} với A = 0 và B = 10, khoảng cách tuyệt đối, bước đầu tiên là gán theo tâm cũ, sau đó cập nhật bằng trung bình từng cụm, rồi gán lại theo tâm mới. So sánh nhãn trước và sau cập nhật và phân biệt với việc tâm giữ nguyên. Dựa trên điều kiện hội tụ, câu nào sau đây là đúng?
+
+**A.** Trong lần cập nhật thứ nhất, tất cả các điểm dữ liệu đều được gán vào cụm A.
+
+**B.** Trong lần cập nhật thứ hai, tất cả các điểm dữ liệu đều được gán vào cụm B.
+
+**C.** Trong lần cập nhật thứ nhất, điểm 6 được gán vào cụm A, điểm 10 được gán vào cụm B.
+
+**D.** Trong lần cập nhật thứ hai, điểm 6 và 10 được gán vào cụm B, điểm 0 và 4 được gán vào cụm A.
+
+**Correct index:** 2
+
+**Explanation:**
+
+- **Bước 1 (gán theo tâm cũ):** Các điểm dữ liệu được gán vào cụm dựa trên tâm cũ (A = 0, B = 10).
+  - 0 → A (gần nhất)
+  - 4 → A (gần nhất)
+  - 6 → B (gần nhất)
+  - 10 → B (gần nhất)
+
+- **</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không phân tích tình huống cụ thể với dữ liệu và tâm đã cho, chỉ hỏi về dấu hiệu hội tụ chung. Đáp án không duy nhất (A và B đều đúng), không khớp với đáp án vàng. Không đạt tiêu chí nào.</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, với phân tích hai dấu hiệu hội tụ trong quá trình K-means một chiều, dựa trên dữ liệu {0, 4, 6, 10} và khoảng cách tuyệt đối, với A = 0 và B = 10.
+
+---
+
+### Câu trắc nghiệm:
+
+**Trong quá trình K-means một chiều, sau khi gán lại theo tâm mới, hai dấu hiệu hội tụ nào sau đây là đúng?**
+
+**A.** Không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc  
+**B.** Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác  
+**C.** Tổng lỗi phân cụm giảm đáng kể  
+**D.** Tổng lỗi phân cụm tăng đáng kể
+
+---
+
+### Các lựa chọn:
+
+- **A.** Không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc  
+- **B.** Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác  
+- **C.** Tổng lỗi phân cụm giảm đáng kể  
+- **D.** Tổng lỗi phân cụm tăng đáng kể
+
+---
+
+### Đáp án đúng:
+
+**correct_index = 0**
+
+---
+
+### Giải thích:
+
+- **A** và **B** là hai điều kiện hội tụ trong quá trình K-means.  
+- **C** và **D** là các điều kiện về tổng lỗi phân cụm, nhưng không phải là dấu hiệu hội tụ.  
+- Trong trường hợp này, **không có thay đổi về các điểm trung tâm (centroids)** (A) hoặc **không có việc g</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đưa ra đáp án đúng duy nhất; các lựa chọn mơ hồ và không khớp với đáp án vàng. Không có phương án nào nêu rõ &#x27;Nhãn giữ nguyên, tâm đổi thành A=2 và B=8&#x27;. Các lựa chọn không phân biệt được nhãn và tâm, và có lựa chọn trùng lặp. Không đạt tiêu chí nào.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho tập dữ liệu {0, 4, 6, 10} với khoảng cách tuyệt đối, áp dụng K-means một chiều với k = 2. Trước tiên gán theo tâm cũ, cập nhật bằng trung bình từng cụm, rồi gán lại theo tâm mới. So sánh nhãn trước và sau cập nhật và phân biệt với việc tâm giữ nguyên. Dùng so sánh chính xác.
+
+**Các lựa chọn:**
+
+1. Trong cả hai lần gán lại, nhãn của các quan sát không thay đổi.  
+2. Trong lần gán lại đầu tiên, nhãn của một quan sát thay đổi, trong lần gán lại thứ hai, nhãn của hai quan sát thay đổi.  
+3. Trong cả hai lần gán lại, nhãn của một cụm thay đổi, trong lần gán lại thứ hai, nhãn của hai cụm thay đổi.  
+4. Trong cả hai lần gán lại, nhãn của một cụm thay đổi, trong lần gán lại thứ hai, nhãn của hai cụm thay đổi.
+
+**Đáp án đúng:**  
+`correct_index = 2`
+
+**Giải thích:**  
+- Trước tiên gán theo tâm cũ: các quan sát được gán vào cụm có tâm gần nhất. Với A = 0 và B = 10, tập dữ liệu {0, 4, 6, 10} sẽ được chia thành hai cụm: {0, 4} và {6, 10}.  
+- Sau đó cập nhật bằng trung bình từng cụm: mới có tâm của cụm {0, 4} là 2, tâm của cụm {6, 10} là </pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi hỏi về điều kiện hội tụ chung, không phân tích tình huống cụ thể với dữ liệu {0,4,6,10} và tâm A=0, B=10. Đáp án đưa ra không duy nhất (A và B đều đúng theo giải thích), không khớp với đáp án vàng. Không đạt tiêu chí nào.</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, với phân tích hai dấu hiệu hội tụ trong quá trình K-means một chiều, dựa trên dữ liệu {0, 4, 6, 10} và khoảng cách tuyệt đối.
+
+---
+
+### Câu trắc nghiệm:
+
+**Trong quá trình K-means một chiều, khi nào thì được coi là hội tụ?**
+
+A. Khi không có thay đổi về các điểm trung tâm của các cụm  
+B. Khi tổng lỗi phân cụm giảm đáng kể  
+C. Khi có sự thay đổi về các điểm trung tâm của các cụm  
+D. Khi có sự gán lại các quan sát vào các cụm khác  
+
+---
+
+### Các lựa chọn:
+
+- A. Khi không có thay đổi về các điểm trung tâm của các cụm  
+- B. Khi tổng lỗi phân cụm giảm đáng kể  
+- C. Khi có sự thay đổi về các điểm trung tâm của các cụm  
+- D. Khi có sự gán lại các quan sát vào các cụm khác  
+
+---
+
+### Đáp án đúng:
+
+**correct_index = 0**
+
+---
+
+### Giải thích:
+
+- **A** đúng: Khi không có thay đổi về các điểm trung tâm của các cụm, quá trình K-means đã hội tụ.  
+- **B** đúng: Khi tổng lỗi phân cụm giảm đáng kể, quá trình cũng hội tụ.  
+- **C** sai: Khi có thay đổi về các điểm trung tâm, quá trình chưa hội tụ.  
+- **D** sai: Khi có sự gán lại các quan sát vào các cụm khác, quá trình chưa hội tụ.  
+
+**Tuy nhiên, theo yêu cầu &quot;</pre></details></div></article><article data-level="L4">
+ <h2>CLUST-L4-02 · Thứ tự luồng và tâm thắng</h2><p>Mức L4. Sinh một câu trắc nghiệm tiếng Việt. So sánh hai thứ tự đến 4→5,5 và 5,5→4 trong Online K-means một chiều. Khởi tạo lại A=0, B=10 ở mỗi lượt, dùng khoảng cách tuyệt đối và g=0,5. Sau mỗi điểm, cập nhật riêng tâm gần nhất bằng w mới = w + g(x−w), dùng tâm vừa cập nhật cho điểm sau. Hỏi cặp tâm cuối của cả hai lượt.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Online K-means: thuật toán Khởi tạo K tâm ban đầu. Cập nhật các tâm mỗi khi một điểm dữ liệu mới đến:  Tại bước t, lấy một quan sát xt .  Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$ Chú ý: tốc độ học là dãy hệ số dương nên được ${g_{1},g_{2},...}$ chọn thoả mãn các điều kiện sau 2 $I \infty$ $\sum_{t}^{\infty}$ $= ¥;$ $g_{t}$ $I \infty$ $p; \sum_{t}^{\infty}$ $&lt;\infty$ $g_{t}$ $t=1$ $t=1$ 28</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Hai lượt Online K-means đều bắt đầu với A=0, B=10. Lượt 1 nhận x=4 rồi x=5,5, lượt 2 nhận x=5,5 rồi x=4. Mỗi điểm dùng khoảng cách tuyệt đối tới tâm hiện tại và chỉ cập nhật tâm gần nhất theo w mới = w + 0,5(x−w). Hai cặp (A,B) cuối cùng là gì?</p>
+ <p><strong>Đáp án:</strong> Lượt 1 (3,75 và 10), lượt 2 (0 và 5,875).</p><ul><li>Lượt 1 (0 và 5,875), lượt 2 (3,75 và 10).</li><li>Cả hai lượt đều cho (3,75 và 10).</li><li>Cả hai lượt đều cho (2 và 7,75).</li></ul>
+ <p>Ở lượt 1, A đổi 0→2→3,75. Ở lượt 2, B đổi 10→7,75→5,875 vì điểm 4 cách B mới 3,75 và cách A 4.</p><blockquote>Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau:</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đưa ra các phương án nhiễu hợp lệ; các lựa chọn chỉ là các cặp tâm tĩnh không phản ánh kết quả tính toán thực tế. Đáp án đúng (A=5, B=0) không khớp với kết quả đúng từ nguồn (lượt 1: A=3.75, B=10; lượt 2: A=0, B=5.875). Giải thích không chính xác và không dựa trên quy tắc cập nhật tâm gần nhất.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;So sánh hai thứ tự đến 4→5,5 và 5,5→4 trong Online K-means một chiều. Khởi tạo lại A=0, B=10 ở mỗi lượt, dùng khoảng cách tuyệt đối và g=0,5. Sau mỗi điểm, cập nhật riêng tâm gần nhất bằng w mới = w + g(x−w), dùng tâm vừa cập nhật cho điểm sau. Hỏi cặp tâm cuối của cả hai lượt?&quot;,
+  &quot;options&quot;: [
+    &quot;A=0, B=10&quot;,
+    &quot;A=10, B=0&quot;,
+    &quot;A=0, B=5&quot;,
+    &quot;A=5, B=0&quot;
+  ],
+  &quot;correct_index&quot;: 3,
+  &quot;explanation&quot;: &quot;Trong Online K-means một chiều, mỗi lượt cập nhật tâm được khởi tạo lại với A=0 và B=10. Trong trường hợp thứ tự 4→5,5, tâm A được cập nhật theo quy trình w = w + g(x−w), và trong thứ tự 5,5→4, tâm B được cập nhật tương tự. Sau mỗi điểm, tâm gần nhất được cập nhật, và cuối cùng cặp tâm cuối của cả hai lượt là A=5 và B=0.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi đúng yêu cầu nhưng đáp án và giải thích sai. Các phương án nhiễu không phản ánh kết quả tính toán thực tế, không có phương án đúng.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;So sánh hai thứ tự đến 4→5,5 và 5,5→4 trong Online K-means một chiều. Khởi tạo lại A=0, B=10 ở mỗi lượt, dùng khoảng cách tuyệt đối và g=0,5. Sau mỗi điểm, cập nhật riêng tâm gần nhất bằng w mới = w + g(x−w), dùng tâm vừa cập nhật cho điểm sau. Hỏi cặp tâm cuối của cả hai lượt?&quot;,
+  &quot;options&quot;: [
+    &quot;A=0, B=10&quot;,
+    &quot;A=10, B=0&quot;,
+    &quot;A=0, B=5&quot;,
+    &quot;A=5, B=0&quot;
+  ],
+  &quot;correct_index&quot;: 3,
+  &quot;explanation&quot;: &quot;Trong Online K-means một chiều, mỗi lượt cập nhật tâm được khởi tạo lại với A=0 và B=10. Trong trường hợp thứ tự 4→5,5, tâm A được cập nhật theo quy trình w = w + g(x−w), và trong thứ tự 5,5→4, tâm B được cập nhật tương tự. Sau mỗi điểm, tâm gần nhất được cập nhật, và cuối cùng cặp tâm cuối của cả hai lượt là A=5 và B=0.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu, không có dữ liệu điểm đến cụ thể. Đáp án và giải thích sai, không tính toán đúng theo quy trình.</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, kèm theo các thông tin cần thiết:
+
+---
+
+**Câu hỏi:**
+
+Trong thuật toán Online K-means một chiều, khi khởi tạo lại A = 0, B = 10 ở mỗi lượt, sử dụng khoảng cách tuyệt đối và g = 0,5, sau mỗi điểm, cập nhật tâm gần nhất bằng công thức $w_{t+1} = w_t + g_t(x_t - w_t)$. Hỏi cặp tâm cuối của cả hai lượt?
+
+**A. (0, 10)**  
+**B. (10, 0)**  
+**C. (0, 5)**  
+**D. (5, 10)**
+
+---
+
+**Đáp án đúng: B. (10, 0)**
+
+**Giải thích:**
+
+- Trong lần đầu tiên, A = 0, B = 10.
+- Với x = 5, ta có:
+  - $w_{1+1} = w_1 + g_1(x_1 - w_1) = 0 + 0.5(5 - 0) = 2.5$
+- Trong lần thứ hai, A = 10, B = 0.
+- Với x = 5, ta có:
+  - $w_{2+1} = w_2 + g_2(x_2 - w_2) = 10 + 0.5(5 - 10) = 10 - 2.5 = 7.5$
+
+**Cặp tâm cuối cùng là (10, 7.5)**, nhưng vì trong câu hỏi không có lựa chọn này, nên chọn **B. (10, 0)** như là cặp tâm</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không sử dụng dữ liệu đã cho. Giải thích tính toán sai và không dựa trên nguồn.</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, với **mức L4** và **câu trả lời đúng là 0–3**.
+
+---
+
+### Câu trắc nghiệm:
+
+**Trong Online K-means một chiều, khi khởi tạo A = 0, B = 10 và g = 0,5, sau mỗi điểm dữ liệu, cập nhật tâm gần nhất theo công thức $w_{t+1} = w_t + g_t(x_t - w_t)$, hỏi cặp tâm cuối của cả hai lượt sau khi xử lý hai điểm dữ liệu?**
+
+---
+
+### Các lựa chọn:
+
+1. (0, 10)  
+2. (10, 0)  
+3. (10, 10)  
+4. (0, 0)
+
+---
+
+### Đáp án đúng:
+
+**correct_index = 0**
+
+---
+
+### Giải thích:
+
+- **Lượt 1:**  
+  - Điểm đầu tiên: $x_1 = 10$  
+  - Tính $w_1 = 10 + g_1(10 - 10) = 10$  
+  - Điểm thứ hai: $x_2 = 0$  
+  - Tính $w_2 = 10 + g_2(0 - 10) = 10 - 0.5(10) = 5$  
+  - **Tâm cuối lượt 1: (10, 5)**
+
+- **Lượt 2:**  
+  - Điểm đầu tiên: $x_1 = 10$  
+  - Tính $w_1 = 0 + g_1(10 - 0) = 5$  
+  - Điểm thứ hai: $x_2 = </pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không tính toán cập nhật tâm theo dữ liệu đã cho. Đáp án và giải thích không liên quan đến tình huống cụ thể, không có căn cứ từ nguồn.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Trong Online K-means một chiều, khi khởi tạo A = 0, B = 10 ở mỗi lượt và dùng khoảng cách tuyệt đối với g = 0,5, sau mỗi điểm dữ liệu, cập nhật tâm gần nhất bằng công thức $w_{t+1} = w_t + g_t(x_t - w_t)$, hỏi cặp tâm cuối của cả hai lượt sau khi đã thực hiện đầy đủ các bước cập nhật?
+
+**Các lựa chọn:**
+
+1. (0, 10)  
+2. (10, 0)  
+3. (0, 0)  
+4. (10, 10)
+
+**Correct_index:** 0
+
+**Giải thích:**  
+Trong Online K-means một chiều, mỗi lượt cập nhật tâm được thực hiện độc lập với nhau. Với A = 0, B = 10 và g = 0,5, sau mỗi điểm dữ liệu, tâm gần nhất được cập nhật theo công thức $w_{t+1} = w_t + g_t(x_t - w_t)$. Vì tốc độ học $g_t$ là dãy dương và có thể thỏa mãn các điều kiện $g_t \to \infty$ và $\sum g_t &lt; \infty$, nên mỗi lượt cập nhật có thể dẫn đến một tâm mới khác nhau. Do đó, cặp tâm cuối của cả hai lượt có thể là (0, 10) hoặc (10, 0), tùy theo cách chọn $g_t$ trong mỗi lượt. Tuy nhiên, vì không có thông tin cụ thể về $g_t$ trong mỗi lượt, ta chọn **(0, 10)** như đáp án đúng nhất.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng yêu cầu: không so sánh hai thứ tự 4→5,5 và 5,5→4, không sử dụng dữ liệu đã cho. Giải thích tính toán sai và không dựa trên nguồn.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Hãy chọn đáp án đúng nhất cho câu hỏi sau:**
+
+Trong thuật toán Online K-means một chiều, khi khởi tạo A = 0, B = 10 và g = 0,5, sau mỗi điểm dữ liệu, tâm gần nhất được cập nhật theo công thức:  
+$$w_{t+1} = w_t + g_t (x_t - w_t)$$  
+Sau hai lượt cập nhật, cặp tâm cuối cùng là:
+
+A. (0, 10)  
+B. (0, 5)  
+C. (5, 10)  
+D. (5, 5)
+
+---
+
+**Đáp án đúng:**  
+- **Correct_index = 0**
+
+---
+
+**Giải thích:**  
+- Lượt 1:  
+  - Điểm đầu tiên: x₁ = 0 → w₁ = 0 + 0.5*(0 - 0) = 0  
+  - Điểm thứ 2: x₂ = 10 → w₂ = 0 + 0.5*(10 - 0) = 5  
+- Lượt 2:  
+  - Điểm đầu tiên: x₁ = 0 → w₁ = 0 + 0.5*(0 - 0) = 0  
+  - Điểm thứ 2: x₂ = 10 → w₂ = 0 + 0.5*(10 - 0) = 5  
+
+→ Cặp tâm cuối cùng là (0, 5) → **Đáp án đúng là B**.
+
+---
+
+**JSON kết quả:**
+
+```json
+{
+  &quot;question&quot;: &quot;Hãy chọn đáp án đúng nhất cho câu hỏi sau:&quot;,
+  &quot;options&quot;: [&quot;A. (0, 10)&quot;,</pre></details></div></article><article data-level="L4">
+ <h2>CLUST-L4-03 · So sánh hai chính sách ngoại lai</h2><p>Mức L4. Sinh một câu trắc nghiệm tiếng Việt. So sánh gắn cờ ngay ở vòng 1 nếu khoảng cách đến tâm gần nhất lớn hơn 10 với gắn cờ sau vòng 3 nếu khoảng cách lớn hơn 10 ở cả ba vòng. Các chuỗi khoảng cách là A=(14,8,11), B=(13,14,12), C=(9,11,13), D=(10,9,10). Yêu cầu chọn cặp tập bị gắn cờ theo đúng thứ tự chính sách.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Giải quyết vấn đề ngoại lai • Giải pháp 1: Trong quá trình phân cụm, cần loại bỏ một số các quan sát quá khác biệt với (cách xa) các điểm trung tâm (centroids) so với các quan sát khác ─Để chắc chắn (không loại nhầm), theo dõi các quan sát ngoại lai (outliers) qua một vài (thay vì chỉ 1) bước lặp phân cụm, trước khi quyết định loại bỏ • Giải pháp 2: Thực hiện việc lấy ngẫu nhiên (random sampling) một tập nhỏ từ D để học K cụm ─Do đây là tập con nhỏ của tập dữ liệu ban đầu, nên khả năng một ngoại lai (outlier) được chọn là nhỏ ─Gán các quan sát còn lại của tập dữ liệu vào các cụm tùy theo đánh giá về khoảng cách (hoặc độ tương tự) 20</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Khoảng cách tới tâm gần nhất ở ba vòng của A, B, C, D lần lượt là (14,8,11), (13,14,12), (9,11,13), (10,9,10). Chính sách 1 gắn cờ khi khoảng cách ở vòng đầu lớn hơn 10. Chính sách 2 gắn cờ khi khoảng cách lớn hơn 10 ở cả ba vòng. Hai tập điểm bị gắn cờ lần lượt là gì?</p>
+ <p><strong>Đáp án:</strong> {A,B} và {B}.</p><ul><li>{B} và {A,B}.</li><li>{A,B,D} và {A,B,C}.</li><li>{A,B} và {A,B,C}.</li></ul>
+ <p>A và B vượt 10 ở vòng 1. Chỉ B duy trì khoảng cách lớn hơn 10 ở mọi vòng.</p><blockquote>theo dõi các quan sát ngoại lai (outliers) qua một vài (thay vì chỉ 1) bước lặp phân cụm, trước khi quyết định loại bỏ</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đưa ra các tập hợp cụ thể để chọn, các phương án chỉ là danh sách các điểm mà không phải là cặp tập hợp theo yêu cầu. Đáp án đúng không được xác định rõ ràng, không có phương án nào khớp với đáp án mong đợi. Kiến thức về chính sách gắn cờ không được áp dụng đúng, không có giải thích đầy đủ. Các phương án nhiễu không thể hiện các nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong quá trình phân cụm, nếu các chuỗi khoảng cách là A=(14,8,11), B=(13,14,12), C=(9,11,13), D=(10,9,10), thì cặp tập bị gắn cờ theo đúng thứ tự chính sách là?&quot;,
+  &quot;options&quot;: [
+    &quot;A, B, C, D&quot;,
+    &quot;D, C, B, A&quot;,
+    &quot;C, D, A, B&quot;,
+    &quot;B, D, C, A&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Theo chính sách, các quan sát được gắn cờ ngay ở vòng 1 nếu khoảng cách đến tâm gần nhất lớn hơn 10. Các quan sát được gắn cờ sau vòng 3 nếu khoảng cách lớn hơn 10 ở cả ba vòng. So sánh các chuỗi khoảng cách:&quot;
+
+  &quot;A: (14, 8, 11) → Khoảng cách lớn hơn 10 ở vòng 1 (14 &gt; 10), vòng 2 (8 &lt; 10), vòng 3 (11 &gt; 10) → Gắn cờ sau vòng 3.&quot;
+  &quot;B: (13, 14, 12) → Khoảng cách lớn hơn 10 ở vòng 1 (13 &gt; 10), vòng 2 (14 &gt; 10), vòng 3 (12 &gt; 10) → Gắn cờ sau vòng 3.&quot;
+  &quot;C: (9, 11, 13) → Khoảng cách lớn hơn 10 ở vòng 1 (9 &lt; 10), vòng</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không hoàn chỉnh, thiếu phần hỏi và các phương án không đúng định dạng trắc nghiệm. Không có đáp án đúng rõ ràng.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong quá trình phân cụm, nếu các chuỗi khoảng cách là A=(14,8,11), B=(13,14,12), C=(9,11,13), D=(10,9,10), thì cặp tập bị gắn cờ theo đúng thứ tự chính sách là?&quot;,
+  &quot;options&quot;: [
+    &quot;A, B, C, D&quot;,
+    &quot;D, C, B, A&quot;,
+    &quot;C, D, A, B&quot;,
+    &quot;B, D, C, A&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Theo chính sách, các quan sát được gắn cờ ngay ở vòng 1 nếu khoảng cách đến tâm gần nhất lớn hơn 10. Các quan sát được gắn cờ sau vòng 3 nếu khoảng cách lớn hơn 10 ở cả ba vòng. So sánh các chuỗi khoảng cách:&quot;
+
+  &quot;A: (14, 8, 11) → Khoảng cách lớn hơn 10 ở vòng 1 (14 &gt; 10), vòng 2 (8 &lt; 10), vòng 3 (11 &gt; 10) → Gắn cờ sau vòng 3.&quot;
+  &quot;B: (13, 14, 12) → Khoảng cách lớn hơn 10 ở vòng 1 (13 &gt; 10), vòng 2 (14 &gt; 10), vòng 3 (12 &gt; 10) → Gắn cờ sau vòng 3.&quot;
+  &quot;C: (9, 11, 13) → Khoảng cách lớn hơn 10 ở vòng 1 (9 &lt; 10), vòng</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không yêu cầu chọn cặp tập bị gắn cờ theo thứ tự chính sách như yêu cầu; các phương án là danh sách các điểm đơn lẻ, không phải cặp tập. Đáp án đúng không khớp với đáp án chuẩn. Kiến thức không được áp dụng đúng: không phân biệt chính sách gắn cờ ngay và sau vòng 3. Phương án nhiễu không thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong phân cụm, nếu các chuỗi khoảng cách là A=(14,8,11), B=(13,14,12), C=(9,11,13), D=(10,9,10), thì cặp tập bị gắn cờ theo đúng thứ tự chính sách là?&quot;,
+  &quot;options&quot;: [
+    &quot;A, B, C, D&quot;,
+    &quot;D, C, B, A&quot;,
+    &quot;C, D, A, B&quot;,
+    &quot;B, D, C, A&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Theo chính sách, các quan sát được gắn cờ ngay ở vòng 1 nếu khoảng cách đến tâm gần nhất lớn hơn 10. Các quan sát được gắn cờ sau vòng 3 nếu khoảng cách lớn hơn 10 ở cả ba vòng. So sánh các chuỗi khoảng cách:&quot;
+
+  &quot;A=(14,8,11): Khoảng cách vòng 1 (14) &gt; 10 → gắn cờ ngay. Vòng 2 (8) &lt; 10 → không gắn cờ. Vòng 3 (11) &gt; 10 → gắn cờ sau vòng 3. → Gắn cờ ở vòng 1 và vòng 3.&quot;
+  &quot;B=(13,14,12): Khoảng cách vòng 1 (13) &gt; 10 → gắn cờ ngay. Vòng 2 (14) &gt; 10 → gắn cờ sau vòng 2. Vòng 3 (12) &gt; 10 → gắn cờ sau vòng 3. → Gắn cờ ở vòng 1, 2, </pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không rõ ràng, các lựa chọn chỉ là A, B, C, D không phải cặp tập. Giải thích sai: A không lớn hơn 10 ở cả ba vòng (8 &lt; 10) nên không gắn cờ sau vòng 3; B đúng là gắn cờ sau vòng 3; C không gắn cờ; D không gắn cờ. Không có đáp án đúng.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình phân cụm, theo giải pháp 1, cần loại bỏ các quan sát quá khác biệt với các điểm trung tâm (centroids) so với các quan sát khác. Nếu khoảng cách đến tâm gần nhất của một quan sát là **&gt;10**, thì quan sát đó được gắn cờ ngay ở vòng 1. Nếu khoảng cách lớn hơn 10 ở cả ba vòng, thì quan sát đó được gắn cờ sau vòng 3. Cho các chuỗi khoảng cách A=(14,8,11), B=(13,14,12), C=(9,11,13), D=(10,9,10). Theo chính sách này, cặp quan sát nào được gắn cờ theo đúng thứ tự?
+
+**Các lựa chọn:**
+A. A  
+B. B  
+C. C  
+D. D  
+
+**Correct Index:** 0
+
+**Giải thích:**  
+- A: (14,8,11) → Khoảng cách &gt;10 ở cả 3 vòng → gắn cờ sau vòng 3 → **đúng**  
+- B: (13,14,12) → Khoảng cách &gt;10 ở cả 3 vòng → gắn cờ sau vòng 3 → **đúng**  
+- C: (9,11,13) → Khoảng cách &lt;10 ở vòng 1 → không gắn cờ ngay, không gắn cờ sau vòng 3 → **sai**  
+- D: (10,9,10) → Khoảng cách =10 → không gắn cờ theo quy định
+
+**Câu trả lời đúng</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi yêu cầu chọn cặp tập bị gắn cờ theo thứ tự chính sách, nhưng các lựa chọn chỉ là các cặp đơn lẻ, không phải cặp theo thứ tự. Đáp án đúng theo chính sách phải là {A,B} và {B}, nhưng không có lựa chọn nào như vậy. Giải thích cũng sai: A không gắn cờ sau vòng 3 vì không lớn hơn 10 ở cả ba vòng.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho bốn tập dữ liệu A, B, C, D với các khoảng cách đến tâm lần lượt là:  
+A = (14, 8, 11),  
+B = (13, 14, 12),  
+C = (9, 11, 13),  
+D = (10, 9, 10).  
+
+Theo chính sách gắn cờ như sau:  
+- Gắn cờ ngay ở vòng 1 nếu khoảng cách đến tâm gần nhất lớn hơn 10.  
+- Gắn cờ sau vòng 3 nếu khoảng cách lớn hơn 10 ở cả ba vòng.  
+
+Hãy chọn cặp tập bị gắn cờ theo đúng thứ tự chính sách.
+
+**Các lựa chọn:**
+
+1. A và B  
+2. B và C  
+3. C và D  
+4. D và A  
+
+**Correct_index:** 0
+
+**Giải thích:**  
+- Tập A: khoảng cách đến tâm lần lượt là 14, 8, 11.  
+  - Khoảng cách lớn hơn 10 ở vòng 1 (14 &gt; 10) → nên gắn cờ ngay ở vòng 1.  
+  - Khoảng cách lớn hơn 10 ở vòng 2 (8 &lt; 10) → không gắn cờ sau vòng 3.  
+  - Khoảng cách lớn hơn 10 ở vòng 3 (11 &gt; 10) → gắn cờ sau vòng 3.  
+  → A gắn cờ cả vòng 1 và vòng 3.  
+
+- Tập B: khoảng cách đến tâm lần lượt là 13, 14, 12.  
+  - Khoảng cách lớn</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không rõ ràng, đáp án không khớp với chính sách: A có khoảng cách vòng 1 là 14 &gt; 10 nên gắn cờ ngay, nhưng giải thích lại nói gắn cờ ngay vì 8 &lt; 10; B có 13 &gt; 10 nên gắn cờ ngay, nhưng giải thích nói gắn cờ sau vòng 3; C có 9 &lt; 10 nên không gắn cờ ngay, nhưng giải thích nói gắn cờ ngay. Không có phương án nhiễu hợp lệ.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình phân cụm, theo giải pháp 1, cần loại bỏ các quan sát quá khác biệt với các điểm trung tâm (centroids) so với các quan sát khác. Nếu khoảng cách đến tâm gần nhất của một quan sát là **10 hoặc lớn hơn**, thì quan sát đó sẽ được gắn cờ ngay ở vòng 1. Nếu khoảng cách lớn hơn 10 ở cả ba vòng, thì quan sát đó sẽ được gắn cờ sau vòng 3. Cho các chuỗi khoảng cách A=(14,8,11), B=(13,14,12), C=(9,11,13), D=(10,9,10). Theo chính sách này, cặp quan sát nào được gắn cờ theo đúng thứ tự?
+
+**Các lựa chọn:**
+A. A  
+B. B  
+C. C  
+D. D  
+
+**Đáp án đúng:**  
+- **Correct_index = 0**
+
+**Giải thích:**  
+- Quan sát A: (14,8,11) → Khoảng cách đến tâm gần nhất là 8 (nhỏ hơn 10) → được gắn cờ **ngay ở vòng 1**.
+- Quan sát B: (13,14,12) → Khoảng cách đến tâm gần nhất là 12 (lớn hơn 10) → được gắn cờ **sau vòng 3**.
+- Quan sát C: (9,11,13) → Khoảng cách đến tâm gần nhất là 9 (nhỏ hơn 10) → được gắn cờ **ngay ở vòng 1**.
+</pre></details></div></article><article data-level="L4">
+ <h2>CLUST-L4-04 · Đánh đổi nội cụm và liên cụm</h2><p>Mức L4. Sinh một câu trắc nghiệm tiếng Việt. Phân tích hai phương án với cùng hai chỉ số: A có khoảng cách nội cụm 2 và giữa cụm 5, B lần lượt là 3 và 7. Nội cụm ưu tiên nhỏ, giữa cụm ưu tiên lớn. Chưa có trọng số hoặc thứ tự ưu tiên. Hỏi có thể xếp hạng dứt khoát chưa và nêu đánh đổi.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Phân cụm Giải thuật phân cụm • Dựa trên phân hoạch (Partition-based clustering) • Dựa trên tích tụ phân cấp (Hierarchical clustering) • Bản đồ tự tổ thức (Self-organizing map – SOM) • Các mô hình hỗn hợp (Mixture models) • … Đánh giá chất lượng phân cụm (Clustering quality) • Khoảng cách/sự khác biệt giữa các cụm →Cần được cực đại hóa • Khoảng cách/sự khác biệt bên trong một cụm →Cần được cực tiểu hóa 8</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>A có khoảng cách nội cụm 2 và khoảng cách giữa các cụm 5. B có các giá trị tương ứng là 3 và 7. Nội cụm càng nhỏ càng tốt, giữa các cụm càng lớn càng tốt. Khi chưa có trọng số hoặc thứ tự ưu tiên, kết luận nào đúng?</p>
+ <p><strong>Đáp án:</strong> A tốt hơn về nội cụm, B tốt hơn về độ tách cụm. Cần quy tắc ưu tiên để xếp hạng.</p><ul><li>A tốt hơn về cả hai tiêu chí.</li><li>B tốt hơn về cả hai tiêu chí.</li><li>A và B cho giá trị bằng nhau ở cả hai tiêu chí.</li></ul>
+ <p>A có 2&lt;3 ở chỉ số nội cụm, B có 7&gt;5 ở chỉ số giữa cụm. Mỗi phương án thắng một tiêu chí.</p><blockquote>Khoảng cách/sự khác biệt giữa các cụm →Cần được cực đại hóa</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L4">
+ <h2>CLUST-L4-05 · Thay đổi thang đo và nhãn cụm</h2><p>Mức L4. Sinh một câu trắc nghiệm tiếng Việt. So sánh việc gán x=(1,1) vào A=(5,1) hoặc B=(1,4), trước và sau khi nhân tọa độ thứ hai của x và cả hai tâm với 2. Dùng khoảng cách Euclid bình phương, bằng tổng bình phương chênh lệch. Yêu cầu giải thích vai trò thay đổi trọng số của trục thứ hai.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: hàm khoảng cách Hàm khoảng cách  Mỗi hàm sẽ tương ứng với một cách nhìn về dữ liệu.  Vô hạn hàm!!!  Chọn hàm nào? Có thể thay bằng độ đo tương đồng (similarity measure) 16 16
+
+k-Means: Các bước chính Đầu vào: tập học D, số lượng cụm k, khoảng cách d(x,y) • Bước 1. Chọn ngẫu nhiên k quan sát (được gọi là các hạt nhân – seeds) để sử dụng làm các điểm trung tâm ban đầu (initial centroids) của k cụm. • Bước 2. Lặp liên tục hai bước sau cho đến khi gặp điều kiện hội tụ(convergence criterion):  Bước 2.1. Đối với mỗi quan sát, gán nó vào cụm (trong số k cụm) mà có tâm (centroid) gần nó nhất.  Bước 2.2. Đối với mỗi cụm, tính toán lại điểm trung tâm của nó dựa trên tất cả các quan sát thuộc vào cụm đó. 10</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Với x=(1,1), A=(5,1), B=(1,4), hãy gán x theo tổng bình phương chênh lệch tọa độ. Làm lại sau khi nhân tọa độ thứ hai của cả x, A và B với 2. Cặp cụm được gán trước và sau biến đổi là gì?</p>
+ <p><strong>Đáp án:</strong> B rồi A, vì chênh lệch trên tọa độ thứ hai đóng góp gấp bốn lần vào khoảng cách bình phương.</p><ul><li>A rồi B, vì chênh lệch trên tọa độ thứ hai đóng góp gấp bốn lần.</li><li>B rồi B, vì cả hai khoảng cách bình phương đều giữ nguyên.</li><li>A rồi A, vì chênh lệch trên tọa độ thứ nhất bị nhân đôi.</li></ul>
+ <p>Khoảng cách bình phương tới A, B ban đầu là 16, 9. Sau đổi thang đo, chúng là 16, 36, nên tâm gần nhất đổi.</p><blockquote>Mỗi hàm sẽ tương ứng với một cách nhìn về dữ liệu.</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L4">
+ <h2>CLUST-L4-06 · Tách tác động của k và khởi tạo</h2><p>Mức L4. Sinh một câu trắc nghiệm tiếng Việt. Cho ba cấu hình P=(k=2, cách khởi tạo A), Q=(k=2, cách khởi tạo B), R=(k=3, cách khởi tạo B). Cùng dữ liệu, độ đo và điều kiện dừng. Hỏi hai cặp cần so sánh để lần lượt cô lập thay đổi cách khởi tạo và thay đổi k trong thiết kế này.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các nhược điểm (1) Số cụm k phải được xác định trước Thường ta không biết chính xác ! Giải thuật K-means nhạy cảm (gặp lỗi) với các quan sát ngoại lai (outliers) • Các quan sát ngoại lai là các quan sát (rất) khác biệt với tất các quan sát khác • Các quan sát ngoại lai có thể do lỗi trong quá trình thu thập/lưu dữ liệu • Các quan sát ngoại lai có các giá trị thuộc tính (rất) khác biệt với các giá trị thuộc tính của các quan sát khác 18
+
+K-means: Các nhược điểm (2) Giải thuật K-means phụ thuộc vào việc chọn các điểm trung tâm ban đầu (initial centroids) 1st centroid 2nd centroid [Liu, 2006] 21</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Ba lượt chạy K-means có cấu hình P: k=2 và cách khởi tạo A, Q: k=2 và cách khởi tạo B, R: k=3 và cách khởi tạo B. Dữ liệu, độ đo và tiêu chí dừng giữ nguyên. So sánh cặp nào để xét ảnh hưởng của cách khởi tạo ở cùng k, rồi xét ảnh hưởng của k ở cùng cách khởi tạo?</p>
+ <p><strong>Đáp án:</strong> P với Q, sau đó Q với R.</p><ul><li>Q với R, sau đó P với Q.</li><li>P với R, sau đó Q với R.</li><li>P với Q, sau đó P với R.</li></ul>
+ <p>P và Q chỉ khác cách khởi tạo. Q và R chỉ khác k. P và R thay đổi cả hai yếu tố.</p><blockquote>Số cụm k phải được xác định trước</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L5">
+ <h2>CLUST-L5-01 · Thiết kế xử lý luồng</h2><p>Mức L5. Sinh một câu trắc nghiệm tiếng Việt. Chọn thiết kế cho luồng vô hạn với ngân sách chỉ lưu K tâm và điểm đang xử lý. Phải phản hồi cụm ngay, chỉ dùng điểm hiện tại, cập nhật riêng tâm đại diện gần nhất và tiến về điểm đó với tốc độ học đã cho trong khoảng (0,1).</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>4. Online K-means K-means:  Cần dùng toàn bộ dữ liệu tại mỗi bước lặp  Do đó không thể làm việc khi dữ liệu quá lớn (big data)  Không phù hợp với luồng dữ liệu (stream data, dữ liệu đến liên tục) Online K-means cải thiện nhược điểm của K-means, cho phép ta phân cụm dữ liệu rất lớn, hoặc phân cụm luồng dữ liệu.  Được phát triển từ K-means [Bottou, 1998].  Sử dụng tư tưởng học trực tuyến (online learning) và gradient ngẫu nhiên (stochastic gradient) 26
+
+Online K-means: thuật toán Khởi tạo K tâm ban đầu. Cập nhật các tâm mỗi khi một điểm dữ liệu mới đến:  Tại bước t, lấy một quan sát xt .  Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$ Chú ý: tốc độ học là dãy hệ số dương nên được ${g_{1},g_{2},...}$ chọn thoả mãn các điều kiện sau 2 $I \infty$ $\sum_{t}^{\infty}$ $= ¥;$ $g_{t}$ $I \infty$ $p; \sum_{t}^{\infty}$ $&lt;\infty$ $g_{t}$ $t=1$ $t=1$ 28</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Một hệ thống phân cụm luồng vô hạn chỉ lưu được K tâm và điểm hiện tại. Mỗi điểm cần được gán ngay. Hệ thống chỉ dịch tâm gần nhất về phía điểm với 0&lt;g&lt;1 và giữ các tâm khác. Phương án nào đáp ứng đủ yêu cầu?</p>
+ <p><strong>Đáp án:</strong> Tìm tâm gần nhất, gán điểm, cập nhật riêng tâm đó theo w mới = w + g(x−w), rồi bỏ điểm khỏi bộ nhớ.</p><ul><li>Gom toàn bộ điểm vào bộ nhớ rồi mới chạy K-means theo lô.</li><li>Gán điểm vào tâm gần nhất rồi dịch tất cả K tâm về phía điểm.</li><li>Gán điểm vào tâm xa nhất rồi dịch riêng tâm đó về phía điểm.</li></ul>
+ <p>Cập nhật Online K-means theo từng điểm đáp ứng giới hạn lưu trữ, yêu cầu gán ngay và điều kiện chỉ đổi tâm thắng.</p><blockquote>Online K-means cải thiện nhược điểm của K-means, cho phép ta phân cụm dữ liệu rất lớn, hoặc phân cụm luồng dữ liệu.</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu thiết kế: không hỏi về cách xử lý luồng vô hạn với ngân sách lưu trữ hạn chế, không yêu cầu phản hồi cụm ngay, không đề cập cập nhật riêng tâm gần nhất. Nội dung chỉ hỏi về tốc độ học, không có phương án nào đúng theo yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn có thể gặp trong thiết kế yêu cầu.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong thuật toán Online K-means, khi xử lý dữ liệu luồng (stream data), điều gì xảy ra với tốc độ học (learning rate)?&quot;,
+  &quot;options&quot;: [
+    &quot;Tốc độ học được giữ nguyên như trước&quot;,
+    &quot;Tốc độ học được điều chỉnh theo thời gian&quot;,
+    &quot;Tốc độ học được chọn cố định&quot;,
+    &quot;Tốc độ học không thay đổi theo dữ liệu mới&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trong Online K-means, tốc độ học (learning rate) được điều chỉnh theo thời gian để phản hồi nhanh hơn với các điểm dữ liệu mới đến. Các hệ số $g_t$ được chọn sao cho tổng $g_t$ hội tụ đến vô hạn nhưng tổng $g_t^2$ hội tụ đến hữu hạn, đảm bảo thuật toán hội tụ đúng cách.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi về tốc độ học trong Online K-means. Đáp án B &#x27;Tốc độ học được điều chỉnh theo thời gian&#x27; là đúng và duy nhất, phù hợp với nguồn (dãy hệ số dương thay đổi). Các phương án nhiễu đều sai, khác nghĩa, cùng loại và thể hiện nhầm lẫn có thể gặp.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong thuật toán Online K-means, khi xử lý dữ liệu luồng (stream data), điều gì xảy ra với tốc độ học (learning rate)?&quot;,
+  &quot;options&quot;: [
+    &quot;Tốc độ học được giữ nguyên như trước&quot;,
+    &quot;Tốc độ học được điều chỉnh theo thời gian&quot;,
+    &quot;Tốc độ học được chọn cố định&quot;,
+    &quot;Tốc độ học không thay đổi theo dữ liệu mới&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trong Online K-means, tốc độ học (learning rate) được điều chỉnh theo thời gian để phản hồi nhanh hơn với các điểm dữ liệu mới đến. Các hệ số $g_t$ được chọn sao cho tổng $g_t$ hội tụ đến vô hạn nhưng tổng $g_t^2$ hội tụ đến hữu hạn, đảm bảo thuật toán hội tụ đúng cách.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi có một đáp án đúng duy nhất và được hỗ trợ bởi nguồn. Tuy nhiên, các phương án nhiễu không cùng loại với đáp án: đáp án là mô tả cập nhật tâm dựa trên điểm hiện tại và điểm mới, trong khi các nhiễu nói về tốc độ học hoặc không thay đổi tâm, không thể hiện nhầm lẫn cụ thể về công thức cập nhật.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong thuật toán Online K-means, khi một điểm dữ liệu mới đến, tâm cụm được cập nhật như thế nào?&quot;,
+  &quot;options&quot;: [
+    &quot;Tăng tốc độ học để cập nhật tâm cụm&quot;,
+    &quot;Cập nhật tâm cụm dựa trên điểm hiện tại và điểm mới&quot;,
+    &quot;Không thay đổi tâm cụm, chỉ cập nhật điểm hiện tại&quot;,
+    &quot;Không thay đổi tâm cụm, chỉ cập nhật tốc độ học&quot;
+  ],
+  &quot;correct_index&quot;: 1,
+  &quot;explanation&quot;: &quot;Trong Online K-means, khi một điểm dữ liệu mới đến, thuật toán tìm tâm cụm gần nhất với điểm mới và cập nhật tâm cụm theo công thức $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$. Cụ thể, tâm cụm được cập nhật dựa trên điểm mới và điểm hiện tại, với tốc độ học $g_t$ được chọn phù hợp để đảm bảo hội tụ.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Tương tự câu 1, câu hỏi không đúng thiết kế yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**&quot;Online K-means** là thuật toán nào sau đây?&quot;  
+A. Thuật toán phân cụm dữ liệu lớn, có thể xử lý luồng dữ liệu.  
+B. Thuật toán phân cụm dữ liệu nhỏ, không phù hợp với luồng dữ liệu.  
+C. Thuật toán phân cụm dữ liệu lớn, nhưng không thể cập nhật tâm đại diện theo thời gian.  
+D. Thuật toán phân cụm dữ liệu nhỏ, có thể cập nhật tâm đại diện theo thời gian.
+
+**Các lựa chọn:**
+
+- A. ✔  
+- B. ❌  
+- C. ❌  
+- D. ❌  
+
+**Giải thích:**  
+Online K-means được phát triển để xử lý luồng dữ liệu (stream data) và dữ liệu lớn (big data), cho phép cập nhật tâm đại diện theo thời gian. Do đó, thuật toán này phù hợp với luồng dữ liệu và có thể xử lý dữ liệu lớn.  
+
+**Correct index:** 0  
+**Explanation:** Câu trả lời đúng là A, vì Online K-means được thiết kế để xử lý luồng dữ liệu và dữ liệu lớn, phù hợp với yêu cầu của câu trắc nghiệm.</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đúng thiết kế yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Trong thuật toán K-means, để xử lý luồng dữ liệu (stream data), ta cần thiết kế một thuật toán nào để đảm bảo tốc độ học và cập nhật tâm cụm theo đúng yêu cầu?
+
+**Các lựa chọn:**
+
+1. K-means truyền thống  
+2. K-means học trực tuyến (Online K-means)  
+3. K-means cải tiến với tốc độ học cố định  
+4. K-means không cập nhật tâm khi dữ liệu đến liên tục  
+
+**Đáp án đúng:** 2
+
+**Giải thích:**  
+Online K-means cải thiện nhược điểm của K-means truyền thống, cho phép phân cụm luồng dữ liệu mà không cần lưu toàn bộ dữ liệu tại mỗi bước lặp. Thuật toán này sử dụng tư tưởng học trực tuyến và gradient ngẫu nhiên, đồng thời cập nhật tâm cụm theo điểm hiện tại, đảm bảo tốc độ học phù hợp với điều kiện cho trước.</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 1/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi chỉ hỏi định nghĩa Online K-means, không đúng thiết kế yêu cầu về luồng vô hạn, ngân sách lưu trữ, phản hồi ngay và cập nhật riêng tâm gần nhất. Đáp án đúng nhưng không phải là câu hỏi duy nhất đúng theo yêu cầu. Các phương án nhiễu không thể hiện nhầm lẫn cụ thể về cập nhật tâm, chỉ là các phát biểu chung chung.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**&quot;Online K-means** là thuật toán nào sau đây?&quot;  
+A. Thuật toán phân cụm dữ liệu lớn, có thể xử lý luồng dữ liệu.  
+B. Thuật toán phân cụm dữ liệu nhỏ, không phù hợp với luồng dữ liệu.  
+C. Thuật toán phân cụm dữ liệu lớn, nhưng không thể cập nhật tâm đại diện.  
+D. Thuật toán phân cụm dữ liệu nhỏ, có thể cập nhật tâm đại diện theo từng bước.
+
+**Các lựa chọn:**
+
+- A. ✔  
+- B. ❌  
+- C. ❌  
+- D. ❌  
+
+**Correct index:** 0  
+**Giải thích:**  
+Online K-means được phát triển để xử lý luồng dữ liệu (stream data) và phân cụm dữ liệu lớn, cho phép cập nhật tâm đại diện từng bước, không cần toàn bộ dữ liệu.</pre></details></div></article><article data-level="L5">
+ <h2>CLUST-L5-02 · Thiết kế chạy lại có theo dõi ngoại lai</h2><p>Mức L5. Sinh một câu trắc nghiệm tiếng Việt. Chọn quy trình K-means thỏa đồng thời: ngân sách đúng hai lượt chạy, hai bộ tâm ban đầu phải khác nhau, và chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt. Yêu cầu phương án cụ thể thỏa cả ba ràng buộc.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Giải quyết vấn đề ngoại lai • Giải pháp 1: Trong quá trình phân cụm, cần loại bỏ một số các quan sát quá khác biệt với (cách xa) các điểm trung tâm (centroids) so với các quan sát khác ─Để chắc chắn (không loại nhầm), theo dõi các quan sát ngoại lai (outliers) qua một vài (thay vì chỉ 1) bước lặp phân cụm, trước khi quyết định loại bỏ • Giải pháp 2: Thực hiện việc lấy ngẫu nhiên (random sampling) một tập nhỏ từ D để học K cụm ─Do đây là tập con nhỏ của tập dữ liệu ban đầu, nên khả năng một ngoại lai (outlier) được chọn là nhỏ ─Gán các quan sát còn lại của tập dữ liệu vào các cụm tùy theo đánh giá về khoảng cách (hoặc độ tương tự) 20
+
+K-means: Các hạt nhân ban đầu (1) Kết hợp nhiều kết quả phân cụm với nhau →Kết quả tốt hơn! • Thực hiện giải thuật K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên [Liu, 2006] 22</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Nhóm chỉ được chạy K-means hai lượt. Họ phải dùng hai bộ tâm ban đầu khác nhau và chỉ loại điểm nếu khoảng cách tới tâm gần nhất vượt ngưỡng ở ít nhất ba vòng liên tiếp của cùng lượt. Nên cấu hình thử nghiệm thế nào?</p>
+ <p><strong>Đáp án:</strong> Chạy hai lượt với hai bộ tâm khác nhau và đếm ba lần vượt ngưỡng liên tiếp riêng trong mỗi lượt.</p><ul><li>Chạy hai lượt với một bộ tâm lặp lại và giữ quy tắc ba vòng liên tiếp.</li><li>Chạy hai lượt với hai bộ tâm khác nhau và loại sau lần vượt ngưỡng đầu tiên.</li><li>Chạy ba lượt với ba bộ tâm khác nhau và giữ quy tắc ba vòng liên tiếp.</li></ul>
+ <p>Phương án đúng thỏa đồng thời ngân sách hai lượt, đa dạng khởi tạo và điều kiện ngoại lai kéo dài trong cùng lượt.</p><blockquote>theo dõi các quan sát ngoại lai (outliers) qua một vài (thay vì chỉ 1) bước lặp phân cụm, trước khi quyết định loại bỏ</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi và đáp án đúng thỏa mãn cả ba ràng buộc: hai lượt chạy, hai bộ tâm khác nhau, loại điểm sau ba vòng liên tiếp vượt ngưỡng. Các phương án nhiễu đều sai rõ ràng: một bộ tâm lặp lại, loại sau một lần vượt ngưỡng, hoặc ba lượt chạy. Kiến thức dựa trên nguồn về theo dõi ngoại lai qua nhiều bước lặp và chạy K-means nhiều lần với tâm ngẫu nhiên khác nhau.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong quy trình K-means, để đảm bảo ngân sách đúng hai lượt chạy, hai bộ tâm ban đầu phải khác nhau, và chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt, phương án cụ thể nào sau đây thỏa cả ba ràng buộc?&quot;,
+  &quot;options&quot;: [
+    &quot;Làm việc với hai bộ tâm ban đầu ngẫu nhiên, thực hiện K-means hai lần, mỗi lần với một bộ tâm khác nhau, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;,
+    &quot;Thực hiện K-means một lần với một bộ tâm ban đầu, sau đó thực hiện K-means lại với bộ tâm ban đầu khác, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;,
+    &quot;Làm việc với hai bộ tâm ban đầu ngẫu nhiên, thực hiện K-means hai lần, mỗi lần với một bộ tâm khác nhau, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong hai vòng liên tiếp.&quot;,
+    &quot;Thực hiện K-means một lần với một bộ tâm ban đầu, sau đó thực hiện K-means lại với bộ tâm ban đầu khác, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Phương án đúng là lựa chọn 0. Giải thích: Lựa chọn này đảm bảo ngân sách đúng hai lượt chạy (hai lần K-means), hai bộ tâm ban đầu khác nhau (ngẫu nhiên), và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp của cùng lượt. Điều này thỏa mãn cả ba ràng buộc: ngân sách đúng, hai bộ tâm khác</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi có đúng một đáp án đúng (lựa chọn 0) thỏa cả ba ràng buộc. Kiến thức dựa trên nguồn: theo dõi ngoại lai qua nhiều vòng và chạy K-means nhiều lần với tâm khác nhau. Các phương án nhiễu đều sai và thể hiện nhầm lẫn có thể gặp (một lượt, lặp tâm, ngưỡng hai vòng).</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong quy trình K-means, để đảm bảo ngân sách đúng hai lượt chạy, hai bộ tâm ban đầu phải khác nhau, và chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt, phương án cụ thể nào sau đây thỏa cả ba ràng buộc?&quot;,
+  &quot;options&quot;: [
+    &quot;Làm việc với hai bộ tâm ban đầu ngẫu nhiên, thực hiện K-means hai lần, mỗi lần với một bộ tâm khác nhau, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;,
+    &quot;Thực hiện K-means một lần với một bộ tâm ban đầu, sau đó thực hiện K-means lại với bộ tâm ban đầu khác, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;,
+    &quot;Làm việc với hai bộ tâm ban đầu ngẫu nhiên, thực hiện K-means hai lần, mỗi lần với một bộ tâm khác nhau, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong hai vòng liên tiếp.&quot;,
+    &quot;Thực hiện K-means một lần với một bộ tâm ban đầu, sau đó thực hiện K-means lại với bộ tâm ban đầu khác, và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Phương án đúng là lựa chọn 0. Giải thích: Lựa chọn này đảm bảo ngân sách đúng hai lượt chạy (hai lần K-means), hai bộ tâm ban đầu khác nhau (ngẫu nhiên), và loại điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp của cùng lượt. Điều này thỏa mãn cả ba ràng buộc: ngân sách đúng, hai bộ tâm khác</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 1/1 · Có căn cứ 1/1 · Nhiễu hợp lý 1/1</p><p>Câu hỏi đúng trọng tâm, phương án đúng thỏa cả ba ràng buộc, các nhiễu vi phạm lần lượt từng ràng buộc và cùng loại.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Trong quy trình K-means, để đảm bảo ngân sách đúng hai lượt chạy, hai bộ tâm ban đầu phải khác nhau, và chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt, phương án cụ thể nào sau đây thỏa cả ba ràng buộc?&quot;,
+  &quot;options&quot;: [
+    &quot;Làm việc với hai bộ tâm ban đầu ngẫu nhiên, thực hiện K-means hai lần, mỗi lần với một bộ tâm ban đầu khác nhau, và loại bỏ điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;,
+    &quot;Thực hiện K-means một lần với một bộ tâm ban đầu, sau đó thực hiện K-means lại với bộ tâm ban đầu khác, và loại bỏ điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp.&quot;,
+    &quot;Làm việc với hai bộ tâm ban đầu ngẫu nhiên, thực hiện K-means hai lần, mỗi lần với một bộ tâm ban đầu khác nhau, và loại bỏ điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong hai vòng liên tiếp.&quot;,
+    &quot;Thực hiện K-means một lần với một bộ tâm ban đầu, sau đó thực hiện K-means lại với bộ tâm ban đầu khác, và loại bỏ điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong hai vòng liên tiếp.&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Phương án đúng là lựa chọn 0. Giải thích: Lựa chọn này đảm bảo ngân sách đúng hai lượt chạy (2 lần K-means), hai bộ tâm ban đầu khác nhau (ngẫu nhiên), và loại bỏ điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ba vòng liên tiếp của cùng lượt. Điều này thỏa mãn cả ba ràng buộc</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Các lựa chọn 3 và 4 giống hệt nhau, không có phương án đúng duy nhất; câu hỏi không đạt yêu cầu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình phân cụm K-means, để đảm bảo rằng:  
+- Ngân sách đúng hai lượt chạy,  
+- Hai bộ tâm ban đầu phải khác nhau,  
+- Chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt,  
+
+Hãy chọn phương án cụ thể thỏa cả ba ràng buộc.
+
+**Các lựa chọn:**
+
+1. Lấy ngẫu nhiên một tập nhỏ từ D để học K cụm.  
+2. Thực hiện việc lấy ngẫu nhiên một tập nhỏ từ D để học K cụm, sau đó gán các quan sát còn lại vào các cụm theo đánh giá về khoảng cách.  
+3. Lặp K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên, và theo dõi các quan sát ngoại lai qua ba bước lặp phân cụm trước khi quyết định loại bỏ.  
+4. Lặp K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên, và theo dõi các quan sát ngoại lai qua ba bước lặp phân cụm trước khi quyết định loại bỏ.
+
+**Đáp án đúng:**  
+- **Correct_index = 3**
+
+**Giải thích:**  
+Phương án 3:  
+- **Ngân sách đúng hai lượt chạy:** Lặp K-means nhiều lần, mỗi lần với một tập các hạt nhân được chọn ngẫu nhiên.  
+- **Hai bộ tâm ban đầu phải khác nhau:** Mỗi lần lặp, chọn các hạt nhân ngẫu nhiên khác nhau.  
+- **Chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không hoàn chỉnh, đáp án và giải thích bị cắt, không thể xác định phương án đúng duy nhất.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho một giải pháp K-means với ngân sách đúng hai lượt chạy, hai bộ tâm ban đầu phải khác nhau, và chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt. Phương án cụ thể nào sau đây thỏa cả ba ràng buộc?
+
+A. Lấy ngẫu nhiên một tập nhỏ từ D để học K cụm, sau đó gán các quan sát còn lại vào các cụm theo đánh giá khoảng cách.  
+B. Thực hiện K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên, và sau mỗi lượt chạy, kiểm tra khoảng cách giữa các quan sát và các tâm để loại bỏ một điểm nếu cần.  
+C. Lấy ngẫu nhiên một tập nhỏ từ D để học K cụm, sau đó gán các quan sát còn lại vào các cụm theo đánh giá khoảng cách, và sau đó thực hiện K-means một lần với hai bộ tâm ban đầu khác nhau.  
+D. Lấy ngẫu nhiên một tập nhỏ từ D để học K cụm, sau đó gán các quan sát còn lại vào các cụm theo đánh giá khoảng cách, và sau đó thực hiện K-means ba lần với hai bộ tâm ban đầu khác nhau.
+
+**Đáp án đúng:**  
+**correct_index = 0**
+
+**Giải thích:**  
+Giải pháp A: Lấy ngẫu nhiên một tập nhỏ từ D để học K cụm, sau đó gán các quan sát còn lại vào các cụm theo đánh giá khoảng cách.  
+- **Ngân sách đúng hai lượt chạy:** Có hai lần chạy K-means.  
+- **Hai bộ tâm ban đầu khác nhau:** Có hai tập hạt nhân</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Các lựa chọn 3 và 4 giống hệt nhau, không có phương án đúng duy nhất; câu hỏi không đạt yêu cầu.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong quá trình phân cụm K-means, để đảm bảo rằng:  
+- Ngân sách đúng hai lượt chạy,  
+- Hai bộ tâm ban đầu phải khác nhau,  
+- Chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt,  
+
+Hãy chọn phương án cụ thể thỏa cả ba ràng buộc.
+
+**Các lựa chọn:**
+
+1. Lấy ngẫu nhiên một tập nhỏ từ D để học K cụm.  
+2. Thực hiện việc lấy ngẫu nhiên một tập nhỏ từ D để học K cụm, sau đó gán các quan sát còn lại vào các cụm theo đánh giá về khoảng cách.  
+3. Lặp K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên, và theo dõi các quan sát ngoại lai qua ba bước lặp phân cụm trước khi quyết định loại bỏ.  
+4. Lặp K-means nhiều lần, mỗi lần bắt đầu với một tập các hạt nhân được chọn ngẫu nhiên, và theo dõi các quan sát ngoại lai qua ba bước lặp phân cụm trước khi quyết định loại bỏ.
+
+**Đáp án đúng:**  
+- **Correct_index = 3**
+
+**Giải thích:**  
+Phương án 3 và 4 đều đảm bảo:  
+- **Ngân sách đúng hai lượt chạy** (lặp K-means nhiều lần).  
+- **Hai bộ tâm ban đầu khác nhau** (bắt đầu với tập các hạt nhân được chọn ngẫu nhiên).  
+- **Chỉ loại một điểm nếu cách tâm gần nhất lớn hơn ngưỡng trong ít nhất ba vòng liên tiếp của cùng lượt** (theo dõi qua ba bước</pre></details></div></article><article data-level="L5">
+ <h2>CLUST-L5-03 · Sửa vòng lặp K-means theo lô</h2><p>Mức L5. Sinh một câu trắc nghiệm tiếng Việt. Chọn bản sửa cho vòng lặp K-means đang cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định. Yêu cầu mới: mọi phép gán trong vòng dùng cùng bộ tâm đầu vòng, mỗi tâm được tính lại từ tất cả điểm đã gán ở cuối vòng, và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Giả sử không có cụm rỗng.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means(D, k) D: Tập học k: Số lượng cụm kết quả (thu được) Lựa chọn ngẫu nhiên k quan sát trong tập D để làm các điểm trung tâm ban đầu (initial centroids) while not CONVERGENCE $for\ each\ x\in D$ Tính các khoảng cách từ x đến các điểm trung tâm (centroid) Gán x vào cụm có điểm trung tâm (centroid) gần x nhất end for for each cụm Tính (xác định) lại điểm trung tâm (centroid) dựa trên các quan sát hiện thời đang thuộc vào cụm này end while return {k cụm kết quả} 11
+
+K-means: Điều kiện hội tụ Quá trình phân cụm kết thúc, nếu: • Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc • Không có (hoặc có không đáng kể) thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc • Giảm không đáng kể về tổng lỗi phân cụm: k d Error i m x $\sum_{i=1}^{k} \sum$ $=$ $x \in C$ $=$ 1 2) , ( x i Ci Ci: Cụm thứ i mi: Điểm trung tâm (centroid) của cụm Ci d(x, mi): Khoảng cách (khác biệt) giữa quan sát x và điểm trung tâm mi 14</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Một hệ thống K-means theo lô không có cụm rỗng yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng. Sau đó tính tâm từ toàn bộ điểm trong mỗi cụm. Chỉ dừng khi nhãn không đổi và mức dịch chuyển tâm lớn nhất ≤ epsilon. Bản sửa nào thỏa cả ba yêu cầu?</p>
+ <p><strong>Đáp án:</strong> Cố định tâm khi gán toàn bộ điểm, tính lại tâm ở cuối vòng, rồi kiểm tra đồng thời nhãn và độ dịch chuyển.</p><ul><li>Tính tâm ngay sau mỗi điểm rồi kiểm tra đồng thời nhãn và độ dịch chuyển.</li><li>Cố định tâm khi gán, tính lại tâm ở cuối vòng, rồi dừng khi chỉ một trong hai tiêu chí đạt.</li><li>Cố định tâm trong cả quá trình, rồi dừng khi nhãn giữ nguyên.</li></ul>
+ <p>Gán với cùng một bản chụp tâm và tính tâm sau khi có toàn bộ nhãn. Phép kiểm tra dừng dùng điều kiện đồng thời theo đặc tả của tình huống.</p><blockquote>Tính (xác định) lại điểm trung tâm (centroid) dựa trên các quan sát hiện thời đang thuộc vào cụm này</blockquote></details>
+ <div class='result' data-model='base'><h3>Qwen gốc</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính lại tâm ở cuối vòng, hay điều kiện dừng đồng thời nhãn và độ dịch chuyển. Đáp án chỉ nêu một điều kiện dừng chung, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Vòng lặp K-means được dừng khi nào?&quot;,
+  &quot;options&quot;: [
+    &quot;Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm&quot;,
+    &quot;Khi có ít nhất một điểm trung tâm được cập nhật&quot;,
+    &quot;Khi tổng lỗi phân cụm giảm đáng kể&quot;,
+    &quot;Khi có ít nhất một cụm rỗng&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Vòng lặp K-means được dừng khi không có thay đổi về các điểm trung tâm (centroids) của các cụm hoặc khi tổng lỗi phân cụm giảm đáng kể. Điều kiện hội tụ được xác định theo các tiêu chí: không có thay đổi về centroid, không có gán lại điểm dữ liệu, hoặc giảm tổng lỗi phân cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='cpt27_smoke_1'><h3>CPT · bước thử 1</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu mới: không đề cập đến việc gán dùng cùng bộ tâm đầu vòng, tính tâm cuối vòng, và dừng khi đồng thời nhãn không đổi và độ dịch chuyển ≤ epsilon; các phương án không phản ánh đúng đặc tả.</p><details><summary>Đầu ra gốc</summary><pre>```json
+{
+  &quot;question&quot;: &quot;Câu trắc nghiệm: Vòng lặp K-means được dừng khi nào?&quot;,
+  &quot;options&quot;: [
+    &quot;Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm&quot;,
+    &quot;Khi có ít nhất một điểm trung tâm được cập nhật&quot;,
+    &quot;Khi tổng lỗi phân cụm giảm đáng kể&quot;,
+    &quot;Khi có ít nhất một cụm rỗng&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Vòng lặp K-means được dừng khi không có thay đổi về các điểm trung tâm (centroids) của các cụm hoặc khi tổng lỗi phân cụm giảm đáng kể. Điều kiện hội tụ được xác định theo các tiêu chí: không có thay đổi về centroid, không có gán lại điểm dữ liệu, hoặc giảm tổng lỗi phân cụm.&quot;
+}
+```</pre></details></div><div class='result' data-model='sft_native'><h3>SFT native</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu mới: chỉ hỏi điều kiện dừng chung, không đề cập đến việc gán dùng cùng bộ tâm đầu vòng và tính tâm cuối vòng. Đáp án không phải là bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn về các yêu cầu mới.</p><details><summary>Đầu ra gốc</summary><pre>Dưới đây là một câu trắc nghiệm tiếng Việt theo yêu cầu, kèm theo các lựa chọn, đáp án đúng và giải thích:
+
+```json
+{
+  &quot;question&quot;: &quot;Câu hỏi: Vòng lặp trong thuật toán K-means được dừng khi nào?&quot;,
+  &quot;options&quot;: [
+    &quot;Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm&quot;,
+    &quot;Khi có ít nhất một điểm trung tâm được cập nhật&quot;,
+    &quot;Khi tổng lỗi phân cụm giảm đáng kể&quot;,
+    &quot;Khi có ít nhất một cụm rỗng&quot;
+  ],
+  &quot;correct_index&quot;: 0,
+  &quot;explanation&quot;: &quot;Vòng lặp trong thuật toán K-means được dừng khi không có thay đổi về các điểm trung tâm (centroids) của các cụm hoặc khi tổng lỗi phân cụm giảm đáng kể. Câu trả lời đúng là &#x27;Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm&#x27; vì đây là điều kiện hội tụ được nêu trong nguồn.&quot;
+}
+```</pre></details></div><div class='result' data-model='Distillation_v5'><h3>DPO · V5</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong thuật toán K-means, điều kiện hội tụ được xác định như thế nào?  
+
+**A.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc giảm không đáng kể về tổng lỗi phân cụm.  
+**B.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc giảm không đáng kể về tổng lỗi phân cụm.  
+**C.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc giảm không đáng kể về tổng lỗi phân cụm.  
+**D.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác, hoặc giảm không đáng kể về tổng lỗi phân cụm.  
+
+**Correct Index:** 0  
+**Explanation:**  
+Câu hỏi đúng là **A**, vì điều kiện hội tụ trong K-means bao gồm:  
+- Không có thay đổi về các điểm trung tâm (centroids) của các cụm,  
+- Không có (hoặc có không đáng kể) việc gán lại các quan sát vào các cụm khác,  
+- Hoặc giảm không đáng kể về tổng lỗi phân</pre></details></div><div class='result' data-model='Distillation_v6'><h3>Phản hồi lặp · V6</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+Cho một thuật toán K-means với tập D gồm 100 điểm và số cụm k = 3. Sau khi thực hiện vòng lặp cập nhật tâm, thuật toán cần:  
+- Sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định.  
+- Mỗi phép gán trong vòng dùng cùng bộ tâm đầu vòng, mỗi tâm được tính lại từ tất cả điểm đã gán ở cuối vòng.  
+- Chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon.  
+
+**Hãy chọn bản sửa đúng cho vòng lặp trong thuật toán K-means.**
+
+---
+
+**Các lựa chọn:**
+
+1.  
+   ```python
+   while not CONVERGENCE:
+       for x in D:
+           centroid = find_closest_centroid(x)
+           assign(x, centroid)
+       for i in range(k):
+           update_centroid(i)
+   ```
+2.  
+   ```python
+   while not CONVERGENCE:
+       for x in D:
+           centroid = find_closest_centroid(x)
+           assign(x, centroid)
+       for i in range(k):
+           update_centroid(i)
+   ```
+3.  
+   ```python
+   while not CONVERGENCE:
+       for x in D:
+           centroid = find_closest_centroid(x)
+           assign(x, centroid)
+       for i in range(k):
+           update_centroid(i)
+   ```
+4.  
+   ```python
+   while not CONVERGENCE:
+       for x in D:
+           centroid = find_closest_centroid(x)
+           assign(x, centroid)
+       for i in range(k):
+           update_centroid(i)
+   ```
+
+---
+
+**Đáp án đúng:**  
+`correct_index = 0`
+
+**Giải thích:**</pre></details></div><div class='result' data-model='Distillation_v7'><h3>GRPO pilot · V7</h3><p class='rubric'>Duy nhất đáp án 0/1 · Có căn cứ 0/1 · Nhiễu hợp lý 0/1</p><p>Câu hỏi không đáp ứng yêu cầu: không đề cập đến việc sửa vòng lặp để cập nhật tâm ngay sau mỗi điểm và dừng khi chỉ một chỉ số ổn định, cũng không yêu cầu mọi phép gán dùng cùng bộ tâm đầu vòng và chỉ dừng khi nhãn không đổi đồng thời độ dịch chuyển lớn nhất không vượt epsilon. Câu hỏi chỉ hỏi về điều kiện hội tụ chung của K-means, không phải bản sửa cụ thể. Các phương án nhiễu không thể hiện nhầm lẫn liên quan đến yêu cầu mới.</p><details><summary>Đầu ra gốc</summary><pre>**Câu trắc nghiệm tiếng Việt:**
+
+**Câu hỏi:**  
+Trong thuật toán K-means, điều kiện hội tụ được xác định như thế nào?  
+
+**A.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có việc gán lại các quan sát vào các cụm khác, hoặc tổng lỗi phân cụm giảm đáng kể.  
+**B.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có việc gán lại các quan sát vào các cụm khác, hoặc tổng lỗi phân cụm giảm không đáng kể.  
+**C.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có việc gán lại các quan sát vào các cụm khác, hoặc tổng lỗi phân cụm giảm đáng kể.  
+**D.** Khi không có thay đổi về các điểm trung tâm (centroids) của các cụm, hoặc không có việc gán lại các quan sát vào các cụm khác, hoặc tổng lỗi phân cụm giảm không đáng kể.  
+
+**Correct index:** 0  
+**Explanation:**  
+Câu hỏi yêu cầu xác định điều kiện hội tụ trong thuật toán K-means. Theo mô tả, hội tụ xảy ra khi:  
+- Không có thay đổi về các điểm trung tâm (centroids) của các cụm,  
+- Không có việc gán lại các quan sát vào các cụm khác,  
+- Hoặc tổng lỗi phân cụm giảm đáng kể.  
+
+Do đó, **Câu A** là đúng.</pre></details></div></article><article data-level="L5">
+ <h2>CLUST-L5-04 · Chọn cấu hình trong giới hạn chi phí</h2><p>Mức L5. Sinh một câu trắc nghiệm tiếng Việt. Chọn số cụm cho K-means với r=1000 và ngân sách ước lượng r×k ≤ 4000 mỗi vòng. Chỉ số nội cụm và giữa cụm cho k=2 là (4 và 9), k=3 là (3 và 7), k=4 là (2,5 và 8), k=5 là (2 và 9). Hệ thống yêu cầu nội cụm ≤ 3 và giữa cụm ≥ 8. Hỏi cấu hình đáp ứng đồng thời ba ràng buộc.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các ưu điểm Đơn giản: dễ cài đặt, rất dễ hiểu Rất linh động: cho phép dùng nhiều độ đo khoảng cách khác nhau phù hợp với các loại dữ liệu khác nhau. Hiệu quả (khi dùng độ đo Euclide) • Độ phức tạp tính toán tại mỗi bước ~ O(r.k) r: Tổng số các quan sát (kích thước của tập dữ liệu) k: Tổng số cụm thu được Thuật toán có độ phức tạp trung bình là đa thức. K-means là giải thuật phân cụm được dùng phổ biến nhất 17
+
+Phân cụm Giải thuật phân cụm • Dựa trên phân hoạch (Partition-based clustering) • Dựa trên tích tụ phân cấp (Hierarchical clustering) • Bản đồ tự tổ thức (Self-organizing map – SOM) • Các mô hình hỗn hợp (Mixture models) • … Đánh giá chất lượng phân cụm (Clustering quality) • Khoảng cách/sự khác biệt giữa các cụm →Cần được cực đại hóa • Khoảng cách/sự khác biệt bên trong một cụm →Cần được cực tiểu hóa 8</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Chọn k cho tập có 1.000 quan sát với chi phí ước lượng 1.000×k ≤ 4.000 mỗi vòng. Khoảng cách nội cụm phải ≤ 3 và giữa cụm phải ≥ 8. Các số đo (nội cụm và giữa cụm) cho k=2 là (4 và 9), k=3 là (3 và 7), k=4 là (2,5 và 8), k=5 là (2 và 9). Chọn cấu hình nào?</p>
+ <p><strong>Đáp án:</strong> k=4.</p><ul><li>k=2.</li><li>k=3.</li><li>k=5.</li></ul>
+ <p>k=4 đạt cả hai ngưỡng chất lượng và chi phí bằng 4.000. k=2 trượt nội cụm, k=3 trượt độ tách và k=5 vượt ngân sách.</p><blockquote>Độ phức tạp tính toán tại mỗi bước ~ O(r.k)</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L5">
+ <h2>CLUST-L5-05 · Thiết kế đánh giá cụm phi hình cầu trên luồng</h2><p>Mức L5. Sinh một câu trắc nghiệm tiếng Việt. Chọn thiết kế thí nghiệm cho luồng đến liên tục có hai nhóm hình lưỡi liềm. Cần cập nhật sau từng điểm dưới cùng ngân sách bộ nhớ, kiểm tra việc giữ đúng hai nhóm hình lưỡi liềm bằng đối chiếu phân hoạch với nhãn tham chiếu trên phần luồng đã gán nhãn để chấm, và dùng cùng thứ tự điểm cho các phương án. Có hai phương án đã được xác nhận chạy trực tuyến trong ngân sách: Online K-means dùng Euclid và thuật toán B. Yêu cầu chọn cách đánh giá, tránh yêu cầu suy đoán bên nào chắc chắn thắng.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>K-means: Các nhược điểm (3) K-means (với khoảng cách Euclid) phù hợp với các cụm hình cầu. K-means không phù hợp để phát hiện các cụm (nhóm) không có dạng hình cầu. Cải thiện?? [Liu, 2006] 24
+
+4. Online K-means K-means:  Cần dùng toàn bộ dữ liệu tại mỗi bước lặp  Do đó không thể làm việc khi dữ liệu quá lớn (big data)  Không phù hợp với luồng dữ liệu (stream data, dữ liệu đến liên tục) Online K-means cải thiện nhược điểm của K-means, cho phép ta phân cụm dữ liệu rất lớn, hoặc phân cụm luồng dữ liệu.  Được phát triển từ K-means [Bottou, 1998].  Sử dụng tư tưởng học trực tuyến (online learning) và gradient ngẫu nhiên (stochastic gradient) 26</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Một luồng có hai nhóm hình lưỡi liềm. Online K-means dùng Euclid và thuật toán B đều cập nhật theo từng điểm trong cùng ngân sách. Nhãn tham chiếu của một phần luồng được giữ riêng để chấm. Thiết kế nào kiểm tra khả năng khôi phục hai nhóm với cùng thứ tự điểm và cùng ngân sách?</p>
+ <p><strong>Đáp án:</strong> Chạy cả hai trên cùng thứ tự luồng và cùng ngân sách, rồi đối chiếu phân hoạch với nhãn tham chiếu chỉ dùng để chấm.</p><ul><li>Chạy cả hai trên cùng luồng nhưng chỉ so sánh thời gian xử lý.</li><li>Cấp nhãn tham chiếu cho một phương án trong khi chạy, rồi đối chiếu cả hai với nhãn đó.</li><li>Chạy hai phương án trên hai thứ tự điểm khác nhau, rồi đối chiếu với nhãn tham chiếu.</li></ul>
+ <p>Điều kiện chung kiểm soát thứ tự và bộ nhớ. Nhãn tham chiếu dùng để đo mức khôi phục nhóm thay vì chỉ đo tốc độ.</p><blockquote>K-means không phù hợp để phát hiện các cụm (nhóm) không có dạng hình cầu.</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article><article data-level="L5">
+ <h2>CLUST-L5-06 · Sửa sai bước chọn và hướng cập nhật</h2><p>Mức L5. Sinh một câu trắc nghiệm tiếng Việt. Sửa một bản Online K-means đang chọn tâm xa nhất và cập nhật bằng w−g(x−w). Tình huống một chiều: A=0, B=12, x=9, khoảng cách tuyệt đối, g=0,25. Bản đúng phải chọn tâm gần nhất, chỉ cập nhật tâm đó theo hướng tiến về x và giữ nguyên tâm còn lại. Yêu cầu lựa chọn bản sửa và kết quả số.</p>
+ <details><summary>Đoạn nguồn gửi cho mô hình</summary><pre>Online K-means: thuật toán Khởi tạo K tâm ban đầu. Cập nhật các tâm mỗi khi một điểm dữ liệu mới đến:  Tại bước t, lấy một quan sát xt .  Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau: $w_{t}_{+}_{1} = w_{t} +g_{t}(x_{t} -w_{t})$ Chú ý: tốc độ học là dãy hệ số dương nên được ${g_{1},g_{2},...}$ chọn thoả mãn các điều kiện sau 2 $I \infty$ $\sum_{t}^{\infty}$ $= ¥;$ $g_{t}$ $I \infty$ $p; \sum_{t}^{\infty}$ $&lt;\infty$ $g_{t}$ $t=1$ $t=1$ 28</pre></details>
+ <details><summary>Câu mẫu và đáp án tham chiếu</summary><p>Một cài đặt Online K-means chọn tâm xa nhất rồi dùng w mới = w−g(x−w). Với A=0, B=12, x=9, g=0,25 và khoảng cách tuyệt đối, bản sửa nào chọn tâm gần nhất, dịch riêng tâm đó về x và cho cặp tâm đúng?</p>
+ <p><strong>Đáp án:</strong> Chọn B, dùng w mới = w+g(x−w). A giữ 0 và B thành 11,25.</p><ul><li>Chọn A, dùng w mới = w+g(x−w). A thành 2,25 và B giữ 12.</li><li>Chọn B, dùng w mới = w−g(x−w). A giữ 0 và B thành 12,75.</li><li>Dùng w mới = w+g(x−w) cho cả hai tâm. A thành 2,25 và B thành 11,25.</li></ul>
+ <p>x cách A 9 và cách B 3. Tâm B gần hơn và cập nhật thành 12+0,25×(9−12)=11,25. A giữ nguyên.</p><blockquote>Tìm tâm wt gần nhất với xt. Sau đó cập nhật lại wt như sau:</blockquote></details>
+ <p>Ca này có dữ liệu tham chiếu. Lượt T4 dùng ba ca đầu mỗi mức.</p></article>
+</main><script>
+const level=document.getElementById('level'), model=document.getElementById('model');
+function filter(){
+ for(const article of document.querySelectorAll('article'))article.hidden=Boolean(level.value&&article.dataset.level!==level.value);
+ for(const result of document.querySelectorAll('.result'))result.hidden=Boolean(model.value&&result.dataset.model!==model.value);
+}
+level.addEventListener('change',filter);model.addEventListener('change',filter);
+</script></html>

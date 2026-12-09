@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "AI\\data_preprocessing\\training_evaluations\\cpt_27courses_20261023_001\\extracted\\cpt_27courses_20261023_001\\smoke\\checkpoint-1\\adapter_model.safetensors": "0b12f4ee0c482c02d07c8d6003d2e4d3fa0eee817c447e51694263a42ca51acb",
+    "AI\\Qweun_sft_version\\model_comparisons\\four_way_20261025\\returned_analysis\\extracted\\sft_only_training\\adapter\\adapter_model.safetensors": "b306e99e6da93760075af49f8339ad5f47164c0abe54598fa62799692d1267a4",
+    "AI\\Qweun_sft_version\\model_comparisons\\theory_v2_20261026\\returned_analysis\\extracted\\training\\adapter\\adapter_model.safetensors": "7366567d26cfe4f649cc78744e4e1855b53444e327e28b82e056dd21484b7060"
+  },
+  "base_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "rank": 24,
+  "adapter_sha256": "3fa557fb5055c73c2392d3d4aa80250dd3f00b79373f7d34d3ace15265a77db4",
+  "gguf_sha256": "935820214bcbb0e649c57e12075ac8697a653ef38b04bbb4e44640b99ac53e5c"
+}
