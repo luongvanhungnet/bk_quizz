@@ -1,0 +1,38 @@
+{
+  "points": 5,
+  "full_passes": 0,
+  "format_failures": 0,
+  "seconds": 68.5413352001924,
+  "cases": {
+    "CLUST-L1-01": {
+      "unique": 0,
+      "grounded": 0,
+      "distractors": 0,
+      "reason": "Missed the input-label target and repeated the keyed answer as every distractor."
+    },
+    "CLUST-L1-02": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "The centroid definition is grounded, but the cluster mean is also correct."
+    },
+    "CLUST-L1-03": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "The nearest-centroid rule is correct, but the keyed answer is repeated as an option."
+    },
+    "CLUST-L1-05": {
+      "unique": 0,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "The keyed fact is supported, but sensitivity to outliers also answers the broad question."
+    },
+    "CLUST-L1-06": {
+      "unique": 1,
+      "grounded": 1,
+      "distractors": 0,
+      "reason": "The positive-coefficient answer is correct and unique, but the negative and negative-or-undefined distractors overlap."
+    }
+  }
+}

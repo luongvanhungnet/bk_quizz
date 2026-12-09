@@ -1,0 +1,123 @@
+DANH SÁCH PHIÊN BẢN QWEN3-1.7B VÀ DỮ LIỆU HUẤN LUYỆN BKQUIZ
+
+Phạm vi gồm 9 biến thể trong registry Qwen3-1.7B, Distillation V0–V7,
+bản đối chứng V5 và các checkpoint trung gian có hồ sơ. Số lượng của
+các bộ SFT được ghi theo thứ tự train / validation / test.
+
+1. CÁC PHIÊN BẢN CPT VÀ SFT
+
+base — Qwen/Qwen3-1.7B của Alibaba Cloud. BKQuiz dùng làm đối chứng
+trước khi huấn luyện thêm. Danh mục này ghi dữ liệu do BKQuiz sử dụng.
+
+cpt_it3170 — Slide và giáo trình IT3170 (Thuật toán ứng dụng) được
+chuyển thành văn bản. Tiếp tục tiền huấn luyện bằng dự đoán token
+kế tiếp. Bản chạy cục bộ đã gộp trọng số và xuất GGUF Q4_K_M.
+
+cpt27 — Văn bản trích từ slide/PDF và giáo trình 27 học phần CNTT,
+khoảng 134 đơn vị tài liệu. Pipeline chuẩn hóa văn bản, dùng OCR/VLM
+khi cần, xử lý công thức, bảng và trang trùng. Huấn luyện CPT bằng
+LoRA dự đoán token kế tiếp, 395 bước. Đây là corpus bài giảng.
+
+sft_native — Qwen3-1.7B gốc + SFT trên sft_completed_native_20261025
+(281 / 40 / 40). Câu hỏi và đáp án có sẵn lấy từ lớp chữ native của
+PDF đề thi. Tập giữ một số lời giải từng được Codex bổ sung dựa trên
+nguồn. Mục tiêu là chuyển Q&A thành quiz JSON có căn cứ.
+
+cpt27_sft_native — CPT27 từ văn bản slide/giáo trình, sau đó tiếp tục
+chính adapter CPT27 trên cùng bộ 281 / 40 / 40 câu PDF native ở trên.
+Adapter cuối chứa cả hai giai đoạn. Không có Distillation V6 trong
+chuỗi huấn luyện được ghi nhận.
+
+sft_theory_v2 — Qwen3-1.7B gốc + SFT trên theory_v2_curated_20261025
+(270 / 30 / 100). Dùng các đoạn lý thuyết native trích từ corpus
+giáo trình CPT làm căn cứ để soạn mẫu, với 13 học phần trong bộ dữ
+liệu. Train có 243 mẫu lý thuyết → quiz, 14 QA có nguồn và 13 MCQ
+giữ định dạng. Việc dùng lại văn bản nguồn khác với nạp adapter CPT.
+
+sft_compact50 — Qwen3-1.7B gốc + SFT trên compact_quiz_seed50_v3_20261030,
+bản codex_reviewed_v2 (40 / 5 / 5). Các mẫu được soạn và rà soát
+với Codex dựa trên đoạn nguồn. Quiz dùng JSON rút gọn và có mẫu
+thiếu dữ kiện. Adapter được chọn tại bước 30.
+
+sft_minimal100 — Qwen3-1.7B gốc + SFT trên minimal_quiz_100_20261031
+(50 / 20 / 30). Mẫu quiz và thiếu dữ kiện được soạn dựa trên các
+trang slide IT3190, IT4653, IT3323, chia theo nhóm kiến thức và trang.
+Đầu ra gồm câu hỏi, đáp án, ba phương án nhiễu hoặc null. Chọn bước 26.
+
+sft_repair200 — Qwen3-1.7B gốc + SFT trên minimal_repair200_v2
+(200 / 20 / 30). Mở rộng hướng Minimal với mẫu quiz có căn cứ và
+mẫu thiếu dữ kiện. Train gồm 150 quiz và 50 mẫu null. Thử hai
+learning rate 2e-5 và 5e-5, chọn bước 25 của nhánh 5e-5.
+
+Checkpoint cùng nguồn dữ liệu
+
+- CPT27: smoke/checkpoint-1, smoke/checkpoint-2 và smoke/adapter là
+  các mốc chạy thử. train/checkpoint-375, train/checkpoint-395 và
+  train/adapter thuộc lượt train chính trên corpus 27 học phần.
+- Repair200: lr2e5/checkpoint-25, lr2e5/checkpoint-50,
+  lr5e5/checkpoint-25 và lr5e5/checkpoint-50 dùng cùng bộ Repair200.
+  Các mốc khác nhau về số bước hoặc learning rate.
+
+2. DISTILLATION V0–V7
+
+Nguồn chung là tài liệu Python công khai v3.13.5. Tập train chung
+gồm 240 yêu cầu, chia đều 40 ca mỗi mức L1–L5 và 40 ca thiếu dữ kiện.
+Đầu ra do Qwen V0 và DeepSeek tạo hoặc chấm, tùy phương pháp. Mỗi
+tệp train-V1.jsonl đến train-V5.jsonl dùng cùng nhóm yêu cầu với
+nhãn riêng. V1–V4 khởi tạo từ Qwen3-1.7B gốc.
+
+Distillation_v0 — Qwen3-1.7B gốc, dùng để đo đối chứng và sinh đầu
+ra ứng viên trên yêu cầu train. Không có đợt train riêng của BKQuiz.
+
+Distillation_v1 — SFT trên train-V1.jsonl. Dùng câu trả lời ứng viên
+đầu tiên của DeepSeek vượt qua bộ lọc cho từng yêu cầu.
+
+Distillation_v2 — SFT trên train-V2.jsonl. Dùng mục tiêu có phần
+giải thích công khai do teacher tạo, kèm quiz.
+
+Distillation_v3 — SFT trên train-V3.jsonl. Dùng ứng viên tốt nhất
+theo xếp hạng tương đối giữa các câu trả lời của teacher.
+
+Distillation_v4 — SFT trên train-V4.jsonl. Học quiz được DeepSeek
+sửa từ đầu ra V0 để xử lý lỗi thực tế của student.
+
+Distillation_v5 — DPO từ V1 trên 240 cặp train-V5.jsonl. Mẫu ưu tiên
+là quiz đã sửa; mẫu kém hơn lấy từ đầu ra V0 hoặc ứng viên teacher
+yếu hơn. V5-control là bản đối chứng SFT từ V1, chỉ dùng vế chosen.
+
+Distillation_v6 — SFT tiếp từ V1 qua ba vòng phản hồi của teacher.
+Mỗi vòng dùng 80 bản sửa mới và 80 mẫu phát lại từ dữ liệu V1.
+Các tệp v6-round-1.jsonl đến v6-round-3.jsonl lưu dữ liệu từng vòng.
+Checkpoint triển khai là V6-r3. Chuỗi này dùng dữ liệu distillation
+từ tài liệu Python; hồ sơ không ghi giai đoạn CPT27 hay SFT native.
+
+Distillation_v7 — GRPO pilot từ V1. Student tạo bốn phản hồi cho
+mỗi yêu cầu và cập nhật theo điểm thưởng từ bộ chấm và cầu nối
+DeepSeek. Đã chạy tám nhóm; checkpoint triển khai là V7-pilot.
+
+3. ẢNH PNG, DỮ LIỆU CHUẨN BỊ VÀ THỬ NGHIỆM SUY LUẬN
+
+- sft_exams_20261024 có 742 mẫu trích từ đề thi PDF và là nguồn
+  của tập native 361 mẫu. Nhánh review_workspaces/exams_20261024
+  có 7.305 ảnh từ 7.231 trang đưa vào quy trình duyệt/OCR/VLM.
+  Các trang còn cần xử lý được loại khỏi tập native 361 mẫu.
+  Chưa xác minh được checkpoint nào trong danh mục đã huấn luyện
+  trên bản xuất câu hỏi từ hàng đợi PNG này.
+- Nhánh teacher Qwen2.5-7B thử viết lời giải và sinh quiz từ
+  lý thuyết. Hồ sơ không xác nhận một bộ train student mới đã
+  được duyệt từ nhánh này. Dữ liệu DeepSeek của V1–V7 là nhánh
+  riêng và đã có checkpoint.
+- Các cấu hình RAG, GraphRAG, mẫu tính toán có kiểm chứng, lượng
+  tử hóa GGUF và bản sao adapter không tự tạo một đợt huấn luyện
+  mới. Thử nghiệm Qwen 8B nằm ngoài phạm vi danh mục 1.7B.
+
+4. HỒ SƠ ĐỐI CHIẾU
+
+- AI/qwen3_17b_versions/registry.json
+- AI/qwen3_17b_versions/distillation-runtime/manifest.json
+- AI/qwen3_17b_versions/teacher_distillation/README.md và teacher.py
+- AI/Qweun_sft_version/BAO_CAO_LICH_SU_TIEN_XU_LY_SFT.md
+- AI/Qweun_sft_version/training_runs/ (PROVENANCE.json và REPORT.md)
+- docs/reference/reports/BAO-CAO-TRAIN-CAC-PHIEN-BAN-QWEN3.txt
+- tmp/deepseek-qwen17b-v0-v7-20261125/bao-cao-ket-qua.md và
+  training-manifest.json (hồ sơ cục bộ, Git bỏ qua thư mục tmp/).

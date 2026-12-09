@@ -1,0 +1,58 @@
+{
+  "dpo": {
+    "metrics": {
+      "train_runtime": 309.5889,
+      "train_samples_per_second": 0.207,
+      "train_steps_per_second": 0.052,
+      "train_loss": 0.34138603368774056,
+      "epoch": 1.0
+    },
+    "seconds": 450.19252316599994,
+    "adapter_sha256": "a13b8c041776e3402fb6785687a3198c775d67c28bcfd5d27dd7700e3bbd3ba5",
+    "peak_allocated_bytes": 5786222592,
+    "spec": {
+      "kind": "dpo",
+      "input_sha256": "5fc4a22ffe8e9c1ca66b227cb3f7cc172a83bb1c9f1b769183d0b2eac6eab90c",
+      "adapter": "adapter",
+      "input_adapter_sha256": "3fa557fb5055c73c2392d3d4aa80250dd3f00b79373f7d34d3ace15265a77db4",
+      "precision": "fp32",
+      "completion_key_order": "status_first",
+      "epochs": 1.0,
+      "max_steps": -1,
+      "seed": 42,
+      "learning_rate": 5e-06
+    },
+    "rows": 64,
+    "checkpoints": [
+      "checkpoint-16"
+    ]
+  },
+  "sft-control": {
+    "metrics": {
+      "train_runtime": 57.8217,
+      "train_samples_per_second": 1.107,
+      "train_steps_per_second": 0.277,
+      "train_loss": 1.2496781274676323,
+      "epoch": 1.0
+    },
+    "seconds": 59.91624150199999,
+    "adapter_sha256": "821fea3e4fd9ae4c14579c3d5ff7bf994e21f6c78735f16f8fbde96f24f63d4b",
+    "peak_allocated_bytes": 4657213952,
+    "spec": {
+      "kind": "sft-control",
+      "input_sha256": "5fc4a22ffe8e9c1ca66b227cb3f7cc172a83bb1c9f1b769183d0b2eac6eab90c",
+      "adapter": "adapter",
+      "input_adapter_sha256": "3fa557fb5055c73c2392d3d4aa80250dd3f00b79373f7d34d3ace15265a77db4",
+      "precision": "fp16",
+      "completion_key_order": "status_first",
+      "epochs": 1.0,
+      "max_steps": -1,
+      "seed": 42,
+      "learning_rate": 5e-06
+    },
+    "rows": 64,
+    "checkpoints": [
+      "checkpoint-16"
+    ]
+  }
+}

@@ -64,6 +64,13 @@
       "sha256": "7fce79853d3bd51572d32432b9a7383bbeab5c77711b55d1d121b56677c6dca6",
       "source_archive_sha256": "8ef2535257d05db3fbd0766f35ede8accf22c30e1f3ca6e6d177808c7a1833b5",
       "adapter_sha256": "845386b3a959b40265287d6f7ece5f33e78d8ee3ca3adbc09401ff6e41b92d85"
+    },
+    {
+      "id": "Qwen3_Top3_Merge",
+      "checkpoint": "equal-weight-rank-24-merge",
+      "gguf": "Qwen3_Top3_Merge.gguf",
+      "sha256": "935820214bcbb0e649c57e12075ac8697a653ef38b04bbb4e44640b99ac53e5c",
+      "adapter_sha256": "3fa557fb5055c73c2392d3d4aa80250dd3f00b79373f7d34d3ace15265a77db4"
     }
   ]
 }

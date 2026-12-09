@@ -47,17 +47,27 @@ export default function Pricing() {
                   </li>
                 ))}
               </ul>
-              <Button
-                className="mt-8 w-full"
-                variant={plan.highlighted ? "primary" : "outline"}
-                disabled={plan.name !== "Free"}
-              >
-                {plan.name === "Free" ? "Đăng ký miễn phí" : "Sắp ra mắt"}
-              </Button>
+              {plan.name === "Free" ? (
+                <Link
+                  to="/register"
+                  className="mt-8 flex min-h-10 w-full items-center justify-center rounded-md border border-[#E5E7EB] px-4 text-sm font-semibold hover:bg-[#F7F7F8] focus-visible:outline-2 focus-visible:outline-[#C8102E]"
+                >
+                  Đăng ký miễn phí
+                </Link>
+              ) : (
+                <Button className="mt-8 w-full" variant={plan.highlighted ? "primary" : "outline"} disabled>
+                  Sắp ra mắt
+                </Button>
+              )}
             </Card>
           ))}
         </div>
 
+        {import.meta.env.VITE_TEST_BILLING_ENABLED === "true" && (
+          <Link to="/billing-test" className="mt-8 inline-block font-semibold text-[#C8102E] underline">
+            Thử thanh toán hoặc dùng mã quà tặng
+          </Link>
+        )}
         <Card className="mt-10 grid gap-6 bg-[#FFF4D9] p-6 md:grid-cols-[1fr_auto] md:items-center">
           <div>
             <div className="flex items-center gap-2 text-sm font-black text-[#C8102E]">
