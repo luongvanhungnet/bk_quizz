@@ -92,3 +92,43 @@ Lỗi bằng chứng xuất hiện 10 lần ở mỗi quiz có phiếu chốt. B
 Trên `ML_KNN`, bản hợp nhất có điểm nội dung gần Qwen gốc trong số câu đã qua kiểm tra và được lưu, với điểm phương án nhiễu cao hơn. Qwen gốc ở `baseline 2` có điểm chốt cao nhất và đủ 7/10 câu. Trên bộ đề thuật toán có mẫu số cố định, Qwen gốc dẫn 11,36 điểm. Ba kết quả cho thấy lợi ích của merge phụ thuộc vào tập đánh giá và chỉ số dùng để đo. Cần giữ nguyên cách tính và mẫu số khi trình bày lại từng phép thử.
 
 Bằng chứng gồm [điểm phân cụm nhiều mức](reference/reports/qwen3-merge-v6-dpo/merge-mixed-scores.json), [điểm phân cụm L1](reference/reports/qwen3-merge-v6-dpo/merge-easy-scores.json) và [đối chứng thuật toán giữa base và bản merge](evaluate/rubric/qwen3-17b-base-vs-original-merged-adapter.md).
+
+
+## 5. AI chấm — ML_KNN
+
+**Người chấm** — AI (Codex). **Rubric** — BKQuiz 1.0, thang 100 điểm theo mục 2. **Ngày kiểm tra dữ liệu** — 11/12/2026.
+
+Truy vấn chỉ đọc trên PostgreSQL theo cấu hình local không tìm thấy chủ đề `ML_KNN` hoặc bốn quiz ở mục 3. Báo cáo ngày 09/12 ghi nhận 21 câu đã lưu. Cần nội dung từng câu, các phương án, đáp án đã đánh dấu, lời giải, trích đoạn nguồn và yêu cầu sinh quiz để AI chấm độc lập. Các điểm phiếu chốt ở mục 3 thuộc lần đánh giá trước.
+
+| Quiz | Số câu ghi nhận ngày 09/12 | Điểm AI /100 |
+|---|---:|---|
+| `baseline` | 3 | Chưa chấm |
+| `baseline 2` | 7 | Chưa chấm |
+| `cpt27` | 7 | Chưa chấm |
+| `new_version` | 4 | Chưa chấm |
+
+## 6. Kết quả đối chiếu các phiên bản sau huấn luyện với Qwen3-1.7B gốc
+
+### Chất lượng câu hỏi trên 15 ca phân cụm
+
+Benchmark Colab T4 dùng cùng 15 ca cho mọi phiên bản và chấm ba tiêu chí nhị phân gồm đáp án đúng và duy nhất, bám nguồn và nhiễu hợp lý. Ba phiên bản sau huấn luyện đạt 15/45 điểm, cao hơn bản gốc 5 điểm. `cpt27_smoke_1` tăng từ 3 lên 5 câu đạt đủ tiêu chí, mức tăng lớn nhất trong benchmark này. Tập đánh giá gồm 15 ca từ một tài liệu. [Báo cáo benchmark 23 mô hình](../rag-service/evaluation/reports/clustering-t4-15/README.md).
+
+| Phiên bản | Tổng điểm | Câu đạt đủ ba tiêu chí |
+|---|---:|---:|
+| Qwen3-1.7B gốc | 10/45 | 3/15 |
+| `cpt27_smoke_1` | 15/45 | 5/15 |
+| `sft_native` | 15/45 | 4/15 |
+| `sft_theory_v2` | 15/45 | 4/15 |
+| `Distillation_v6` | 11/45 | 3/15 |
+
+### Hành vi từ chối và định dạng đầu ra
+
+| Phiên bản và tập kiểm thử | Chỉ số cải thiện so với bản gốc | Kết quả đi kèm |
+|---|---|---|
+| `Distillation_v6` (checkpoint `V6-r3`), 120 yêu cầu từ tài liệu Python | Từ chối nhầm khi đủ dữ kiện giảm từ 44/100 xuống 4/100. | Số câu đạt đủ sáu tiêu chí tăng từ 1/100 lên 3/100. Từ chối đúng khi thiếu dữ kiện giảm từ 14/20 xuống 4/20. [Báo cáo V0–V7](../tmp/deepseek-qwen17b-v0-v7-20261125/bao-cao-ket-qua.md). |
+| Minimal100 SFT, 30 ca | JSON hợp lệ tăng từ 20/30 lên 28/30. | Số đầu ra đáp ứng đầy đủ hợp đồng Minimal giảm từ 13/30 xuống 11/30. [Báo cáo kiểm thử SFT](reference/reports/KET-QUA-TEST-HAI-PHIEN-BAN-SFT-VS-BASE.html). |
+| Teacher-SFT, 24 ca phân cụm | Từ chối đúng khi thiếu dữ kiện tăng từ 0/4 lên 4/4. | Từ chối nhầm khi đủ dữ kiện tăng từ 0/20 lên 19/20. [Báo cáo Teacher-SFT](reference/reports/THU-NGHIEM-TEACHER-SFT-VS-BASE-20261112.txt). |
+
+### Đối chiếu theo rubric 100 điểm
+
+Trong các lượt thử thuật toán đã rà, điểm bản CPT tăng từ **40,91 lên 41,14/100** so với bản gốc. Ở lượt thử bản merge gốc, điểm giảm từ **43,86 xuống 32,50/100**. Cả hai báo cáo tính điểm trên 11 yêu cầu đủ dữ kiện cho mỗi mô hình và ghi riêng ca thiếu dữ kiện. [Phiếu chấm CPT](../AI/Qwen_cpt_version/local_qwen3/results/ollama_pair_001/rubric_review/REPORT_100.md) · [Phiếu chấm bản merge](evaluate/rubric/qwen3-17b-base-vs-original-merged-adapter.md).
